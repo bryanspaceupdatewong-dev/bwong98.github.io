@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-30T20:15:46.057060Z",
+  "generatedAt": "2026-11-30T21:16:08.636856Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 487.68,
+      "currentPrice": 487.2,
       "weekAgoPrice": 484.5199890136719,
-      "percentChange": 0.65,
+      "percentChange": 0.55,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 150.05,
+      "currentPrice": 152.55,
       "weekAgoPrice": 125.52999877929688,
-      "percentChange": 19.53,
+      "percentChange": 21.52,
       "flagged": true,
       "news": [
         {
-          "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVFwQV9icnFDWDJlTGQ2YU1XT2VzUGtLM1NCVXh5WXRneVhGa3JVSEdLaE50U01oR0VFeUdEckxRNWVoY2JIUUhqNXBuSkhFR2pjM1ZwQUVvVk45OFdCZG1ybEIyZHJ3LUtlOXVXWTZIbzRwdlhaeE12aW8ycUU0WTJEaWZHUW5tbTkxZHpIZzJxNTlWdHVUUy16bHd1LU40alE?oc=5"
+          "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5"
         },
         {
-          "title": "Nvidia vs. Anthropic: There May Only Be Room for 1 Winner - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rLXE0SVNWX2dtRXJCWUxzNXlBekRCY01mdGYxb3gzZDNoaXA0TlJpbktPcHk2V3dpbW4wcjZYbDVSSjI0Sm5EN3ctcU1ic0ZVcW1CMGlqV2JpNlRTQW42XzNtSllEUkNHSWdrTWFaVjBPUkxNcVBBcERLcW5wZWtBcG45UGpha18yTVhVZWszQ0lrT25nbWRQbHdIWUE?oc=5"
+          "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelZvTjRSMVI5SU1tc2JNYjBQRV9sVXJqUDJ6Sy1sNnFvRzJxV3N4ajB3OWxyUTZoNzY5QTByRlFNZVY4bVZMS2Q1TjIzN19GMGRCLUFRY0NCanhRYVZZbzZNRERrVFp4UklNc1l6WTBxdXZ3anpDRUpFdDFqOW9GTC1CWjk1OGRkazduS2F5Z2IyX29HMjMxbjNEOHNPSVBZSkFPTmNfM0w0c2s5OGk3aENVY21QczFUSjlJMHVjV1lRdWlLa0FwaVdLRXY1SktoZ19QTkNhcTFMQQ?oc=5"
         },
         {
-          "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang\u2019s Reinstatement: Report - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVpNQl9TdGdQZGlmZG1JUlVEemY4T2ZNbWI3U1F5cVRDOVJFVWs3cXl3T2ZFeWttTjVBUXNDVzY2SVZSVnFTcHpCOTVLeXo1VTZSdmQxSXR3UGJuWEZBVVNhWU9ZMktNOEVKQ1VLYmJaLXhHU3daRGoyMHdMMlpSNHN3QnZWNWlpdW02YlJEbUs4b0F3S2FCUmJnOVJOTDBz?oc=5"
+          "title": "For Nvidia Stock, Capitol Hill Matters More Than GTC This Week - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0FxaFBydW9jSF9GWVh5ZTYySWYtZXVJRkRXZ2trX2luWkxDa3Exa0owWmFZcTdjSnRVbDY5aTRiTWZYVEFMWk5oZGI3TkVPQnhtbDUtMVpOWVNlWXFKZ1dqS3BOU19LZkRidHhzWUxMeWQyVjhPbUhCZ1hCNUhKbGhQNA?oc=5"
         }
       ]
     },
