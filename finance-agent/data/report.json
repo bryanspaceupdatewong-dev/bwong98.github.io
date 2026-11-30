@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-11-30T18:15:51.836103Z",
+  "generatedAt": "2026-11-30T19:16:12.730880Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 490.04,
+      "currentPrice": 487.935,
       "weekAgoPrice": 484.5199890136719,
-      "percentChange": 1.14,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 151.08,
+      "currentPrice": 150.759,
       "weekAgoPrice": 125.52999877929688,
-      "percentChange": 20.35,
+      "percentChange": 20.1,
       "flagged": true,
       "news": [
+        {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5"
+        },
         {
           "title": "This chip stock is Morgan Stanley\u2019s new top pick \u2014 after Nvidia got the boot - MarketWatch",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMW9mdGFqdlVLSUxTcllJcFI3YzNhOEpaX2hHd2R1U1A5N0lVdE9qQWtiMktYa0I5UTJlaXJ0elVMRlRFWlZGU0lUMWRPWlVsNm1qT3lfRnd6bHJpTlI0Zl9NUHROSFo2ZXRycGNkN3pTdzl6RjBtWjJBcTV1NUh4cUhGS2h4dHFkVnpXMlhLQ0RxekIxN2w2Z0dLRlhYWDc4YjhvVDhFMmxXelo3RGRnU2hncHVVcjQ?oc=5"
         },
         {
-          "title": "Jensen Huang Returns to Nvidia. Here\u2019s 1 Stock Bound to Benefit (Hint: It\u2019s Not Nvidia). - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnNDeWhob2JfZks0Q3AyNDhtU21WdVFjNjdUek51SlBCNlVWS1MzcFhBWWNWZDRoSFg0SDF4UnJHTFJhV01ORVdzaHhPdDNJSjY3NnRtUlFORlBiNzA2UFItM0tpTnZzRTgzWTdOZHNnelNqT3YxcDN2RURBanluSlZ0aWp3RXlwbk81ZWQzMmJQa2tzRHVvd0FEWm9vNXgzNWw0UkV3?oc=5"
-        },
-        {
-          "title": "Nvidia: The Central Bank Of AI In The Crosshairs (NASDAQ:NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjF1blVZTTBKRGZqVlc3dG80d3hzaU14LTdnbEFzMUlLVTdhcWZqU1F0VUhPcm43UDJ2bDB6QUotRlY5TVgzdDM4MG5LTms0TjY4SGltZzBHcW1nSWNOLTFJTWpvV0thdjYtSlA3NlhwcU1ZWms4emd3aGdUbHBGV0ZxN1F4SjFVZUc5Y3JVaEZTQQ?oc=5"
+          "title": "2 AI Stocks Down More Than 25% to Buy Instead of Rushing Into Nvidia - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnphT2RUN0RqQUNVZnAyeTRHWTRGVTR0VTJqaUJJUHRqNlAwR2RrWnBDQ2lLUElSb0ZrVGh0YWVXSFZLNmY4eEp1eHZvTnZEcFJZbXdFQzdBaGxvVlEzT19ZSUxUbVF3M2hVS2V3cWo5UU5MSEZJTHRlZFlCeGxiNkxwVjRXemxjNWtfWjdhNm5MUHRseGRCTDZWSXZZNk5wSzhiandocFduLUswTlJR?oc=5"
         }
       ]
     },
