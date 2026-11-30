@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:16:15.476166Z",
+  "generatedAt": "2026-11-30T08:16:04.037290Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,33 +21,33 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.73,
+      "currentPrice": 4.71,
       "weekAgoPrice": 4.5,
-      "percentChange": 5.11,
-      "flagged": true,
+      "percentChange": 4.67,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.51,
+      "currentPrice": 7.52,
       "weekAgoPrice": 7.679999828338623,
-      "percentChange": -2.21,
+      "percentChange": -2.08,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.11,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -4.39,
+      "percentChange": -2.63,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.32,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -0.0,
+      "percentChange": -1.52,
       "flagged": false,
       "news": []
     },
@@ -61,25 +61,25 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 2.97,
+      "percentChange": 4.95,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.225,
+      "currentPrice": 0.22,
       "weekAgoPrice": 0.22499999403953552,
-      "percentChange": 0.0,
+      "percentChange": -2.22,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.2300000190734863,
-      "percentChange": 8.13,
+      "percentChange": 7.32,
       "flagged": true,
       "news": [
         {
@@ -91,8 +91,8 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
         },
         {
-          "title": "MTT Shipping and Logistics Berhad (5352.KL) company profile and facts - Yahoo Finance - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ESEJmREJlNFd6Y0xReGR0Q3R6RExQMGExbFk5WW1RT2tlS21DTTdyUXk1VzlqZ1VaZHM1NlBYRXVDX3hyemxzME56eU9CR1pJR2F3akF5UHNLMlIzS2tWcQ?oc=5"
+          "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sY2cwNTRqa1BaZ3VCZ1BCSVVZUVpqOENrQmRDclZlNDA1cUt5aGpTNGVlRUVuNm94NjZmTGZYci1ZSXd3STVnc2Faa2R6elpVbV9ieDhLTmsyQWdNejFWeThwQ3Y?oc=5"
         }
       ]
     },
@@ -105,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }
