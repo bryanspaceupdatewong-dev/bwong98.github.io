@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:16:08.636856Z",
+  "generatedAt": "2026-11-30T22:16:04.618331Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,80 +19,80 @@
       "flagged": true,
       "news": [
         {
+          "title": "$100 Invested In NVIDIA 5 Years Ago Would Be Worth This Much Today - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzQ4VkZuOHJ4RWJUakNVUUJpdDlnc1R0ajBSUG5EWmFOYU9YcldBWW1KWUcxX1lLX2ZxRlJOeFFIU0ZRNkl5eTlXSGNsUklyNU9MckhsQU9ubUttWXlWLUN5aS11dEFGQ2pPOVJNY29RaEpQbTVrTEM3ZEtXN05lYS1aM1NScnJEMVhaRklfSHNVQklFZllJQ05jelVMN3pJQnVsUg?oc=5"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5"
+        },
+        {
           "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5"
-        },
-        {
-          "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelZvTjRSMVI5SU1tc2JNYjBQRV9sVXJqUDJ6Sy1sNnFvRzJxV3N4ajB3OWxyUTZoNzY5QTByRlFNZVY4bVZMS2Q1TjIzN19GMGRCLUFRY0NCanhRYVZZbzZNRERrVFp4UklNc1l6WTBxdXZ3anpDRUpFdDFqOW9GTC1CWjk1OGRkazduS2F5Z2IyX29HMjMxbjNEOHNPSVBZSkFPTmNfM0w0c2s5OGk3aENVY21QczFUSjlJMHVjV1lRdWlLa0FwaVdLRXY1SktoZ19QTkNhcTFMQQ?oc=5"
-        },
-        {
-          "title": "For Nvidia Stock, Capitol Hill Matters More Than GTC This Week - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0FxaFBydW9jSF9GWVh5ZTYySWYtZXVJRkRXZ2trX2luWkxDa3Exa0owWmFZcTdjSnRVbDY5aTRiTWZYVEFMWk5oZGI3TkVPQnhtbDUtMVpOWVNlWXFKZ1dqS3BOU19LZkRidHhzWUxMeWQyVjhPbUhCZ1hCNUhKbGhQNA?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.71,
-      "weekAgoPrice": 4.489999771118164,
-      "percentChange": 4.9,
+      "weekAgoPrice": 4.5,
+      "percentChange": 4.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.49,
-      "weekAgoPrice": 7.650000095367432,
-      "percentChange": -2.09,
+      "weekAgoPrice": 7.679999828338623,
+      "percentChange": -2.47,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.11,
-      "weekAgoPrice": 1.159999966621399,
-      "percentChange": -4.31,
+      "weekAgoPrice": 1.1399999856948853,
+      "percentChange": -2.63,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.3,
-      "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -4.41,
+      "weekAgoPrice": 1.3200000524520874,
+      "percentChange": -1.52,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
       "currentPrice": 1.41,
-      "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -0.7,
+      "weekAgoPrice": 1.409999966621399,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
       "currentPrice": 1.06,
-      "weekAgoPrice": 0.9950000047683716,
-      "percentChange": 6.53,
-      "flagged": true,
+      "weekAgoPrice": 1.0099999904632568,
+      "percentChange": 4.95,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.225,
-      "weekAgoPrice": 0.23999999463558197,
-      "percentChange": -6.25,
-      "flagged": true,
+      "weekAgoPrice": 0.22499999403953552,
+      "percentChange": 0.0,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.32,
-      "weekAgoPrice": 1.25,
-      "percentChange": 5.6,
+      "weekAgoPrice": 1.2300000190734863,
+      "percentChange": 7.32,
       "flagged": true,
       "news": [
         {
@@ -112,11 +112,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.68,
-      "weekAgoPrice": 0.7149999737739563,
-      "percentChange": -4.9,
+      "weekAgoPrice": 0.6850000023841858,
+      "percentChange": -0.73,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 2
 }
