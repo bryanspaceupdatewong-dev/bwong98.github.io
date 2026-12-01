@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:16:00.234783Z",
+  "generatedAt": "2026-12-01T09:15:48.331155Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "\u00a310,000 invested in Nvidia shares a fortnight ago is now worth\u2026 - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWlZUXdoTVQ2OUhWYWpkMDFlZ0N4bzJQbmZiM3BiSF9tTmVLTGkwRmIzMzl3NGlhM2twd1k2ajRod3hhRmFIT3Q2dGZIOUJ3WDNPSi1pSlpvdDJoQmR2cUVJdm9NTUVyLXdyRmFnUzZOeGpaUmV5VG1ZQTFpYzdpSllfS1Q?oc=5"
+          "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGlOZUc3SGRVQy1KMnh6NjFicGxuSVNEZURtZDh4V3duN1dBTlB3UXRXSmpReGpmdmpyRlFvQzFyWUliaGVNR0M0VzVMLUFQa1BYVkZBMjNadV9YTGFzNS01Znh3LUFQUlJ0OFI3VVlWZEdPU2ctLU9VS3V6TTI3aEJCMmd3bzZmNXdPUnJPQzVrbXlERGszVGN6YURTT2M?oc=5"
         },
         {
-          "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXVEMU5FY1UzUUJ5cVVaTTBrbDlzZFNsUng5Qm9tTEstdjdKUzE3RU9YX2dKYzVTVzJnMlFmQkVpdHNXR25jSXF1c3lVSVdIeTVYNzV4RnVKVkI1MUJhWm5nTFpxQ1BzZ3R2RVh4RF8waHhuNGFRVVN3TmE2RndLX0hDSHVQNDlFNlFwOGJWLUM5SzZRME5PellFVmluT0pQMUJxM014VkNlbktWX2p1R01BaGFaU1hybDhQWnlka2lIN2d6aHFtbA?oc=5"
+          "title": "NVIDIA Corporation $NVDA Stock: BLB&B Advisors LLC Lowers Stake - MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSktaWnY4eWZ4YXlaT3k4UF9kcmJQOXJEUllDZFJGTHpzMmRHak81MFJuT1d2STJNRU1hQkptNUN6NWU4WG5yX3BLenFwTGdfdVQtcEVDX1ZDeFo3SjJna0szNjFwanJackFGT3hsSUY1bVFKN1lzZW82SXlxNnJpMkxrVU92b2hHVG1nd0RDTndtMVRaV2hxci0wSS1ISGJob1NPMmx1ZUVOak9hSUFFVVhWV3djR0RiQ3lVUkJn?oc=5"
         },
         {
-          "title": "NVDA stock faces a $150 test, analyst warns \u2014 here are the key levels to watch as Jensen Huang heads to Congress - MSN",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSjg3OEJXYmZCSHA0MjRVYkpqOGhyWVdDZjctbV8ydEpILUlTVnBJSWJLMzE3TUVKM21NNkt3YlJJaFdiRFRobzJWNEhBWV9PY3ZMRGYtVGo0aGdwOUlRbTE0V1NSdmNvVTRVeU1vaXBxa0hKMWlFcGpTTWxpd1RZS3pWaEppNlNScUc3XzdfZk05SEJOYjcwc0ptUEgtS0ExcHhlVnV3SmV3RFZRcHVMbDdTdGpUWklDNVptWVB1X3N1T29LU3lzR25zTHJkckY3Y3VRVWp5QUhTWWJtZ0czY2MySDdQYXREZXNpc284SXNHVWU1dDBWZmR5WFd6STBkYkhPUHJRRE9DcklCSkotamtDQzZNcEk0?oc=5"
+          "title": "Nvidia Stock At $153: Can Congress Sink It? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2VTVjRDSml1b25lZTJnMWxUZjZRLU9xbmplR19udGtzdUhibEthZ25jSk83NEgtRmxpQlhzb2lfbmRYdVRUbU9SaE5SQ2pkTzMzN1ZiZ3NzelNrN0FPQXJyb1laTUNWUkQ1d2RYcDBCVnVKRk43dlhBTzN4YWhIU0hBQURSTVJsRGY2RGdtamszNi02TWZrZEpUVlhYZzlzcm4w?oc=5"
         }
       ]
     },
@@ -58,9 +58,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.34,
+      "currentPrice": 1.35,
       "weekAgoPrice": 1.340000033378601,
-      "percentChange": -0.0,
+      "percentChange": 0.75,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.05,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 4.95,
+      "percentChange": 3.96,
       "flagged": false,
       "news": []
     },
@@ -90,9 +90,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.35,
       "weekAgoPrice": 1.2599999904632568,
-      "percentChange": 5.56,
+      "percentChange": 7.14,
       "flagged": true,
       "news": [
         {
