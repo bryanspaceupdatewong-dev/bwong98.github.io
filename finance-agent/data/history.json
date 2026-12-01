@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-27T21:16:02.710508Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.11,
-        "weekAgoPrice": 1.190000057220459,
-        "percentChange": -6.72,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.225,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) Interactive Stock Chart - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGNyNWIzZlI4Ri1Sd09aM19JeHc0YmVudHFTTE9wMDdEQWlIT0ZxTlpucFRjZGc5eVVwTmJ2QkxSaXhmbDBiNktFMm9ISTFmZXRWQWpfNzRhbVVjUUE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.68,
-        "weekAgoPrice": 0.75,
-        "percentChange": -9.33,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-27T22:15:59.289746Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1864,6 +1829,54 @@
     "generatedAt": "2026-12-01T20:15:57.147926Z",
     "thresholdPercent": 5.0,
     "flagged": [
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.35,
+        "weekAgoPrice": 1.2300000190734863,
+        "percentChange": 9.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-01T21:16:03.209750Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 165.0500030517578,
+        "percentChange": -5.08,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnFydVRfREtyS2tGZXJTUk42d3BodlNwUkVrNzAwRU9PMlJzTFZXWmlDTEU5NDNqZFV5a0dPUkc1Vl91cWdhY2ltYlBod0xkdGtnN0NseUI5QmNLV1hqM2JHUmxYQXpYaDRXSnFadTRkRHNaSmU2LU5QeUtQNU9aVVBMVUctQXY1LXJ5d0hBcmRvWTFNQlBndXZTVUViQ0QxQ3A5QzFGNEVOR05fa0tfajNIenlaOVhreVoyZW9HaEljcWs3bV9tampheTFxT1pHNDBqNmdQTTJVVWlFTFRTM2Z5QQ?oc=5"
+          },
+          {
+            "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSi1JQi1FaFlaVmd0QkQ4aFUyaHZ5RUlMVXQ3WGhtbERxSU1oTm83alpDS1ljU2J2b29PYzBsWnpYUndxVTVTTFFzdWlMYlNhbXZvd3JBd3BTNEc4eHA3TGh2RlNWanN0Smk3Nzc0LVAwaEwyZG1lUkR0bnFGd0dMeHZZbXZURVV6TVJ5b0xsR2I5VE1OWkdFUWRBZlR3NHNtNno3OFlxaFNQXzFHbGdXLWpIUm1RTVQ4S0RNN3J3RVRERURoRnRGbdIBzgFBVV95cUxQM09JcXVOTm81cWZNUW5XdVR3dHFRZGx0VXhxMk13M0E3OEl0TGJOZFI3bGdBZ2J6VTN2M2hTZ0R2S184R3o3MThwYi02ZW5LRThxUEgwUDdpc2FXYmNVVi0tMVRzRmEzOTFraTZEa0JQN3U2LVFYUk9kME1FMHlYOHBJNHZmc2NtdndBengzQzdXRkVjMFNMNHRlUlZnMUJKcklYOUgyMG04Vm4xZkNlb1A2a0ZzS0d5b2F0MXdCS1lLZm9xSEVZVmJ1czJnZw?oc=5"
+          },
+          {
+            "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5"
+          }
+        ]
+      },
       {
         "ticker": "5352.KL",
         "currentPrice": 1.35,

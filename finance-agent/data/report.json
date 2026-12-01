@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-01T20:15:57.147926Z",
+  "generatedAt": "2026-12-01T21:16:03.209750Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 476.54,
+      "currentPrice": 475.46,
       "weekAgoPrice": 492.5,
-      "percentChange": -3.24,
+      "percentChange": -3.46,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 156.97,
+      "currentPrice": 156.67,
       "weekAgoPrice": 165.0500030517578,
-      "percentChange": -4.9,
-      "flagged": false,
-      "news": []
+      "percentChange": -5.08,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnFydVRfREtyS2tGZXJTUk42d3BodlNwUkVrNzAwRU9PMlJzTFZXWmlDTEU5NDNqZFV5a0dPUkc1Vl91cWdhY2ltYlBod0xkdGtnN0NseUI5QmNLV1hqM2JHUmxYQXpYaDRXSnFadTRkRHNaSmU2LU5QeUtQNU9aVVBMVUctQXY1LXJ5d0hBcmRvWTFNQlBndXZTVUViQ0QxQ3A5QzFGNEVOR05fa0tfajNIenlaOVhreVoyZW9HaEljcWs3bV9tampheTFxT1pHNDBqNmdQTTJVVWlFTFRTM2Z5QQ?oc=5"
+        },
+        {
+          "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSi1JQi1FaFlaVmd0QkQ4aFUyaHZ5RUlMVXQ3WGhtbERxSU1oTm83alpDS1ljU2J2b29PYzBsWnpYUndxVTVTTFFzdWlMYlNhbXZvd3JBd3BTNEc4eHA3TGh2RlNWanN0Smk3Nzc0LVAwaEwyZG1lUkR0bnFGd0dMeHZZbXZURVV6TVJ5b0xsR2I5VE1OWkdFUWRBZlR3NHNtNno3OFlxaFNQXzFHbGdXLWpIUm1RTVQ4S0RNN3J3RVRERURoRnRGbdIBzgFBVV95cUxQM09JcXVOTm81cWZNUW5XdVR3dHFRZGx0VXhxMk13M0E3OEl0TGJOZFI3bGdBZ2J6VTN2M2hTZ0R2S184R3o3MThwYi02ZW5LRThxUEgwUDdpc2FXYmNVVi0tMVRzRmEzOTFraTZEa0JQN3U2LVFYUk9kME1FMHlYOHBJNHZmc2NtdndBengzQzdXRkVjMFNMNHRlUlZnMUJKcklYOUgyMG04Vm4xZkNlb1A2a0ZzS0d5b2F0MXdCS1lLZm9xSEVZVmJ1czJnZw?oc=5"
+        },
+        {
+          "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -105,5 +118,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 1
+  "flaggedCount": 2
 }
