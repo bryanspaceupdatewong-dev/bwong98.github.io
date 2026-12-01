@@ -1,56 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-27T06:16:35.485318Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 0.9950000047683716,
-        "percentChange": 5.53,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -8.33,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) Interactive Stock Chart - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGNyNWIzZlI4Ri1Sd09aM19JeHc0YmVudHFTTE9wMDdEQWlIT0ZxTlpucFRjZGc5eVVwTmJ2QkxSaXhmbDBiNktFMm9ISTFmZXRWQWpfNzRhbVVjUUE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.32,
-        "weekAgoPrice": 1.25,
-        "percentChange": 5.6,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.655,
-        "weekAgoPrice": 0.7149999737739563,
-        "percentChange": -8.39,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-27T07:16:31.163993Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1712,6 +1661,33 @@
           {
             "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXNaSUZ4ekJ5SU9zMmJDb1NXRkdIeXJOMHhaeXJkbHV5NWRmN3JrUU9qekUxcXFQT3VfdXJyV3dyWEV3eEItNEJIS1RqN2g3SFJmX1FFSlZ4SElzT0FaaVpSVXFHSUNPRDFHOURiR1dHaHdRUjZHR1lEM2xuQXZ6N2RMR1JuLUEyUHlmWnMyMDRnWWY3NjJGY0pXOG45Uk85UHZpZ203elBQMktIWUViS1lsTHdlTzR2VFdXekNR?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-01T06:16:24.624805Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 152.55,
+        "weekAgoPrice": 125.52999877929688,
+        "percentChange": 21.52,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA stock faces a $150 test, analyst warns \u2014 here are the key levels to watch as Jensen Huang heads to Congress - MSN",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSjg3OEJXYmZCSHA0MjRVYkpqOGhyWVdDZjctbV8ydEpILUlTVnBJSWJLMzE3TUVKM21NNkt3YlJJaFdiRFRobzJWNEhBWV9PY3ZMRGYtVGo0aGdwOUlRbTE0V1NSdmNvVTRVeU1vaXBxa0hKMWlFcGpTTWxpd1RZS3pWaEppNlNScUc3XzdfZk05SEJOYjcwc0ptUEgtS0ExcHhlVnV3SmV3RFZRcHVMbDdTdGpUWklDNVptWVB1X3N1T29LU3lzR25zTHJkckY3Y3VRVWp5QUhTWWJtZ0czY2MySDdQYXREZXNpc284SXNHVWU1dDBWZmR5WFd6STBkYkhPUHJRRE9DcklCSkotamtDQzZNcEk0?oc=5"
+          },
+          {
+            "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHR4VHJnWUpMdk9vSDRva3dJLW1jRlJyeXlEd1llOFlJS2o4amxPMTk2YWZwdnV1dXdxX1pxOGtqem1WY3Nwbnp3UFBMdmY2UlRWWUJjNHJWT3ZLTUFXb3hSTnlKZVJGcVE3QmxndVUycGxlNkIzOWkwYWp3TEluczNQa0ppQmRzREVCMVEtMVFlT0xYZ2lnREI1RnFmbnVwbi14S0s4YkFHTG5tc0x4ZUg1R0hHZjFJbW5wdHFuQ3NOUVl6cTFBTXNuSENVRnhKVTJtZEZxUkxHU3RXU0sySkhENW5UR3pjU3NJa3c5WkM5alR3VE93?oc=5"
+          },
+          {
+            "title": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTBERmh0Y3c3N0NGUmtjd09VekstSjJydHg0XzNGekV3bjQxNXZuRmppdFRFVjZKS3hTRm1RMDFPZVJUTGtINzhzTVpOMm5PaUNFM3dPdE9KZnVKalE3ZVBFT0QyRGcyTnBVZFdrLTBaV1pKTS0zckJwV0QyNzlUdHFkUHo1TVRreExHcWVzZE5EZ3M?oc=5"
           }
         ]
       }
