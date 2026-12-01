@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:16:24.624805Z",
+  "generatedAt": "2026-12-01T07:16:07.940872Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,12 +19,12 @@
       "flagged": true,
       "news": [
         {
-          "title": "NVDA stock faces a $150 test, analyst warns \u2014 here are the key levels to watch as Jensen Huang heads to Congress - MSN",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSjg3OEJXYmZCSHA0MjRVYkpqOGhyWVdDZjctbV8ydEpILUlTVnBJSWJLMzE3TUVKM21NNkt3YlJJaFdiRFRobzJWNEhBWV9PY3ZMRGYtVGo0aGdwOUlRbTE0V1NSdmNvVTRVeU1vaXBxa0hKMWlFcGpTTWxpd1RZS3pWaEppNlNScUc3XzdfZk05SEJOYjcwc0ptUEgtS0ExcHhlVnV3SmV3RFZRcHVMbDdTdGpUWklDNVptWVB1X3N1T29LU3lzR25zTHJkckY3Y3VRVWp5QUhTWWJtZ0czY2MySDdQYXREZXNpc284SXNHVWU1dDBWZmR5WFd6STBkYkhPUHJRRE9DcklCSkotamtDQzZNcEk0?oc=5"
+          "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXVEMU5FY1UzUUJ5cVVaTTBrbDlzZFNsUng5Qm9tTEstdjdKUzE3RU9YX2dKYzVTVzJnMlFmQkVpdHNXR25jSXF1c3lVSVdIeTVYNzV4RnVKVkI1MUJhWm5nTFpxQ1BzZ3R2RVh4RF8waHhuNGFRVVN3TmE2RndLX0hDSHVQNDlFNlFwOGJWLUM5SzZRME5PellFVmluT0pQMUJxM014VkNlbktWX2p1R01BaGFaU1hybDhQWnlka2lIN2d6aHFtbA?oc=5"
         },
         {
-          "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHR4VHJnWUpMdk9vSDRva3dJLW1jRlJyeXlEd1llOFlJS2o4amxPMTk2YWZwdnV1dXdxX1pxOGtqem1WY3Nwbnp3UFBMdmY2UlRWWUJjNHJWT3ZLTUFXb3hSTnlKZVJGcVE3QmxndVUycGxlNkIzOWkwYWp3TEluczNQa0ppQmRzREVCMVEtMVFlT0xYZ2lnREI1RnFmbnVwbi14S0s4YkFHTG5tc0x4ZUg1R0hHZjFJbW5wdHFuQ3NOUVl6cTFBTXNuSENVRnhKVTJtZEZxUkxHU3RXU0sySkhENW5UR3pjU3NJa3c5WkM5alR3VE93?oc=5"
+          "title": "NVDA stock faces a $150 test, analyst warns \u2014 here are the key levels to watch as Jensen Huang heads to Congress - MSN",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSjg3OEJXYmZCSHA0MjRVYkpqOGhyWVdDZjctbV8ydEpILUlTVnBJSWJLMzE3TUVKM21NNkt3YlJJaFdiRFRobzJWNEhBWV9PY3ZMRGYtVGo0aGdwOUlRbTE0V1NSdmNvVTRVeU1vaXBxa0hKMWlFcGpTTWxpd1RZS3pWaEppNlNScUc3XzdfZk05SEJOYjcwc0ptUEgtS0ExcHhlVnV3SmV3RFZRcHVMbDdTdGpUWklDNVptWVB1X3N1T29LU3lzR25zTHJkckY3Y3VRVWp5QUhTWWJtZ0czY2MySDdQYXREZXNpc284SXNHVWU1dDBWZmR5WFd6STBkYkhPUHJRRE9DcklCSkotamtDQzZNcEk0?oc=5"
         },
         {
           "title": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath - Yahoo Finance",
@@ -34,33 +34,33 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.68,
+      "currentPrice": 4.7,
       "weekAgoPrice": 4.539999961853027,
-      "percentChange": 3.08,
+      "percentChange": 3.52,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.65,
+      "currentPrice": 7.62,
       "weekAgoPrice": 7.690000057220459,
-      "percentChange": -0.52,
+      "percentChange": -0.91,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.13,
+      "currentPrice": 1.15,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -0.88,
+      "percentChange": 0.88,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.34,
       "weekAgoPrice": 1.340000033378601,
-      "percentChange": -2.24,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
@@ -90,17 +90,17 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.3,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.2599999904632568,
-      "percentChange": 3.17,
+      "percentChange": 4.76,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.685,
+      "currentPrice": 0.69,
       "weekAgoPrice": 0.6700000166893005,
-      "percentChange": 2.24,
+      "percentChange": 2.99,
       "flagged": false,
       "news": []
     }
