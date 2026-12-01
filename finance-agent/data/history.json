@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-27T22:15:59.289746Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 0.9950000047683716,
-        "percentChange": 5.53,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.225,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) Interactive Stock Chart - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZGNyNWIzZlI4Ri1Sd09aM19JeHc0YmVudHFTTE9wMDdEQWlIT0ZxTlpucFRjZGc5eVVwTmJ2QkxSaXhmbDBiNktFMm9ISTFmZXRWQWpfNzRhbVVjUUE?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-27T23:15:58.700839Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1882,6 +1855,62 @@
         "currentPrice": 1.35,
         "weekAgoPrice": 1.2300000190734863,
         "percentChange": 9.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-01T22:16:10.995712Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 165.0500030517578,
+        "percentChange": -5.08,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - Coinpedia",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2hyMEFtSE5JMF9jV3JONzZwbHhVdmVxaExiQkY4bUJTUkxqMG03MGFYbXk2bzZzYy0wMWlRcXIxcDd1Q0ZHalpNcGhlWDZPUUQ3VWxwZFptQnJJM1lfOVB1TkpJdVBjSWZtd0VuQVpiVUFzaXlzNjZKYy0yWUMzQ0JnYWluR19wdmxXWTNoaGVKUHdOSGllTC1QUzU4dWpLa0RVUGJ0cjFGT29zbHBxUdIBtgFBVV95cUxQd2d5SkZLeVhNQzJDY1NVMXd5RWJNRmo4Ml83eEtLcEJBdVBzQmROWjlubFVHV0hqWUVjQ2hNR2lDcUxUa1BfN2d4YXNyNC01MnM1VzBLRk1CS1ZvT3BRY3RQSHhZZmVJYmo1WEhucXdJSlY4ODA3ZkFVRXJJNHUtMUhZOUVjT2hmd0dSOVFmekppTUt2ZFFnNFZBRTRSZk9qSmc3dUtvTVE1ZW9YdXdjY3hfc0NOdw?oc=5"
+          },
+          {
+            "title": "CBRS Pares Some Nvidia Deal Gains After Amazon Unveils Chip System To Go \u2018Head-To-Head\u2019 With Cerebras - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkUxdHhrdE1laWlNZk1saEJjWGZaVWJUdU5xTVdDVVNaS2NBV1J5VE9JdkpXU1hVLXA1T3Y3ZkVCVHFKdzFoSFByeVFlWm1GLXZ3OGVfbHplNmNKOC1KWmpXcDF1eWZ5eHpNbGxfOUh5YTZJSEpGTTdhdmwwck14UThWbGhKODVOOVlnN0F5eU9UUFJYZVh6cw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNk1RbFU2QnlHdll2M25OWFFLSkJlYXk3WWNNbmNVeUlMS1hxRk03ajZXc3A2R0tOMVE0WkVhTUpJaUxYcnZpRll1c2x3MExKRnlqZ1VjM3UxU3ZKWGI0QW84T2NuZFIwM2NkNTAtMUxrSFZFaFpDT2dGVW1acUtKaEtTalBlZEwtTTdrWVY2RE1OUEJBZjBRVWhLX1Q5bEJWNXNiSHdNSXR2WWZ4cnVzQzV0UjBPRFJPY0w5dVFsNUxPU0hTWjBPMm0zZWNvYmxRbUxTd0k4RnRMVkdsUEhkLXBvTk52anJvNVFvSnNCWml5UllZMXlaU0ZZa0JLdnpZWmtFWlNnWG1mek1DVkRyOW93XzhuUUE3UW0ydVFJUFQ1dw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.22,
+        "weekAgoPrice": 0.23499999940395355,
+        "percentChange": -6.38,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.35,
+        "weekAgoPrice": 1.2599999904632568,
+        "percentChange": 7.14,
         "flagged": true,
         "news": [
           {
