@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-01T07:12:30.080123Z",
+  "generatedAt": "2026-12-01T17:07:14.639527Z",
   "companies": [
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "earningsDate": "2027-01-27",
-      "currentQuarterEpsEstimate": "4.86",
-      "currentQuarterRevenueEstimate": "96.63B",
+      "currentQuarterEpsEstimate": "4.85",
+      "currentQuarterRevenueEstimate": "96.7B",
       "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "4.89",
       "previousQuarterEpsEstimate": "4.72",
@@ -15,35 +15,35 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "earningsDate": "2026-11-17",
-      "currentQuarterEpsEstimate": "2.47",
-      "currentQuarterRevenueEstimate": "108.98B",
-      "previousQuarterLabel": "2026-07-31",
-      "previousQuarterEpsActual": "2.22",
-      "previousQuarterEpsEstimate": "2.09",
-      "reminderSent": true
+      "earningsDate": "2027-02-24",
+      "currentQuarterEpsEstimate": "2.88",
+      "currentQuarterRevenueEstimate": "130.83B",
+      "previousQuarterLabel": "2026-10-31",
+      "previousQuarterEpsActual": "2.68",
+      "previousQuarterEpsEstimate": "2.47",
+      "reminderSent": false
     },
     {
       "ticker": "1295.KL",
       "name": "PBBANK",
-      "earningsDate": "2026-11-06",
-      "currentQuarterEpsEstimate": "0.1",
-      "currentQuarterRevenueEstimate": "3.82B",
-      "previousQuarterLabel": "2026-06-30",
+      "earningsDate": "2027-02-25",
+      "currentQuarterEpsEstimate": "0.08",
+      "currentQuarterRevenueEstimate": "3.87B",
+      "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "0.09",
       "previousQuarterEpsEstimate": "0.1",
-      "reminderSent": true
+      "reminderSent": false
     },
     {
       "ticker": "1066.KL",
       "name": "RHBBANK",
-      "earningsDate": "2026-11-26",
+      "earningsDate": "2027-02-26",
       "currentQuarterEpsEstimate": "0.19",
-      "currentQuarterRevenueEstimate": "2.16B",
-      "previousQuarterLabel": "2026-06-30",
+      "currentQuarterRevenueEstimate": "2.33B",
+      "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "0.18",
-      "previousQuarterEpsEstimate": "0.21",
-      "reminderSent": true
+      "previousQuarterEpsEstimate": "0.18",
+      "reminderSent": false
     },
     {
       "ticker": "4715.KL",
@@ -59,13 +59,13 @@
     {
       "ticker": "3182.KL",
       "name": "GENTING",
-      "earningsDate": "2026-11-26",
+      "earningsDate": "2027-02-25",
       "currentQuarterEpsEstimate": null,
       "currentQuarterRevenueEstimate": null,
       "previousQuarterLabel": "2026-06-30",
       "previousQuarterEpsActual": "-0.01",
       "previousQuarterEpsEstimate": null,
-      "reminderSent": true
+      "reminderSent": false
     },
     {
       "ticker": "5271.KL",
@@ -81,13 +81,13 @@
     {
       "ticker": "5296.KL",
       "name": "MRDIY",
-      "earningsDate": "2026-11-10",
+      "earningsDate": "2027-03-04",
       "currentQuarterEpsEstimate": "0.02",
-      "currentQuarterRevenueEstimate": "1.34B",
-      "previousQuarterLabel": "2026-06-30",
+      "currentQuarterRevenueEstimate": "1.4B",
+      "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "0.01",
       "previousQuarterEpsEstimate": "0.02",
-      "reminderSent": true
+      "reminderSent": false
     },
     {
       "ticker": "0397.KL",
