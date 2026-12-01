@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:15:43.494512Z",
+  "generatedAt": "2026-12-01T05:16:11.094314Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,40 +19,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSUktdV9CYWxocE5aY3BTRkk0MndMa1FmWmpuWlhtcTFpTXFyallpenQxeTM0Wkd6WUducUNONjJjcTROMTROaVpyM0NlQ3pNa1U0OTBCZ1VhS3pPT2d0QTRHZnpFWUdEaEhmTGpGa0V5Mk40a3h3VDJUNlRsMUJEbGhKa1lXQXFjVnF2SHdNTXdUaDgxUEZoOHlLZUN1UFItZTAwM0RKY3Rra25QV2FpMEw1S01kS2VvVUI1QmRkbzlzNWdFRS15N1RIR19kMERENnk0WTJhQmRrQlVLbWF1c2Fsc3pJcGFiN3kyeU1Nb0JDRkV5R0E?oc=5"
+        },
+        {
+          "title": "Nvidia Stock (NVDA) Rises 1.4% as Chip Stocks Rally (Nov 30) - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ueGpsQ2czMG1tQUh5cW5FMXI3cVJjdXRGVnc5SzFBWnpkd083M21GQ2N2Vy1yNi1nV3hBX2lkaDR1WVVkaEUwNW8tNU16LXluTHhzQVJTaVpZZjJ5a0pXSi0zZFBsZngxTTdEN1E2VjVwLXJUOFNNR0xDOFZsd1U?oc=5"
+        },
+        {
           "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXNaSUZ4ekJ5SU9zMmJDb1NXRkdIeXJOMHhaeXJkbHV5NWRmN3JrUU9qekUxcXFQT3VfdXJyV3dyWEV3eEItNEJIS1RqN2g3SFJmX1FFSlZ4SElzT0FaaVpSVXFHSUNPRDFHOURiR1dHaHdRUjZHR1lEM2xuQXZ6N2RMR1JuLUEyUHlmWnMyMDRnWWY3NjJGY0pXOG45Uk85UHZpZ203elBQMktIWUViS1lsTHdlTzR2VFdXekNR?oc=5"
-        },
-        {
-          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5"
-        },
-        {
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGRmeEdPeHNPbk1pR3FWb2swUnNaTHBtSm5CY0ZGbzNLWlNmcGNmT2czNndDNjFDMkNWUVdtYTQ5UndPN3lBR2VSVzBPLTVzNFlxQURNTEJDRW9lbTNKYjU2ektLMDYyWkxucDJFLUU5M28xaGtHUGUzNW56eDNfcjcwcnV0T2xReURwTDUwMlRuVlVldmRDYWx3eW9HUXpRSEwyXzBmTlhOZzdNRUNUWFhnM0YxT2dFRmNCSzc1YnZCbVMtdWo1RW03TWZhTzhCdm5hWDBzUTVPX0sxdk1rRFZSTUJhQXMtdDZfYmNjcDhvV1ZSQ1lzNw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.67,
+      "currentPrice": 4.68,
       "weekAgoPrice": 4.539999961853027,
-      "percentChange": 2.86,
+      "percentChange": 3.08,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.66,
+      "currentPrice": 7.65,
       "weekAgoPrice": 7.690000057220459,
-      "percentChange": -0.39,
+      "percentChange": -0.52,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.12,
+      "currentPrice": 1.13,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -1.75,
+      "percentChange": -0.88,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 1.98,
+      "percentChange": 2.97,
       "flagged": false,
       "news": []
     },
@@ -90,9 +90,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.2599999904632568,
-      "percentChange": 3.97,
+      "percentChange": 3.17,
       "flagged": false,
       "news": []
     },
