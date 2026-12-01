@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:15:45.381608Z",
+  "generatedAt": "2026-12-01T04:15:43.494512Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2RrbS1BdkVqQnA4RjNvdVRNdnRkalBOVkNnSzZGQ3QtMEotOENvOXJDajVEVFlfLUM0SlROaUppTDJVYWRCU0dYTnFmY1ZjaUJ0b3RTejhETXdMMHBCQlZCa05BSjFjVkFlWVBwYmFIZ2lRM0ZxNnpaUU5ndVRjNGhodVdkZExDemg0V213bWJVZDZwMmFfWFdNNVFyaDFabUZMVmJYNTZTeFNHYXl3ZnhaTEtSM0xDZ01odVpkNVY?oc=5"
+          "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXNaSUZ4ekJ5SU9zMmJDb1NXRkdIeXJOMHhaeXJkbHV5NWRmN3JrUU9qekUxcXFQT3VfdXJyV3dyWEV3eEItNEJIS1RqN2g3SFJmX1FFSlZ4SElzT0FaaVpSVXFHSUNPRDFHOURiR1dHaHdRUjZHR1lEM2xuQXZ6N2RMR1JuLUEyUHlmWnMyMDRnWWY3NjJGY0pXOG45Uk85UHZpZ203elBQMktIWUViS1lsTHdlTzR2VFdXekNR?oc=5"
         },
         {
-          "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5"
+          "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2RzZHYyUTJpcnY5VHhDcEFFQXgwN2dSTG1kWkk4dUJmRUVBRVF6LXgtRWRFUDFkOWNYbVZ4bDJldlFRbjFlSno0cUtwN2dpdVF2XzJNZVM4U0NBS01xeGtnZURMb1g3VU9kSzJ5V0dob3k1Zkd6eDZIblZiZXp1dG5HS0Y3dFVQSUNKbk9uOExoQmVuQ1Y5cXZfS0RlMks1c1hNUjltdzZ2NDZBRmhxVllfNHNZSFloMUM4?oc=5"
         },
         {
-          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRfVjNaYXlOcWhfUEdCTnpHdHl2RU1WUzEwVnhPSzkwdk8xcmdkNGxWNmplWF9IcHZDOW1zUFFGVDZQUEYzZk1OdFNpMEdkR2hqWk9OZDFNcXNkLVNTYU5peVBidnhEYnBvUmpuMERVZ1V1MnpnbU9WcVRGbi1BcTd0aWJ0UG5ac2o1Wk1FM1lqbVZhZDEwaU1XOWk2bGxwQ01fSk1FVmJweVNpQ2o4eDhUUnN5YWN3eGRXVA?oc=5"
+          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGRmeEdPeHNPbk1pR3FWb2swUnNaTHBtSm5CY0ZGbzNLWlNmcGNmT2czNndDNjFDMkNWUVdtYTQ5UndPN3lBR2VSVzBPLTVzNFlxQURNTEJDRW9lbTNKYjU2ektLMDYyWkxucDJFLUU5M28xaGtHUGUzNW56eDNfcjcwcnV0T2xReURwTDUwMlRuVlVldmRDYWx3eW9HUXpRSEwyXzBmTlhOZzdNRUNUWFhnM0YxT2dFRmNCSzc1YnZCbVMtdWo1RW03TWZhTzhCdm5hWDBzUTVPX0sxdk1rRFZSTUJhQXMtdDZfYmNjcDhvV1ZSQ1lzNw?oc=5"
         }
       ]
     },
@@ -50,9 +50,9 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -3.51,
+      "percentChange": -1.75,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 2.97,
+      "percentChange": 1.98,
       "flagged": false,
       "news": []
     },
@@ -90,33 +90,20 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.2599999904632568,
-      "percentChange": 5.56,
-      "flagged": true,
-      "news": [
-        {
-          "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-        },
-        {
-          "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-        },
-        {
-          "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-        }
-      ]
+      "percentChange": 3.97,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.69,
+      "currentPrice": 0.685,
       "weekAgoPrice": 0.6700000166893005,
-      "percentChange": 2.99,
+      "percentChange": 2.24,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }
