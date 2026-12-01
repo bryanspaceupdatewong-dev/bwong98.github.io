@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-01T19:16:30.744577Z",
+  "generatedAt": "2026-12-01T20:15:57.147926Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 476.4,
+      "currentPrice": 476.54,
       "weekAgoPrice": 492.5,
-      "percentChange": -3.27,
+      "percentChange": -3.24,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 156.305,
+      "currentPrice": 156.97,
       "weekAgoPrice": 165.0500030517578,
-      "percentChange": -5.3,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaG1DSFlHMkJpSDB1ZmZ3REVaYm5IZGVjUjg3NjRJa0FoX1hoOEMzeUdoMUtuUnF1ZkZRMmo4Y3o2TVlLcnBPLVdLY1VMMnFNUGNsb2VLdXJCcXVFdnpkQ0UtUF9MVGktVVBRU01ZYUtNQ1NYamNwcTVVWFA5QkpjYnE3a01zODc4ZXhibkdJSm1xazZSZzJ4UFdEV0hESWc1bkFpMHlIWUFYRDU2MlltVmdrSmVmZUtfSUlka2RITXNNTTB0LTlLeHQ5TzdfRnVCSXZSeVBUWkZGRllXdnBkNlV2d1ZRUEVJQUE?oc=5"
-        },
-        {
-          "title": "Cerebras Stock Jumps 25%. A Shock Nvidia Deal Turns Threat into Ally. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3JydzJzanJibzVta21XSnpsSnhScE55QlBEdU5XZV9TX2RVTWFEODFIR1dBclJfS0xBd29sYUJLdlZnRFhLREUtY0haeTRnd0lPSm1ZSmg5SmlaOE03MWxtcU92dFJuUFl4NHB4S0xWaWo5ckFwSmZKU20wSy0wOVZR?oc=5"
-        },
-        {
-          "title": "Cerebras stock soars 19% on Nvidia AI inference partnership - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5"
-        }
-      ]
+      "percentChange": -4.9,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -118,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }
