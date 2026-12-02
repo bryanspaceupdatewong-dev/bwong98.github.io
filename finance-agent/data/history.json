@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-30T10:16:11.694715Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.32,
-        "weekAgoPrice": 1.2300000190734863,
-        "percentChange": 7.32,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-30T10:21:09.353465Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2056,6 +2029,33 @@
           {
             "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
             "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYy1RRS1wZnRYT2tOeVlYRW9TWTkyaENrR3JkQzZyS3NIWXlPWElWTjk2QktvMlQ0cjdLajhtZFdHdjBpa1c5N0RDYTNzY2NaNXBXRmU5Wjh2YS10SlpNcW5NNUJPREhzQUtoMlZuMjFMS2pkMkwzMDl2SUtvbkRpY2NIWnBvWGhMQnM0bGR2VmZ2bmY1NE9hRHRMaG92ZllPTHZYYTdhMXJia09INkpFNU56TkxLdFplcThxV0pVdFpzVk0xeWRrSkNyb0dhekZMMWpGaEExSkRhMWtBcDd0bHZoTW9Xb3RBdGQyYXpEZHZkV2ZLWml1T042aDdPYllyM0FWV2lFaXBCdGdFSUZBOW1KSjhnQmNYQUVGdEYwOA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-02T11:16:08.801311Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 165.0500030517578,
+        "percentChange": -5.08,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia (NVDA) Stock Fell Again \u2014 and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQc0g5RHVFNUI3ejZuckdJS25jTlk1YnI5REl0X3RfVEVOZFF6SjEwNlBKVmhhMDUtWEtwREFzTERzdUlDYlJELVdSR2VVTm04dWlEU1NmMmIyalUwd092UHE4U2J2ZE5RdGoxU1pYZVpQVTkySWVxN3IybVJFVFp6NVVWeTdBQnZYMzhNYlNaZlUwZ3M5NFZ2aEEyWW5tNGpjMWZPUHNPU01pazB5Q2NocVB2RlU1SXllVnZkSmppbWVtWE5GclFJckpPaU44SndKc0FzaGd2cXhBZERWRmFva0tTQ1FNSUlzcndYd2ZPYTRiR2xURFpBX2k4eU1MSWs1VmpmX1lkZw?oc=5"
+          },
+          {
+            "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You) - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNd2Y1VXBQRGZzUHNSa3Q3RHBHMG5EUUx3dVdfQmxpTzNsOXVySWs2V3ZIdGZlemd4cC1zWmw4S01CakNBLVlRQl9PM0drX1M3TUtRWHFJMmtXWnNtS1FncndpU0JxMzhYaVJ6X1RRV1FuOEVQWjhUNE1FQWc5b3ZNYktQUF9Ib0tTUjltLVpWRGJiQ1ZFVkFnRTZkWUNDZV9vc201bzlDUzdlWldUOVNtNFZCU2VoVExRN2IwYjhHRXd0RTJieVlVS0xQTlNZZVpROGtESEFvcUpwM3JRUGkxXzJObERMX0s2MWRseG1Vd2lIZDdBU21nVk1fdURSejR1NFY3M0hDb24?oc=5"
+          },
+          {
+            "title": "Why Is NVIDIA Stock Falling Wednesday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWo1NllEdWNBa1pWd2ZscEdmTkUzQjlGZkpHTDdqdkJHc000TkJ3UTIzekF2bld5Z2pyNEc0MGIwSFJyTHdCLW9KU1pVNERJS3lxWDIyUG1CWUhkMWM5RE03V245LTBoZFk5b3l2NUItMFhBLWRnZHhZb0tmNnNqOXpIV2NDd0VMSXlKSERiNjBxLTky?oc=5"
           }
         ]
       }
