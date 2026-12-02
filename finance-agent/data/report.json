@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:16:38.032816Z",
+  "generatedAt": "2026-12-02T08:16:40.326139Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,40 +19,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5"
+        },
+        {
+          "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYy1RRS1wZnRYT2tOeVlYRW9TWTkyaENrR3JkQzZyS3NIWXlPWElWTjk2QktvMlQ0cjdLajhtZFdHdjBpa1c5N0RDYTNzY2NaNXBXRmU5Wjh2YS10SlpNcW5NNUJPREhzQUtoMlZuMjFMS2pkMkwzMDl2SUtvbkRpY2NIWnBvWGhMQnM0bGR2VmZ2bmY1NE9hRHRMaG92ZllPTHZYYTdhMXJia09INkpFNU56TkxLdFplcThxV0pVdFpzVk0xeWRrSkNyb0dhekZMMWpGaEExSkRhMWtBcDd0bHZoTW9Xb3RBdGQyYXpEZHZkV2ZLWml1T042aDdPYllyM0FWV2lFaXBCdGdFSUZBOW1KSjhnQmNYQUVGdEYwOA?oc=5"
+        },
+        {
           "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOGI1WVhhVkhqdUN2a2dlb2ZpTTE1MWNLanRkU0pwZ2w1VFNDY0ViMXBFNzV6QVZlZzBMNXlrR3huRVNJR1hvcnRsaDdLTHcxUngzMUNXTGR0eWFmR3ZqejdrRk56SG9kQ0s1SzJQckN1LUl6YkZDNjFSTTJWcHJNOFBPdUh1STR2V3pEcTZZZi1rWVViWm5uS3o5R0RQeURhQ0YtYzJvaGdTMnZsWVZKSTlYNGw4bTltVF9TVHdzTkRUSVpVVWZMSTcwdmViSmJNYWVLT2NrUmZsNjBOWW9PenhEQUk1RzBnNVdiSTB2RQ?oc=5"
-        },
-        {
-          "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTllJZE52XzJla3IwQ2xodWQwOHVPNktkdjFlRlp6LVliYzBrbVc3Qk1XWkZPVms3aWZnVXBEb3hPSjlZdjc1LV82NENkQ3g3b1p3UTBIdVhZWVA5b2tWWHZDaFl1RExaS1d6Yi16SmlCMzRKVUpHb0lsWjR1cTVPOG5UbDBILVRyLW84bWp5bUtEOGU5eVZocGV4cG41MXd1VU5zQzV6MGpxOW9MN1hremZKSGlibmliWTUzcG5kNA?oc=5"
-        },
-        {
-          "title": "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.7,
+      "currentPrice": 4.72,
       "weekAgoPrice": 4.550000190734863,
-      "percentChange": 3.3,
+      "percentChange": 3.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.61,
+      "currentPrice": 7.63,
       "weekAgoPrice": 7.78000020980835,
-      "percentChange": -2.19,
+      "percentChange": -1.93,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.13,
+      "currentPrice": 1.14,
       "weekAgoPrice": 1.1299999952316284,
-      "percentChange": 0.0,
+      "percentChange": 0.88,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 3.88,
+      "percentChange": 2.91,
       "flagged": false,
       "news": []
     },
@@ -90,9 +90,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.309999942779541,
-      "percentChange": 1.53,
+      "percentChange": 0.76,
       "flagged": false,
       "news": []
     },
