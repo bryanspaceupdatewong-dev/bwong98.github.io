@@ -1,27 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-30T01:16:16.646215Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.225,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.33,
-        "weekAgoPrice": 1.2300000190734863,
-        "percentChange": 8.13,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-30T02:15:50.731914Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2023,6 +2001,41 @@
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-02T02:15:51.363190Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 125.52999877929688,
+        "percentChange": 24.81,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Futures: Market Clears Hurdle; Warren Buffett Dies At 96 - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
+          },
+          {
+            "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - CryptoRank",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeG1TU1RFaFdnMFVYRExRLU14cnpqbnh5TTB4R19UWkVpaEdNanJXWnI3UGFHck9RWk9IeXJObHpVYnNzelo1UDYzdXMwS3hweG1pUngxR2pYTzFidVduU21TNEpXd0ZLQ3hYVTJQblhkbVJDcU1GTUUxbXBNbFJVRTFHaklwR0ZseGR5cURCZFJjcnl0NnItX3ZEVHNDeG1tb1hjb0c5Z2lSNkFJbU9vN0xzcmFGbjhCSTVrdEdB?oc=5"
+          },
+          {
+            "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWtJQlNhenBNdDBFMTBmdEJxeVR2MUh1b0ktMWhjYTM0cWpwdHExejRzVDN3TFBMdDV2cWx1WDlGRkU4NXJ0M1hIeGxvd2RzaGlYRUxERnlJWmtjaXV3MElBT3ZkenZsS09kVHJjZFZKcV9jdVkyZmE2LXRfRDR3Nk9ob005am1MRmNqUDJULS1LQkpJU09ZV3dGdjdVYy1JLXplY29pRE9KS3ctRDhra1pqcWhMUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.22,
+        "weekAgoPrice": 0.23499999940395355,
+        "percentChange": -6.38,
+        "flagged": true,
+        "news": []
       }
     ]
   }
