@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-30T09:15:49.510619Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.32,
-        "weekAgoPrice": 1.2300000190734863,
-        "percentChange": 7.32,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sY2cwNTRqa1BaZ3VCZ1BCSVVZUVpqOENrQmRDclZlNDA1cUt5aGpTNGVlRUVuNm94NjZmTGZYci1ZSXd3STVnc2Faa2R6elpVbV9ieDhLTmsyQWdNejFWeThwQ3Y?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-30T10:16:11.694715Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2052,6 +2025,33 @@
           {
             "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5"
+          },
+          {
+            "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYy1RRS1wZnRYT2tOeVlYRW9TWTkyaENrR3JkQzZyS3NIWXlPWElWTjk2QktvMlQ0cjdLajhtZFdHdjBpa1c5N0RDYTNzY2NaNXBXRmU5Wjh2YS10SlpNcW5NNUJPREhzQUtoMlZuMjFMS2pkMkwzMDl2SUtvbkRpY2NIWnBvWGhMQnM0bGR2VmZ2bmY1NE9hRHRMaG92ZllPTHZYYTdhMXJia09INkpFNU56TkxLdFplcThxV0pVdFpzVk0xeWRrSkNyb0dhekZMMWpGaEExSkRhMWtBcDd0bHZoTW9Xb3RBdGQyYXpEZHZkV2ZLWml1T042aDdPYllyM0FWV2lFaXBCdGdFSUZBOW1KSjhnQmNYQUVGdEYwOA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-02T10:16:26.769019Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 165.0500030517578,
+        "percentChange": -5.08,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Why Nvidia Stock Is Falling After Huang\u2019s Congress Appearance - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5"
+          },
+          {
+            "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREIzdmNuajRheUNkcFRGbjNQQkhsWTlMVXJ5N0dzS2hfQkRJbU1uSlU0QzMtNmZnRkg1NHJEdTJScjFLNDdxeUFaUTVjM1VISmhTMDBfM2RsNE5kalN0dGx4US1qR01OWjhDZHVaakhhTFREeVJ1b0FOOVlGOUdzVFNuZ1lIVm5ZTXA5NXFybHlxSkRzQ0N3ZTYyTQ?oc=5"
           },
           {
             "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
