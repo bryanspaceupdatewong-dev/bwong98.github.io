@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:16:04.728015Z",
+  "generatedAt": "2026-12-02T04:16:03.774201Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,12 +19,12 @@
       "flagged": true,
       "news": [
         {
-          "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5"
+          "title": "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
         },
         {
-          "title": "Futures: Market Clears Hurdle; Warren Buffett Dies At 96 - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
+          "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5"
         },
         {
           "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Motley Fool",
@@ -42,17 +42,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.63,
+      "currentPrice": 7.64,
       "weekAgoPrice": 7.78000020980835,
-      "percentChange": -1.93,
+      "percentChange": -1.8,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.12,
+      "currentPrice": 1.13,
       "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -0.88,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 3.88,
+      "percentChange": 4.85,
       "flagged": false,
       "news": []
     },
@@ -90,9 +90,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.35,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.309999942779541,
-      "percentChange": 3.05,
+      "percentChange": 0.76,
       "flagged": false,
       "news": []
     },
