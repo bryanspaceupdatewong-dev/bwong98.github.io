@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:16:03.774201Z",
+  "generatedAt": "2026-12-02T05:16:08.593354Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,24 +19,24 @@
       "flagged": true,
       "news": [
         {
+          "title": "Michael Burry: Nvidia \u201ca Heck of a Trade\u201d as Earnings Estimates Hit a Record - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjNYZWRrOXFWMEhEU3JfcHo1ckt2NUdsSW80Zm5PQ09DdGhiQXhhZGJ0SEhJNUg3alJFdXo5a2htSXF0TV90MDkwY2xuLWt1TndHYi1mRnVHRl9mTkF6blJNY3hBYmZKU1hZaHRxSVBCU1ZWLVZXalprT2VKUzd0d2hOMk0yVDctdEkzWnlIYk00a2ZyMWFSbjZLakVSZDZm?oc=5"
+        },
+        {
+          "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTllJZE52XzJla3IwQ2xodWQwOHVPNktkdjFlRlp6LVliYzBrbVc3Qk1XWkZPVms3aWZnVXBEb3hPSjlZdjc1LV82NENkQ3g3b1p3UTBIdVhZWVA5b2tWWHZDaFl1RExaS1d6Yi16SmlCMzRKVUpHb0lsWjR1cTVPOG5UbDBILVRyLW84bWp5bUtEOGU5eVZocGV4cG41MXd1VU5zQzV6MGpxOW9MN1hremZKSGlibmliWTUzcG5kNA?oc=5"
+        },
+        {
           "title": "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
-        },
-        {
-          "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5"
-        },
-        {
-          "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWtJQlNhenBNdDBFMTBmdEJxeVR2MUh1b0ktMWhjYTM0cWpwdHExejRzVDN3TFBMdDV2cWx1WDlGRkU4NXJ0M1hIeGxvd2RzaGlYRUxERnlJWmtjaXV3MElBT3ZkenZsS09kVHJjZFZKcV9jdVkyZmE2LXRfRDR3Nk9ob005am1MRmNqUDJULS1LQkpJU09ZV3dGdjdVYy1JLXplY29pRE9KS3ctRDhra1pqcWhMUQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.69,
+      "currentPrice": 4.7,
       "weekAgoPrice": 4.550000190734863,
-      "percentChange": 3.08,
+      "percentChange": 3.3,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 4.85,
+      "percentChange": 3.88,
       "flagged": false,
       "news": []
     },
