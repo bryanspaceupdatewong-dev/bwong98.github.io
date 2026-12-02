@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-02T00:16:04.989062Z",
+  "generatedAt": "2026-12-02T01:16:09.706746Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 475.46,
-      "weekAgoPrice": 492.5,
-      "percentChange": -3.46,
+      "weekAgoPrice": 484.5199890136719,
+      "percentChange": -1.87,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 156.67,
-      "weekAgoPrice": 165.0500030517578,
-      "percentChange": -5.08,
+      "weekAgoPrice": 125.52999877929688,
+      "percentChange": 24.81,
       "flagged": true,
       "news": [
+        {
+          "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - CryptoRank",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeG1TU1RFaFdnMFVYRExRLU14cnpqbnh5TTB4R19UWkVpaEdNanJXWnI3UGFHck9RWk9IeXJObHpVYnNzelo1UDYzdXMwS3hweG1pUngxR2pYTzFidVduU21TNEpXd0ZLQ3hYVTJQblhkbVJDcU1GTUUxbXBNbFJVRTFHaklwR0ZseGR5cURCZFJjcnl0NnItX3ZEVHNDeG1tb1hjb0c5Z2lSNkFJbU9vN0xzcmFGbjhCSTVrdEdB?oc=5"
+        },
         {
           "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVFhSll2R0tGWGhPZ1BUTDYyOXFuOHBOdU4yQ3EzejJFdEdUVXkzRVA4QXlURlp0SGg4eG4xZlVyQ1VHVjYtb2g4SmJ4ekJ2U0MtNE56SFplS1pqaldTWF9vc0pXT2Y2LVUwei1iemc1ZUw0ajFENEo5amx3Nms4OEFfbFJ2c09GLVV2Q1FQaFlJV0RF?oc=5"
         },
         {
-          "title": "NVIDIA (NASDAQ:NVDA) Stock Price Up 2.7% - Should You Buy? - MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2JacUg5S1E1MzNha1VSWTlEanUzbVZaMUlTWFlUeHJidmV6RnBPeWVqVk5HUkRnTGtTNmdTcGlZWjJ6bzZKMUNDMEJva1FGRnM2dU1Qcnc2OXhYMHNweTZCQzZMYU53TWlISGV1MEdDdERHRUFXZjVUTkdCbm1vOF85NTZNM29XVHBJcHpBbzRGYXgyUkU3cWFXSXU0MGd5cEp4c2RVS2ZpSUlmM19wWA?oc=5"
-        },
-        {
-          "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVIzdlZNQlVTQktjZUg0UFBjY0J1S1dKTWRBbTR6a19HYjJoVmcwOXU3ZEs0eEp3cjl3RS0xRDFBOVlZRTUwN3ZtVFZ5WVBVeUJJVG1leW9TdkR4b2FwVGh3ZnVYRTBESHpxRXNKMDFjTGg2QjRoRFM0MzNCdV9QZjNhVC0xQ2NvMllyRW0tdDJudFYyLUNPdl83dTctWVNqaUJBZ2ZLTFluY1lUX1Nfek5rVnNKbVNDYjhqbXlJd2Z5OFNrbVlwejl3di1KbUttQU5SRUJUY3BYaWNo?oc=5"
+          "title": "Futures: Market Clears Hurdle As This AI Stock Runs Again - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.7,
-      "weekAgoPrice": 4.539999961853027,
-      "percentChange": 3.52,
+      "weekAgoPrice": 4.550000190734863,
+      "percentChange": 3.3,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.65,
-      "weekAgoPrice": 7.690000057220459,
-      "percentChange": -0.52,
+      "weekAgoPrice": 7.78000020980835,
+      "percentChange": -1.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.16,
-      "weekAgoPrice": 1.1399999856948853,
-      "percentChange": 1.75,
+      "currentPrice": 1.15,
+      "weekAgoPrice": 1.1299999952316284,
+      "percentChange": 1.77,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.35,
+      "currentPrice": 1.33,
       "weekAgoPrice": 1.340000033378601,
-      "percentChange": 0.75,
+      "percentChange": -0.75,
       "flagged": false,
       "news": []
     },

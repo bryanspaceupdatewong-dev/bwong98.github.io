@@ -1,27 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-30T01:09:50.195014Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 0.9950000047683716,
-        "percentChange": 5.53,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.225,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-30T01:16:16.646215Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1958,6 +1936,62 @@
           {
             "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - TradingView",
             "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVIzdlZNQlVTQktjZUg0UFBjY0J1S1dKTWRBbTR6a19HYjJoVmcwOXU3ZEs0eEp3cjl3RS0xRDFBOVlZRTUwN3ZtVFZ5WVBVeUJJVG1leW9TdkR4b2FwVGh3ZnVYRTBESHpxRXNKMDFjTGg2QjRoRFM0MzNCdV9QZjNhVC0xQ2NvMllyRW0tdDJudFYyLUNPdl83dTctWVNqaUJBZ2ZLTFluY1lUX1Nfek5rVnNKbVNDYjhqbXlJd2Z5OFNrbVlwejl3di1KbUttQU5SRUJUY3BYaWNo?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.22,
+        "weekAgoPrice": 0.23499999940395355,
+        "percentChange": -6.38,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.35,
+        "weekAgoPrice": 1.2599999904632568,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-02T01:16:09.706746Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 156.67,
+        "weekAgoPrice": 125.52999877929688,
+        "percentChange": 24.81,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - CryptoRank",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeG1TU1RFaFdnMFVYRExRLU14cnpqbnh5TTB4R19UWkVpaEdNanJXWnI3UGFHck9RWk9IeXJObHpVYnNzelo1UDYzdXMwS3hweG1pUngxR2pYTzFidVduU21TNEpXd0ZLQ3hYVTJQblhkbVJDcU1GTUUxbXBNbFJVRTFHaklwR0ZseGR5cURCZFJjcnl0NnItX3ZEVHNDeG1tb1hjb0c5Z2lSNkFJbU9vN0xzcmFGbjhCSTVrdEdB?oc=5"
+          },
+          {
+            "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVFhSll2R0tGWGhPZ1BUTDYyOXFuOHBOdU4yQ3EzejJFdEdUVXkzRVA4QXlURlp0SGg4eG4xZlVyQ1VHVjYtb2g4SmJ4ekJ2U0MtNE56SFplS1pqaldTWF9vc0pXT2Y2LVUwei1iemc1ZUw0ajFENEo5amx3Nms4OEFfbFJ2c09GLVV2Q1FQaFlJV0RF?oc=5"
+          },
+          {
+            "title": "Futures: Market Clears Hurdle As This AI Stock Runs Again - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
           }
         ]
       },
