@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T06:16:24.624805Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 152.55,
-        "weekAgoPrice": 125.52999877929688,
-        "percentChange": 21.52,
-        "flagged": true,
-        "news": [
-          {
-            "title": "NVDA stock faces a $150 test, analyst warns \u2014 here are the key levels to watch as Jensen Huang heads to Congress - MSN",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSjg3OEJXYmZCSHA0MjRVYkpqOGhyWVdDZjctbV8ydEpILUlTVnBJSWJLMzE3TUVKM21NNkt3YlJJaFdiRFRobzJWNEhBWV9PY3ZMRGYtVGo0aGdwOUlRbTE0V1NSdmNvVTRVeU1vaXBxa0hKMWlFcGpTTWxpd1RZS3pWaEppNlNScUc3XzdfZk05SEJOYjcwc0ptUEgtS0ExcHhlVnV3SmV3RFZRcHVMbDdTdGpUWklDNVptWVB1X3N1T29LU3lzR25zTHJkckY3Y3VRVWp5QUhTWWJtZ0czY2MySDdQYXREZXNpc284SXNHVWU1dDBWZmR5WFd6STBkYkhPUHJRRE9DcklCSkotamtDQzZNcEk0?oc=5"
-          },
-          {
-            "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHR4VHJnWUpMdk9vSDRva3dJLW1jRlJyeXlEd1llOFlJS2o4amxPMTk2YWZwdnV1dXdxX1pxOGtqem1WY3Nwbnp3UFBMdmY2UlRWWUJjNHJWT3ZLTUFXb3hSTnlKZVJGcVE3QmxndVUycGxlNkIzOWkwYWp3TEluczNQa0ppQmRzREVCMVEtMVFlT0xYZ2lnREI1RnFmbnVwbi14S0s4YkFHTG5tc0x4ZUg1R0hHZjFJbW5wdHFuQ3NOUVl6cTFBTXNuSENVRnhKVTJtZEZxUkxHU3RXU0sySkhENW5UR3pjU3NJa3c5WkM5alR3VE93?oc=5"
-          },
-          {
-            "title": "Did Nvidia\u2019s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTBERmh0Y3c3N0NGUmtjd09VekstSjJydHg0XzNGekV3bjQxNXZuRmppdFRFVjZKS3hTRm1RMDFPZVJUTGtINzhzTVpOMm5PaUNFM3dPdE9KZnVKalE3ZVBFT0QyRGcyTnBVZFdrLTBaV1pKTS0zckJwV0QyNzlUdHFkUHo1TVRreExHcWVzZE5EZ3M?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T07:16:07.940872Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1543,6 +1516,28 @@
   },
   {
     "generatedAt": "2026-12-03T11:16:26.279286Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.08,
+        "weekAgoPrice": 1.0199999809265137,
+        "percentChange": 5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.71,
+        "weekAgoPrice": 0.6650000214576721,
+        "percentChange": 6.77,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-03T12:16:03.044078Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
