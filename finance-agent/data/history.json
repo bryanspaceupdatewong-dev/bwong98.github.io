@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-11-30T20:15:46.057060Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 150.05,
-        "weekAgoPrice": 125.52999877929688,
-        "percentChange": 19.53,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVFwQV9icnFDWDJlTGQ2YU1XT2VzUGtLM1NCVXh5WXRneVhGa3JVSEdLaE50U01oR0VFeUdEckxRNWVoY2JIUUhqNXBuSkhFR2pjM1ZwQUVvVk45OFdCZG1ybEIyZHJ3LUtlOXVXWTZIbzRwdlhaeE12aW8ycUU0WTJEaWZHUW5tbTkxZHpIZzJxNTlWdHVUUy16bHd1LU40alE?oc=5"
-          },
-          {
-            "title": "Nvidia vs. Anthropic: There May Only Be Room for 1 Winner - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rLXE0SVNWX2dtRXJCWUxzNXlBekRCY01mdGYxb3gzZDNoaXA0TlJpbktPcHk2V3dpbW4wcjZYbDVSSjI0Sm5EN3ctcU1ic0ZVcW1CMGlqV2JpNlRTQW42XzNtSllEUkNHSWdrTWFaVjBPUkxNcVBBcERLcW5wZWtBcG45UGpha18yTVhVZWszQ0lrT25nbWRQbHdIWUE?oc=5"
-          },
-          {
-            "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang\u2019s Reinstatement: Report - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVpNQl9TdGdQZGlmZG1JUlVEemY4T2ZNbWI3U1F5cVRDOVJFVWs3cXl3T2ZFeWttTjVBUXNDVzY2SVZSVnFTcHpCOTVLeXo1VTZSdmQxSXR3UGJuWEZBVVNhWU9ZMktNOEVKQ1VLYmJaLXhHU3daRGoyMHdMMlpSNHN3QnZWNWlpdW02YlJEbUs4b0F3S2FCUmJnOVJOTDBz?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.06,
-        "weekAgoPrice": 0.9950000047683716,
-        "percentChange": 6.53,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.225,
-        "weekAgoPrice": 0.23999999463558197,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.32,
-        "weekAgoPrice": 1.25,
-        "percentChange": 5.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-11-30T21:16:08.636856Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1822,6 +1758,33 @@
           {
             "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-03T02:16:06.504405Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 151.72,
+        "weekAgoPrice": 165.0500030517578,
+        "percentChange": -8.08,
+        "flagged": true,
+        "news": [
+          {
+            "title": "'That Would Be Disastrous': Ted Cruz Says Nvidia Without Jensen Huang Would Be a 'Much Weaker Company' - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFBPcnpfVGM0bUl2aHdSUFpESUhWNEVYREROaEoyTjRBcERDdDdXMEFOakl5cTVJeU9ValN2ZWItQWhoWVp2OXUwS1ZpajI0X2ZVWlFyOGpUMlRBb0o2SXpuUDFQbXpIQk02em9jMlhpbmNwVnZmMU9GX1BjREVRMzFaVUNtUW9TWVhjazFjRGRyQ2pkM0JMNl9RdTg2YmJZUVJGaHY4QzVYR3hpS0JuY2E1LUpvN0lZM0tKNVBuaw?oc=5"
+          },
+          {
+            "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today\u2019s Market - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUVE5Z0loQi1lUmNsNWVmMmQzNFBYMEpiaVJKMDB4SDhfQTc5NmRWaWsxaWRMUVZJNXZ5eDFkRWl6V0JFeVZoRk8xRmZ0VjdvRWhtNENWb1RSd0E5SnVpOFo1aTE?oc=5"
+          },
+          {
+            "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOOS1sWDZESnJtek15RTk0R1pyRFhSSmxrUXdRTUxXUHJoWHBiXzFXMGhicHBCRWFZQ0NIaHNwVG1KRzJwRlhfNk5odF9PWWtpWVNVdmYzRExldUNXRlVsbWRXX3pYRmF1c3BRTV83cGNoOWxycTdhTE5PMXJCT2RKcXo1MjU4NE45V2FXSFdsQy00c0x5bmtRNmpsWnd0RTV5bGVQdVhtWk5zY21PSG9OS3JiRmIteV8wMVJVcjViakhyd0RnNVRJWGF5TkFlMDNaTzY3clJUZTBVbkEzVVZxVGtqa2hjZzF3bmhPRlg2MW1nMUpuMjQ1RFlHaWZCT2dCUnJiNXRFb3U4MjRtYnBVUnQyb3pYcFFUZmRkT2JLMUY?oc=5"
           }
         ]
       }

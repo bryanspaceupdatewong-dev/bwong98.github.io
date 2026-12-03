@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:16:06.589818Z",
+  "generatedAt": "2026-12-03T02:16:06.504405Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,48 +19,48 @@
       "flagged": true,
       "news": [
         {
+          "title": "'That Would Be Disastrous': Ted Cruz Says Nvidia Without Jensen Huang Would Be a 'Much Weaker Company' - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFBPcnpfVGM0bUl2aHdSUFpESUhWNEVYREROaEoyTjRBcERDdDdXMEFOakl5cTVJeU9ValN2ZWItQWhoWVp2OXUwS1ZpajI0X2ZVWlFyOGpUMlRBb0o2SXpuUDFQbXpIQk02em9jMlhpbmNwVnZmMU9GX1BjREVRMzFaVUNtUW9TWVhjazFjRGRyQ2pkM0JMNl9RdTg2YmJZUVJGaHY4QzVYR3hpS0JuY2E1LUpvN0lZM0tKNVBuaw?oc=5"
+        },
+        {
+          "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUVE5Z0loQi1lUmNsNWVmMmQzNFBYMEpiaVJKMDB4SDhfQTc5NmRWaWsxaWRMUVZJNXZ5eDFkRWl6V0JFeVZoRk8xRmZ0VjdvRWhtNENWb1RSd0E5SnVpOFo1aTE?oc=5"
+        },
+        {
           "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOOS1sWDZESnJtek15RTk0R1pyRFhSSmxrUXdRTUxXUHJoWHBiXzFXMGhicHBCRWFZQ0NIaHNwVG1KRzJwRlhfNk5odF9PWWtpWVNVdmYzRExldUNXRlVsbWRXX3pYRmF1c3BRTV83cGNoOWxycTdhTE5PMXJCT2RKcXo1MjU4NE45V2FXSFdsQy00c0x5bmtRNmpsWnd0RTV5bGVQdVhtWk5zY21PSG9OS3JiRmIteV8wMVJVcjViakhyd0RnNVRJWGF5TkFlMDNaTzY3clJUZTBVbkEzVVZxVGtqa2hjZzF3bmhPRlg2MW1nMUpuMjQ1RFlHaWZCT2dCUnJiNXRFb3U4MjRtYnBVUnQyb3pYcFFUZmRkT2JLMUY?oc=5"
-        },
-        {
-          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTlHWGlPS2tKTE1TVXFoQTQxX0FhQ2dteDFCY1BTM1dudC1VUzR4LWJqYV9UMVFsd2VRZzk4M2pLZ0dYd0FhZ2JBc2pHRENENDVfeWVKSGZ4azdDTFJMTHZSazZackdqa1BrT09SZGlMUHUwaU5PRnl5dUNERk9PNGxWMExpcjRKc1Vlc1FSQ24xbUJlZVhv?oc=5"
-        },
-        {
-          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.7,
-      "weekAgoPrice": 4.550000190734863,
-      "percentChange": 3.3,
+      "weekAgoPrice": 4.659999847412109,
+      "percentChange": 0.86,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.6,
-      "weekAgoPrice": 7.78000020980835,
-      "percentChange": -2.31,
+      "currentPrice": 7.65,
+      "weekAgoPrice": 7.789999961853027,
+      "percentChange": -1.8,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.14,
-      "weekAgoPrice": 1.1299999952316284,
-      "percentChange": 0.88,
+      "currentPrice": 1.12,
+      "weekAgoPrice": 1.149999976158142,
+      "percentChange": -2.61,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.33,
-      "weekAgoPrice": 1.340000033378601,
-      "percentChange": -0.75,
+      "weekAgoPrice": 1.350000023841858,
+      "percentChange": -1.48,
       "flagged": false,
       "news": []
     },
@@ -75,24 +75,24 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.06,
-      "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 2.91,
+      "weekAgoPrice": 1.0199999809265137,
+      "percentChange": 3.92,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.22,
-      "weekAgoPrice": 0.2199999988079071,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.2150000035762787,
+      "percentChange": 2.33,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.32,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.309999942779541,
-      "percentChange": 0.76,
+      "percentChange": -0.76,
       "flagged": false,
       "news": []
     },
