@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T10:16:14.217178Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 152.55,
-        "weekAgoPrice": 125.52999877929688,
-        "percentChange": 21.52,
-        "flagged": true,
-        "news": [
-          {
-            "title": "3 Big Things to Watch as Nvidia\u2019s Huang Goes to Washington - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yblplQUFzOFZfc3RlSnNVTnlDWU4xcnd5S2drd2FzQThWTGRwOThWWDI4TFBaSUNUUlRhWUQ1YmVUcTB5QWF4Zkc1U2RVNFdPdEFPaV96QlRTQ08tZEJCRllfZ3kyVDBicTRJaXhWcktjbmk4OVVpaUtnRC0?oc=5"
-          },
-          {
-            "title": "Prediction: This Is Where Nvidia Stock Will Go From Here - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5"
-          },
-          {
-            "title": "Nvidia Could Enter Another Explosive Growth Phase, Says Tom Lee \u2014 Sees NVDA\u2019s Rally Mirroring Cisco Befor - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTW9XMXpRTnZEOHp6RDQ0VV9qb1FiWWJIeGszVncwaTUzeDVCVHM5b3Y3YmlRMTljQnV5Mlk0bldiVVVzSmg4Q0RPQnlnTmJoZGZIRmFBcGVhb1ZEczZ4UjQtS0RoaWxUTjRCbWNHNjU3R2ZLYXVHWnNCdHUzdzRkMEZWTzZVb1JMMk02X2R4LS12VnVrYzEtSkhrU24xWnlWS2dpYTBma2JLOVlxdUVZT1hDS21OQnJMTUh4R04taXVQeHNQd3F3RXJQSkdNX0w5dWNjSUh6b0pSZzVac3UyS01QdUtvT3M1Sko2NmU1b3RrdXZnY1k0a0xSSzNEWDh6dnFBb3VJZ0pveEE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2599999904632568,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T11:15:49.287506Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1465,6 +1409,28 @@
   },
   {
     "generatedAt": "2026-12-03T15:16:32.842695Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.08,
+        "weekAgoPrice": 1.0199999809265137,
+        "percentChange": 5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.71,
+        "weekAgoPrice": 0.6650000214576721,
+        "percentChange": 6.77,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-03T22:15:52.027532Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
