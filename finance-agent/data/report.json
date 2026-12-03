@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-03T02:16:06.504405Z",
+  "generatedAt": "2026-12-03T03:16:04.768099Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 476.54,
-      "weekAgoPrice": 492.5,
-      "percentChange": -3.24,
+      "weekAgoPrice": 496.1300048828125,
+      "percentChange": -3.95,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 151.72,
-      "weekAgoPrice": 165.0500030517578,
-      "percentChange": -8.08,
-      "flagged": true,
-      "news": [
-        {
-          "title": "'That Would Be Disastrous': Ted Cruz Says Nvidia Without Jensen Huang Would Be a 'Much Weaker Company' - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFBPcnpfVGM0bUl2aHdSUFpESUhWNEVYREROaEoyTjRBcERDdDdXMEFOakl5cTVJeU9ValN2ZWItQWhoWVp2OXUwS1ZpajI0X2ZVWlFyOGpUMlRBb0o2SXpuUDFQbXpIQk02em9jMlhpbmNwVnZmMU9GX1BjREVRMzFaVUNtUW9TWVhjazFjRGRyQ2pkM0JMNl9RdTg2YmJZUVJGaHY4QzVYR3hpS0JuY2E1LUpvN0lZM0tKNVBuaw?oc=5"
-        },
-        {
-          "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today\u2019s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUVE5Z0loQi1lUmNsNWVmMmQzNFBYMEpiaVJKMDB4SDhfQTc5NmRWaWsxaWRMUVZJNXZ5eDFkRWl6V0JFeVZoRk8xRmZ0VjdvRWhtNENWb1RSd0E5SnVpOFo1aTE?oc=5"
-        },
-        {
-          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOOS1sWDZESnJtek15RTk0R1pyRFhSSmxrUXdRTUxXUHJoWHBiXzFXMGhicHBCRWFZQ0NIaHNwVG1KRzJwRlhfNk5odF9PWWtpWVNVdmYzRExldUNXRlVsbWRXX3pYRmF1c3BRTV83cGNoOWxycTdhTE5PMXJCT2RKcXo1MjU4NE45V2FXSFdsQy00c0x5bmtRNmpsWnd0RTV5bGVQdVhtWk5zY21PSG9OS3JiRmIteV8wMVJVcjViakhyd0RnNVRJWGF5TkFlMDNaTzY3clJUZTBVbkEzVVZxVGtqa2hjZzF3bmhPRlg2MW1nMUpuMjQ1RFlHaWZCT2dCUnJiNXRFb3U4MjRtYnBVUnQyb3pYcFFUZmRkT2JLMUY?oc=5"
-        }
-      ]
+      "weekAgoPrice": 155.3800048828125,
+      "percentChange": -2.36,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -50,33 +37,33 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.12,
+      "currentPrice": 1.13,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -2.61,
+      "percentChange": -1.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.34,
       "weekAgoPrice": 1.350000023841858,
-      "percentChange": -1.48,
+      "percentChange": -0.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.4,
-      "weekAgoPrice": 1.409999966621399,
-      "percentChange": -0.71,
+      "currentPrice": 1.43,
+      "weekAgoPrice": 1.4199999570846558,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.05,
       "weekAgoPrice": 1.0199999809265137,
-      "percentChange": 3.92,
+      "percentChange": 2.94,
       "flagged": false,
       "news": []
     },
@@ -99,9 +86,9 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.7,
-      "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 2.94,
-      "flagged": false,
+      "weekAgoPrice": 0.6650000214576721,
+      "percentChange": 5.26,
+      "flagged": true,
       "news": []
     }
   ],
