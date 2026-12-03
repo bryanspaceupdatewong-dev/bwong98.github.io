@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-03T00:16:29.368091Z",
+  "generatedAt": "2026-12-03T01:16:06.589818Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 476.54,
-      "weekAgoPrice": 496.1300048828125,
-      "percentChange": -3.95,
+      "weekAgoPrice": 492.5,
+      "percentChange": -3.24,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 151.72,
-      "weekAgoPrice": 155.3800048828125,
-      "percentChange": -2.36,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 165.0500030517578,
+      "percentChange": -8.08,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOOS1sWDZESnJtek15RTk0R1pyRFhSSmxrUXdRTUxXUHJoWHBiXzFXMGhicHBCRWFZQ0NIaHNwVG1KRzJwRlhfNk5odF9PWWtpWVNVdmYzRExldUNXRlVsbWRXX3pYRmF1c3BRTV83cGNoOWxycTdhTE5PMXJCT2RKcXo1MjU4NE45V2FXSFdsQy00c0x5bmtRNmpsWnd0RTV5bGVQdVhtWk5zY21PSG9OS3JiRmIteV8wMVJVcjViakhyd0RnNVRJWGF5TkFlMDNaTzY3clJUZTBVbkEzVVZxVGtqa2hjZzF3bmhPRlg2MW1nMUpuMjQ1RFlHaWZCT2dCUnJiNXRFb3U4MjRtYnBVUnQyb3pYcFFUZmRkT2JLMUY?oc=5"
+        },
+        {
+          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRTlHWGlPS2tKTE1TVXFoQTQxX0FhQ2dteDFCY1BTM1dudC1VUzR4LWJqYV9UMVFsd2VRZzk4M2pLZ0dYd0FhZ2JBc2pHRENENDVfeWVKSGZ4azdDTFJMTHZSazZackdqa1BrT09SZGlMUHUwaU5PRnl5dUNERk9PNGxWMExpcjRKc1Vlc1FSQ24xbUJlZVhv?oc=5"
+        },
+        {
+          "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSmlueFJZeU9Jd3FsZXY1QlR1MXBHVkRDRzVJMUMzU190aTYxLTg1bGtBakNFdGN2THh6eVJoc0ItRGc4VHFoa1ZSTFBOMFJjMURoZ2RNNHVvbldFU053U2piSF9jRk5QR253d084WlBDRHBNZkJOY0JaTXMtWUpwOE1jeWZYVDF4NW5xUWxnVGkybEtCa0gwaTNYMExjTzBhejdGUVN6bnBCTDVNMGhQNXNWSkJyc21oRXdBMlJNelJTRWtNOWFBam5QUWluYWxSYXlpamJ3MHN0aWRickowenppSQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -92,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 0
+  "flaggedCount": 1
 }
