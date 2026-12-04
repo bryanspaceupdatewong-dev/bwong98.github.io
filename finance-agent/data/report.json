@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-04T15:15:44.154697Z",
+  "generatedAt": "2026-12-04T16:16:00.787108Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 455.52,
+      "currentPrice": 452.405,
       "weekAgoPrice": 492.8500061035156,
-      "percentChange": -7.57,
+      "percentChange": -8.21,
       "flagged": true,
       "news": [
         {
           "title": "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcFVaY1I2eHc4dkt5c0tRb1VaMm1iUG03dlRHZTBvc1FGN28xZG1LQ3REbzZGMS1vLUg2aXg5U1VmdW11Zld4dzFHZC1TSFlBNUNibElUVk9vZHN6X0ZBWXJUWHZVTlVmTkZIbmRiRFRxekt2R0NiRFQwTXN1MFhtYjl1QmJOei13NVl4Q1lfTEloTFFwYTNRVjBRbHR0UE5hVF83TkVVMkRQY29jM0pjLUxiM0w2cVpLaDdrSnJfanppQ0dVc1lPZWFDY0ptZjBEdVhBcDBBTWJ5QUlMYi1iRUtfVTZzQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTzYwUGpuM2tLT19qQzM2TVVrbDZOSEdjV1kzajVWMUYxTWt1dGhDOE1zdFlFbGpCVDRUcDAtbkdVTWxVeEQ0OW9PTUVKYzN6Y1JXUGxydC1iRV9SWXhkY2MwN1VMUE1nRVpjSnItdDZFc0xFU3VUVS1rQnRESkFKV1BaMWRodlp0bjJZS3NhN0dDZ0hmbjgtSkNNYnNrZlFYUEtmRzFwcGt1WndiSDd6d18xcDFiSzY2WDU1elRXLS1BX01KQzVYRmtQaE93MkoxWUpwbk00ckp5eDNGVGtZZGZTdw?oc=5"
         },
         {
-          "title": "MSFT stock Analysis closes at $467.11, down 1.98% - The Cryptonomist",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1obF9zeWxwVmNvZ3drOGFxNG93RGFXRlpHX0NkcFlROTR5dGtVeGFpX2xLU3l0MC1mR1pqYkFUUmVHcjB1dXVXY010U2xEaWptZlJPMzl4eXl6MlN1bmdwQzFxNHVuYlN4UlIxcHNjeGxwOEI2XzFLOXJR?oc=5"
+          "title": "Microsoft, Oracle, Nvidia, CoreWeave, Anthropic, Veeva, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5"
         },
         {
           "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks - The Globe and Mail",
@@ -26,97 +26,102 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 137.54,
+      "currentPrice": 137.76,
       "weekAgoPrice": 150.49000549316406,
-      "percentChange": -8.61,
+      "percentChange": -8.46,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
+          "title": "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5"
         },
         {
           "title": "Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5"
         },
         {
-          "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5"
+          "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.69,
-      "weekAgoPrice": 4.699999809265137,
-      "percentChange": -0.21,
+      "weekAgoPrice": 4.659999847412109,
+      "percentChange": 0.64,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.66,
-      "weekAgoPrice": 7.590000152587891,
-      "percentChange": 0.92,
+      "weekAgoPrice": 7.789999961853027,
+      "percentChange": -1.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.11,
-      "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -0.0,
+      "weekAgoPrice": 1.149999976158142,
+      "percentChange": -3.48,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.31,
-      "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -0.76,
+      "weekAgoPrice": 1.350000023841858,
+      "percentChange": -2.96,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
       "currentPrice": 1.43,
-      "weekAgoPrice": 1.409999966621399,
-      "percentChange": 1.42,
+      "weekAgoPrice": 1.4199999570846558,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
       "currentPrice": 1.05,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.0199999809265137,
+      "percentChange": 2.94,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.23,
-      "weekAgoPrice": 0.22499999403953552,
-      "percentChange": 2.22,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 0.2150000035762787,
+      "percentChange": 6.98,
+      "flagged": true,
+      "news": [
+        {
+          "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.27,
-      "weekAgoPrice": 1.2999999523162842,
-      "percentChange": -2.31,
+      "weekAgoPrice": 1.309999942779541,
+      "percentChange": -3.05,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.69,
-      "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 1.47,
+      "weekAgoPrice": 0.6650000214576721,
+      "percentChange": 3.76,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
