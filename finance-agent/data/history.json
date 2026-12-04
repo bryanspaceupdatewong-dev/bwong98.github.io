@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T22:16:10.995712Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - Coinpedia",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2hyMEFtSE5JMF9jV3JONzZwbHhVdmVxaExiQkY4bUJTUkxqMG03MGFYbXk2bzZzYy0wMWlRcXIxcDd1Q0ZHalpNcGhlWDZPUUQ3VWxwZFptQnJJM1lfOVB1TkpJdVBjSWZtd0VuQVpiVUFzaXlzNjZKYy0yWUMzQ0JnYWluR19wdmxXWTNoaGVKUHdOSGllTC1QUzU4dWpLa0RVUGJ0cjFGT29zbHBxUdIBtgFBVV95cUxQd2d5SkZLeVhNQzJDY1NVMXd5RWJNRmo4Ml83eEtLcEJBdVBzQmROWjlubFVHV0hqWUVjQ2hNR2lDcUxUa1BfN2d4YXNyNC01MnM1VzBLRk1CS1ZvT3BRY3RQSHhZZmVJYmo1WEhucXdJSlY4ODA3ZkFVRXJJNHUtMUhZOUVjT2hmd0dSOVFmekppTUt2ZFFnNFZBRTRSZk9qSmc3dUtvTVE1ZW9YdXdjY3hfc0NOdw?oc=5"
-          },
-          {
-            "title": "CBRS Pares Some Nvidia Deal Gains After Amazon Unveils Chip System To Go \u2018Head-To-Head\u2019 With Cerebras - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkUxdHhrdE1laWlNZk1saEJjWGZaVWJUdU5xTVdDVVNaS2NBV1J5VE9JdkpXU1hVLXA1T3Y3ZkVCVHFKdzFoSFByeVFlWm1GLXZ3OGVfbHplNmNKOC1KWmpXcDF1eWZ5eHpNbGxfOUh5YTZJSEpGTTdhdmwwck14UThWbGhKODVOOVlnN0F5eU9UUFJYZVh6cw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNk1RbFU2QnlHdll2M25OWFFLSkJlYXk3WWNNbmNVeUlMS1hxRk03ajZXc3A2R0tOMVE0WkVhTUpJaUxYcnZpRll1c2x3MExKRnlqZ1VjM3UxU3ZKWGI0QW84T2NuZFIwM2NkNTAtMUxrSFZFaFpDT2dGVW1acUtKaEtTalBlZEwtTTdrWVY2RE1OUEJBZjBRVWhLX1Q5bEJWNXNiSHdNSXR2WWZ4cnVzQzV0UjBPRFJPY0w5dVFsNUxPU0hTWjBPMm0zZWNvYmxRbUxTd0k4RnRMVkdsUEhkLXBvTk52anJvNVFvSnNCWml5UllZMXlaU0ZZa0JLdnpZWmtFWlNnWG1mek1DVkRyOW93XzhuUUE3UW0ydVFJUFQ1dw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2599999904632568,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T23:16:19.942925Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1444,6 +1388,71 @@
         "percentChange": 6.98,
         "flagged": true,
         "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-04T21:15:50.383339Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "3 Nuclear Energy Stocks to Watch in 2027 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVnFoMXpoeDdybHlsZ2ducWhZdElpYkpxRjQxUWFlRTB1MTNaQzdQT3JNVl93Z1BCUGtZZ3hOQVFhSGJBU1pxblYxdGRvQ1NYMjkyRXMwVV9NejR2RTdncjdSR09JRldQQWdkaFdMc0Y1dm5KWUNvX0F6bHdRaV8zQkJWMmoxaVY1cDZ1T0x1QmRnbHk5VWFIYXVPcEFIUlBKZE9pTnhRYVNXb2RQYkNsTVBsaDl5ajBOd2M1cmw3TEdxdDg?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5"
+          },
+          {
+            "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjJhUHNiT1FPUDBsQmhIdU1CaDFrMU1NQ3oyRFlYbDZFRW5MTFJkSUF6c1V4dVdrSFQ3QmxxRlFjWGs5cnhJcmx1R2NCRENOUDg0a251c0VrRGxpQWMzaDdWSmZvMmZkR1paSUxESmFON0s2RmEwOTl3Y0loZFJyUTdGQVk2OFRheFNnelNzZEhxeFlIZVhMRVY2dE1ZWk0?oc=5"
+          },
+          {
+            "title": "Why Is Nvidia (NASDAQ:NVDA) Stock Plunging Today? SEC Filing Delay Fears Deepen AI Sell-Off - Stocks Down Under",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UWnhERWpjNVk4LVRiaXNOS2JOTDVweWlwQnNXTFY3Nm5KZF9LV1RUdV9JcHNfUW40NUo3MWtHcENfS0hwZWVzbFdiSld5U2lFOWlDWHdMcEd3NURFeGlDR2UwWjRoWkVUbnVsclotWmI2dWlTamczNTh6SGo?oc=5"
+          },
+          {
+            "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmRndmp2NWRXdGVRVi1CN2paTndRMDlBV1BUbnBLSE5TcnBLa3BSX3pjalozSlRsMVFzbGp4dDJTN2hDWDNTalBFbS0yYzBJV1FFb3o1YmNqYmpMQUNfZ0VaYV84Q3ZlbHY5VTh6UkJfWFMtUi1YX0k2ellMTXktYmJWazk3ekEzMFVheVlMXzItd3laUWFfWkE4S1BFelU?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.23,
+        "weekAgoPrice": 0.2150000035762787,
+        "percentChange": 6.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) stock major holders - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbUNKaDRlUTh1X0xhSEVLdnB1SHZtazZ0RXM5VjlqdmY4ZzhrRmRNVTVIYVhPM1dKcTZEYUlJOFJsM2VEbUtlUUpXV1NUWmIwelFBc1E1Q3dpamJWYmtnTA?oc=5"
+          },
           {
             "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
