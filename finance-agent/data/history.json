@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T14:16:42.624034Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 152.55,
-        "weekAgoPrice": 125.52999877929688,
-        "percentChange": 21.52,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Will Nvidia's Stock Take Off Before the End of 2026? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR09oYzl3TV9OcDJ0RnJaMUxSQmwzQTNxZl9jaG11WTlIVUJvbXlrTnc4VENFdXlqUGxRRTI5dDBaWHhiRm5jc0E3RWZySVB3SE9GbmF3R0ZZazRaaW9BUU51WkdUZHVyOU9uXzA5VHRPWEtqSUdEUVM5Vk44ajlrRUtUVGV2SWRjZDJadGNpNWRwOU1IYVN5Vm1R?oc=5"
-          },
-          {
-            "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now - Zacks Investment Research",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekNtUnN6Zmk3VFVkd09STEFNOWRMdEZkZGtNYjdweGVoN1hRRnFVbFFZRFZxOXBlc2ZjdC1lVjNFRlp5Nl9vVXRCYk9Kc2ZyX1pJck85T2ZLaDFqVWxJQi1WaVJVT1RMN1RYU2ZLSHBlT3lBWVRRODNQSzhKTTVjTkFjNzJ6SjFCZkMwb2c0YUhMSjQyX040OXVnX0hFa05nYjU3TFBXTjg?oc=5"
-          },
-          {
-            "title": "Cerebras stock soars 20% on news of team-up with Nvidia - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0xYOE42T093THVFYUROVTVaZEpZU195bEdTUDJrWDJmTTFMdTBqamZCcVJCNmctT0hhUGtxMU45Z1VNYTM3VmJIc1BjVlJVd1R2YUtVRWtBV0tJZE9aN1cxM2NKOXF6MFhpaHdSWDZBbFUzc1ZIN0V0LWF5bUFiNTlsejVUbXpMR3QwOUNTVFdXY2VWTm1vY3JoLTFqNEtLblZ3bmxXUjBjRUZkMHFqTm5ycFQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2599999904632568,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T15:16:14.813366Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1359,6 +1303,33 @@
         "percentChange": 6.77,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-04T02:15:42.524765Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 467.11,
+        "weekAgoPrice": 496.1300048828125,
+        "percentChange": -5.85,
+        "flagged": true,
+        "news": [
+          {
+            "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXI4N3BFYXNMbl91TUNlci15Q0t1elgzOUh4ZzlDQlVtNE9kQmRvWDFEQU9kOUEydjFUYl9fbWs3S1IxYnNFdU9rS3hSckh0TlRRZGl2Tkpwbk9xNEMtZXhSLVRLbkVzbDdXOThYZWkyTk9QXzNkOTNEdGRWSUpydHE0dF9pRUpmdVBnN3JSemNMU1h0TGRtTkxlSkYzSDdyREplREdyaHFOZXpTNVhwQlpLdWlFamRKOFljWGNFT05SRWg4YU94VTJ1YzRjMHFZSE1DTTVGbWtfeDJ6b29TUF9objhHZk1OMWhYaTUxeHFoN1oxSDgzYTFyNl8zb2ZzVEpZWnpMSzV0WGFoaFI2aDBPb1NWblU?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmJYN2dpOVhseV8tb1puWHpzUlRkN3hsUUMxZ1FxbkZjcHluVER1Rjh0d2NwTXpVdFZYNGpyVzBQUWhYckRkSGtVTUFsa2ZFdlllWFZVT2tKcjFISDAyMUF1MVg1aU9zNjRqQk0yaktWNGxlUUFxdmtwVDF0eWl1TlRJS25GSmhsTVZkcTYwSldKRDhuRjM1NTBSbXJ6cnc?oc=5"
+          },
+          {
+            "title": "Microsoft Paid $7.1B for Nokia Phones; in MSFT Stock, $84.8B - FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hTUHQxc3d0NnBMaEtPNU16Qi1FN1cwLWlRUENueTFBdG5wV2hSWVBuOWFZMjNQY1czT296dk1GSVdRNGc4aTJIWnREcThmVnRDSk1ucXhkVUpLdlByUGx0Sjd0cUNIbUs0aW9adnVHQUwxYnpmV3Bpa2poLTBOQlNPTUJweDlQb3NZZA?oc=5"
+          }
+        ]
       }
     ]
   }
