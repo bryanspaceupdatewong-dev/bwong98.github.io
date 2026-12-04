@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-04T16:16:00.787108Z",
+  "generatedAt": "2026-12-04T17:16:12.235358Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 452.405,
+      "currentPrice": 451.58,
       "weekAgoPrice": 492.8500061035156,
-      "percentChange": -8.21,
+      "percentChange": -8.37,
       "flagged": true,
       "news": [
         {
-          "title": "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTzYwUGpuM2tLT19qQzM2TVVrbDZOSEdjV1kzajVWMUYxTWt1dGhDOE1zdFlFbGpCVDRUcDAtbkdVTWxVeEQ0OW9PTUVKYzN6Y1JXUGxydC1iRV9SWXhkY2MwN1VMUE1nRVpjSnItdDZFc0xFU3VUVS1rQnRESkFKV1BaMWRodlp0bjJZS3NhN0dDZ0hmbjgtSkNNYnNrZlFYUEtmRzFwcGt1WndiSDd6d18xcDFiSzY2WDU1elRXLS1BX01KQzVYRmtQaE93MkoxWUpwbk00ckp5eDNGVGtZZGZTdw?oc=5"
+          "title": "MSFT Dec 2026 470.000 call (MSFT261204C00470000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMW5udmpVRWcwSm5rRGk5eWladnRSTzE5SG9lSElSQ1l5eEJod1JMd3k2WTkzVU84anRrZTlhNWhRN0xUZjFMTnRpWGRnVS0wZXZOZTRKWExvRlNnb29kNWZpQmNGQQ?oc=5"
         },
         {
-          "title": "Microsoft, Oracle, Nvidia, CoreWeave, Anthropic, Veeva, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5"
         },
         {
-          "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMV95dFpEcUozV1JUT1pUanFhQUFPMVJ2VDVBeTJIbzl4NGhwS3A3bWpTMDNVYlhLTXktaDVtaDZMZV9UUzJpaWx2dmxRRkQ2MUZUeTZrWHg2MDd3dlM0TFRPWWZ0QkZJUEpFUGZuWi0wZFVHaG80aDJYLVhDV0JZX2ZPTVN0WHZnOWctd0JjNFNJY1FmZVJjSTlRaDhYNmdoRXoxa1BKVnJqeWFsV05ic1RvWGV5S21vYkRnbGgteklqLWFJQlhTY0dwcTR6dVJ5dzVHLTQyS0JCM09fd1luTHdEajdTSkxkLVczVm5STjkwY3FSaUFGQjRrcWJpZm00S2lvRA?oc=5"
+          "title": "Microsoft Corp Stock (MSFT) Moved Down by 3.08% on Dec 4: A Full Analysis - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnhqZklENEhFZlFtU2R4LUZyUHFVVGFlVng3QXllR3liaGRiSEpqNTZyeEo3VkwyMUxwbnJWZkRaRjVIQnVGbFRzckprTTAzT3FRYnNQdlVLVFJha3FtWUQ2ZUI3ODh4bnloMTlSNDlUN0dMYWZ6WEhLWGt2THJ2ak1FQTBmaUZ3Qm5R?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 137.76,
+      "currentPrice": 138.78,
       "weekAgoPrice": 150.49000549316406,
-      "percentChange": -8.46,
+      "percentChange": -7.78,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5"
+          "title": "NVIDIA (NASDAQ:NVDA) Shares Gap Down - Here's Why - MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1qTno4RWpoQmdPVFRDYXNuR2drbG5ZY3F4VmJBdWhjSlFTMWtoeDY2QUZhelBrem1vcUJDUFZHZEhMLUJHejFYTVhxYUwzY2pWcGY0WTQyTkJHMXYzcGwwTUc2S00yWGVHd2QzVTBXRDgycEsyYkRvdGF5cmc1cEhRRHBuU0Y0N2Q1SGVtLVhmNEFxeXdVZmZzR0ZGc282M09xZUVnYw?oc=5"
         },
         {
-          "title": "Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5"
+          "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - CoinGape",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzhwRi1CbFFPckZYaXRlT1drZzNoMFZXVWg0OC1FOWQ2Rkp4R1hiN0RGZGRxZzlBQUdPODBHZC1TcUZhZUNsb1A5dmtTMk5KczlnYXo1d0JkbEMzMGRrNXJoWnFyaGlwbTFCTmxza2Nfb2REQ1l2V1h0enB6bHFKcHk4UGVsemRsR3RyODlJODhHVkI3cEFF?oc=5"
         },
         {
-          "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
+          "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5"
         }
       ]
     },
@@ -100,6 +100,10 @@
       "percentChange": 6.98,
       "flagged": true,
       "news": [
+        {
+          "title": "5E Resources Holdings Berhad (0397.KL) valuation measures and financial statistics - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6MXJSdFBaZk1ROTc5Vk5BWmc0TGl6SDFmeEdHelV4ckRVQXFnQW5aU0ZMWVdWUFYyck9YeEpBTGFWcDV3TlNQSkQzRVpzQ0F4a3FuV2VoTVluZDhtX2hoTElsZmtPbmYyVmc?oc=5"
+        },
         {
           "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
