@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T12:16:45.362916Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 152.55,
-        "weekAgoPrice": 125.52999877929688,
-        "percentChange": 21.52,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today\u2019s Market - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes) - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX19TZEdHZHFBUlc0ZVVURFBxMHZuMjhpY2F4ZENRVGJJeHNSZm9NUTZtZ0tncGZyUldsRkJmTlpPSFBoVDRwVXFMUU5GVFJaSUZhX2lHYWI2a0RUZFdXNlYySzZ2YWpYRHM3MzJuWnVFalpDNjc5MWVja0dMLUJRQi1MYk5jb3lUNnhvaG0wRHlvNmxzcTBmWkNyTkNWMnZaRG1KRUhyUlhzanBfSkpCLW9GbFYxakxZMXc?oc=5"
-          },
-          {
-            "title": "If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTAyakZINzZGRlZwZDlZQVRsd2tkS3AxMGZhRHJNalYzcHRnZEdUdEkzTTY2RE9VdzhLbU9rYWtNOWVlTDZLb0xwMGI5eEVKSEJ4aWJTRWZMRms2QkxLQXJqLWF3QXFkQlpiektkT2lYTC1wbDZUenVDSXJHVk12NW5yVE5KOUxGSGlyTnZMOEtVZmJlbzJSc1cyMFpNUjRsVGViVUxFd1BBb3htRlBxcDk5Sm9IM3FHbXVCQWd6ZHZ5ZE9hU0dUMw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2599999904632568,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T13:15:54.812277Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1397,6 +1341,28 @@
   },
   {
     "generatedAt": "2026-12-03T23:15:51.154739Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.08,
+        "weekAgoPrice": 1.0199999809265137,
+        "percentChange": 5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.71,
+        "weekAgoPrice": 0.6650000214576721,
+        "percentChange": 6.77,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-04T00:15:56.684563Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
