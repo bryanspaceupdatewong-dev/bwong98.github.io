@@ -1,49 +1,36 @@
 {
-  "generatedAt": "2026-12-04T17:16:12.235358Z",
+  "generatedAt": "2026-12-04T18:16:00.183366Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 451.58,
+      "currentPrice": 449.71,
       "weekAgoPrice": 492.8500061035156,
-      "percentChange": -8.37,
+      "percentChange": -8.75,
       "flagged": true,
       "news": [
         {
-          "title": "MSFT Dec 2026 470.000 call (MSFT261204C00470000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMW5udmpVRWcwSm5rRGk5eWladnRSTzE5SG9lSElSQ1l5eEJod1JMd3k2WTkzVU84anRrZTlhNWhRN0xUZjFMTnRpWGRnVS0wZXZOZTRKWExvRlNnb29kNWZpQmNGQQ?oc=5"
+          "title": "\u201c24/7 Noise, High-Pitched Squealing\u201d: Microsoft Stock (NASDAQ:MSFT) Slides with Data Center Lawsuit - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkMxM0JZYWF0T28xUmMxQzFqSkhiMk9UY1NQWXQxTTJzWk4xV01YUGJHZVN6bk5EVjZVLXJSV0h2VjF1aUlVbjFmMFlMX2pGUElaZE42VU9GT2cweERPQ3d3TW00TzZ0c0tBQ1lFWUc3TkV2YUpWOVp0NW5BdDZaWEwtVnZpajVMdHByWWVUT0c0SkQxdkZlcS1KLU1oWEtYU1p2aDBvNU5kQnJ6VkxCNjZGNzF5T2ptV0txei1MRQ?oc=5"
         },
         {
-          "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5"
+          "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
         },
         {
-          "title": "Microsoft Corp Stock (MSFT) Moved Down by 3.08% on Dec 4: A Full Analysis - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnhqZklENEhFZlFtU2R4LUZyUHFVVGFlVng3QXllR3liaGRiSEpqNTZyeEo3VkwyMUxwbnJWZkRaRjVIQnVGbFRzckprTTAzT3FRYnNQdlVLVFJha3FtWUQ2ZUI3ODh4bnloMTlSNDlUN0dMYWZ6WEhLWGt2THJ2ak1FQTBmaUZ3Qm5R?oc=5"
+          "title": "MSFT Dec 2026 467.500 call (MSFT261204C00467500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2pERDBJWDROOUtIY1hyYVV2dF8zbnFsSDVIRGhSUEg0R2d2Y2QtLUtHelV5Y0dkWGdGYzUtM3J6VGl0eGpqXzNLQ2NadWVYdWMwdGRUSjJRQ1BLcGNtakhpWVI0UQ?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.78,
+      "currentPrice": 138.63,
       "weekAgoPrice": 150.49000549316406,
-      "percentChange": -7.78,
+      "percentChange": -7.88,
       "flagged": true,
-      "news": [
-        {
-          "title": "NVIDIA (NASDAQ:NVDA) Shares Gap Down - Here's Why - MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMi1qTno4RWpoQmdPVFRDYXNuR2drbG5ZY3F4VmJBdWhjSlFTMWtoeDY2QUZhelBrem1vcUJDUFZHZEhMLUJHejFYTVhxYUwzY2pWcGY0WTQyTkJHMXYzcGwwTUc2S00yWGVHd2QzVTBXRDgycEsyYkRvdGF5cmc1cEhRRHBuU0Y0N2Q1SGVtLVhmNEFxeXdVZmZzR0ZGc282M09xZUVnYw?oc=5"
-        },
-        {
-          "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - CoinGape",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzhwRi1CbFFPckZYaXRlT1drZzNoMFZXVWg0OC1FOWQ2Rkp4R1hiN0RGZGRxZzlBQUdPODBHZC1TcUZhZUNsb1A5dmtTMk5KczlnYXo1d0JkbEMzMGRrNXJoWnFyaGlwbTFCTmxza2Nfb2REQ1l2V1h0enB6bHFKcHk4UGVsemRsR3RyODlJODhHVkI3cEFF?oc=5"
-        },
-        {
-          "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -100,10 +87,6 @@
       "percentChange": 6.98,
       "flagged": true,
       "news": [
-        {
-          "title": "5E Resources Holdings Berhad (0397.KL) valuation measures and financial statistics - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6MXJSdFBaZk1ROTc5Vk5BWmc0TGl6SDFmeEdHelV4ckRVQXFnQW5aU0ZMWVdWUFYyck9YeEpBTGFWcDV3TlNQSkQzRVpzQ0F4a3FuV2VoTVluZDhtX2hoTElsZmtPbmYyVmc?oc=5"
-        },
         {
           "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
