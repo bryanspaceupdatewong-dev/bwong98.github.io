@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T00:16:04.989062Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade \u2014 AMD, NVDA, TSLA, CBRS In Focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVFhSll2R0tGWGhPZ1BUTDYyOXFuOHBOdU4yQ3EzejJFdEdUVXkzRVA4QXlURlp0SGg4eG4xZlVyQ1VHVjYtb2g4SmJ4ekJ2U0MtNE56SFplS1pqaldTWF9vc0pXT2Y2LVUwei1iemc1ZUw0ajFENEo5amx3Nms4OEFfbFJ2c09GLVV2Q1FQaFlJV0RF?oc=5"
-          },
-          {
-            "title": "NVIDIA (NASDAQ:NVDA) Stock Price Up 2.7% - Should You Buy? - MarketBeat",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2JacUg5S1E1MzNha1VSWTlEanUzbVZaMUlTWFlUeHJidmV6RnBPeWVqVk5HUkRnTGtTNmdTcGlZWjJ6bzZKMUNDMEJva1FGRnM2dU1Qcnc2OXhYMHNweTZCQzZMYU53TWlISGV1MEdDdERHRUFXZjVUTkdCbm1vOF85NTZNM29XVHBJcHpBbzRGYXgyUkU3cWFXSXU0MGd5cEp4c2RVS2ZpSUlmM19wWA?oc=5"
-          },
-          {
-            "title": "Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA\u2019s 12-month Price Target - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVIzdlZNQlVTQktjZUg0UFBjY0J1S1dKTWRBbTR6a19HYjJoVmcwOXU3ZEs0eEp3cjl3RS0xRDFBOVlZRTUwN3ZtVFZ5WVBVeUJJVG1leW9TdkR4b2FwVGh3ZnVYRTBESHpxRXNKMDFjTGg2QjRoRFM0MzNCdV9QZjNhVC0xQ2NvMllyRW0tdDJudFYyLUNPdl83dTctWVNqaUJBZ2ZLTFluY1lUX1Nfek5rVnNKbVNDYjhqbXlJd2Z5OFNrbVlwejl3di1KbUttQU5SRUJUY3BYaWNo?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2599999904632568,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T01:16:09.706746Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1448,6 +1392,54 @@
           {
             "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances - MarketWatch",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0RyWk5aX2pzelRGNFVhM0pHb1g2VHJWdUJpWGlHTnNSZ19TVEVtNXNaLVFpNTNFbVFzRUJ1WjE4RlFFczNhYndMUFBrUWhrMEVfS2tJSFVMb3NYTHRZU25udDV1LWRSU2NTempGdURsN09UY1NTMW9UREhiZ3kyZ1NkY0dUX2RNRzZ2ZW1haEdRT0NBSU1xVkpTWGZyQ3NaM0dOczNYd2xyV01KdzZYQ3BGRER2SDExWllKNk1GR1hVX1dlQ2JF?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-04T23:16:19.177229Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: 2 Stocks That Will Be Worth More Than Anthropic 5 Years From Now - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWJxYkYxd2NPMWkyZk5GSUMzV3RuRVJjaWR1Ymo2RjVSaEh2Ti1LZm5PYmpENE9DVlE2aC1JZ2xZMUhfM0pmdkZvdHhfRF9WMm02X2todS01WHdsYmFhWkx0TUl2bjNNYVBtUlo1MlYwNm44T1N2SlBzcDh3alVpcEFJM21vVnFNdm9BdjU1ZUxsNTFHWnFkVWNCZUJsSlZFbzd1czR0NC1wak92RjBLSnhNazl2dXMtWmc?oc=5"
+          },
+          {
+            "title": "Nasdaq slides 2% amid OpenAI concerns but holds steady for the week - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTV0RERzRUczTHJ4NFVyOE5vRDQ5MG5IemlNblRWNlU1U3NWcTB5TVM2UEwzeU05eEFKenFQX21QWW5RNzNVYnJRcUxpV3pFa0pEaUYyeGNuT1l3ZzBLZzhwdHhpZUNVeV9vaWQya2Nvblh5SUZlUzhyZjA0UmM2aHNqM1BkVjQxb2VRaUJWYXZsR0o1MU15X2VaTzFEdUdVRjdaTzFzdw?oc=5"
+          },
+          {
+            "title": "Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlIwd0pfd0NKdTJ4UzhqdTJnV1hqUGpUNFdfOUpIQ0lfc19rUTRXbWc0R2FFWDUtMTh4TW9TbGtLdlpObGlaVl85MEN6ZFVES1pyTUo5M0NQWi11Y29rYWFGMWRCVV8zSjcxaFU1bVN3bW0tTTdyQjF6bjRGRG8xTWVBOU1hSnplYjBfM1hoNmh0Y0hFUUNEZU1zX21PUnpCcDhrR0lZd3luTlhSbWtYWi1rLS0?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols - MarketWatch",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5"
+          },
+          {
+            "title": "NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5"
           }
         ]
       }
