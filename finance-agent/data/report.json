@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-04T18:16:00.183366Z",
+  "generatedAt": "2026-12-04T19:15:57.055880Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 449.71,
+      "currentPrice": 449.735,
       "weekAgoPrice": 492.8500061035156,
       "percentChange": -8.75,
       "flagged": true,
       "news": [
-        {
-          "title": "\u201c24/7 Noise, High-Pitched Squealing\u201d: Microsoft Stock (NASDAQ:MSFT) Slides with Data Center Lawsuit - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkMxM0JZYWF0T28xUmMxQzFqSkhiMk9UY1NQWXQxTTJzWk4xV01YUGJHZVN6bk5EVjZVLXJSV0h2VjF1aUlVbjFmMFlMX2pGUElaZE42VU9GT2cweERPQ3d3TW00TzZ0c0tBQ1lFWUc3TkV2YUpWOVp0NW5BdDZaWEwtVnZpajVMdHByWWVUT0c0SkQxdkZlcS1KLU1oWEtYU1p2aDBvNU5kQnJ6VkxCNjZGNzF5T2ptV0txei1MRQ?oc=5"
-        },
         {
           "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
@@ -21,16 +17,33 @@
         {
           "title": "MSFT Dec 2026 467.500 call (MSFT261204C00467500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2pERDBJWDROOUtIY1hyYVV2dF8zbnFsSDVIRGhSUEg0R2d2Y2QtLUtHelV5Y0dkWGdGYzUtM3J6VGl0eGpqXzNLQ2NadWVYdWMwdGRUSjJRQ1BLcGNtakhpWVI0UQ?oc=5"
+        },
+        {
+          "title": "MSFT Dec 2026 470.000 call (MSFT261204C00470000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMW5udmpVRWcwSm5rRGk5eWladnRSTzE5SG9lSElSQ1l5eEJod1JMd3k2WTkzVU84anRrZTlhNWhRN0xUZjFMTnRpWGRnVS0wZXZOZTRKWExvRlNnb29kNWZpQmNGQQ?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.63,
+      "currentPrice": 139.37,
       "weekAgoPrice": 150.49000549316406,
-      "percentChange": -7.88,
+      "percentChange": -7.39,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - Cryptonews.net",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkSEhIVk8yODhFM1laRktzdHhydlpXMWV6TTljRUJLOEl1WGJwUkkydS10V2FoZEN4Ukd3enN4YkpmYmZzajZMQ1N5QWdjUG9HakVKdXdHaFQ?oc=5"
+        },
+        {
+          "title": "Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUMwemJMQ0JmNnlVSkNfX1RwVVBHUG5qYkxzM0tXcXZwT3ZiUmxmT2lZRkJKMjFiMnE5Y0JXQXJEVTRlckhaeWF4OG9VaWJSYVVqczUwd09JSTNrM20xYkZrRzBwYWk2eUhwZUtPTHp2MUNGRC1GRV9vRC1uTW5zcXZhMnc5eHFS?oc=5"
+        },
+        {
+          "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQl9PZmhwMk93VWlES19mMjhSV0FzOVhlcGNrWXhqWTFWekIwUXhPbXNXOVZOMHFxeENPZFdPOUpoRUZJZEIwYWJZalktQjlTV1BYMzRJS3pwN09hWXJwWi03WHRTV1hLNTlDeEdLZ0NCSFFvSUZ5c205MjJIeGZNUnJ2bWtKZDItMk9jZVJUUmdBSThMRXpjNzJ2dnNHVDRJYTRFMGptMA?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
