@@ -1,23 +1,49 @@
 {
-  "generatedAt": "2026-12-04T14:16:03.830511Z",
+  "generatedAt": "2026-12-04T15:15:44.154697Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 467.11,
-      "weekAgoPrice": 489.92999267578125,
-      "percentChange": -4.66,
-      "flagged": false,
-      "news": []
+      "currentPrice": 455.52,
+      "weekAgoPrice": 492.8500061035156,
+      "percentChange": -7.57,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Prediction: AMD Stock Will Trade at This Price by the End of 2027 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcFVaY1I2eHc4dkt5c0tRb1VaMm1iUG03dlRHZTBvc1FGN28xZG1LQ3REbzZGMS1vLUg2aXg5U1VmdW11Zld4dzFHZC1TSFlBNUNibElUVk9vZHN6X0ZBWXJUWHZVTlVmTkZIbmRiRFRxekt2R0NiRFQwTXN1MFhtYjl1QmJOei13NVl4Q1lfTEloTFFwYTNRVjBRbHR0UE5hVF83TkVVMkRQY29jM0pjLUxiM0w2cVpLaDdrSnJfanppQ0dVc1lPZWFDY0ptZjBEdVhBcDBBTWJ5QUlMYi1iRUtfVTZzQQ?oc=5"
+        },
+        {
+          "title": "MSFT stock Analysis closes at $467.11, down 1.98% - The Cryptonomist",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1obF9zeWxwVmNvZ3drOGFxNG93RGFXRlpHX0NkcFlROTR5dGtVeGFpX2xLU3l0MC1mR1pqYkFUUmVHcjB1dXVXY010U2xEaWptZlJPMzl4eXl6MlN1bmdwQzFxNHVuYlN4UlIxcHNjeGxwOEI2XzFLOXJR?oc=5"
+        },
+        {
+          "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMV95dFpEcUozV1JUT1pUanFhQUFPMVJ2VDVBeTJIbzl4NGhwS3A3bWpTMDNVYlhLTXktaDVtaDZMZV9UUzJpaWx2dmxRRkQ2MUZUeTZrWHg2MDd3dlM0TFRPWWZ0QkZJUEpFUGZuWi0wZFVHaG80aDJYLVhDV0JZX2ZPTVN0WHZnOWctd0JjNFNJY1FmZVJjSTlRaDhYNmdoRXoxa1BKVnJqeWFsV05ic1RvWGV5S21vYkRnbGgteklqLWFJQlhTY0dwcTR6dVJ5dzVHLTQyS0JCM09fd1luTHdEajdTSkxkLVczVm5STjkwY3FSaUFGQjRrcWJpZm00S2lvRA?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 150.57,
-      "weekAgoPrice": 149.3000030517578,
-      "percentChange": 0.85,
-      "flagged": false,
-      "news": []
+      "currentPrice": 137.54,
+      "weekAgoPrice": 150.49000549316406,
+      "percentChange": -8.61,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
+        },
+        {
+          "title": "Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZnFsN3lhUTZaZl85LURtWVgxd3QyM2RXMTdjNTcwbU9hT1NqME96RWdrLXU4cVJLSVFlZ085QUdTSVpia04teGZyeDUxdHhiRzhLNFNNb1VfS01wajVCQlBZZWdKQWpQdVRMczFVNjl3TlFOeTNTQWdTby1rTF9ZTWRkSQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -92,5 +118,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 0
+  "flaggedCount": 2
 }
