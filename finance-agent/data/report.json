@@ -1,107 +1,94 @@
 {
-  "generatedAt": "2026-12-04T02:15:42.524765Z",
+  "generatedAt": "2026-12-04T03:15:44.492526Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 467.11,
-      "weekAgoPrice": 496.1300048828125,
-      "percentChange": -5.85,
-      "flagged": true,
-      "news": [
-        {
-          "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXI4N3BFYXNMbl91TUNlci15Q0t1elgzOUh4ZzlDQlVtNE9kQmRvWDFEQU9kOUEydjFUYl9fbWs3S1IxYnNFdU9rS3hSckh0TlRRZGl2Tkpwbk9xNEMtZXhSLVRLbkVzbDdXOThYZWkyTk9QXzNkOTNEdGRWSUpydHE0dF9pRUpmdVBnN3JSemNMU1h0TGRtTkxlSkYzSDdyREplREdyaHFOZXpTNVhwQlpLdWlFamRKOFljWGNFT05SRWg4YU94VTJ1YzRjMHFZSE1DTTVGbWtfeDJ6b29TUF9objhHZk1OMWhYaTUxeHFoN1oxSDgzYTFyNl8zb2ZzVEpZWnpMSzV0WGFoaFI2aDBPb1NWblU?oc=5"
-        },
-        {
-          "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmJYN2dpOVhseV8tb1puWHpzUlRkN3hsUUMxZ1FxbkZjcHluVER1Rjh0d2NwTXpVdFZYNGpyVzBQUWhYckRkSGtVTUFsa2ZFdlllWFZVT2tKcjFISDAyMUF1MVg1aU9zNjRqQk0yaktWNGxlUUFxdmtwVDF0eWl1TlRJS25GSmhsTVZkcTYwSldKRDhuRjM1NTBSbXJ6cnc?oc=5"
-        },
-        {
-          "title": "Microsoft Paid $7.1B for Nokia Phones; in MSFT Stock, $84.8B - FourWeekMBA",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hTUHQxc3d0NnBMaEtPNU16Qi1FN1cwLWlRUENueTFBdG5wV2hSWVBuOWFZMjNQY1czT296dk1GSVdRNGc4aTJIWnREcThmVnRDSk1ucXhkVUpLdlByUGx0Sjd0cUNIbUs0aW9adnVHQUwxYnpmV3Bpa2poLTBOQlNPTUJweDlQb3NZZA?oc=5"
-        }
-      ]
+      "weekAgoPrice": 489.92999267578125,
+      "percentChange": -4.66,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 150.57,
-      "weekAgoPrice": 155.3800048828125,
-      "percentChange": -3.1,
+      "weekAgoPrice": 149.3000030517578,
+      "percentChange": 0.85,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.68,
+      "currentPrice": 4.67,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -0.43,
+      "percentChange": -0.64,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.68,
+      "currentPrice": 7.69,
       "weekAgoPrice": 7.590000152587891,
-      "percentChange": 1.19,
+      "percentChange": 1.32,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.13,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": 1.8,
+      "percentChange": 0.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.35,
+      "currentPrice": 1.34,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": 2.27,
+      "percentChange": 1.52,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
-      "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.7,
+      "currentPrice": 1.45,
+      "weekAgoPrice": 1.409999966621399,
+      "percentChange": 2.84,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 2.86,
+      "percentChange": 1.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.22,
+      "currentPrice": 0.23,
       "weekAgoPrice": 0.22499999403953552,
-      "percentChange": -2.22,
+      "percentChange": 2.22,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": 0.77,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.71,
+      "currentPrice": 0.715,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 4.41,
-      "flagged": false,
+      "percentChange": 5.15,
+      "flagged": true,
       "news": []
     }
   ],
