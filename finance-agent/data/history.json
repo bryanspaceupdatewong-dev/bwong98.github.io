@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-01T21:16:03.209750Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTnFydVRfREtyS2tGZXJTUk42d3BodlNwUkVrNzAwRU9PMlJzTFZXWmlDTEU5NDNqZFV5a0dPUkc1Vl91cWdhY2ltYlBod0xkdGtnN0NseUI5QmNLV1hqM2JHUmxYQXpYaDRXSnFadTRkRHNaSmU2LU5QeUtQNU9aVVBMVUctQXY1LXJ5d0hBcmRvWTFNQlBndXZTVUViQ0QxQ3A5QzFGNEVOR05fa0tfajNIenlaOVhreVoyZW9HaEljcWs3bV9tampheTFxT1pHNDBqNmdQTTJVVWlFTFRTM2Z5QQ?oc=5"
-          },
-          {
-            "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSi1JQi1FaFlaVmd0QkQ4aFUyaHZ5RUlMVXQ3WGhtbERxSU1oTm83alpDS1ljU2J2b29PYzBsWnpYUndxVTVTTFFzdWlMYlNhbXZvd3JBd3BTNEc4eHA3TGh2RlNWanN0Smk3Nzc0LVAwaEwyZG1lUkR0bnFGd0dMeHZZbXZURVV6TVJ5b0xsR2I5VE1OWkdFUWRBZlR3NHNtNno3OFlxaFNQXzFHbGdXLWpIUm1RTVQ4S0RNN3J3RVRERURoRnRGbdIBzgFBVV95cUxQM09JcXVOTm81cWZNUW5XdVR3dHFRZGx0VXhxMk13M0E3OEl0TGJOZFI3bGdBZ2J6VTN2M2hTZ0R2S184R3o3MThwYi02ZW5LRThxUEgwUDdpc2FXYmNVVi0tMVRzRmEzOTFraTZEa0JQN3U2LVFYUk9kME1FMHlYOHBJNHZmc2NtdndBengzQzdXRkVjMFNMNHRlUlZnMUJKcklYOUgyMG04Vm4xZkNlb1A2a0ZzS0d5b2F0MXdCS1lLZm9xSEVZVmJ1czJnZw?oc=5"
-          },
-          {
-            "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.35,
-        "weekAgoPrice": 1.2300000190734863,
-        "percentChange": 9.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnZml4Vk81ZG9tNURDV3VFWGlqM2NQVjVsVENkUzdLVWNQZzR6U190aHZJNkVVXzI2ajVUcTRTU2dTajNydHo3RXpQaVRoNERoX1l3eXYxdEF6TmNVUnpuTzBBSlZEQQ?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12VkZ3V3l6MEo2aHRFWHJ0enZnMVRpbEZHdTNhRFZEYV9oN05ySjJuTGFCbk9tUXNfTjVndy1ZRlJNdXdRTWtySUhGaGFfb2hEbXoyYWcyN2FiOFhvU1JhdG5pdUoxZw?oc=5"
-          },
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qYzJ6SVdpcGdOTWtvUTB2Z0tuRkdvWnZmb2Eyd04wbWxRcnBDNGdmbVd0SFIwSTVHa194VTVPSU1Canh2bWZmb05qVzR6ZWNWQUw1SllwQi1JXzZiRnFPQnFNaE43QQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-01T22:16:10.995712Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1421,6 +1373,67 @@
           {
             "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - Nasdaq",
             "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQl9PZmhwMk93VWlES19mMjhSV0FzOVhlcGNrWXhqWTFWekIwUXhPbXNXOVZOMHFxeENPZFdPOUpoRUZJZEIwYWJZalktQjlTV1BYMzRJS3pwN09hWXJwWi03WHRTV1hLNTlDeEdLZ0NCSFFvSUZ5c205MjJIeGZNUnJ2bWtKZDItMk9jZVJUUmdBSThMRXpjNzJ2dnNHVDRJYTRFMGptMA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.23,
+        "weekAgoPrice": 0.2150000035762787,
+        "percentChange": 6.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-04T20:15:47.688631Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 448.126,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -9.07,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm5iYlNJdWxmSUozRTZmM0tJa2lzSmlJUlpQS04zcDR6ZGFyUlJIdmt6anhGX2FCZDc4UnBqMm9LYjJpNnQ3RFhIVTM0VG5KbF91RW1XcHZuZXRwWUtRZWx4T25MNHNJVWRCdTFHZk5BajAzVXNRR2R6eHE1TlNEN21xVFYzS0xoTzM3U2ViRGZTVnkzSzcxSjMwck5TLUdZZ2hTaWU3VksxNW4tMVpfelpkRkw5d19Ra2tyc2xJeWdfSm5KalF4RHJ3?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5"
+          },
+          {
+            "title": "\u201c24/7 Noise, High-Pitched Squealing\u201d: Microsoft Stock (NASDAQ:MSFT) Slides with Data Center Lawsuit - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkMxM0JZYWF0T28xUmMxQzFqSkhiMk9UY1NQWXQxTTJzWk4xV01YUGJHZVN6bk5EVjZVLXJSV0h2VjF1aUlVbjFmMFlMX2pGUElaZE42VU9GT2cweERPQ3d3TW00TzZ0c0tBQ1lFWUc3TkV2YUpWOVp0NW5BdDZaWEwtVnZpajVMdHByWWVUT0c0SkQxdkZlcS1KLU1oWEtYU1p2aDBvNU5kQnJ6VkxCNjZGNzF5T2ptV0txei1MRQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.945,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -8.34,
+        "flagged": true,
+        "news": [
+          {
+            "title": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlZlWHcwT3BJanpOam1sVElzUjJ5enhqRUdkcDhNWWtPbTg4c2xZRm9ITHMybEJvYzhUTHg2bXVISlF2SU10QUJhWjdrU0UtZFpxVTBrQ1MxaEhjUTVJbGlrWHp2akpWTUtOTEJUSGFjN0NRSUhkQzVfWklzTGRDTjJaZFJCTk5aUjdaWlB6RUN3bDRqN0pkTkY0bUQ?oc=5"
+          },
+          {
+            "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - Cryptonews.net",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkSEhIVk8yODhFM1laRktzdHhydlpXMWV6TTljRUJLOEl1WGJwUkkydS10V2FoZEN4Ukd3enN4YkpmYmZzajZMQ1N5QWdjUG9HakVKdXdHaFQ?oc=5"
+          },
+          {
+            "title": "Nvidia throwing extra shares at workers to stop them from bolting as Jensen Huang\u2019s affair scandal sinks stock - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOU9xMk52NU1fVDUzR2VVaFhGSUNGY3c2MWFvd0k1RktzNFRNVmgtNlB5RWdWOWpUUThsV0hTanpvZ2FGamU0MmszZG9ENEJYY0ctOHhSOUpwdzlIVUxpV2o0TWZlcUF5UVh0cUdiTkFKQ3g2WllDYl9WZkFwSHdWeUF2ak1aQWtNUU4wU1VFUXBmTGZzVVdTbzhvMGo4Qmo0T2c?oc=5"
           }
         ]
       },
