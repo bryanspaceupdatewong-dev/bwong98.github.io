@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:15:55.301531Z",
+  "generatedAt": "2026-12-04T07:16:06.090501Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,49 +21,49 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.68,
+      "currentPrice": 4.66,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -0.43,
+      "percentChange": -0.85,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.68,
+      "currentPrice": 7.65,
       "weekAgoPrice": 7.590000152587891,
-      "percentChange": 1.19,
+      "percentChange": 0.79,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.12,
+      "currentPrice": 1.11,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": 0.9,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": 0.76,
+      "percentChange": -0.76,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.44,
+      "currentPrice": 1.43,
       "weekAgoPrice": 1.409999966621399,
-      "percentChange": 2.13,
+      "percentChange": 1.42,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.05,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 0.95,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -77,17 +77,17 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.3,
+      "currentPrice": 1.29,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": 0.0,
+      "percentChange": -0.77,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.695,
+      "currentPrice": 0.69,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 2.21,
+      "percentChange": 1.47,
       "flagged": false,
       "news": []
     }
