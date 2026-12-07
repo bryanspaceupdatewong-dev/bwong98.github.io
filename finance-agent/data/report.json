@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-07T18:19:36.940595Z",
+  "generatedAt": "2026-12-07T20:15:46.435468Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 452.765,
+      "currentPrice": 453.855,
       "weekAgoPrice": 487.20001220703125,
-      "percentChange": -7.07,
+      "percentChange": -6.84,
       "flagged": true,
       "news": [
+        {
+          "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
+        },
         {
           "title": "Brad Reback Believes He Knows Cause of Microsoft Stock (NASDAQ:MSFT) Losses This Month - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkdYSDhkdU81ZHNnRDZfREtxRXE0enkxV1BQSGJuMmZ6WW5FcGtNbDZCUml0OUl5R1hrRWRNV3A2RWJId2lTbVFwZjhoRHMtTGswS2Y2ZVFfc1lRM0pJMjZMZERPUk0zNFp0R1d6bklRcW5ab3BVTUt4N1RzamgzTUhKYWl3YUxLZ2p6ZkdtVjNJdHNkLXBJaUpDWTNNaXFLVi11WUpSampMaUw1dUR1LUNISQ?oc=5"
@@ -17,31 +21,27 @@
         {
           "title": "Buy Microsoft Stock (MSFT) as It Falls, Says Stifel - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeU9SOWFydlNoX0VmNzhnaHdxWXU2MlZONzZmZnRNdXRPSW5ib0JURXgwUUNaN3JxTGtMVmxBUXFBNzBOa2dKa3d3UHhtYXowWERXTENlZWptd19FcGhOY3ZPdzdyYVV2UklJUGFfTGlKTnR5aWpuaFRxaUJyVkZLb0FLT1E?oc=5"
-        },
-        {
-          "title": "(MSFT) Stock Market Analysis (MSFT:CA) - Stock Traders Daily",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1zNDgzWFhaOTd5MnhEYVN0blo3OTZXNFBWZWNBa3A2TVZmUHJLMG96RTVQM21PbDFwbmZDTVFtekRsRWVqVWcwNTNRYXVjOXlxUl9tLW1zbWIwSnM1U2JFUUtmVnVua2s3ai1zSTJ4WHpuNjBsWWRBa29PNy00VFFfeE5veFZtZEpXdg?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 130.13,
+      "currentPrice": 130.29,
       "weekAgoPrice": 152.5500030517578,
-      "percentChange": -14.7,
+      "percentChange": -14.59,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia\u2019s Stock Is Under the Microscope. Here\u2019s a Close Look at What Its Moves Mean to Your Money - Investopedia",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnlPRkRETGdRWG5Dc2ZwMzFkTDJQUE82U0JjZFROejM4RXlOSmlCbUxTSEx4NThWMnVwQWlMVUJhQnRBdjFzeGZnZWd1cFU4VXZ4bWUtUXRYWlhhNkFNTnJYN1BMLW1SbFhnb2VLbkp4M2IxQ2RSTnpWMndyS1RQSDRfSWhiZVlScjBOWmk5cHZFZ28wRzlYdnpJTnB0eU9IZU5uY19lVFJRLWlJZTFLajFFTkhtNV8tSWtxRTBNaHd4enVWYTVWRjVPMC1wTDJ1SGhacQ?oc=5"
+          "title": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnpBZURxQW1QQ2d0MXZDUUtkY3lWRWhYbHlxenU1M2cya1ZFbU0yVk1QWUxTbDE1OUtiRkFIQ0QwWm8wNmRYWEVoU1E2THlnc0FzcjZvc2RQOW5GR2I0VDZFQ2FEZHlPd2ZXTVNmMkRzOGg5dXVGcEIxeEVmeDlrZjR5dXpFRmRudG9tOTY1dG5GYTVUQUthUTUzWllIQzVweFRzU1Q4LVhJbkU?oc=5"
         },
         {
-          "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5"
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5"
         },
         {
-          "title": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings - Business Insider",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXkwak5qTENTNVFYR3VLSmE2NWlNTGhfZnc5R3JLdUMzZU1KZWVYN2hmTEpBTkI2TTZ0bEhnaHlWT0lnYTktWmtqcUdGczc1QVZBX3NQZG5pQXNraHFTc29UZTZmZnNFWDRJdXlUZFhweWc3ZkpYQmh6RVBEYmlsRU80ak82MlRyZEdJN3dpZ0lZWHBlYWpQUjE0SQ?oc=5"
+          "title": "Nvidia Stock (NVDA) Falls over 6% on a New Investor Lawsuit Focused on Huang\u2019s Return - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZl9hZHZlcU5KYkFMZ3kyOF8zWmJrNFozd0IwR1B5V3BFQ293WVlGM1B0Q2pYZUh5cjhRbmJITWpIY0oxeUV6RjJoS29WQXFkZHRxVl9YOS1RbThscUtKNkZKVUo3RzE1azA0ZFhxbW5xaHhLQzRsQk9ZVmdNTkJQM1BBV3lxZTh5OVQ1THJERW9SSjV5WW1uRHJIUHUtamFoS2tfTUxxNDZrZkxQX3pTQQ?oc=5"
         }
       ]
     },
