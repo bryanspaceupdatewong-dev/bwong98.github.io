@@ -1,19 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T21:16:13.118155Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-03T01:16:06.589818Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1926,6 +1912,54 @@
           {
             "title": "Oracle Stock Dips: What's Going On? - Benzinga",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWxSbUhGMGdEcEtIMkxmNy1Zcm9tdDNaZy1JS0xGR1RSQk5HTUo0cEs3OGZiUXk2ZUJNQTNCaE1sZ21EUHRZbE5PTlZCenJTbFdLRXpCSUVCUU0tRjd1YU42NXhmUTRfVEsxWm5pbFpQdGdBVURtYWJiMHd5Y2hmOUVXOG9DcVJmUDdVZFJxaTRqOHJicTMzZg?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T18:19:36.940595Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 452.765,
+        "weekAgoPrice": 487.20001220703125,
+        "percentChange": -7.07,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Brad Reback Believes He Knows Cause of Microsoft Stock (NASDAQ:MSFT) Losses This Month - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkdYSDhkdU81ZHNnRDZfREtxRXE0enkxV1BQSGJuMmZ6WW5FcGtNbDZCUml0OUl5R1hrRWRNV3A2RWJId2lTbVFwZjhoRHMtTGswS2Y2ZVFfc1lRM0pJMjZMZERPUk0zNFp0R1d6bklRcW5ab3BVTUt4N1RzamgzTUhKYWl3YUxLZ2p6ZkdtVjNJdHNkLXBJaUpDWTNNaXFLVi11WUpSampMaUw1dUR1LUNISQ?oc=5"
+          },
+          {
+            "title": "Buy Microsoft Stock (MSFT) as It Falls, Says Stifel - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeU9SOWFydlNoX0VmNzhnaHdxWXU2MlZONzZmZnRNdXRPSW5ib0JURXgwUUNaN3JxTGtMVmxBUXFBNzBOa2dKa3d3UHhtYXowWERXTENlZWptd19FcGhOY3ZPdzdyYVV2UklJUGFfTGlKTnR5aWpuaFRxaUJyVkZLb0FLT1E?oc=5"
+          },
+          {
+            "title": "(MSFT) Stock Market Analysis (MSFT:CA) - Stock Traders Daily",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1zNDgzWFhaOTd5MnhEYVN0blo3OTZXNFBWZWNBa3A2TVZmUHJLMG96RTVQM21PbDFwbmZDTVFtekRsRWVqVWcwNTNRYXVjOXlxUl9tLW1zbWIwSnM1U2JFUUtmVnVua2s3ai1zSTJ4WHpuNjBsWWRBa29PNy00VFFfeE5veFZtZEpXdg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.13,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -14.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s Stock Is Under the Microscope. Here\u2019s a Close Look at What Its Moves Mean to Your Money - Investopedia",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnlPRkRETGdRWG5Dc2ZwMzFkTDJQUE82U0JjZFROejM4RXlOSmlCbUxTSEx4NThWMnVwQWlMVUJhQnRBdjFzeGZnZWd1cFU4VXZ4bWUtUXRYWlhhNkFNTnJYN1BMLW1SbFhnb2VLbkp4M2IxQ2RSTnpWMndyS1RQSDRfSWhiZVlScjBOWmk5cHZFZ28wRzlYdnpJTnB0eU9IZU5uY19lVFJRLWlJZTFLajFFTkhtNV8tSWtxRTBNaHd4enVWYTVWRjVPMC1wTDJ1SGhacQ?oc=5"
+          },
+          {
+            "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5"
+          },
+          {
+            "title": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings - Business Insider",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXkwak5qTENTNVFYR3VLSmE2NWlNTGhfZnc5R3JLdUMzZU1KZWVYN2hmTEpBTkI2TTZ0bEhnaHlWT0lnYTktWmtqcUdGczc1QVZBX3NQZG5pQXNraHFTc29UZTZmZnNFWDRJdXlUZFhweWc3ZkpYQmh6RVBEYmlsRU80ak82MlRyZEdJN3dpZ0lZWHBlYWpQUjE0SQ?oc=5"
           }
         ]
       }
