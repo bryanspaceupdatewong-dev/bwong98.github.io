@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:15:42.829292Z",
+  "generatedAt": "2026-12-07T05:16:05.085620Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -36,36 +36,36 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUjZndkZWeWRlT0dkZjBNcmc1UUEybFhOTk1obG1QUzMxRTE5WTJLcDExSFdoM2hveTdfTXJFSU1hMlA2OWZ5Ym5QMWxKMm0yWVpTMjBFekVLaU1sZHA3ZnVzN1R0VnFMNjV6eXQ4U2xFV0NXU0EzZHI2dFg2ekk?oc=5"
         },
         {
-          "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5"
+          "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street\u2019s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5"
         },
         {
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5"
+          "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.63,
+      "currentPrice": 4.62,
       "weekAgoPrice": 4.710000038146973,
-      "percentChange": -1.7,
+      "percentChange": -1.91,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.43,
+      "currentPrice": 7.41,
       "weekAgoPrice": 7.489999771118164,
-      "percentChange": -0.8,
+      "percentChange": -1.07,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.1,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -1.8,
+      "percentChange": -0.9,
       "flagged": false,
       "news": []
     },
@@ -79,9 +79,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.409999966621399,
-      "percentChange": 1.42,
+      "percentChange": 0.71,
       "flagged": false,
       "news": []
     },
@@ -103,9 +103,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.24,
+      "currentPrice": 1.23,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -6.06,
+      "percentChange": -6.82,
       "flagged": true,
       "news": [
         {
@@ -120,9 +120,9 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.685,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 0.74,
+      "percentChange": 2.94,
       "flagged": false,
       "news": []
     }
