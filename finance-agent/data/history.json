@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T04:16:03.774201Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96 - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
-          },
-          {
-            "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFBQb2dmYWtwcjlzaWxDanl2TzF2eUpmM0dfaDB0b05OUDRoelE5Sk12ck16d0I3NERXMGhfQ0dnUzk2RTFjVHM4YjFkekpkaS10ZmVJVEVZVjBKaHhCRVNtY19wSEw3MVpJbklEQmQ4Z2J3TVBhUWFqQXVEaWtzRHdMLTJueTk5TEpuUnZlVVRxN013RmNoNWtn?oc=5"
-          },
-          {
-            "title": "Why Jensen Huang's Return to Nvidia Matters for Anthropic Stock Investors - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWtJQlNhenBNdDBFMTBmdEJxeVR2MUh1b0ktMWhjYTM0cWpwdHExejRzVDN3TFBMdDV2cWx1WDlGRkU4NXJ0M1hIeGxvd2RzaGlYRUxERnlJWmtjaXV3MElBT3ZkenZsS09kVHJjZFZKcV9jdVkyZmE2LXRfRDR3Nk9ob005am1MRmNqUDJULS1LQkpJU09ZV3dGdjdVYy1JLXplY29pRE9KS3ctRDhra1pqcWhMUQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T05:16:08.593354Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1466,6 +1439,54 @@
           {
             "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T03:15:53.901164Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
+          },
+          {
+            "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
+          },
+          {
+            "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5"
+          },
+          {
+            "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5"
           }
         ]
       }
