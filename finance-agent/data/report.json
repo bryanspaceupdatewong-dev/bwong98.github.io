@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:15:59.303067Z",
+  "generatedAt": "2026-12-07T02:16:01.791718Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,40 +32,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5"
+        },
+        {
           "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
         },
         {
-          "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls (NVDA:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2lYdXptMXNvYWV2WGtPekM0dlh6NlN2WTJtUktrbGtmb2VSRFlMdXlzWk0tb2FZMm5HdF9zNGRrLXAwdDZEc3hmRVRCSWQ4R0l3aGp3dUVTVEpEcUVyQ1ZrTE56eEhjUEtPYVV6eWpSbmhnc1NhTU1UYXZ6Z21JR0xvemVrbFo1aWNUM0pMNGc5bHNXMFJNTVd6ZzlHbGVZSjVXaG4wa05mcnM?oc=5"
-        },
-        {
-          "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5"
+          "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.67,
+      "currentPrice": 4.68,
       "weekAgoPrice": 4.710000038146973,
-      "percentChange": -0.85,
+      "percentChange": -0.64,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.61,
+      "currentPrice": 7.54,
       "weekAgoPrice": 7.489999771118164,
-      "percentChange": 1.6,
+      "percentChange": 0.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -0.9,
+      "percentChange": 0.9,
       "flagged": false,
       "news": []
     },
@@ -103,17 +103,17 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -4.55,
+      "percentChange": -3.79,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.69,
+      "currentPrice": 0.685,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 1.47,
+      "percentChange": 0.74,
       "flagged": false,
       "news": []
     }
