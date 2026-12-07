@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:16:19.177229Z",
+  "generatedAt": "2026-12-07T00:15:47.730274Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Prediction: 2 Stocks That Will Be Worth More Than Anthropic 5 Years From Now - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWJxYkYxd2NPMWkyZk5GSUMzV3RuRVJjaWR1Ymo2RjVSaEh2Ti1LZm5PYmpENE9DVlE2aC1JZ2xZMUhfM0pmdkZvdHhfRF9WMm02X2todS01WHdsYmFhWkx0TUl2bjNNYVBtUlo1MlYwNm44T1N2SlBzcDh3alVpcEFJM21vVnFNdm9BdjU1ZUxsNTFHWnFkVWNCZUJsSlZFbzd1czR0NC1wak92RjBLSnhNazl2dXMtWmc?oc=5"
+          "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
         },
         {
-          "title": "Nasdaq slides 2% amid OpenAI concerns but holds steady for the week - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTV0RERzRUczTHJ4NFVyOE5vRDQ5MG5IemlNblRWNlU1U3NWcTB5TVM2UEwzeU05eEFKenFQX21QWW5RNzNVYnJRcUxpV3pFa0pEaUYyeGNuT1l3ZzBLZzhwdHhpZUNVeV9vaWQya2Nvblh5SUZlUzhyZjA0UmM2aHNqM1BkVjQxb2VRaUJWYXZsR0o1MU15X2VaTzFEdUdVRjdaTzFzdw?oc=5"
+          "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
         },
         {
-          "title": "Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlIwd0pfd0NKdTJ4UzhqdTJnV1hqUGpUNFdfOUpIQ0lfc19rUTRXbWc0R2FFWDUtMTh4TW9TbGtLdlpObGlaVl85MEN6ZFVES1pyTUo5M0NQWi11Y29rYWFGMWRCVV8zSjcxaFU1bVN3bW0tTTdyQjF6bjRGRG8xTWVBOU1hSnplYjBfM1hoNmh0Y0hFUUNEZU1zX21PUnpCcDhrR0lZd3luTlhSbWtYWi1rLS0?oc=5"
+          "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5"
+          "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
         },
         {
-          "title": "NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5"
+          "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5"
         },
         {
-          "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5"
+          "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5"
         }
       ]
     },
