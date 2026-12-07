@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T14:16:31.735574Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Your Nvidia Loss: Sell For The Write-Off Or Wait? - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcmkzN2dEbTZTbkoyOERWN1FHcXhERExfU3lKc21GUEptTFIzblc0M0FRYlZvUy1QTG5lQWRLZFYyT29ndVZ1VzZLM0ZteWlsdC1faFAxVjczQWJVdE9tV0dnQ2I0OWgtTGR5bGRwSGUwdjB3dTlQZ3oxZ1oyZFZxY2JoY2lNSjUwd1Q5QW1TeEphV3JJWlpZa0ItekgtRTJnVWk1NXpPQzY3Wm5B?oc=5"
-          },
-          {
-            "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5"
-          },
-          {
-            "title": "Use Nvidia\u2019s Bounce to Exit Above $170\u2014Why $157 Still Carries Too Much Regulatory Risk - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzE3NlZIb05fMFUteFJtRG5kRW1nWFJBSl9YVUl4UUNteWlJS21VZWZVZ2Zub3JPZlNPLUk2WXV2MFhlamM2S0NON0lWdUxtYnFYUWwxeFZCS0xzTkYyeHBlamFUZEllX0RteUlpZHJsOThpM0RtNlRLZURLQ20yT1Z2aDRUbHJCR3I1MjlDNUdKU1l6S2s3RA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T16:16:30.581037Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1735,6 +1708,54 @@
           {
             "title": "Stock Market Today: OpenAI's Stalling Growth and Nvidia's (NVDA) Filing Delay Pull the Plug on AI Stocks - ChartMill",
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T12:15:57.050795Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS20zdUI1RHU0aVh2eXlhX0toZlBUZm4ycFRSZWlSV055V1RjVlMyOGoyVTRMWTNfUkpwSFQzd0w0N1NaV2xQZGREMnZ5UVhsSHlEcFJMbGhRQTdxTHY0aDdJc1ZlVmhYQ0lBNFpQWEhKeXNjSkpPUjU4UGZtYjVmSVRQTDg1Z0RkdFVMMzhHckZwNkpNTlgtU1hobWxzbXBjaWc?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Stock Latest: Slides 3.66% on Friday, Down 16% in a Month - JournalArta",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE5TaUJjcUhIb1hrQjctMkhwaWt3X1R2RXphRzZEcTYta2w4SGZqSzBkSUczdFRBdHdETkVzZmw1WkZ3cGF0dUhzVmoyeWk3YTdFWXF4OElyUE93OXdXYzlTLTVPT1RnUDhxc1NFOG9SREp3R2pKREFkdTRuSE9ZOGZhT0NNaFotY19BQ3BWLU50NEMxYXR5VUI0Nk9BQkMxZDE5YVNXMVNRRlE?oc=5"
+          },
+          {
+            "title": "Anthropic, OpenAI May Face EU Scrutiny After Agentic AI Breaches This Summer - marketscreener.com",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZm1BRmw0Z2ZrMmNXX25DbTNjN3lkOVN3Zzd3ZmVneXJwaUFvU3c3dUp1dUVDWm1uaTZvWk13bzE2ZmU0RVk2TmhhYTFxTV9HR1lDNTNYOEZfWjVBeXNrWTk0NlB4WjdFY3dyczVwMjZJdUZOM3ZPbTE3RncybkhGNUVFZ3FHNjFQWVFMbmdvNXM3ajFxVHBPT2pGX2pXNHFyUWJYZUhXUldORkktLWgteGdRT29wWGJ0RVYzSFoxbjNST1pLREQw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Futures Mixed, Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Price Prediction Ahead of December 9 SEC Reporting Deadline - CoinGape",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2xlVGVXSHV6TGJ3cDFxbHpHN3h5VEN1M1MxODlNX1p3TmM0R1F2dDZndVNNaWtUY0lEOWZoYlJmblFVUUFOeFdUNFZ0WlJScW9wUWUwZEQ3QUlST3M3bW9DN0pKSUdMQ2RYSFdsdzd3NUFNQVBjbWFIMWxWRzZwSjI4TXdfM2hQQXVyREhES1ZMcURWU1FNWklubHN4cm5CREppcA?oc=5"
+          },
+          {
+            "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
           }
         ]
       }

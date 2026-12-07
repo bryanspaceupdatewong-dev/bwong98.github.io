@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:16:07.556198Z",
+  "generatedAt": "2026-12-07T12:15:57.050795Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS20zdUI1RHU0aVh2eXlhX0toZlBUZm4ycFRSZWlSV055V1RjVlMyOGoyVTRMWTNfUkpwSFQzd0w0N1NaV2xQZGREMnZ5UVhsSHlEcFJMbGhRQTdxTHY0aDdJc1ZlVmhYQ0lBNFpQWEhKeXNjSkpPUjU4UGZtYjVmSVRQTDg1Z0RkdFVMMzhHckZwNkpNTlgtU1hobWxzbXBjaWc?oc=5"
+        },
+        {
+          "title": "Microsoft (MSFT) Stock Latest: Slides 3.66% on Friday, Down 16% in a Month - JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE5TaUJjcUhIb1hrQjctMkhwaWt3X1R2RXphRzZEcTYta2w4SGZqSzBkSUczdFRBdHdETkVzZmw1WkZ3cGF0dUhzVmoyeWk3YTdFWXF4OElyUE93OXdXYzlTLTVPT1RnUDhxc1NFOG9SREp3R2pKREFkdTRuSE9ZOGZhT0NNaFotY19BQ3BWLU50NEMxYXR5VUI0Nk9BQkMxZDE5YVNXMVNRRlE?oc=5"
+        },
+        {
           "title": "Anthropic, OpenAI May Face EU Scrutiny After Agentic AI Breaches This Summer - marketscreener.com",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZm1BRmw0Z2ZrMmNXX25DbTNjN3lkOVN3Zzd3ZmVneXJwaUFvU3c3dUp1dUVDWm1uaTZvWk13bzE2ZmU0RVk2TmhhYTFxTV9HR1lDNTNYOEZfWjVBeXNrWTk0NlB4WjdFY3dyczVwMjZJdUZOM3ZPbTE3RncybkhGNUVFZ3FHNjFQWVFMbmdvNXM3ajFxVHBPT2pGX2pXNHFyUWJYZUhXUldORkktLWgteGdRT29wWGJ0RVYzSFoxbjNST1pLREQw?oc=5"
-        },
-        {
-          "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
-        },
-        {
-          "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHotVXl6MC1yRl83NG1xb3FIVmhBT3FzSVQ1RmwzVXBoM3daNFFVdUFfTkYyWHc1RlBaRGpLZkNUNE5Hc3dEUW9hbTdsQk9SMWpwM05SbVluOWVfWnk0Qk9sYkhuelNZekdvdWNyRmhWSDRLSmlkVW5LNmJ0bDQyVlljVnhNRjgxVzBCTW9OckFmSFo1QkpmZWxRMjlGYXcxNzEzcTdoVndZaU1rX3lsOHE3blJrTEJmdFZ6b3Z0LVhyUF8xSUJkczNRMmRPb0VkTVpXWUhrMFZ3OXc?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSm9UOEg0TmMxbEtVbUJxS0FDdjdJTFpZNERsTU9yZU1VcUN4NExCX21OWjRvQlhqTnpqOXhVMlUxTllWLWJqVVVjZXN1Vkw0UW5kTDh0N0RlaEdRdEVLNUE4Q3NKcHU0MUhKRkRIMlFZdVRGbGpjbEh0NU9zMURJN013dlp6OTg?oc=5"
+          "title": "Futures Mixed, Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
         },
         {
-          "title": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
+          "title": "Nvidia Stock Price Prediction Ahead of December 9 SEC Reporting Deadline - CoinGape",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2xlVGVXSHV6TGJ3cDFxbHpHN3h5VEN1M1MxODlNX1p3TmM0R1F2dDZndVNNaWtUY0lEOWZoYlJmblFVUUFOeFdUNFZ0WlJScW9wUWUwZEQ3QUlST3M3bW9DN0pKSUdMQ2RYSFdsdzd3NUFNQVBjbWFIMWxWRzZwSjI4TXdfM2hQQXVyREhES1ZMcURWU1FNWklubHN4cm5CREppcA?oc=5"
         },
         {
-          "title": "Stock Market Today: OpenAI's Stalling Growth and Nvidia's (NVDA) Filing Delay Pull the Plug on AI Stocks - ChartMill",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5"
+          "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
         }
       ]
     },
