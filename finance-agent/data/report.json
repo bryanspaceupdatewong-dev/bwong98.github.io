@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-07T16:15:56.224714Z",
+  "generatedAt": "2026-12-07T17:19:47.455594Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 453.35,
+      "currentPrice": 452.085,
       "weekAgoPrice": 487.20001220703125,
-      "percentChange": -6.95,
+      "percentChange": -7.21,
       "flagged": true,
       "news": [
         {
+          "title": "This Competitive Advantage Could Make the Stock a Long-Term Winner - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjNCaGYtRWZfR2xIMXJvdjl2QkY5MG1QWFN2Uk5rSGZmb3ZZZDRmTGNSR3hudGM0T0R3eWJwNHRuR1daRFB1UHIxVHhfN2RaZVJPMUd2UFFXTXVmc2hTNENVRkpVQXVEZjJrb1pqMWgzQzYtbU03TEVnVUpnQ2s0dm8yVThZUGp5ZzRpYjhkdFk1YW5HcEw4NDBoVGNUUVlCVV82Y1ZyZHd4MFJkZnRV?oc=5"
+        },
+        {
+          "title": "(MSFT) Stock Market Analysis (MSFT:CA) - Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1zNDgzWFhaOTd5MnhEYVN0blo3OTZXNFBWZWNBa3A2TVZmUHJLMG96RTVQM21PbDFwbmZDTVFtekRsRWVqVWcwNTNRYXVjOXlxUl9tLW1zbWIwSnM1U2JFUUtmVnVua2s3ai1zSTJ4WHpuNjBsWWRBa29PNy00VFFfeE5veFZtZEpXdg?oc=5"
+        },
+        {
           "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
-        },
-        {
-          "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZpVzd3dy1jeXRvbVZBbEgySWgtaXRKa01JS2JPS0t4bERjbHprOFRTdWRFTVNOWHJLQkZ4djJWanJlalVGUnowcUFWdEl2VzJYR2o3WFZpT2NIV0VCbGRNdDVyQ0NDcUpqa3dvSUk3UTFoUThfMmZoVFA3S0w0RW9fVlhCRTRyamItd0lwY0JoYVVtbHpOQ2tUcnV3dEpPV2VzbGJpdzkySVNRWTBnay1sLXdtRDBMX2R2OEVNOTdBS3Z1NlVR0gHMAUFVX3lxTE5na3FQeTVyV1hPbTg2SU5QUWNiT25JeU1TQ0tDUkw0UTRXQ3pIYjd4RTlDLXRDNl9DQldFYXFPbUFKbmh1YXRaUm9nbGFIcDUxV21NZDBsd05XYVV4UXd2V19YY29IOFBxcElBcTRpVEwyNGpCZ184UmRTMnFNQm9hRzQ1dGtWMThFVzhwMko1YjAxakNfR2toSS14RktnY1gtQUpWNXEwRXI2bU5NWEFJdTZpRTZUY0dMTUlHVGxFM2k1OGZrT1V1S1NUVg?oc=5"
-        },
-        {
-          "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2o0VDAtNjV1QXVsWjFab1RuV3E4QWxHMzBoaEFCWnY0WDNuT05KRFhvRWYxNXJyMm9nT2hrNV9JVVZ2TkQ4eFNwNFJ1Uk0zN2pRQWxSOGRLbGk1dXhLZWlFOVBpT0FJb2JjRGFMUDZiSXpsYXJ5WHZDYUpJTUdQNFVKRFp0ajFuQ1hsOFJUaFhxRVhiSTF4RzBNcE9oSnRrYUduUw?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 131.785,
+      "currentPrice": 130.94,
       "weekAgoPrice": 152.5500030517578,
-      "percentChange": -13.61,
+      "percentChange": -14.17,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3BmT1A3Rkl6bmptZXY5ckNKeGVKSk83Zl9GRlFXbzJkVjI3U0U4UTlHQUxRR0tWR0NGazVrdVdOeE9mb2R1UWZhOFJuWlVDZ19rbGkwR3ZEMHd6T2RSR2JReXkzZy1IZlJyQno3WEl5RXZEcDI3aS03Z21lbzRhUm1tNE5VN2F6T1R5RFlPUjJnSE95UFFyRU45TmUwV2kx?oc=5"
+          "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS09wa2c3Qkp4eFFpREFNV3ZWX2tvMXQ4aXdnMjVVZDc4Y01VWXRkUXVxVW5IT3g2RlFBcS1XQ2tLZmZodVV1d2pOTmpUVHZ4cUQ3TUZaQlFkaXpFNzd5NU9MSU1EeWlDSVpNTkhPdUJlNElvUzV0R1FYMlF5bVl2UWE3bEM0cmdQSWRrZDNVTnV0bFJoMFZWVEpWalEyTFZsa0FMdVBxanpqbE12eF96bTYzbzFXdGM?oc=5"
         },
         {
-          "title": "Why Nvidia Stock Dropped on Monday - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5"
+          "title": "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair's Dilemma - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ2xRVUpYRUc3VTUxSFk2VExaMjNjR2FFWHBwWDAyOXV1SlU1b2xDZVhUVTlEakdQV2FzalNPSHZPaGJDclpEQXdFUERuT0dlRXBSLVBsQWN0VzFjbU56c2RpTnAyVG5aRHN4dzdtR1NGUjh3eUJuc29jMG5pRTQyTU94bzJYVEROV1FQUjBmcG01anBQc2NjV25FbVJDeEdzNmtIUWxTUU9SY1JNem9ISS1VMXM4UTJObExDRnZBMDBsR0FWdVZMRkVCTmY5MWVyRGZ6SDd1OWZ6bGo5cGlKNURR?oc=5"
         },
         {
-          "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
+          "title": "Oracle Stock Dips: What's Going On? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWxSbUhGMGdEcEtIMkxmNy1Zcm9tdDNaZy1JS0xGR1RSQk5HTUo0cEs3OGZiUXk2ZUJNQTNCaE1sZ21EUHRZbE5PTlZCenJTbFdLRXpCSUVCUU0tRjd1YU42NXhmUTRfVEsxWm5pbFpQdGdBVURtYWJiMHd5Y2hmOUVXOG9DcVJmUDdVZFJxaTRqOHJicTMzZg?oc=5"
         }
       ]
     },
