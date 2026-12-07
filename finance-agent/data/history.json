@@ -1,19 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T16:16:30.581037Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T17:16:14.639363Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1756,6 +1742,54 @@
           {
             "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T13:15:56.823576Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDNhcV9jRU9IWE9tM3I5YjZRdEVmSDVqbDY0c1FrRkVWV2prSUtIbUZVYnJvWGhQN3Z3VjFpMWotNG9aMG55dXdycXVtOTlLQzFBMm9QME02TVRJZkZPYmdhNFhyNTB6Y09fSDl6SmwyVjZScEVseFl6cEJmSDVhWktQZ0cxWFd3MzM1eEEydmVlTkEwNEt0LVJoSGFURlRlMmtnWDdqOFNBaTlJMGxxd2pTOU1IOW9GMlZ2dg?oc=5"
+          },
+          {
+            "title": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdkdzWmlnODkzcFRmTGhJVnlnc0g3ZDhNS2RWVThONVdSZW11MWFJd3BZTUtfZWt0UWk0ZHZ0aGNJVG95elhUWDcwNlRZbmQ4RENSYlBFZFFOa3VSNFFCcTBtN3NfMHNGSnRlcUpZXy1GWmMzVlU4WTVNYjczVVJoYjlEd0M2SktUOGNUV0RTNnNMZThQREJmOWNERHlST0NpUnhrem9xbWZKRXZTXzJfdjJ3c2E2U21ES2Fwd0YyRnE3aV9PNXd0dnhMX0hRcHppM2JiSnphTzBsNXJZN0E?oc=5"
+          },
+          {
+            "title": "Anthropic, OpenAI May Face EU Scrutiny After Agentic AI Breaches This Summer - marketscreener.com",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZm1BRmw0Z2ZrMmNXX25DbTNjN3lkOVN3Zzd3ZmVneXJwaUFvU3c3dUp1dUVDWm1uaTZvWk13bzE2ZmU0RVk2TmhhYTFxTV9HR1lDNTNYOEZfWjVBeXNrWTk0NlB4WjdFY3dyczVwMjZJdUZOM3ZPbTE3RncybkhGNUVFZ3FHNjFQWVFMbmdvNXM3ajFxVHBPT2pGX2pXNHFyUWJYZUhXUldORkktLWgteGdRT29wWGJ0RVYzSFoxbjNST1pLREQw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "New Trading Era, New Reality for Tesla and Nvidia - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWk9GNjZNODUzdWkydWlwVGFfZ3FseVAtTEw1TDZxeHU5T1FWQ3BBM0VZejZVX0NPbUV0S1p5M2s1ZXpXS21rOGRPQm1renRXOVl5RUNTRVZqemJXcFFDaUQ5d1dJRUJ0MUNucmVIazhkR1BlVkg2TG95X013cEFBbw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0o4YjJwOGxyLWNrcjlMa1BBMmJtWFBEdndqMDBqbGFhY2ZNMjI4VkxqXzZSQ1RkRWRvN3Z2NFFOSTRjTDJqR1FEd2s3VE8yb2NkQlA3YUpnaGRPV3FxakNKUERVM2daVkN6aTFDb2tuaXFGVjg0LVQtT3YxeW9IbVpDaEdXQjlqMzFvUk9CWVluSE5lVTNTdlROX3FmbTFTSHY3TVh2UQ?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaU5XSUtXY2xZVDZVREtzWkFwVWhIRlQ4MEJjRWlqcGVVaUE1VUEtdkZCdS00M2xqVXR6bEoycksxTExoYlg0QnpuOGtRWGE5Z19fSWd1Y0FYYVlnSi10VHB4Q2w1WHNQSVB3WVFmS0RBcXdaRzhrUTBhNVZtdG5MczcyNEwzSTI2bklyeDlxdVc0UWV4YUl4WFI1SmtLZUcyYlhsMk5WOUI5b1JiZ0pQVE5SYWpZekFzc2RCZ1J3?oc=5"
           }
         ]
       }
