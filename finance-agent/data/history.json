@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T06:15:55.354562Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZ3d5Ujh4NVpCWXNPdVZvREZTU29DYzkzbmFmZHNkUUhtblhEZS1zTGlyYXVRaHdvbGdQeVhDZnRMZDVteDNMR1Q0Q29yYU9tYmNUTmpzUDNtRng1UXJ2VHdkMU01UjMzSV9aekZ2NVREdkVvZmdqLU9nbWVYRjI0dDBENWFJYWhMY0ZhZ3VNY1diOTY2UnhVekk5WE83WWxFckItR3FfSW0wbjdPX0NVblpkdGdTdm80bjlnSmVsdnhOMXpWS0pLQUZWQXBrOU1NazRTMFR3R3Fta3NRTkxmVmVZbEZ1djZRNXUyS0pIREVlSVVQQklF?oc=5"
-          },
-          {
-            "title": "Michael Burry: Nvidia \u201ca Heck of a Trade\u201d as Earnings Estimates Hit a Record - TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjNYZWRrOXFWMEhEU3JfcHo1ckt2NUdsSW80Zm5PQ09DdGhiQXhhZGJ0SEhJNUg3alJFdXo5a2htSXF0TV90MDkwY2xuLWt1TndHYi1mRnVHRl9mTkF6blJNY3hBYmZKU1hZaHRxSVBCU1ZWLVZXalprT2VKUzd0d2hOMk0yVDctdEkzWnlIYk00a2ZyMWFSbjZLakVSZDZm?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTllJZE52XzJla3IwQ2xodWQwOHVPNktkdjFlRlp6LVliYzBrbVc3Qk1XWkZPVms3aWZnVXBEb3hPSjlZdjc1LV82NENkQ3g3b1p3UTBIdVhZWVA5b2tWWHZDaFl1RExaS1d6Yi16SmlCMzRKVUpHb0lsWjR1cTVPOG5UbDBILVRyLW84bWp5bUtEOGU5eVZocGV4cG41MXd1VU5zQzV6MGpxOW9MN1hremZKSGlibmliWTUzcG5kNA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T07:16:38.032816Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1467,6 +1440,71 @@
   },
   {
     "generatedAt": "2026-12-07T04:03:32.548257Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
+          },
+          {
+            "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
+          },
+          {
+            "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock (NVDA) Falls 7.8% on Reports of a 10-Q Delay (Dec 4) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUjZndkZWeWRlT0dkZjBNcmc1UUEybFhOTk1obG1QUzMxRTE5WTJLcDExSFdoM2hveTdfTXJFSU1hMlA2OWZ5Ym5QMWxKMm0yWVpTMjBFekVLaU1sZHA3ZnVzN1R0VnFMNjV6eXQ4U2xFV0NXU0EzZHI2dFg2ekk?oc=5"
+          },
+          {
+            "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5"
+          },
+          {
+            "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T04:15:42.829292Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
