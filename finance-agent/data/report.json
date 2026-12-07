@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T15:16:02.734692Z",
+  "generatedAt": "2026-12-07T16:15:56.224714Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 455.65,
+      "currentPrice": 453.35,
       "weekAgoPrice": 487.20001220703125,
-      "percentChange": -6.48,
+      "percentChange": -6.95,
       "flagged": true,
       "news": [
         {
-          "title": "How Much Could You Lose In Microsoft Stock? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQThsalVDeXB3UkRlbkUxWkR4V2tWeXc3MWJuenJxREdyS2tMMW1FSlM4czhVeUVfOXRhVjM4X3Brd3NWVkgwZmVScVktTm02dDZ5UWd1ejl6Z2JJRHJ0R3N6U0g5YTZkeURraDRSSjFGdDlYOHRybE1ON0NScklzN2RqZTlYclkyd3N0TUtRUXgwVER2dV9XSVhOb1FjcTJzS0o1Um5n?oc=5"
+          "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
         },
         {
           "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
@@ -26,38 +26,38 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 129.932,
+      "currentPrice": 131.785,
       "weekAgoPrice": 152.5500030517578,
-      "percentChange": -14.83,
+      "percentChange": -13.61,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5"
+          "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3BmT1A3Rkl6bmptZXY5ckNKeGVKSk83Zl9GRlFXbzJkVjI3U0U4UTlHQUxRR0tWR0NGazVrdVdOeE9mb2R1UWZhOFJuWlVDZ19rbGkwR3ZEMHd6T2RSR2JReXkzZy1IZlJyQno3WEl5RXZEcDI3aS03Z21lbzRhUm1tNE5VN2F6T1R5RFlPUjJnSE95UFFyRU45TmUwV2kx?oc=5"
         },
         {
-          "title": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSm9UOEg0TmMxbEtVbUJxS0FDdjdJTFpZNERsTU9yZU1VcUN4NExCX21OWjRvQlhqTnpqOXhVMlUxTllWLWJqVVVjZXN1Vkw0UW5kTDh0N0RlaEdRdEVLNUE4Q3NKcHU0MUhKRkRIMlFZdVRGbGpjbEh0NU9zMURJN013dlp6OTg?oc=5"
+          "title": "Why Nvidia Stock Dropped on Monday - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5"
         },
         {
-          "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management\u2019s \u201cTone at the Top\u201d - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3RCdzZONmpJWTFLdV9MWGUyVFdfZHk0TU4tdExoZ1gzbC15ODdhbWdCS1ViZHNiVDVlT1ZJWEdZcTFMc3lXaEQ3eERIOEhoQ3V2dG5ZeENHZmgyTTROaXA2OTcwUUplMTZHSk5sWHFWMTdKQl94dllOOFdRM3RGZW5FZ2t0cE9UQzlEcWVsbzVUbjdO?oc=5"
+          "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.61,
-      "weekAgoPrice": 4.710000038146973,
-      "percentChange": -2.12,
+      "weekAgoPrice": 4.699999809265137,
+      "percentChange": -1.91,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.32,
-      "weekAgoPrice": 7.489999771118164,
-      "percentChange": -2.27,
+      "weekAgoPrice": 7.590000152587891,
+      "percentChange": -3.56,
       "flagged": false,
       "news": []
     },
@@ -72,8 +72,8 @@
     {
       "ticker": "3182.KL",
       "currentPrice": 1.3,
-      "weekAgoPrice": 1.2999999523162842,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.3200000524520874,
+      "percentChange": -1.52,
       "flagged": false,
       "news": []
     },
@@ -88,8 +88,8 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.07,
-      "weekAgoPrice": 1.059999942779541,
-      "percentChange": 0.94,
+      "weekAgoPrice": 1.0499999523162842,
+      "percentChange": 1.9,
       "flagged": false,
       "news": []
     },
@@ -104,8 +104,8 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.26,
-      "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -4.55,
+      "weekAgoPrice": 1.2999999523162842,
+      "percentChange": -3.08,
       "flagged": false,
       "news": []
     },

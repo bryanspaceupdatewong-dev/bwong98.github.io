@@ -1,19 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T19:16:16.888088Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.22,
-        "weekAgoPrice": 0.23499999940395355,
-        "percentChange": -6.38,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T20:16:29.483533Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1858,6 +1844,54 @@
           {
             "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management\u2019s \u201cTone at the Top\u201d - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3RCdzZONmpJWTFLdV9MWGUyVFdfZHk0TU4tdExoZ1gzbC15ODdhbWdCS1ViZHNiVDVlT1ZJWEdZcTFMc3lXaEQ3eERIOEhoQ3V2dG5ZeENHZmgyTTROaXA2OTcwUUplMTZHSk5sWHFWMTdKQl94dllOOFdRM3RGZW5FZ2t0cE9UQzlEcWVsbzVUbjdO?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T16:15:56.224714Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 453.35,
+        "weekAgoPrice": 487.20001220703125,
+        "percentChange": -6.95,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZpVzd3dy1jeXRvbVZBbEgySWgtaXRKa01JS2JPS0t4bERjbHprOFRTdWRFTVNOWHJLQkZ4djJWanJlalVGUnowcUFWdEl2VzJYR2o3WFZpT2NIV0VCbGRNdDVyQ0NDcUpqa3dvSUk3UTFoUThfMmZoVFA3S0w0RW9fVlhCRTRyamItd0lwY0JoYVVtbHpOQ2tUcnV3dEpPV2VzbGJpdzkySVNRWTBnay1sLXdtRDBMX2R2OEVNOTdBS3Z1NlVR0gHMAUFVX3lxTE5na3FQeTVyV1hPbTg2SU5QUWNiT25JeU1TQ0tDUkw0UTRXQ3pIYjd4RTlDLXRDNl9DQldFYXFPbUFKbmh1YXRaUm9nbGFIcDUxV21NZDBsd05XYVV4UXd2V19YY29IOFBxcElBcTRpVEwyNGpCZ184UmRTMnFNQm9hRzQ1dGtWMThFVzhwMko1YjAxakNfR2toSS14RktnY1gtQUpWNXEwRXI2bU5NWEFJdTZpRTZUY0dMTUlHVGxFM2k1OGZrT1V1S1NUVg?oc=5"
+          },
+          {
+            "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2o0VDAtNjV1QXVsWjFab1RuV3E4QWxHMzBoaEFCWnY0WDNuT05KRFhvRWYxNXJyMm9nT2hrNV9JVVZ2TkQ4eFNwNFJ1Uk0zN2pRQWxSOGRLbGk1dXhLZWlFOVBpT0FJb2JjRGFMUDZiSXpsYXJ5WHZDYUpJTUdQNFVKRFp0ajFuQ1hsOFJUaFhxRVhiSTF4RzBNcE9oSnRrYUduUw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 131.785,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -13.61,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3BmT1A3Rkl6bmptZXY5ckNKeGVKSk83Zl9GRlFXbzJkVjI3U0U4UTlHQUxRR0tWR0NGazVrdVdOeE9mb2R1UWZhOFJuWlVDZ19rbGkwR3ZEMHd6T2RSR2JReXkzZy1IZlJyQno3WEl5RXZEcDI3aS03Z21lbzRhUm1tNE5VN2F6T1R5RFlPUjJnSE95UFFyRU45TmUwV2kx?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock Dropped on Monday - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
           }
         ]
       }
