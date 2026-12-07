@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-07T14:15:46.575835Z",
+  "generatedAt": "2026-12-07T15:16:02.734692Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 450.0,
-      "weekAgoPrice": 492.8500061035156,
-      "percentChange": -8.69,
+      "currentPrice": 455.65,
+      "weekAgoPrice": 487.20001220703125,
+      "percentChange": -6.48,
       "flagged": true,
       "news": [
+        {
+          "title": "How Much Could You Lose In Microsoft Stock? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQThsalVDeXB3UkRlbkUxWkR4V2tWeXc3MWJuenJxREdyS2tMMW1FSlM4czhVeUVfOXRhVjM4X3Brd3NWVkgwZmVScVktTm02dDZ5UWd1ejl6Z2JJRHJ0R3N6U0g5YTZkeURraDRSSjFGdDlYOHRybE1ON0NScklzN2RqZTlYclkyd3N0TUtRUXgwVER2dV9XSVhOb1FjcTJzS0o1Um5n?oc=5"
+        },
         {
           "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZpVzd3dy1jeXRvbVZBbEgySWgtaXRKa01JS2JPS0t4bERjbHprOFRTdWRFTVNOWHJLQkZ4djJWanJlalVGUnowcUFWdEl2VzJYR2o3WFZpT2NIV0VCbGRNdDVyQ0NDcUpqa3dvSUk3UTFoUThfMmZoVFA3S0w0RW9fVlhCRTRyamItd0lwY0JoYVVtbHpOQ2tUcnV3dEpPV2VzbGJpdzkySVNRWTBnay1sLXdtRDBMX2R2OEVNOTdBS3Z1NlVR0gHMAUFVX3lxTE5na3FQeTVyV1hPbTg2SU5QUWNiT25JeU1TQ0tDUkw0UTRXQ3pIYjd4RTlDLXRDNl9DQldFYXFPbUFKbmh1YXRaUm9nbGFIcDUxV21NZDBsd05XYVV4UXd2V19YY29IOFBxcElBcTRpVEwyNGpCZ184UmRTMnFNQm9hRzQ1dGtWMThFVzhwMko1YjAxakNfR2toSS14RktnY1gtQUpWNXEwRXI2bU5NWEFJdTZpRTZUY0dMTUlHVGxFM2k1OGZrT1V1S1NUVg?oc=5"
         },
         {
-          "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDNhcV9jRU9IWE9tM3I5YjZRdEVmSDVqbDY0c1FrRkVWV2prSUtIbUZVYnJvWGhQN3Z3VjFpMWotNG9aMG55dXdycXVtOTlLQzFBMm9QME02TVRJZkZPYmdhNFhyNTB6Y09fSDl6SmwyVjZScEVseFl6cEJmSDVhWktQZ0cxWFd3MzM1eEEydmVlTkEwNEt0LVJoSGFURlRlMmtnWDdqOFNBaTlJMGxxd2pTOU1IOW9GMlZ2dg?oc=5"
-        },
-        {
-          "title": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdkdzWmlnODkzcFRmTGhJVnlnc0g3ZDhNS2RWVThONVdSZW11MWFJd3BZTUtfZWt0UWk0ZHZ0aGNJVG95elhUWDcwNlRZbmQ4RENSYlBFZFFOa3VSNFFCcTBtN3NfMHNGSnRlcUpZXy1GWmMzVlU4WTVNYjczVVJoYjlEd0M2SktUOGNUV0RTNnNMZThQREJmOWNERHlST0NpUnhrem9xbWZKRXZTXzJfdjJ3c2E2U21ES2Fwd0YyRnE3aV9PNXd0dnhMX0hRcHppM2JiSnphTzBsNXJZN0E?oc=5"
+          "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2o0VDAtNjV1QXVsWjFab1RuV3E4QWxHMzBoaEFCWnY0WDNuT05KRFhvRWYxNXJyMm9nT2hrNV9JVVZ2TkQ4eFNwNFJ1Uk0zN2pRQWxSOGRLbGk1dXhLZWlFOVBpT0FJb2JjRGFMUDZiSXpsYXJ5WHZDYUpJTUdQNFVKRFp0ajFuQ1hsOFJUaFhxRVhiSTF4RzBNcE9oSnRrYUduUw?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.81,
-      "weekAgoPrice": 150.49000549316406,
-      "percentChange": -7.76,
+      "currentPrice": 129.932,
+      "weekAgoPrice": 152.5500030517578,
+      "percentChange": -14.83,
       "flagged": true,
       "news": [
         {
-          "title": "Why Is NVIDIA Stock Sinking Monday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3BvSjdGeW9UTTA2b2EteVZYSnJwVy1kWERJY3VJeEUzTmY3cGp4OVJWb0RuM1VCN211R0ltY1JsTGQ1UVQ5TkxtSjRxR1BBeGhzTHJUNDBNUVJZT0RMSlJxVDlmRUFoQXBHUFFOTE1kYVN3MkRFal93ZXpXbmtzRmhxVWlrUzNoZDFNXzVLV00?oc=5"
-        },
-        {
-          "title": "Nvidia leads chip stocks lower as Micron gets a downgrade - Yahoo Finance",
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5"
         },
         {
-          "title": "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+          "title": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSm9UOEg0TmMxbEtVbUJxS0FDdjdJTFpZNERsTU9yZU1VcUN4NExCX21OWjRvQlhqTnpqOXhVMlUxTllWLWJqVVVjZXN1Vkw0UW5kTDh0N0RlaEdRdEVLNUE4Q3NKcHU0MUhKRkRIMlFZdVRGbGpjbEh0NU9zMURJN013dlp6OTg?oc=5"
+        },
+        {
+          "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management\u2019s \u201cTone at the Top\u201d - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3RCdzZONmpJWTFLdV9MWGUyVFdfZHk0TU4tdExoZ1gzbC15ODdhbWdCS1ViZHNiVDVlT1ZJWEdZcTFMc3lXaEQ3eERIOEhoQ3V2dG5ZeENHZmgyTTROaXA2OTcwUUplMTZHSk5sWHFWMTdKQl94dllOOFdRM3RGZW5FZ2t0cE9UQzlEcWVsbzVUbjdO?oc=5"
         }
       ]
     },
