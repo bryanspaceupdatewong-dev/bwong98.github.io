@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:16:06.412946Z",
+  "generatedAt": "2026-12-07T08:16:10.676247Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -30,20 +30,7 @@
       "weekAgoPrice": 150.49000549316406,
       "percentChange": -7.76,
       "flagged": true,
-      "news": [
-        {
-          "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2E1OFpKcTB0ZWNMS0ZfRUx1WmpTaF9rNE1qeXh3VkUzczc4c04xMURLQmRSLVhSb2JoMkdXWjJwcjBiX0NfZjJkV3FNNjV4dUNKamk0NHVEYnNlMzcyTkh5dVlrX05GVWhFcXJRZlJCRGptaFR6NW9xZGZ3SWljZVpNbENqZTFFZnlLakE2SHJqVDlVRko3cC1zT0RXWnl0?oc=5"
-        },
-        {
-          "title": "NVDA: Nvidia Stock Extends Selloff After 8% Plunge on Delayed SEC Filing - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNREVJY1h1TGE1cHBjUS0tTUxDamVpWFJfUFREenU4R0xmSUg4RWJWUTNFVlZNYU5teTh1SWZpTThGNHdTQlctSjlrQng4NjhDc0hOdXZKSmlnUmZMN0kzUlZvbXRUZXl3UVE4VFVyTGhMMlV3R3lETmRORmphRGUzTVRfekdvbThwT1NfS1l6d3ZCZlRBeGtsYkxPWGJpTnBUTVFYSzhEalE5MXFPajNwbk5KZC0wcDd5OUdFTWV0WThHUHdNTTlmSkcwaEs?oc=5"
-        },
-        {
-          "title": "Is Nvidia A Buy At $139 Before Its Report? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -55,9 +42,9 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.43,
+      "currentPrice": 7.38,
       "weekAgoPrice": 7.489999771118164,
-      "percentChange": -0.8,
+      "percentChange": -1.47,
       "flagged": false,
       "news": []
     },
@@ -87,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.059999942779541,
-      "percentChange": 0.0,
+      "percentChange": 0.94,
       "flagged": false,
       "news": []
     },

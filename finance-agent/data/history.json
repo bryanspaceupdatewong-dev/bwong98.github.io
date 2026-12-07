@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T10:16:26.769019Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Why Nvidia Stock Is Falling After Huang\u2019s Congress Appearance - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5"
-          },
-          {
-            "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNREIzdmNuajRheUNkcFRGbjNQQkhsWTlMVXJ5N0dzS2hfQkRJbU1uSlU0QzMtNmZnRkg1NHJEdTJScjFLNDdxeUFaUTVjM1VISmhTMDBfM2RsNE5kalN0dGx4US1qR01OWjhDZHVaakhhTFREeVJ1b0FOOVlGOUdzVFNuZ1lIVm5ZTXA5NXFybHlxSkRzQ0N3ZTYyTQ?oc=5"
-          },
-          {
-            "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYy1RRS1wZnRYT2tOeVlYRW9TWTkyaENrR3JkQzZyS3NIWXlPWElWTjk2QktvMlQ0cjdLajhtZFdHdjBpa1c5N0RDYTNzY2NaNXBXRmU5Wjh2YS10SlpNcW5NNUJPREhzQUtoMlZuMjFMS2pkMkwzMDl2SUtvbkRpY2NIWnBvWGhMQnM0bGR2VmZ2bmY1NE9hRHRMaG92ZllPTHZYYTdhMXJia09INkpFNU56TkxLdFplcThxV0pVdFpzVk0xeWRrSkNyb0dhekZMMWpGaEExSkRhMWtBcDd0bHZoTW9Xb3RBdGQyYXpEZHZkV2ZLWml1T042aDdPYllyM0FWV2lFaXBCdGdFSUZBOW1KSjhnQmNYQUVGdEYwOA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T11:16:08.801311Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1666,6 +1639,41 @@
             "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T08:16:10.676247Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
+          },
+          {
+            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHotVXl6MC1yRl83NG1xb3FIVmhBT3FzSVQ1RmwzVXBoM3daNFFVdUFfTkYyWHc1RlBaRGpLZkNUNE5Hc3dEUW9hbTdsQk9SMWpwM05SbVluOWVfWnk0Qk9sYkhuelNZekdvdWNyRmhWSDRLSmlkVW5LNmJ0bDQyVlljVnhNRjgxVzBCTW9OckFmSFo1QkpmZWxRMjlGYXcxNzEzcTdoVndZaU1rX3lsOHE3blJrTEJmdFZ6b3Z0LVhyUF8xSUJkczNRMmRPb0VkTVpXWUhrMFZ3OXc?oc=5"
+          },
+          {
+            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": []
       }
     ]
   }
