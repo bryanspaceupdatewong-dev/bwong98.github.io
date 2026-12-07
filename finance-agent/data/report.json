@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:16:05.085620Z",
+  "generatedAt": "2026-12-07T06:16:12.086938Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
+        },
+        {
+          "title": "MSFT Stock Falls 3.7% as OpenAI Revenue Stalls at $50B - FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pOMXg5V0gxVDVUWExkV2Jlb0ZNMWtqSWYwSENpWElpTFhiV1BnMDh0YktoaHQwSlRHbVNqeE5KTVYzcVV4Mkc4ZnpTNnpWTXB2WjRGa2pEUkNxa2YwRXF5VnR6aTNISEVZd1lZc2w0QlR3VDhpM0Jmc0hLWkd2eVc3NUJOYWxTVkJwa3dCNkY2ejZsNXRLVEp2Y0pHd2tNYVg3djltb0FpdjIyUXVJNlBKdw?oc=5"
+        },
+        {
           "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
           "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
-        },
-        {
-          "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
-        },
-        {
-          "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock (NVDA) Falls 7.8% on Reports of a 10-Q Delay (Dec 4) - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQUjZndkZWeWRlT0dkZjBNcmc1UUEybFhOTk1obG1QUzMxRTE5WTJLcDExSFdoM2hveTdfTXJFSU1hMlA2OWZ5Ym5QMWxKMm0yWVpTMjBFekVLaU1sZHA3ZnVzN1R0VnFMNjV6eXQ4U2xFV0NXU0EzZHI2dFg2ekk?oc=5"
+          "title": "Is Nvidia A Buy At $139 Before Its Report? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5"
         },
         {
-          "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street\u2019s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5"
+          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFNURGplNUxsV1NPVTdVS3h3WGEyMnlnLTRSRGxFYUl0cUJXZ1RsMG9kYzlZUHF6dmJ5VlhSUmVGQ0doRGdvUnJlOVhrYnRTRFRIUTFOWE5xNTR6UFRGTFBDbmxUYUc4bnFWN1J2UTRud0t3WjJQMGNudWFaNC03eTVFb19GeG1VZmZfMlA1OUZuQQ?oc=5"
         },
         {
-          "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5"
+          "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5"
         }
       ]
     },
@@ -115,6 +115,10 @@
         {
           "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+        },
+        {
+          "title": "MTT Shipping and Logistics Berhad (5352.KL) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MRVFrc0gwRmJHa3RXVGFDNVZhNl9ELTVwSWZEdDdsR3I3dEhGemlET1E2b0xBcTVMOHduaWRrOHJ3NnJJSERLTjlwbFlUMXFBQWlqVmdHVmdYUXRyMW1RblhxSUhUb2FFZ2VQTg?oc=5"
         }
       ]
     },

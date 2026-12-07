@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-02T08:16:40.326139Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 156.67,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -5.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Should You Buy Nvidia Stock as CEO Jensen Huang Testifies Before Congress? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHVsR3l4bEVPamxjM3ppUmZiRVhCY3luVm94N2xSeUUwRnVGMkxkLW40TE1Nam9BczA5VFlUUGQ1OE0zQjRVZ0ltUEw1Z3l2Ul9EX0o0ZGVYakxocDVSRWhJUFl0Sk1KNExneWRuVzdOQ3FiOEdvMUJyOWMxb2pDN0NSb3JFVGlVcXJISTlDVXhfYjhLSU44SlkwSjVQdGFBSlUwbGJVYUIyaHJDdENoU3hnejN3N1k?oc=5"
-          },
-          {
-            "title": "Dan Ives Says He\u2019s More Likely to Play In NBA Than See Jensen Huang Leave Nvidia Within a Year \u2014 Calls NV - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYy1RRS1wZnRYT2tOeVlYRW9TWTkyaENrR3JkQzZyS3NIWXlPWElWTjk2QktvMlQ0cjdLajhtZFdHdjBpa1c5N0RDYTNzY2NaNXBXRmU5Wjh2YS10SlpNcW5NNUJPREhzQUtoMlZuMjFMS2pkMkwzMDl2SUtvbkRpY2NIWnBvWGhMQnM0bGR2VmZ2bmY1NE9hRHRMaG92ZllPTHZYYTdhMXJia09INkpFNU56TkxLdFplcThxV0pVdFpzVk0xeWRrSkNyb0dhekZMMWpGaEExSkRhMWtBcDd0bHZoTW9Xb3RBdGQyYXpEZHZkV2ZLWml1T042aDdPYllyM0FWV2lFaXBCdGdFSUZBOW1KSjhnQmNYQUVGdEYwOA?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOGI1WVhhVkhqdUN2a2dlb2ZpTTE1MWNLanRkU0pwZ2w1VFNDY0ViMXBFNzV6QVZlZzBMNXlrR3huRVNJR1hvcnRsaDdLTHcxUngzMUNXTGR0eWFmR3ZqejdrRk56SG9kQ0s1SzJQckN1LUl6YkZDNjFSTTJWcHJNOFBPdUh1STR2V3pEcTZZZi1rWVViWm5uS3o5R0RQeURhQ0YtYzJvaGdTMnZsWVZKSTlYNGw4bTltVF9TVHdzTkRUSVpVVWZMSTcwdmViSmJNYWVLT2NrUmZsNjBOWW9PenhEQUk1RzBnNVdiSTB2RQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-02T09:16:27.999535Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1601,6 +1574,75 @@
           {
             "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T06:16:12.086938Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 450.0,
+        "weekAgoPrice": 492.8500061035156,
+        "percentChange": -8.69,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
+          },
+          {
+            "title": "MSFT Stock Falls 3.7% as OpenAI Revenue Stalls at $50B - FinanceFeeds",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pOMXg5V0gxVDVUWExkV2Jlb0ZNMWtqSWYwSENpWElpTFhiV1BnMDh0YktoaHQwSlRHbVNqeE5KTVYzcVV4Mkc4ZnpTNnpWTXB2WjRGa2pEUkNxa2YwRXF5VnR6aTNISEVZd1lZc2w0QlR3VDhpM0Jmc0hLWkd2eVc3NUJOYWxTVkJwa3dCNkY2ejZsNXRLVEp2Y0pHd2tNYVg3djltb0FpdjIyUXVJNlBKdw?oc=5"
+          },
+          {
+            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.81,
+        "weekAgoPrice": 150.49000549316406,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Nvidia A Buy At $139 Before Its Report? - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5"
+          },
+          {
+            "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFNURGplNUxsV1NPVTdVS3h3WGEyMnlnLTRSRGxFYUl0cUJXZ1RsMG9kYzlZUHF6dmJ5VlhSUmVGQ0doRGdvUnJlOVhrYnRTRFRIUTFOWE5xNTR6UFRGTFBDbmxUYUc4bnFWN1J2UTRud0t3WjJQMGNudWFaNC03eTVFb19GeG1VZmZfMlA1OUZuQQ?oc=5"
+          },
+          {
+            "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.23,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.82,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          },
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MRVFrc0gwRmJHa3RXVGFDNVZhNl9ELTVwSWZEdDdsR3I3dEhGemlET1E2b0xBcTVMOHduaWRrOHJ3NnJJSERLTjlwbFlUMXFBQWlqVmdHVmdYUXRyMW1RblhxSUhUb2FFZ2VQTg?oc=5"
           }
         ]
       }
