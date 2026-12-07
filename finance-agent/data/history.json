@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-03T02:16:06.504405Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 151.72,
-        "weekAgoPrice": 165.0500030517578,
-        "percentChange": -8.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "'That Would Be Disastrous': Ted Cruz Says Nvidia Without Jensen Huang Would Be a 'Much Weaker Company' - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFBPcnpfVGM0bUl2aHdSUFpESUhWNEVYREROaEoyTjRBcERDdDdXMEFOakl5cTVJeU9ValN2ZWItQWhoWVp2OXUwS1ZpajI0X2ZVWlFyOGpUMlRBb0o2SXpuUDFQbXpIQk02em9jMlhpbmNwVnZmMU9GX1BjREVRMzFaVUNtUW9TWVhjazFjRGRyQ2pkM0JMNl9RdTg2YmJZUVJGaHY4QzVYR3hpS0JuY2E1LUpvN0lZM0tKNVBuaw?oc=5"
-          },
-          {
-            "title": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today\u2019s Market - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUVE5Z0loQi1lUmNsNWVmMmQzNFBYMEpiaVJKMDB4SDhfQTc5NmRWaWsxaWRMUVZJNXZ5eDFkRWl6V0JFeVZoRk8xRmZ0VjdvRWhtNENWb1RSd0E5SnVpOFo1aTE?oc=5"
-          },
-          {
-            "title": "Nvidia Is Down 35% From Its High. History Suggests a $5,000 Investment Made Now Will Be Worth This Much by 2027. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOOS1sWDZESnJtek15RTk0R1pyRFhSSmxrUXdRTUxXUHJoWHBiXzFXMGhicHBCRWFZQ0NIaHNwVG1KRzJwRlhfNk5odF9PWWtpWVNVdmYzRExldUNXRlVsbWRXX3pYRmF1c3BRTV83cGNoOWxycTdhTE5PMXJCT2RKcXo1MjU4NE45V2FXSFdsQy00c0x5bmtRNmpsWnd0RTV5bGVQdVhtWk5zY21PSG9OS3JiRmIteV8wMVJVcjViakhyd0RnNVRJWGF5TkFlMDNaTzY3clJUZTBVbkEzVVZxVGtqa2hjZzF3bmhPRlg2MW1nMUpuMjQ1RFlHaWZCT2dCUnJiNXRFb3U4MjRtYnBVUnQyb3pYcFFUZmRkT2JLMUY?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-03T03:16:04.768099Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -1981,6 +1954,54 @@
           {
             "title": "Nvidia Stock (NVDA) Falls over 6% on a New Investor Lawsuit Focused on Huang\u2019s Return - TipRanks",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZl9hZHZlcU5KYkFMZ3kyOF8zWmJrNFozd0IwR1B5V3BFQ293WVlGM1B0Q2pYZUh5cjhRbmJITWpIY0oxeUV6RjJoS29WQXFkZHRxVl9YOS1RbThscUtKNkZKVUo3RzE1azA0ZFhxbW5xaHhLQzRsQk9ZVmdNTkJQM1BBV3lxZTh5OVQ1THJERW9SSjV5WW1uRHJIUHUtamFoS2tfTUxxNDZrZkxQX3pTQQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-07T21:15:48.163317Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.57,
+        "weekAgoPrice": 487.20001220703125,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT Dec 2026 452.500 put (MSFT261207P00452500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWGxrQlJ0V3g4ZTVUSGQtWlFxNHJ2WWxNY0puOHpDZWtjUWtJOTFvbXZvb0QzemdiRDZCbDZGWVc2aDhxc0JXUzVBUXNzQ3YzUjJNRlg1Q0dUWE9femtPcUw5REx1QQ?oc=5"
+          },
+          {
+            "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkhYVTlGalktOEUxV29fQ3B2bUJuU29fT0NNWkxnV1NqYy12WlFGc2Y0aVo4MXRiaXFFTGtORXo2Ui1HTmlpVFd5S19YaEw3Nk1BQUR4LUxuR2cxY3NRVU9JQ05GcTBBcTBDWDRJbFBmVk1Hb212b05FTW1JWWRyR3V1cWtGbzZpRkl2anliT2ROUl9oMkhvMGo3NGlLQjdhZFNpQVY0cEZuUV9lTmhjWk1pVjg5SWl0V1FwN1BOdU1UeG9UeEQtVWV0aTVGc3dqdjcwckJR?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.87,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -14.21,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV2RWTmZZX3l1cTl4YnczYW11TDB1SHN5VFNGSFlzTVFxeVhlLURsU3YtWS1mOTBGQTlTcVRSa3Z0WHhGbVdaalRJSTdxeXJUU21pbTVYd3lOZ01zQk1lVzVzVW1STmdSTWs4QXA4LW9NRnZIaUtCbzFEcVdMWTZicFdxUENSczdPZkFnOFhhb0w3d3B4U1dJSUw3WEZNd3JQeEt4WVFSSTR3ZG1CSXpzc21raEYySUJNYnktYVIwSlBDZ1ZTUVJoWHBIemx4U3hkUl9iQg?oc=5"
+          },
+          {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5"
+          },
+          {
+            "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHRINldVcjRpN2pyZDZtSEkzTDgyVkdnVVRCWGRvZm1Ub0xLSm9sRE40b1N1NWRWVGNsVXZnTm9WenliLXpoQ3hnQ2prRk5oWEFzWmJzVXNvQ1hPcXVJV0VvcExVQ01rNzlXMlNUWEpjR00tbFNDQTlpajJQYTVCOWtlV2wtZ0xKQU5qT1Mwc1g1WkJscWlRZ3V3?oc=5"
           }
         ]
       }
