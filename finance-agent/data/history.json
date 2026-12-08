@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T02:15:42.524765Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 467.11,
-        "weekAgoPrice": 496.1300048828125,
-        "percentChange": -5.85,
-        "flagged": true,
-        "news": [
-          {
-            "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXI4N3BFYXNMbl91TUNlci15Q0t1elgzOUh4ZzlDQlVtNE9kQmRvWDFEQU9kOUEydjFUYl9fbWs3S1IxYnNFdU9rS3hSckh0TlRRZGl2Tkpwbk9xNEMtZXhSLVRLbkVzbDdXOThYZWkyTk9QXzNkOTNEdGRWSUpydHE0dF9pRUpmdVBnN3JSemNMU1h0TGRtTkxlSkYzSDdyREplREdyaHFOZXpTNVhwQlpLdWlFamRKOFljWGNFT05SRWg4YU94VTJ1YzRjMHFZSE1DTTVGbWtfeDJ6b29TUF9objhHZk1OMWhYaTUxeHFoN1oxSDgzYTFyNl8zb2ZzVEpZWnpMSzV0WGFoaFI2aDBPb1NWblU?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmJYN2dpOVhseV8tb1puWHpzUlRkN3hsUUMxZ1FxbkZjcHluVER1Rjh0d2NwTXpVdFZYNGpyVzBQUWhYckRkSGtVTUFsa2ZFdlllWFZVT2tKcjFISDAyMUF1MVg1aU9zNjRqQk0yaktWNGxlUUFxdmtwVDF0eWl1TlRJS25GSmhsTVZkcTYwSldKRDhuRjM1NTBSbXJ6cnc?oc=5"
-          },
-          {
-            "title": "Microsoft Paid $7.1B for Nokia Phones; in MSFT Stock, $84.8B - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hTUHQxc3d0NnBMaEtPNU16Qi1FN1cwLWlRUENueTFBdG5wV2hSWVBuOWFZMjNQY1czT296dk1GSVdRNGc4aTJIWnREcThmVnRDSk1ucXhkVUpLdlByUGx0Sjd0cUNIbUs0aW9adnVHQUwxYnpmV3Bpa2poLTBOQlNPTUJweDlQb3NZZA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T03:15:44.492526Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2947,6 +2920,71 @@
           {
             "title": "Price performance - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T15:15:40.238110Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.66,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabilizes - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+          },
+          {
+            "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzVxXzRWQzhtLTBqSjhSNUR6YWlxQ29VQXJiN1JRY05Fc0F2MlZtdzNEUHNEWkFrTmd1cDlhSjh1dlNsazF3WjZWWWdvVE1mbGNDZnFiV0JEOGFiaC1LYXM2eGs0Vy01WnE3em45VzdKcFllYVp2b0tGNEUzSXlYSVM4QmY0RWk3TU4zVQ?oc=5"
+          },
+          {
+            "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
           }
         ]
       }

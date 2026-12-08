@@ -1,47 +1,34 @@
 {
-  "generatedAt": "2026-12-08T14:15:37.814099Z",
+  "generatedAt": "2026-12-08T15:15:40.238110Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 458.57,
-      "weekAgoPrice": 487.20001220703125,
-      "percentChange": -5.88,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Microsoft President Brad Smith Says \u2018AI Is Evading Human Control\u2019 \u2013 Proposes Limits On Development And Use Of \u2018Dangerous AI Capabilities\u2019 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWWtORllzY2J2S0pvTTJtUXM2UkpaYjdMeHV1YVYyQXpuUTNDd0djMGg3WmxNUU90M3NYN3I5YnFoSlVMdUhEd1EzUUVfMExEU3FJUDBoaUo4dFdjUndNNVlSQWhfTjY4bzFPcGhDQmRKRm42QkFiT0E0MzY2bmdLdEREbWprN2JEZFFCRFUwWFJ6TGZvdFBOUlRVekxyTjFQT2FXYTlwOFI3NFNodlViSkNXTGxJN21uWlBRWmM1X3lTVWJqVm13TlNRb3RoTlhfakRXam5xUFY1Y3Rlc2xDaGQxY25CZURsb1MzNGhHbVpqWWdWNnB6QjE1QlBXcUkyOS1VXzE0X1g3clhwTnJaTG5OR18wYjhKZ2RvSQ?oc=5"
-        },
-        {
-          "title": "Why Microsoft stock is up in premarket trading on Tuesday? - Invezz",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRBQ1VscVFMWDZYNXRBc0lVVWVveEtBTjBZSEpQd3EtS0RXNWJKdHhKTml3OERqNGtOQV85UHI2VGZPQkNUT1dUYmFBX0ZzYnhSTUdjdHg2aC1vc3R2NXR6YWpoZDJqSVNYdnlFMHpENExKMUxvMXVzanBlUEFjNVVxd1Nnb0oxR3RtX1lubnRpMXFseEdjSQ?oc=5"
-        },
-        {
-          "title": "Where 3 AI Stocks Stand as OpenAI Revenue Stalls Near $50B - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZTNNVUdWUm1zcjNsYlZTWi1wVVpSanVpbXZUYXFaUWRqdGwyaDlIR19HOW1Mc2hFQktseXlDZThKNmJLcC1SSkJFZlIwZHVXdHRNMmpBeUZROW9rd2tqRHRsTGs5N2hVRWxJYm9XYU9fVl9I?oc=5"
-        }
-      ]
+      "currentPrice": 467.14,
+      "weekAgoPrice": 475.4599914550781,
+      "percentChange": -1.75,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 130.87,
-      "weekAgoPrice": 152.5500030517578,
-      "percentChange": -14.21,
+      "currentPrice": 130.66,
+      "weekAgoPrice": 156.6699981689453,
+      "percentChange": -16.6,
       "flagged": true,
       "news": [
         {
-          "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5"
-        },
-        {
-          "title": "Nvidia Shares Rise as Investors Embrace Extended Trading - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzlfR2UyZWgyM1k0UWxDQUJLamdtZEZRYVJDSHI0M1hvVjA1cmdFLXNCWm9CMzg3NXY1NU4wbjdoVEllbnF6TEl3SnQ4UUo0dThWUDFudlhvTTZLdHdmcVlaN0Z4R0EzOExDdkRGT3hqSnA2dE9aaXJ5NVB5aFptZnk3ZFJ6WVR5STlKRTBFYk4zWDBJMWVkYUpDNkVnSE02V1E?oc=5"
-        },
-        {
-          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises - Yahoo Finance",
+          "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabilizes - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+        },
+        {
+          "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzVxXzRWQzhtLTBqSjhSNUR6YWlxQ29VQXJiN1JRY05Fc0F2MlZtdzNEUHNEWkFrTmd1cDlhSjh1dlNsazF3WjZWWWdvVE1mbGNDZnFiV0JEOGFiaC1LYXM2eGs0Vy01WnE3em45VzdKcFllYVp2b0tGNEUzSXlYSVM4QmY0RWk3TU4zVQ?oc=5"
+        },
+        {
+          "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5"
         }
       ]
     },
@@ -116,6 +103,10 @@
         {
           "title": "Price performance - Yahoo Finance UK",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+        },
+        {
+          "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
         }
       ]
     },
@@ -128,5 +119,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 4
 }
