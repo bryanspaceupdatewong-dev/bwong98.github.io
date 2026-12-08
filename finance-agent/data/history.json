@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T22:15:51.487506Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5"
-          },
-          {
-            "title": "\u201c24/7 Noise, High-Pitched Squealing\u201d: Microsoft Stock (NASDAQ:MSFT) Slides with Data Center Lawsuit - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkMxM0JZYWF0T28xUmMxQzFqSkhiMk9UY1NQWXQxTTJzWk4xV01YUGJHZVN6bk5EVjZVLXJSV0h2VjF1aUlVbjFmMFlMX2pGUElaZE42VU9GT2cweERPQ3d3TW00TzZ0c0tBQ1lFWUc3TkV2YUpWOVp0NW5BdDZaWEwtVnZpajVMdHByWWVUT0c0SkQxdkZlcS1KLU1oWEtYU1p2aDBvNU5kQnJ6VkxCNjZGNzF5T2ptV0txei1MRQ?oc=5"
-          },
-          {
-            "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia says quarterly earnings filing will be delayed - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5"
-          },
-          {
-            "title": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLURZVzFkbXZ5MVNFVFYxazhETVdGQUFiWHRmQ2RjSXoyaTNYVU5YZXRwdFJmQkpweEV5MUVOcEI2ZUZJUEtzbGxodW9jNV8tQThjV1VuUmEyelY3dU5ocjZtVWZmZ3FsZXpUTGs4dGFaQ2tvWmtxTlFZRVJYWnIwY19sXzV4bkJSSk5PVXhHSUlvMFFYWUU1WkNub3VDS0lEWktmdUlWMVp6eUpHVXlZNWszLWM2VVd0S0lJd0dkbXkwZXJuNDNLUkxWMFpjTS0yUUNwWWVSSHF3Z2hqVDAw?oc=5"
-          },
-          {
-            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances - MarketWatch",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0RyWk5aX2pzelRGNFVhM0pHb1g2VHJWdUJpWGlHTnNSZ19TVEVtNXNaLVFpNTNFbVFzRUJ1WjE4RlFFczNhYndMUFBrUWhrMEVfS2tJSFVMb3NYTHRZU25udDV1LWRSU2NTempGdURsN09UY1NTMW9UREhiZ3kyZ1NkY0dUX2RNRzZ2ZW1haEdRT0NBSU1xVkpTWGZyQ3NaM0dOczNYd2xyV01KdzZYQ3BGRER2SDExWllKNk1GR1hVX1dlQ2JF?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T23:16:19.177229Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2931,6 +2883,71 @@
           {
             "title": "Price performance - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T23:15:52.993775Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Price Forecast \u2014 What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
+          },
+          {
+            "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
           }
         ]
       }
