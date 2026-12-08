@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:15:46.413807Z",
+  "generatedAt": "2026-12-08T09:15:48.914671Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHIzTUVfOGRCNjNYRTdwbk1RcXhJZlVDeXRybzBrSXVhTFlkWVFaQ2RkVzVmc2Y5dDQwZS1RXzFSRUFvOElvcC0zNmZNd2xMSGZaTzFTSTlhLV8xM3U4eFYwRWxOUWlhaTZHd0dHOU1fMjFHWHVrZm02XzllSDEweVNoaTVlTGtkeThzUWdnV2hhYVVsd1oyWUhVRzgtR1NZb19FY2paemlBSXBXRndZRGJLVThBdTBvSEJ4MVdSYTJnSVFzS1FoNXV1cWNZZVNCYWFyUFNBVl9IS1o2LTVr?oc=5"
+        },
+        {
           "title": "Amazon and Microsoft have six months to comply with EU rules, EU regulators say - marketscreener.com",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTXBDakVqOFN5QWJYNjdHb0lQZHluM2dXRjVuLUdoeGJLVjV3R0lqOWVDYkhFVEUyRnFCQzRfYWN6VzFrcVV2cW1GTWtBeWlpOW1kb1NwN01iQVVBZmNrY1lubkd2b1ItMmNMRUNxMExJU3NwMVRlQXRPX3lBbDhPLUlxdktwUTY1MkFFcXk3UXJqeDFDLUdFU2l2Zk9BNGhidm9iRzNZNEpWeXJkN216a3gwVm1DdEY4bkVjVjY1TG96Sm1jdXY0d2t5WQ?oc=5"
         },
         {
           "title": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWE2ZGEta1BfWW9jMXB2cHAyWUVWOVNHTnRzN1FDakRPSDZqS0FLblB0WU1taEdzOEVYWV9JTFQ5QTUwMTB5ZlN5NFZSUXpwYWM2MEU2a0NELXROSXRVRFgzMjFHcUJIYlJ6SXVxVWMySW5IYWd1MWpYcVVrMmN3MUhKRDZoQ0U1aXNHeWt4OHpHaFlnMFYxTktXWlV1RGJhWFZHcHNZSVljZw?oc=5"
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014 NVDA, TSLA, SPCX, MSFT In Focus - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3c2Rkd5R3k0NHM0SnZfVDJsWmFQS3l2YWlVY3lfaEc1cGR1Y2FQbmVVenVxWmFQZjctQTJmdUtvaGJnU3hmdFV0dkdIRGdfWVhBWXdTa0JIQ0RoTkhxY3hheHcwcktXVUpWUVVRT19WcXhvbDJXNEwwVno0SnR0X0h4M1g0OFlJTE1pMm01U2c2MDZCZE9jQVkwZGxKQlpFTmNHQ0lMU05CemZ6WGRjSlRUTUQ5eW5tRzVPWTRFckVTSWhpdG4wT00xT2JOeHFROGk5RHAxajRqNnZMWVRXdVQ2TUxtVUFtbkE?oc=5"
         }
       ]
     },
@@ -55,15 +55,11 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.24,
+      "currentPrice": 7.23,
       "weekAgoPrice": 7.650000095367432,
-      "percentChange": -5.36,
+      "percentChange": -5.49,
       "flagged": true,
       "news": [
-        {
-          "title": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
-        },
         {
           "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
@@ -104,17 +100,17 @@
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.22,
+      "currentPrice": 0.23,
       "weekAgoPrice": 0.2199999988079071,
-      "percentChange": 0.0,
+      "percentChange": 4.55,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.350000023841858,
-      "percentChange": -6.67,
+      "percentChange": -8.15,
       "flagged": true,
       "news": [
         {
@@ -129,9 +125,9 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.705,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.17,
+      "percentChange": 1.45,
       "flagged": false,
       "news": []
     }
