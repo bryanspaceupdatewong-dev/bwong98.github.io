@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-08T16:24:52.975488Z",
+  "generatedAt": "2026-12-08T17:15:54.003288Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 468.08,
+      "currentPrice": 470.01,
       "weekAgoPrice": 475.4599914550781,
-      "percentChange": -1.55,
+      "percentChange": -1.15,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 129.24,
+      "currentPrice": 129.93,
       "weekAgoPrice": 156.6699981689453,
-      "percentChange": -17.51,
+      "percentChange": -17.07,
       "flagged": true,
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq move higher as chip stocks recover, Fed meeting looms - Yahoo Finance",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq wobble as chip stocks lose ground, bitcoin falls - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5"
         },
         {
-          "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+          "title": "Nvidia shares reverse premarket gains amid governance, regulatory concerns (NVDA:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXo0MHNYTWx4WG1fRkkwVXVsTmViUi1vYmktYmIxUmhydGlOX1VLeTI4MkptcHU5RnY3WEQ0amtDaU41akpEeFA5T19IZGlzQ2kzWGh2V3dHTnItREs2dFpVQmhDcmNwa1Mxb21oNW9xYi1mc296Ylc1RXp3SklVcDYtbC1lcXlnZmhqeURWV1pHU0RZNzBCR3BVdlpLMGJLM2drVA?oc=5"
         },
         {
-          "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWFkZ1hXVloySFVkZ20xS2s1Z2I5UzJZTHdJa1pUazBtRmxWMEE0eE1YSjNwempramF1a1FQSHdjcVVVM2daMDBQRnZvRmFmbzdXOGZ2eC0xcV92WWdiNXdJM1ZzSEhLVmN0QjNvWXN6Z2tXdDVYRnVTMDlYMXUyZzNGaGRudTRmcXJvVjZpSkpURldIam45VVZXcW1rWnBGTEZsbG5MX0ViaXVWWmFqdUxfMEVSZUNt?oc=5"
+          "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzlIM05hbFl0dXZiWkNCbWlFQ2pkM0w4bThwVUNzS0lYSHhzclJsV2dGLS1QWlJDdjYxTk93LWhWeDFfS3lBLXhrMUVNS2hsLW15SHBzcEE1eE96SWh5N2hwU3ROREJjVnZGN2MxVkJQYmVJcHNmOEFGUEc2RVZuSDYyUVRDcXhnUmFqOGt2bmd0WWE1WWhFeWt6Sy0?oc=5"
         }
       ]
     },
