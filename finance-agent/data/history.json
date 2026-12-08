@@ -1,27 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T00:15:56.684563Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.08,
-        "weekAgoPrice": 1.0199999809265137,
-        "percentChange": 5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.71,
-        "weekAgoPrice": 0.6650000214576721,
-        "percentChange": 6.77,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T01:15:57.461040Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2816,6 +2794,88 @@
             "title": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history - Yahoo Finance Singapore",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
           },
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T13:15:41.620769Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.57,
+        "weekAgoPrice": 487.20001220703125,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Where 3 AI Stocks Stand as OpenAI Revenue Stalls Near $50B - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZTNNVUdWUm1zcjNsYlZTWi1wVVpSanVpbXZUYXFaUWRqdGwyaDlIR19HOW1Mc2hFQktseXlDZThKNmJLcC1SSkJFZlIwZHVXdHRNMmpBeUZROW9rd2tqRHRsTGs5N2hVRWxJYm9XYU9fVl9I?oc=5"
+          },
+          {
+            "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGpxc1phcGk1QlFXd2gwdXRBenFtYjVtSnNaLUl3bWpITmV6QlVOUXFaZGhFdUNJSFUxczdycXh1YkhaZGc1dk53bHBKcFhsNlA0VVNqR0RHU0tMeU9JbU9VWDBEVjBxak9zT290UzZoTnBGeHVaazZyZnhxVENjWmI5ZjZwaFh2TmtTb3YwdmZ6bUVJM2ItajZ1bWREMFQwb081Mnd0d21KVWJZRDJwc2pMSzhCbFF3ZFFxMmZ0RlZERy0tczZCcWZ1Wm5WcHhoa3NndUM4VW1fR1R6?oc=5"
+          },
+          {
+            "title": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWE2ZGEta1BfWW9jMXB2cHAyWUVWOVNHTnRzN1FDakRPSDZqS0FLblB0WU1taEdzOEVYWV9JTFQ5QTUwMTB5ZlN5NFZSUXpwYWM2MEU2a0NELXROSXRVRFgzMjFHcUJIYlJ6SXVxVWMySW5IYWd1MWpYcVVrMmN3MUhKRDZoQ0U1aXNHeWt4OHpHaFlnMFYxTktXWlV1RGJhWFZHcHNZSVljZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.87,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -14.21,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkVoZ2ZPMWxScEk1c09xTTg4T01LaU5CdTBxXzdDbDFFa2VXeWZtalNzaDhxS0JxQ19USTZOLXROMmFqTWxnb1NtRG0wSHd1VW5TVEQxM2o1UmpSd29pUTJ3cXoxMllvYlk3dDlGNUZXT1ZjU2xNY0NrOUg0ZUxuX1Y0U1ljWERUTkJQanhR?oc=5"
+          },
+          {
+            "title": "NVIDIA Stock Is Gaining Tuesday: What's Going On? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEozN0k1bDBEUnVWVUpEeVF0d1lsWk8tejJyUVZiV3lIS0tfdlRfeG1iRDNmamhmSVVFM280YmJIajRnWUtOSG1jUDRidjdGNEVJT2JUaDhzcDJ6WDJTa0paeWNiQWE0akZHV0h4aWQyakg5T1lDUE1jRGdIMnRkaERLVGFDX2xQcl81TUNTcy1tNGdya2E5MUlGVXpFVURK?oc=5"
+          },
+          {
+            "title": "Nvidia and the Stock Market Are in Dangerous Limbo - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2VMSExZSWxjOGVUaDhQSTVNdW9TSV9XcWVCYWN3aEFtUU82ZWE5NTdoX0wwdmtOWFdhbUlDdmQ1R2kwVjVmZTVGNEJEQTZuLU1pMUthOVhJTzlGN2pRT0ZSNGpheDhEUTIzZ1NXdF95RmFPSlh0QTRyRk8tU2R2UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
           {
             "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
