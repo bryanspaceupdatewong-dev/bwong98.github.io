@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T19:15:57.055880Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 449.735,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.75,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
-          },
-          {
-            "title": "MSFT Dec 2026 467.500 call (MSFT261204C00467500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hR2pERDBJWDROOUtIY1hyYVV2dF8zbnFsSDVIRGhSUEg0R2d2Y2QtLUtHelV5Y0dkWGdGYzUtM3J6VGl0eGpqXzNLQ2NadWVYdWMwdGRUSjJRQ1BLcGNtakhpWVI0UQ?oc=5"
-          },
-          {
-            "title": "MSFT Dec 2026 470.000 call (MSFT261204C00470000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMW5udmpVRWcwSm5rRGk5eWladnRSTzE5SG9lSElSQ1l5eEJod1JMd3k2WTkzVU84anRrZTlhNWhRN0xUZjFMTnRpWGRnVS0wZXZOZTRKWExvRlNnb29kNWZpQmNGQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 139.37,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.39,
-        "flagged": true,
-        "news": [
-          {
-            "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - Cryptonews.net",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkSEhIVk8yODhFM1laRktzdHhydlpXMWV6TTljRUJLOEl1WGJwUkkydS10V2FoZEN4Ukd3enN4YkpmYmZzajZMQ1N5QWdjUG9HakVKdXdHaFQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUMwemJMQ0JmNnlVSkNfX1RwVVBHUG5qYkxzM0tXcXZwT3ZiUmxmT2lZRkJKMjFiMnE5Y0JXQXJEVTRlckhaeWF4OG9VaWJSYVVqczUwd09JSTNrM20xYkZrRzBwYWk2eUhwZUtPTHp2MUNGRC1GRV9vRC1uTW5zcXZhMnc5eHFS?oc=5"
-          },
-          {
-            "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQl9PZmhwMk93VWlES19mMjhSV0FzOVhlcGNrWXhqWTFWekIwUXhPbXNXOVZOMHFxeENPZFdPOUpoRUZJZEIwYWJZalktQjlTV1BYMzRJS3pwN09hWXJwWi03WHRTV1hLNTlDeEdLZ0NCSFFvSUZ5c205MjJIeGZNUnJ2bWtKZDItMk9jZVJUUmdBSThMRXpjNzJ2dnNHVDRJYTRFMGptMA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.23,
-        "weekAgoPrice": 0.2150000035762787,
-        "percentChange": 6.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T20:15:47.688631Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2952,6 +2891,50 @@
           {
             "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Nasdaq",
             "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXcwMXR6UGFZeXA3bDMwWkk4Z2xyeHNBWHE2aDRZdlR2REFCRnVsbmd1T2tvVkk2SVFvNWNteXJpcjJtR2lzODduS0dTNmtvNEl1NVB2X0RvVWdHRXZIb05KazcxSkxTSE1pdW41LTZFcUJZaWZkOHlIU3pGS2FXTVJibWduV0ZNYnprSDNIVnVpSU4yZUtOT3lIX0tLaXJtdXVFdFNvcHN0aFlTZkdnTG9DbHdUMGFJc3I2bg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T20:15:53.633841Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.81,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -16.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFrU1pmd0Y4N3JSanpIN2ppS05BSXVwQWJVMlJwX2lLVEVEemZabXNwbUc4dFVhVzBXb1pMcTVnSUhoaEJQVjJwSWNkMGhGN1RsaVZpbTc0Ym9kS0huYlVndE1nRWt1aTJsNmk1aXBFZ2hkZi1xVjZScjFJalFDaE9kelJKR2luNjZTN0d5SmpZUVNBVmFLaWZlTEhQeHR1SGJmV1RmajNXWWtOLTBFMWlqVVFPVmRtTWJyZWtOWmxGUQ?oc=5"
+          },
+          {
+            "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+          },
+          {
+            "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMm93NVZNTl9XUU1SNVBfLXNoVmNzcGs4MnpTSkFSR3dfU1J1UWQybUlXOHJJUEVwM0ZURGVKUm1SNjRGVzNkaG1hbUljaUNJU3d2Z2NKYkc2cFNSeFhqcnJnZHpScUpxYnVWQTkzWmVkZXdzNDdQLXdKaDVtbUZ3RVN2a1ZYNDR1c3NmSlBDdWdyeU1HbTAybFpIdmRFUEgxcTFBb1RBZGFaV3UxN0NTSGJ0ZTItRGI0b0dwMUZIZ1dfWXhYUkswdzFkX1VUSDNqb2xKZll1MjZrQlpLdTF2OUt5WG1MZTk5QUt6aXdMdVA?oc=5"
           }
         ]
       },
