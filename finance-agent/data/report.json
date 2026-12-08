@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-08T17:15:54.003288Z",
+  "generatedAt": "2026-12-08T18:15:38.530721Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 470.01,
+      "currentPrice": 472.7,
       "weekAgoPrice": 475.4599914550781,
-      "percentChange": -1.15,
+      "percentChange": -0.58,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 129.93,
+      "currentPrice": 130.95,
       "weekAgoPrice": 156.6699981689453,
-      "percentChange": -17.07,
+      "percentChange": -16.42,
       "flagged": true,
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq wobble as chip stocks lose ground, bitcoin falls - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5"
+          "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1ctZlpGWXhXMlEyVE5kVnEtZ0VLYVEyN01ReUhDUkVvcE5xX056UWJDZTZBQ2ctR2h3OUNFQ0wtRXlLNVUyV3QzSWQ3MVdZdTRPT1ZneGlkLURaNGxZbnVidHprQmkwYWlrQXI4QUwtMUlJN2tpdDVOUHFVOUw3MkNfU2ZKcXAxRWc1WTRNZEs?oc=5"
         },
         {
-          "title": "Nvidia shares reverse premarket gains amid governance, regulatory concerns (NVDA:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXo0MHNYTWx4WG1fRkkwVXVsTmViUi1vYmktYmIxUmhydGlOX1VLeTI4MkptcHU5RnY3WEQ0amtDaU41akpEeFA5T19IZGlzQ2kzWGh2V3dHTnItREs2dFpVQmhDcmNwa1Mxb21oNW9xYi1mc296Ylc1RXp3SklVcDYtbC1lcXlnZmhqeURWV1pHU0RZNzBCR3BVdlpLMGJLM2drVA?oc=5"
+          "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5"
         },
         {
-          "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzlIM05hbFl0dXZiWkNCbWlFQ2pkM0w4bThwVUNzS0lYSHhzclJsV2dGLS1QWlJDdjYxTk93LWhWeDFfS3lBLXhrMUVNS2hsLW15SHBzcEE1eE96SWh5N2hwU3ROREJjVnZGN2MxVkJQYmVJcHNmOEFGUEc2RVZuSDYyUVRDcXhnUmFqOGt2bmd0WWE1WWhFeWt6Sy0?oc=5"
+          "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here\u2019s What Would Happen If It Misses the Deadline. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPelVlSWptRTZodUNqOGd0U1RkYUNrVS1OcGx2WDI0V0ZGTkM0MVFqaEFKcTQtVkNjSUVHUG81TEdkR2FJQ05BUzJqb0lMLVczZEtVSnN0dDVrYWk1eGRZRkdtYkhGSkMyN2NQNi0wVmJDSm1NcVVJVG1Gem5Ha2dpMUpHOEg3MWhLYWFpV3lsNWpEMnRPTTlEa2U0OGI3Y05JUDJDRUVvTDN6bkI3SmtVR0RfY0FUMXVHcENjSnV2U2Nadzg2Mm5neFdXQ2pJT2s3MWVDdThVaUI1azFveldYSg?oc=5"
         }
       ]
     },
