@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T02:15:48.366730Z",
+  "generatedAt": "2026-12-08T03:15:49.916321Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 458.57,
-      "weekAgoPrice": 492.8500061035156,
-      "percentChange": -6.96,
+      "weekAgoPrice": 487.20001220703125,
+      "percentChange": -5.88,
       "flagged": true,
       "news": [
         {
@@ -27,46 +27,46 @@
     {
       "ticker": "NVDA",
       "currentPrice": 130.87,
-      "weekAgoPrice": 150.49000549316406,
-      "percentChange": -13.04,
+      "weekAgoPrice": 152.5500030517578,
+      "percentChange": -14.21,
       "flagged": true,
       "news": [
+        {
+          "title": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5"
+        },
         {
           "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVpkbURSLTh1dTlLMVVRc3RtN0VDUnBsZXpFUW40Um1WMWkxQUNRUFNxTTVBWXVwM3pIZG94NEQ5M3NnRkV5ZHVKaUUwblNuR2NabHJvZnNfczhRc2JNeGMxWTJYNUEtU2FJclNmZ1JHdzZsWU4tLWV0amR4OEdiLXJldlNZemlIckNTRTB6dWlIRVJOUC1RQXFWcFRTMUZV?oc=5"
         },
         {
-          "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmJ1Slk1bFNqb294dnpzNGNaU2ZOR0ltWm0yU09LSVdNMmgxam1XSXc4cXlRR19IUi1zUE1sWmlnZm9tZm1zLW1EOXJiYWhkOEhpR1oxbXIyNFBnVURURFNtd29aYVNTRE00RXNTQUJUc1RkV05vWFhBYV95bEtnVkdxdkpfUGxEOG1uWnVVUVUtblNPb0J3VUgzbm96YkRfZkpSTXAwVzJTOHNmRjQ4cURCZTdYalViNHFrZkl3emdrR1kyNjNjVHRhRFFCWENGVkE?oc=5"
-        },
-        {
-          "title": "Is NVDA stock a buy? - investingLive",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5"
+          "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2EtVWdjdkdJUllHN05fTXMwR3RUcVJkNE03YTYtTEZFRkpqbWo2b3oxVGEwazBtRThJcUlVbUU0NDdCWVVtaW1CMnktU0JGOEpwc1A1bHJMX3FUdGFoLXNOLUxLaFF3SGRaRm9UajVzaUJkRVRhQmRETHV5djdrSHBYNG1fbm5sbnd3MDk5U1JhNTdHWGc?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.62,
+      "currentPrice": 4.6,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -1.7,
+      "percentChange": -2.13,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.28,
+      "currentPrice": 7.3,
       "weekAgoPrice": 7.650000095367432,
-      "percentChange": -4.84,
+      "percentChange": -4.58,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.11,
       "weekAgoPrice": 1.159999966621399,
-      "percentChange": -5.17,
-      "flagged": true,
+      "percentChange": -4.31,
+      "flagged": false,
       "news": []
     },
     {
@@ -79,33 +79,33 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
-      "weekAgoPrice": 1.409999966621399,
-      "percentChange": 1.42,
+      "currentPrice": 1.44,
+      "weekAgoPrice": 1.399999976158142,
+      "percentChange": 2.86,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 1.9,
+      "percentChange": 0.95,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.225,
-      "weekAgoPrice": 0.22499999403953552,
+      "currentPrice": 0.22,
+      "weekAgoPrice": 0.2199999988079071,
       "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.27,
+      "currentPrice": 1.26,
       "weekAgoPrice": 1.350000023841858,
-      "percentChange": -5.93,
+      "percentChange": -6.67,
       "flagged": true,
       "news": [
         {
@@ -120,12 +120,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.705,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.17,
+      "percentChange": 1.45,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }
