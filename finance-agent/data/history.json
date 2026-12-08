@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T20:15:47.688631Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 448.126,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -9.07,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm5iYlNJdWxmSUozRTZmM0tJa2lzSmlJUlpQS04zcDR6ZGFyUlJIdmt6anhGX2FCZDc4UnBqMm9LYjJpNnQ3RFhIVTM0VG5KbF91RW1XcHZuZXRwWUtRZWx4T25MNHNJVWRCdTFHZk5BajAzVXNRR2R6eHE1TlNEN21xVFYzS0xoTzM3U2ViRGZTVnkzSzcxSjMwck5TLUdZZ2hTaWU3VksxNW4tMVpfelpkRkw5d19Ra2tyc2xJeWdfSm5KalF4RHJ3?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5"
-          },
-          {
-            "title": "\u201c24/7 Noise, High-Pitched Squealing\u201d: Microsoft Stock (NASDAQ:MSFT) Slides with Data Center Lawsuit - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkMxM0JZYWF0T28xUmMxQzFqSkhiMk9UY1NQWXQxTTJzWk4xV01YUGJHZVN6bk5EVjZVLXJSV0h2VjF1aUlVbjFmMFlMX2pGUElaZE42VU9GT2cweERPQ3d3TW00TzZ0c0tBQ1lFWUc3TkV2YUpWOVp0NW5BdDZaWEwtVnZpajVMdHByWWVUT0c0SkQxdkZlcS1KLU1oWEtYU1p2aDBvNU5kQnJ6VkxCNjZGNzF5T2ptV0txei1MRQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.945,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -8.34,
-        "flagged": true,
-        "news": [
-          {
-            "title": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYlZlWHcwT3BJanpOam1sVElzUjJ5enhqRUdkcDhNWWtPbTg4c2xZRm9ITHMybEJvYzhUTHg2bXVISlF2SU10QUJhWjdrU0UtZFpxVTBrQ1MxaEhjUTVJbGlrWHp2akpWTUtOTEJUSGFjN0NRSUhkQzVfWklzTGRDTjJaZFJCTk5aUjdaWlB6RUN3bDRqN0pkTkY0bUQ?oc=5"
-          },
-          {
-            "title": "NVDA Stock Crashes 7% Amid 10-Q Filing Delay Reports: What\u2019s Next? - Cryptonews.net",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkSEhIVk8yODhFM1laRktzdHhydlpXMWV6TTljRUJLOEl1WGJwUkkydS10V2FoZEN4Ukd3enN4YkpmYmZzajZMQ1N5QWdjUG9HakVKdXdHaFQ?oc=5"
-          },
-          {
-            "title": "Nvidia throwing extra shares at workers to stop them from bolting as Jensen Huang\u2019s affair scandal sinks stock - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOU9xMk52NU1fVDUzR2VVaFhGSUNGY3c2MWFvd0k1RktzNFRNVmgtNlB5RWdWOWpUUThsV0hTanpvZ2FGamU0MmszZG9ENEJYY0ctOHhSOUpwdzlIVUxpV2o0TWZlcUF5UVh0cUdiTkFKQ3g2WllDYl9WZkFwSHdWeUF2ak1aQWtNUU4wU1VFUXBmTGZzVVdTbzhvMGo4Qmo0T2c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.23,
-        "weekAgoPrice": 0.2150000035762787,
-        "percentChange": 6.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T21:15:50.383339Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2935,6 +2874,50 @@
           {
             "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMm93NVZNTl9XUU1SNVBfLXNoVmNzcGs4MnpTSkFSR3dfU1J1UWQybUlXOHJJUEVwM0ZURGVKUm1SNjRGVzNkaG1hbUljaUNJU3d2Z2NKYkc2cFNSeFhqcnJnZHpScUpxYnVWQTkzWmVkZXdzNDdQLXdKaDVtbUZ3RVN2a1ZYNDR1c3NmSlBDdWdyeU1HbTAybFpIdmRFUEgxcTFBb1RBZGFaV3UxN0NTSGJ0ZTItRGI0b0dwMUZIZ1dfWXhYUkswdzFkX1VUSDNqb2xKZll1MjZrQlpLdTF2OUt5WG1MZTk5QUt6aXdMdVA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          },
+          {
+            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T21:15:45.001596Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now? - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVJKaHI2LThONVM2NnRhQ2xNclg5aWhNYXBFdTBhZEJoY1NkbkxlODhCaC1RUmVxR0RldzczSG84ZE5lZExMNHdROEVnR3pmOTJ5bHZRaXVvOFRhTk9EcGozQnA0VGY5YjV2SDZpUDN5TFRQNFZwTFVEbTJ2RXVoX193bnFZaGNO?oc=5"
+          },
+          {
+            "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+          },
+          {
+            "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFrU1pmd0Y4N3JSanpIN2ppS05BSXVwQWJVMlJwX2lLVEVEemZabXNwbUc4dFVhVzBXb1pMcTVnSUhoaEJQVjJwSWNkMGhGN1RsaVZpbTc0Ym9kS0huYlVndE1nRWt1aTJsNmk1aXBFZ2hkZi1xVjZScjFJalFDaE9kelJKR2luNjZTN0d5SmpZUVNBVmFLaWZlTEhQeHR1SGJmV1RmajNXWWtOLTBFMWlqVVFPVmRtTWJyZWtOWmxGUQ?oc=5"
           }
         ]
       },
