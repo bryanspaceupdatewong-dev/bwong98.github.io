@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T00:15:38.918860Z",
+  "generatedAt": "2026-12-08T01:15:44.879298Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 458.57,
-      "weekAgoPrice": 487.20001220703125,
-      "percentChange": -5.88,
+      "weekAgoPrice": 492.8500061035156,
+      "percentChange": -6.96,
       "flagged": true,
       "news": [
         {
@@ -27,53 +27,53 @@
     {
       "ticker": "NVDA",
       "currentPrice": 130.87,
-      "weekAgoPrice": 152.5500030517578,
-      "percentChange": -14.21,
+      "weekAgoPrice": 150.49000549316406,
+      "percentChange": -13.04,
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM3FHeGhrZHB6VGZhU1JQWGVHMG5mdFJCaGEwNm1Qc0d1Q3dXN3cwOFQzRDVzWkJTSXFOMUUxUTktb2FZTUJaaTFrY0VmRno3SHVQREhaVkVTWW5nR3pkNHozSk5VMDZWNEY0a3JRY3h2Y3RDUE0xR0NkbGV4U215SU1xYVM3RXhGVTRnTkg2ZnFTNlhVdGJmVEpISk51MllCbnViZnVGbXFjdWJxbWZFODNDVzE3dGdfQUQzRlBlcTFxTjRVRHRoX2Q0ZVBkUmRmdWZRYnhDT2JYUmJsUUFRcEpGOG9fS1l0WmNGbi1PNF9ObUEwbUFqNG9CMVhBNENQWmt2eUF5UjdFdw?oc=5"
+        },
+        {
+          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014 NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5"
+        },
+        {
           "title": "Is NVDA stock a buy? - investingLive",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5"
-        },
-        {
-          "title": "\u2018It\u2019s Probably Not Too Late\u2019: Trump Eyes a Stake in Nvidia as Polymarket Puts the Odds at 50%. What It Means for NVDA Stock. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbld3dkN0cVVDb0J0MnlGemxiMHM2MWhaSWo2Smx4Z1pBaEJQNmlrWXQyNjNaYjFDU19BbDZZNndGZi12d3owYlRSaWZUQ01EOTNuR0JoaVg3bG9feXJZd1VoQVMyLTk3UWVIdjhjWmZQSm11Y0N5OGc4eXI3ZFBBTkU0Z3JTN1B3MmQ2S1A2OG5mT09URDF4OEpXZ3hGOTZoUTNRd1lEQTI1Nk9XMFNTU1dQX1lSS2JLdDBxRHNXeEFJR3JkajRDWWYzRWlPd3JZazJzNzlwb2F1TEhSQS0xWTdQZ1hXWFEtX0VUYU9ucDRTaFE?oc=5"
-        },
-        {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.61,
-      "weekAgoPrice": 4.710000038146973,
-      "percentChange": -2.12,
+      "currentPrice": 4.62,
+      "weekAgoPrice": 4.699999809265137,
+      "percentChange": -1.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.32,
-      "weekAgoPrice": 7.489999771118164,
-      "percentChange": -2.27,
+      "currentPrice": 7.34,
+      "weekAgoPrice": 7.650000095367432,
+      "percentChange": -4.05,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.1,
-      "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -0.9,
-      "flagged": false,
+      "weekAgoPrice": 1.159999966621399,
+      "percentChange": -5.17,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.3,
-      "weekAgoPrice": 1.2999999523162842,
-      "percentChange": 0.0,
+      "currentPrice": 1.29,
+      "weekAgoPrice": 1.350000023841858,
+      "percentChange": -4.44,
       "flagged": false,
       "news": []
     },
@@ -118,5 +118,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
