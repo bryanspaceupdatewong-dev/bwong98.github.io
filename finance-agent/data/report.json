@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:15:49.916321Z",
+  "generatedAt": "2026-12-08T04:15:39.286183Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -47,49 +47,54 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.6,
+      "currentPrice": 4.56,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -2.13,
+      "percentChange": -2.98,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.3,
+      "currentPrice": 7.24,
       "weekAgoPrice": 7.650000095367432,
-      "percentChange": -4.58,
-      "flagged": false,
-      "news": []
+      "percentChange": -5.36,
+      "flagged": true,
+      "news": [
+        {
+          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.11,
+      "currentPrice": 1.1,
       "weekAgoPrice": 1.159999966621399,
-      "percentChange": -4.31,
-      "flagged": false,
+      "percentChange": -5.17,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.350000023841858,
-      "percentChange": -4.44,
+      "percentChange": -3.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.44,
+      "currentPrice": 1.43,
       "weekAgoPrice": 1.399999976158142,
-      "percentChange": 2.86,
+      "percentChange": 2.14,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 0.95,
+      "percentChange": -0.95,
       "flagged": false,
       "news": []
     },
@@ -103,9 +108,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.350000023841858,
-      "percentChange": -6.67,
+      "percentChange": -8.15,
       "flagged": true,
       "news": [
         {
@@ -127,5 +132,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 5
 }
