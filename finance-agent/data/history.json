@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T01:15:57.461040Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 467.11,
-        "weekAgoPrice": 496.1300048828125,
-        "percentChange": -5.85,
-        "flagged": true,
-        "news": [
-          {
-            "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZXI4N3BFYXNMbl91TUNlci15Q0t1elgzOUh4ZzlDQlVtNE9kQmRvWDFEQU9kOUEydjFUYl9fbWs3S1IxYnNFdU9rS3hSckh0TlRRZGl2Tkpwbk9xNEMtZXhSLVRLbkVzbDdXOThYZWkyTk9QXzNkOTNEdGRWSUpydHE0dF9pRUpmdVBnN3JSemNMU1h0TGRtTkxlSkYzSDdyREplREdyaHFOZXpTNVhwQlpLdWlFamRKOFljWGNFT05SRWg4YU94VTJ1YzRjMHFZSE1DTTVGbWtfeDJ6b29TUF9objhHZk1OMWhYaTUxeHFoN1oxSDgzYTFyNl8zb2ZzVEpZWnpMSzV0WGFoaFI2aDBPb1NWblU?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHdGWnV2VGE2NzlyRDVWaF92NFdjTzc0N1E5eHEwMExPQmI1VWhGamdrNTFfVDA5MzZwYnBGOE5tU3pJRnVMYVlaLVlrU21FTldKX0ZDZ0VDZkQtWG1maWdPay1ZdVE1YnY1Wk1sZ243Znd0dzNZdEcyc3dvTGR5NTNQTUJLb1o0T3c?oc=5"
-          },
-          {
-            "title": "Microsoft Paid $7.1B for Nokia Phones; in MSFT Stock, $84.8B - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hTUHQxc3d0NnBMaEtPNU16Qi1FN1cwLWlRUENueTFBdG5wV2hSWVBuOWFZMjNQY1czT296dk1GSVdRNGc4aTJIWnREcThmVnRDSk1ucXhkVUpLdlByUGx0Sjd0cUNIbUs0aW9adnVHQUwxYnpmV3Bpa2poLTBOQlNPTUJweDlQb3NZZA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.71,
-        "weekAgoPrice": 0.6650000214576721,
-        "percentChange": 6.77,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T02:15:42.524765Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2866,6 +2831,88 @@
           {
             "title": "Nvidia and the Stock Market Are in Dangerous Limbo - Barron's",
             "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2VMSExZSWxjOGVUaDhQSTVNdW9TSV9XcWVCYWN3aEFtUU82ZWE5NTdoX0wwdmtOWFdhbUlDdmQ1R2kwVjVmZTVGNEJEQTZuLU1pMUthOVhJTzlGN2pRT0ZSNGpheDhEUTIzZ1NXdF95RmFPSlh0QTRyRk8tU2R2UQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T14:15:37.814099Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.57,
+        "weekAgoPrice": 487.20001220703125,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft President Brad Smith Says \u2018AI Is Evading Human Control\u2019 \u2013 Proposes Limits On Development And Use Of \u2018Dangerous AI Capabilities\u2019 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWWtORllzY2J2S0pvTTJtUXM2UkpaYjdMeHV1YVYyQXpuUTNDd0djMGg3WmxNUU90M3NYN3I5YnFoSlVMdUhEd1EzUUVfMExEU3FJUDBoaUo4dFdjUndNNVlSQWhfTjY4bzFPcGhDQmRKRm42QkFiT0E0MzY2bmdLdEREbWprN2JEZFFCRFUwWFJ6TGZvdFBOUlRVekxyTjFQT2FXYTlwOFI3NFNodlViSkNXTGxJN21uWlBRWmM1X3lTVWJqVm13TlNRb3RoTlhfakRXam5xUFY1Y3Rlc2xDaGQxY25CZURsb1MzNGhHbVpqWWdWNnB6QjE1QlBXcUkyOS1VXzE0X1g3clhwTnJaTG5OR18wYjhKZ2RvSQ?oc=5"
+          },
+          {
+            "title": "Why Microsoft stock is up in premarket trading on Tuesday? - Invezz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRBQ1VscVFMWDZYNXRBc0lVVWVveEtBTjBZSEpQd3EtS0RXNWJKdHhKTml3OERqNGtOQV85UHI2VGZPQkNUT1dUYmFBX0ZzYnhSTUdjdHg2aC1vc3R2NXR6YWpoZDJqSVNYdnlFMHpENExKMUxvMXVzanBlUEFjNVVxd1Nnb0oxR3RtX1lubnRpMXFseEdjSQ?oc=5"
+          },
+          {
+            "title": "Where 3 AI Stocks Stand as OpenAI Revenue Stalls Near $50B - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZTNNVUdWUm1zcjNsYlZTWi1wVVpSanVpbXZUYXFaUWRqdGwyaDlIR19HOW1Mc2hFQktseXlDZThKNmJLcC1SSkJFZlIwZHVXdHRNMmpBeUZROW9rd2tqRHRsTGs5N2hVRWxJYm9XYU9fVl9I?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 130.87,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -14.21,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5"
+          },
+          {
+            "title": "Nvidia Shares Rise as Investors Embrace Extended Trading - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzlfR2UyZWgyM1k0UWxDQUJLamdtZEZRYVJDSHI0M1hvVjA1cmdFLXNCWm9CMzg3NXY1NU4wbjdoVEllbnF6TEl3SnQ4UUo0dThWUDFudlhvTTZLdHdmcVlaN0Z4R0EzOExDdkRGT3hqSnA2dE9aaXJ5NVB5aFptZnk3ZFJ6WVR5STlKRTBFYk4zWDBJMWVkYUpDNkVnSE02V1E?oc=5"
+          },
+          {
+            "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
           }
         ]
       },
