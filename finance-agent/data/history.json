@@ -1,70 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T21:15:50.383339Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "3 Nuclear Energy Stocks to Watch in 2027 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVnFoMXpoeDdybHlsZ2ducWhZdElpYkpxRjQxUWFlRTB1MTNaQzdQT3JNVl93Z1BCUGtZZ3hOQVFhSGJBU1pxblYxdGRvQ1NYMjkyRXMwVV9NejR2RTdncjdSR09JRldQQWdkaFdMc0Y1dm5KWUNvX0F6bHdRaV8zQkJWMmoxaVY1cDZ1T0x1QmRnbHk5VWFIYXVPcEFIUlBKZE9pTnhRYVNXb2RQYkNsTVBsaDl5ajBOd2M1cmw3TEdxdDg?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Plunges: What's Going On? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnRYVWVWMHVfcFVuRXR5aFRnb05iQXVIRl9kTlNrUWt4cmdSQ1dkQ1hQLVlCTHY1SFBLeTFVOXhsTEFQbEItSDNtbFBUc004ZkZVTHBZUGQ5UkVKVGhiLW93M3dOLWxBS2dfcGE4WmJUaWlXOWQzOUJfYnNsLUpWampDOTZnSm5tMEFoV0kzaFcwRktJdEpPVVl5MkU1WTlr?oc=5"
-          },
-          {
-            "title": "Bill Gates Unveils 7-Step AI Plan to Protect Americans, Urges Congress to Act - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0RRY0JOUEs2Q004TW9MUUdwOUJuTm1YdXd2dGJMdEJlZU1fMUFBOE9NdEhfTTFVOE9sV3hFZG5UU3BNUkZWTG03VFY1eF9fTnd6MnZVbEpjLXdPRy1lMW1WQlE3dHFmbThHZGYzTjFoWXBPVDctSEJNS3ByMDdaOUpvSTFpMVlzSHJMSDFBMHdZZEZXVzBRUjVoNk9wdTUwZlE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjJhUHNiT1FPUDBsQmhIdU1CaDFrMU1NQ3oyRFlYbDZFRW5MTFJkSUF6c1V4dVdrSFQ3QmxxRlFjWGs5cnhJcmx1R2NCRENOUDg0a251c0VrRGxpQWMzaDdWSmZvMmZkR1paSUxESmFON0s2RmEwOTl3Y0loZFJyUTdGQVk2OFRheFNnelNzZEhxeFlIZVhMRVY2dE1ZWk0?oc=5"
-          },
-          {
-            "title": "Why Is Nvidia (NASDAQ:NVDA) Stock Plunging Today? SEC Filing Delay Fears Deepen AI Sell-Off - Stocks Down Under",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UWnhERWpjNVk4LVRiaXNOS2JOTDVweWlwQnNXTFY3Nm5KZF9LV1RUdV9JcHNfUW40NUo3MWtHcENfS0hwZWVzbFdiSld5U2lFOWlDWHdMcEd3NURFeGlDR2UwWjRoWkVUbnVsclotWmI2dWlTamczNTh6SGo?oc=5"
-          },
-          {
-            "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmRndmp2NWRXdGVRVi1CN2paTndRMDlBV1BUbnBLSE5TcnBLa3BSX3pjalozSlRsMVFzbGp4dDJTN2hDWDNTalBFbS0yYzBJV1FFb3o1YmNqYmpMQUNfZ0VaYV84Q3ZlbHY5VTh6UkJfWFMtUi1YX0k2ellMTXktYmJWazk3ekEzMFVheVlMXzItd3laUWFfWkE4S1BFelU?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.23,
-        "weekAgoPrice": 0.2150000035762787,
-        "percentChange": 6.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) stock major holders - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbUNKaDRlUTh1X0xhSEVLdnB1SHZtazZ0RXM5VjlqdmY4ZzhrRmRNVTVIYVhPM1dKcTZEYUlJOFJsM2VEbUtlUUpXV1NUWmIwelFBc1E1Q3dpamJWYmtnTA?oc=5"
-          },
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) stock historical prices and data - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wQ3NTc1ZIemRNUXNkaVFpVDlzbFJ3eDUzRFhqZVBrQTRfSHJUam4xR0s3NXNISVFBOGI5Y3VUd1B5QmdYRml3eE1DZlRob091RHllYm0tRm93X05LZVlQRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-04T22:15:51.487506Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2935,6 +2870,67 @@
           {
             "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-08T22:15:41.046721Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Price Forecast \u2014 What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5"
+          },
+          {
+            "title": "Nvidia Stock: Hold Your Nose and Wait. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5"
+          },
+          {
+            "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
           }
         ]
       }
