@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:15:47.837646Z",
+  "generatedAt": "2026-12-08T06:16:10.217453Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1ZwU2trazFJU1lpSnJHcnJGTWZFYThnZXVKNGRjZUtvNGV1MHRJeWZYMTZlbU5RSnlMaVVhVWl5dXowVDdDUnlvT1RHWWpLemxnLWtieTNHQUg0eHlhVzd4dkdJNFMxRGVodEpCN3BuNjVmZlNmelJ4QlNsY1ZyREU4dG8wY2l1MW4yVVBfMTdNdU1S?oc=5"
+        },
+        {
+          "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGRlX1M2dzNJM1JzS2ZudjJCcm0zWGV0Rm5TSDdrUzBMaDdZMkc3SDVmdE9WYlpoa1hmZkZ5bW53Y0g0ZTNlb2Ftc2NTRks1TUhnVWZlb0ZYbEtGUTZGdHJsTHp2M1B6aEpmNUNDc3o2dTdMcWxGSEc5M2gtNFI0Qk55SmNGN0ZZOVlycFFoZ2xObUk3X1NVaVNJdy1XbVpHaWc?oc=5"
+        },
+        {
           "title": "Nvidia directors mull further delay in filing earnings report, Semafor says - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5"
-        },
-        {
-          "title": "Nvidia Stock (NVDA) Falls 5.7% After Late Filing Notice (Dec 7) - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bFJIZXYxd25wM0Z5SmcxTC1QLWd4aE1INXh0OVppampCUTFoeUlRNHV1OHlVcmVrLWMtb2tQVV9VdjdHUkxzREFRRXFBYTJBNEMtbHBQUl9ENEhaZ0ZydkFTcnpXV2h2cFZfamx6ak5Ubkx1TTNKZEVvYW45b1k?oc=5"
-        },
-        {
-          "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVpkbURSLTh1dTlLMVVRc3RtN0VDUnBsZXpFUW40Um1WMWkxQUNRUFNxTTVBWXVwM3pIZG94NEQ5M3NnRkV5ZHVKaUUwblNuR2NabHJvZnNfczhRc2JNeGMxWTJYNUEtU2FJclNmZ1JHdzZsWU4tLWV0amR4OEdiLXJldlNZemlIckNTRTB6dWlIRVJOUC1RQXFWcFRTMUZV?oc=5"
         }
       ]
     },
@@ -60,6 +60,10 @@
       "percentChange": -5.49,
       "flagged": true,
       "news": [
+        {
+          "title": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
+        },
         {
           "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
