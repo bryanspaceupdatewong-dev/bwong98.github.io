@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:16:08.055253Z",
+  "generatedAt": "2026-12-09T08:15:37.072475Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,64 +19,64 @@
       "flagged": true,
       "news": [
         {
+          "title": "NVDA Stock Could Follow Apple\u2019s Playbook, Gene Munster Says \u2014 Even 85% Sales Growth May Not Ease 2028 Fears - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmRYbkdwcXlCTm5naWlKZktyaUd2UlUwM21PZ3Vrdm45dzBlNm1GLUJaTDV5ZlREQVk2S3I0SWpWbkYwMjFYQlVsX1JldlFDbWNVWFBDZTNoVjFhcTlsUE5TTVJKaHU2bDVveGw5TGExcFdTUk5wWmllT1pXcVFHWF9CUk56bll3X3JlaFd2TFd2WTBzY2hKUzJVclY?oc=5"
+        },
+        {
+          "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
+        },
+        {
           "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5"
-        },
-        {
-          "title": "NVDA: Nvidia Stock Slips Below $130 as Critical SEC Filing Deadline Arrives - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOXo4UlNzQzVtVGNQay1TX0l5RzZvUkdPbWI0VHZBS2Z5bVhROVF2SzVhRG9zRUJ4UEwwMDY0ZlIzUkhucHpNeUF0ZjduMld0RDUyMW9kSl9FMHNnX3ZVbU9UVXpKNTdIYlFYUS1XRUV1ZkluNGdHbXM4aTdtLVlrNkxfckItcmFMVDJ3RlFjRHk0alduNmpQVms1RzJsaFNVc0UyRGlNNlZBWndGd1FfUkZ4cThyTWg5bUNIcjhyUDZBN3lDUUNMMUN2dHdENEIz?oc=5"
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemo1VDhlQnhRckZOQ1dEU21qcDh5NGFIMkViU3hSLXlka1VPTlB2R3F5ZTBGUkxVVkxxZWFsb2lva0Q4QUZXOVlycm1uclpoem55Qzh2dFdRUC1Bc19uMVhEa1owOEJVQlc3UGsyemRNNzNsdjMyRkRRSmd3bGl0b1RDODNzcjZVX2lvbmJvVURhbHltSE82Sw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.54,
+      "currentPrice": 4.52,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -3.4,
+      "percentChange": -3.83,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.2,
+      "currentPrice": 7.18,
       "weekAgoPrice": 7.599999904632568,
-      "percentChange": -5.26,
+      "percentChange": -5.53,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -5.26,
-      "flagged": true,
+      "percentChange": -4.39,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.3300000429153442,
-      "percentChange": -5.26,
-      "flagged": true,
+      "percentChange": -4.51,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.399999976158142,
-      "percentChange": 2.14,
+      "percentChange": 1.43,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.02,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.059999942779541,
-      "percentChange": -3.77,
+      "percentChange": -1.89,
       "flagged": false,
       "news": []
     },
@@ -90,11 +90,16 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -7.58,
+      "percentChange": -6.06,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Price performance - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5341.KL",
@@ -105,5 +110,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 3
 }

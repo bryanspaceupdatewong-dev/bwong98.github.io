@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T07:16:06.412946Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
-          },
-          {
-            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHotVXl6MC1yRl83NG1xb3FIVmhBT3FzSVQ1RmwzVXBoM3daNFFVdUFfTkYyWHc1RlBaRGpLZkNUNE5Hc3dEUW9hbTdsQk9SMWpwM05SbVluOWVfWnk0Qk9sYkhuelNZekdvdWNyRmhWSDRLSmlkVW5LNmJ0bDQyVlljVnhNRjgxVzBCTW9OckFmSFo1QkpmZWxRMjlGYXcxNzEzcTdoVndZaU1rX3lsOHE3blJrTEJmdFZ6b3Z0LVhyUF8xSUJkczNRMmRPb0VkTVpXWUhrMFZ3OXc?oc=5"
-          },
-          {
-            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2E1OFpKcTB0ZWNMS0ZfRUx1WmpTaF9rNE1qeXh3VkUzczc4c04xMURLQmRSLVhSb2JoMkdXWjJwcjBiX0NfZjJkV3FNNjV4dUNKamk0NHVEYnNlMzcyTkh5dVlrX05GVWhFcXJRZlJCRGptaFR6NW9xZGZ3SWljZVpNbENqZTFFZnlLakE2SHJqVDlVRko3cC1zT0RXWnl0?oc=5"
-          },
-          {
-            "title": "NVDA: Nvidia Stock Extends Selloff After 8% Plunge on Delayed SEC Filing - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNREVJY1h1TGE1cHBjUS0tTUxDamVpWFJfUFREenU4R0xmSUg4RWJWUTNFVlZNYU5teTh1SWZpTThGNHdTQlctSjlrQng4NjhDc0hOdXZKSmlnUmZMN0kzUlZvbXRUZXl3UVE4VFVyTGhMMlV3R3lETmRORmphRGUzTVRfekdvbThwT1NfS1l6d3ZCZlRBeGtsYkxPWGJpTnBUTVFYSzhEalE5MXFPajNwbk5KZC0wcDd5OUdFTWV0WThHUHdNTTlmSkcwaEs?oc=5"
-          },
-          {
-            "title": "Is Nvidia A Buy At $139 Before Its Report? - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkcxeE9PUjNIUUdpNTdHZTkwQ3lVeE1CTTZWRndvOUJ3M1J3ajFIazFGenlwemlYVGotaUs5dEU5VG1VTnoyOExEZ3QtR1ozc2U4RkZfVWduXy0wZkJaMHcyTTkxV3NnTnZnUW9QeldWTWEteG1DUnVLV0oxUnZGZzBGdUN6TEItTkdaQVkta1dkWnoxNmFIbVVJQWd0V0JmZEtZ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T08:16:10.676247Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2885,6 +2837,54 @@
         "percentChange": -7.58,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T08:15:37.072475Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA Stock Could Follow Apple\u2019s Playbook, Gene Munster Says \u2014 Even 85% Sales Growth May Not Ease 2028 Fears - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmRYbkdwcXlCTm5naWlKZktyaUd2UlUwM21PZ3Vrdm45dzBlNm1GLUJaTDV5ZlREQVk2S3I0SWpWbkYwMjFYQlVsX1JldlFDbWNVWFBDZTNoVjFhcTlsUE5TTVJKaHU2bDVveGw5TGExcFdTUk5wWmllT1pXcVFHWF9CUk56bll3X3JlaFd2TFd2WTBzY2hKUzJVclY?oc=5"
+          },
+          {
+            "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
+          },
+          {
+            "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.18,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.53,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
       }
     ]
   }
