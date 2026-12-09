@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:15:37.620378Z",
+  "generatedAt": "2026-12-09T05:16:07.545201Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,48 +19,48 @@
       "flagged": true,
       "news": [
         {
-          "title": "Futures Fall With Fed Decision Due; Trump Makes This Demand - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5"
+          "title": "Nvidia Stock (NVDA) Falls 0.8% for 5th Straight Session (Dec 8) - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kYm9aMEgwYjlpSE02S2k0WDVSckxwZWpnRURuZG4yckhfazVsVnlzX3Vja3JOWmt0Y0ZFVTJnb3RtVm8tY0lXUXJJXzFYZ3ZQSU5DbXFyUXQ5NGxtSEFTSVhmdEIzLU1SSGZiZ054Nk9KS1VVaTZLUFBzSXBIc1E?oc=5"
+        },
+        {
+          "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5"
         },
         {
           "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
-        },
-        {
-          "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.54,
+      "currentPrice": 4.53,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -3.4,
+      "percentChange": -3.62,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.24,
+      "currentPrice": 7.22,
       "weekAgoPrice": 7.599999904632568,
-      "percentChange": -4.74,
+      "percentChange": -5.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -3.51,
+      "percentChange": -4.39,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.3300000429153442,
-      "percentChange": -3.76,
+      "percentChange": -4.51,
       "flagged": false,
       "news": []
     },
