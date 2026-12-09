@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-09T20:15:44.102463Z",
+  "generatedAt": "2026-12-09T21:15:45.121434Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 456.335,
+      "currentPrice": 457.89,
       "weekAgoPrice": 476.5400085449219,
-      "percentChange": -4.24,
+      "percentChange": -3.91,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 131.05,
+      "currentPrice": 132.82,
       "weekAgoPrice": 151.72000122070312,
-      "percentChange": -13.62,
+      "percentChange": -12.46,
       "flagged": true,
       "news": [
         {
+          "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeF9HSFQtR1FvU1Zxcm9kTWVSajFUeDcwZnFZaUl3Z01hX3BHUXdzdF9acVJSQTQ1Q3R5ZGRSZW02cVl6X1ZXVWJESm8ta2ZSeXVTeUhtSFF0bFNFRXlET0xwYWFwTE0tSHlXRUduSWJGeWFDSy1QQ2xqY09LWU5TR0NBcHFsaE4yTlBjTGtFbUliaTBUQlg5cW95RmJYbXhONG9ueGNlelVvZXFvUXFwSlhJQnB5SjQ2cnl3Z1BOeXNqTVlVVDF6b1VQYncwbHFjUVlxZUJJeUxpeXc0d09hcQ?oc=5"
+        },
+        {
+          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
+        },
+        {
           "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5"
-        },
-        {
-          "title": "CNBC\u2019s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjhxdzM4RkFoUXVPOWRNdFBvSmwzQ0lacHlHVXhCTWE5SFE4bEZ0bEVlV1l4cHd0Nk05QUV5cEpVb296am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3?oc=5"
-        },
-        {
-          "title": "Own Nvidia At $130? Its Profits Haven\u2019t Moved - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3p0NVA1UzVZcFAxODZuWHNKNkItVk1JSjhSajBJM0s1XzRCMW1lR3prNGdaTlo4eURrWUFmX0gzV2lHRi15WUtzNW1pYUI4aDkzd1pBelJ3SlYxZElfTE1Hc3RGRkxyTmtwYXNuOUg0MmdIX1JXTmx5MzNYb2RmalBmMkN1MjU2ZlB5bGVHeXJ6eFh3YmYwNExMT0J2enE2R1p6OUpLVQ?oc=5"
         }
       ]
     },
@@ -94,12 +94,7 @@
       "weekAgoPrice": 1.350000023841858,
       "percentChange": -7.41,
       "flagged": true,
-      "news": [
-        {
-          "title": "Price performance - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5341.KL",
