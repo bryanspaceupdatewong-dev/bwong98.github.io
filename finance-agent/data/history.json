@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T00:15:47.730274Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
-          },
-          {
-            "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
-          },
-          {
-            "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
-          },
-          {
-            "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T01:15:59.303067Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2950,6 +2902,46 @@
         "percentChange": -5.17,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T01:15:56.042205Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 152.5500030517578,
+        "percentChange": -14.87,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
+          },
+          {
+            "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
+          },
+          {
+            "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5"
+          }
+        ]
       },
       {
         "ticker": "5352.KL",

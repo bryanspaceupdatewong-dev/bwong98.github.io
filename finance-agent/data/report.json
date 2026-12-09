@@ -1,71 +1,66 @@
 {
-  "generatedAt": "2026-12-09T00:15:45.180979Z",
+  "generatedAt": "2026-12-09T01:15:56.042205Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 476.88,
-      "weekAgoPrice": 475.4599914550781,
-      "percentChange": 0.3,
+      "weekAgoPrice": 487.20001220703125,
+      "percentChange": -2.12,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 129.86,
-      "weekAgoPrice": 156.6699981689453,
-      "percentChange": -17.11,
+      "weekAgoPrice": 152.5500030517578,
+      "percentChange": -14.87,
       "flagged": true,
       "news": [
         {
+          "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
+        },
+        {
+          "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
+        },
+        {
           "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5"
-        },
-        {
-          "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2J0UjNPM0J5eXd1NFEwOXgzTUUxcnQ2NnVRY05yS3VQMmI5S1JWeU5Ic3VTaXRSTm1nUWpPdk5UVDRpVERRWndPblktX1BDS3dxMFZDZ09PbldwN0d5eUJ1cnBkSHJXTDhZYTFxcXl4amxNTWp4dHdmZjJsVkkwMEQxdmx0blRCVjQ1TTEtZTI3TzlYLWlpZnJn?oc=5"
-        },
-        {
-          "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.56,
+      "currentPrice": 4.55,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -2.98,
+      "percentChange": -3.19,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.23,
-      "weekAgoPrice": 7.650000095367432,
-      "percentChange": -5.49,
-      "flagged": true,
-      "news": [
-        {
-          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 7.599999904632568,
+      "percentChange": -4.87,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
-      "weekAgoPrice": 1.159999966621399,
-      "percentChange": -5.17,
-      "flagged": true,
+      "currentPrice": 1.11,
+      "weekAgoPrice": 1.1399999856948853,
+      "percentChange": -2.63,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
-      "weekAgoPrice": 1.350000023841858,
-      "percentChange": -4.44,
+      "currentPrice": 1.3,
+      "weekAgoPrice": 1.3300000429153442,
+      "percentChange": -2.26,
       "flagged": false,
       "news": []
     },
@@ -79,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -0.95,
+      "currentPrice": 1.05,
+      "weekAgoPrice": 1.059999942779541,
+      "percentChange": -0.94,
       "flagged": false,
       "news": []
     },
@@ -108,12 +103,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.7,
+      "currentPrice": 0.695,
       "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 1.45,
+      "percentChange": 0.72,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 2
 }
