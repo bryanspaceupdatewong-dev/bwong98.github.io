@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:01:16.030629Z",
+  "generatedAt": "2026-12-09T02:15:56.841666Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -23,12 +23,12 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
         },
         {
-          "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
-        },
-        {
           "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
+        },
+        {
+          "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5"
         }
       ]
     },
@@ -42,9 +42,9 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.19,
+      "currentPrice": 7.18,
       "weekAgoPrice": 7.599999904632568,
-      "percentChange": -5.39,
+      "percentChange": -5.53,
       "flagged": true,
       "news": [
         {
@@ -63,17 +63,17 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.3300000429153442,
-      "percentChange": -3.01,
+      "percentChange": -2.26,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.42,
+      "currentPrice": 1.44,
       "weekAgoPrice": 1.399999976158142,
-      "percentChange": 1.43,
+      "percentChange": 2.86,
       "flagged": false,
       "news": []
     },

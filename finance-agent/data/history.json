@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T02:16:01.791718Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdTEzbVgyRGxQUm9WMjlzR0NNRTJlY0ZhS0xhMWVDczJua0hCZEszWmllMlJSU29NTXBvTW9Tc2JvN3lWUEtVcmlnbnc2a2N5TFlMdjN1clNldEotMUM0MS1oYlZ6Uk5RM3NHSkpSdDh3MlZHcjBCT2VVd0JhbkNiMnFLbHFlYVFhd1J4dVFCcm52NzMtZmxtaGRIZ2pyeDJTSG1ITHJwencybFRZQjdNS0pqVGNObDBKNEd3RnZjd19rS0gtR1h0aTk5Y0NJeHZNUFFlWjhXeDF3b1QzaTNlSVVYbG9ZTWJoR3g3OTJGV2trYXktVVl6MkFtNXVHek8xaE1QUEpaUWJwcXhaSUNaV0FOT2xDdTRZMnRtQjZsdGdmM2ZF?oc=5"
-          },
-          {
-            "title": "CRWD reaches $330 before MSFT gets back to $484, and I'd bet on the order - Quantisnow",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzBIcS1MSjRnUlVSWU94dVFlME9ZdmgwNEJGZDl1SG0tY21SeTJndnVhLXM0VWc0d0g0bDRqUS1ia3A4eVBtUFNRRVVnVS1NZ1pDaVhoU1hMMzlqdVBycE50VEI5SEVoSlRMTkE3RDFDRkxyMFc0blp0UGxuRFBrMC1YZVNUSFM2MG9aXzlWUUZzdnRjdHk5YVVseEpUVVJwM082RlNkLWtpMVU?oc=5"
-          },
-          {
-            "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5"
-          },
-          {
-            "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Investors Should Be Preparing For More Bad News - Forbes",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T03:15:53.901164Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2940,6 +2892,59 @@
         "currentPrice": 7.19,
         "weekAgoPrice": 7.599999904632568,
         "percentChange": -5.39,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T02:15:56.841666Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
+          },
+          {
+            "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
+          },
+          {
+            "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.18,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.53,
         "flagged": true,
         "news": [
           {
