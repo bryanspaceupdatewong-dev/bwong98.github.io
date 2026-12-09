@@ -1,58 +1,45 @@
 {
-  "generatedAt": "2026-12-09T12:15:49.611487Z",
+  "generatedAt": "2026-12-09T13:15:37.517792Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 476.88,
-      "weekAgoPrice": 475.4599914550781,
-      "percentChange": 0.3,
+      "currentPrice": null,
+      "weekAgoPrice": null,
+      "percentChange": null,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 129.86,
-      "weekAgoPrice": 156.6699981689453,
-      "percentChange": -17.11,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5"
-        },
-        {
-          "title": "NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDNUYUVzTXhuaUk4TXU2aEg4Sk4wWE9hQmEyZzdwa08tRHBHTl9UbjEydi1za1pQZWJSME0tSkR3VThnZGVXdjJLRlJ1d3RsZnZZZThRc1VCUDE0V3VrZ0VtZXA1dzUxV1VBWHZYR01hY1N6UFExZzEyNTU5TExEY2NCcjVPbk4zeFVDeWdyZW9SUmNBWjlodjlqeGFGMGhm?oc=5"
-        },
-        {
-          "title": "Nvidia's legal headache may only be beginning: Expert - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0NzV3NrS0g1V3o0bm1rQXp3WExQbktucG9qSHlaSDRhT3FkU3hDbGdMRVFiTGdzRWlyR1VqZy1QZEQyMmZtX1JqaHVubG52YjJzSmswUVZpLWJ4dVozUDZkdjk3WGg1WFZqa1VneEtLaFl3NUk1dEwxN2x4TWxObTNYMDA1NWlUWGJvWU16MnVaUkRIY3RmblBjU3NUV0NoaF81aElTbTZnTURu?oc=5"
-        }
-      ]
+      "currentPrice": null,
+      "weekAgoPrice": null,
+      "percentChange": null,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.53,
-      "weekAgoPrice": 4.699999809265137,
-      "percentChange": -3.62,
+      "weekAgoPrice": null,
+      "percentChange": null,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.16,
-      "weekAgoPrice": 7.599999904632568,
-      "percentChange": -5.79,
-      "flagged": true,
+      "currentPrice": null,
+      "weekAgoPrice": null,
+      "percentChange": null,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.09,
-      "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -4.39,
+      "weekAgoPrice": null,
+      "percentChange": null,
       "flagged": false,
       "news": []
     },
@@ -66,9 +53,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
-      "weekAgoPrice": 1.399999976158142,
-      "percentChange": 2.14,
+      "currentPrice": null,
+      "weekAgoPrice": null,
+      "percentChange": null,
       "flagged": false,
       "news": []
     },
@@ -110,5 +97,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 1
 }
