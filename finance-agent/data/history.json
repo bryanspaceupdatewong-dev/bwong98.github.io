@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-04T23:16:19.177229Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Prediction: 2 Stocks That Will Be Worth More Than Anthropic 5 Years From Now - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWJxYkYxd2NPMWkyZk5GSUMzV3RuRVJjaWR1Ymo2RjVSaEh2Ti1LZm5PYmpENE9DVlE2aC1JZ2xZMUhfM0pmdkZvdHhfRF9WMm02X2todS01WHdsYmFhWkx0TUl2bjNNYVBtUlo1MlYwNm44T1N2SlBzcDh3alVpcEFJM21vVnFNdm9BdjU1ZUxsNTFHWnFkVWNCZUJsSlZFbzd1czR0NC1wak92RjBLSnhNazl2dXMtWmc?oc=5"
-          },
-          {
-            "title": "Nasdaq slides 2% amid OpenAI concerns but holds steady for the week - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTV0RERzRUczTHJ4NFVyOE5vRDQ5MG5IemlNblRWNlU1U3NWcTB5TVM2UEwzeU05eEFKenFQX21QWW5RNzNVYnJRcUxpV3pFa0pEaUYyeGNuT1l3ZzBLZzhwdHhpZUNVeV9vaWQya2Nvblh5SUZlUzhyZjA0UmM2aHNqM1BkVjQxb2VRaUJWYXZsR0o1MU15X2VaTzFEdUdVRjdaTzFzdw?oc=5"
-          },
-          {
-            "title": "Dow Jones Top Decliners in Today's Session: NVDA, MSFT, NKE, GS, GOOGL - ChartMill",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlIwd0pfd0NKdTJ4UzhqdTJnV1hqUGpUNFdfOUpIQ0lfc19rUTRXbWc0R2FFWDUtMTh4TW9TbGtLdlpObGlaVl85MEN6ZFVES1pyTUo5M0NQWi11Y29rYWFGMWRCVV8zSjcxaFU1bVN3bW0tTTdyQjF6bjRGRG8xTWVBOU1hSnplYjBfM1hoNmh0Y0hFUUNEZU1zX21PUnpCcDhrR0lZd3luTlhSbWtYWi1rLS0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols - MarketWatch",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5"
-          },
-          {
-            "title": "NVIDIA delays quarterly filing amid Huang probe and control failures - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing - Investopedia",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T00:15:47.730274Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2948,6 +2900,67 @@
           {
             "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T00:15:45.180979Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5"
+          },
+          {
+            "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2J0UjNPM0J5eXd1NFEwOXgzTUUxcnQ2NnVRY05yS3VQMmI5S1JWeU5Ic3VTaXRSTm1nUWpPdk5UVDRpVERRWndPblktX1BDS3dxMFZDZ09PbldwN0d5eUJ1cnBkSHJXTDhZYTFxcXl4amxNTWp4dHdmZjJsVkkwMEQxdmx0blRCVjQ1TTEtZTI3TzlYLWlpZnJn?oc=5"
+          },
+          {
+            "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.23,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -5.49,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.1,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -5.17,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -8.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
           }
         ]
       }
