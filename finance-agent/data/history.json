@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T23:16:02.787631Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Dec 2026 452.500 put (MSFT261207P00452500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWGxrQlJ0V3g4ZTVUSGQtWlFxNHJ2WWxNY0puOHpDZWtjUWtJOTFvbXZvb0QzemdiRDZCbDZGWVc2aDhxc0JXUzVBUXNzQ3YzUjJNRlg1Q0dUWE9femtPcUw5REx1QQ?oc=5"
-          },
-          {
-            "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVhSdXhEU1lKQmpSN2RiMnZrbDM3NGVDQjdBRGFOM3hhZnpqMm5US0JZN0FzUkpxX0ZrMjRaRElKRFpXWnprV2tiYkJqUTkxX0tycmw1MkRMNGJBUVl5Y2lPaVh3NXdRaGJVSVpKRUI2eFpHYXNQQnBheGZEcVFmV19abExGQlRBcVl3ZVVzQ0V4bmZLTGQyZUc2T3pCZW44cFl4TlRydWE5eEhZUWNrZjlNaHJUX1I5UGgyRWYyTm56NWlHVlNoQl9lSm5ncDlvektN?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "\u2018It\u2019s Probably Not Too Late\u2019: Trump Eyes a Stake in Nvidia as Polymarket Puts the Odds at 50%. What It Means for NVDA Stock. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbld3dkN0cVVDb0J0MnlGemxiMHM2MWhaSWo2Smx4Z1pBaEJQNmlrWXQyNjNaYjFDU19BbDZZNndGZi12d3owYlRSaWZUQ01EOTNuR0JoaVg3bG9feXJZd1VoQVMyLTk3UWVIdjhjWmZQSm11Y0N5OGc4eXI3ZFBBTkU0Z3JTN1B3MmQ2S1A2OG5mT09URDF4OEpXZ3hGOTZoUTNRd1lEQTI1Nk9XMFNTU1dQX1lSS2JLdDBxRHNXeEFJR3JkajRDWWYzRWlPd3JZazJzNzlwb2F1TEhSQS0xWTdQZ1hXWFEtX0VUYU9ucDRTaFE?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5"
-          },
-          {
-            "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T00:15:38.918860Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2930,6 +2882,49 @@
         "currentPrice": 1.25,
         "weekAgoPrice": 1.350000023841858,
         "percentChange": -7.41,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T22:15:57.774605Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
+          },
+          {
+            "title": "Nvidia Beats Deadline to File 10-Q to the SEC. The Stock Rises. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
+          },
+          {
+            "title": "Nvidia cuts Huang salary to $1 per year, files 10-Q (NVDA:NASDAQ) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnVIRmVVd1VqTHQ1RlFpUlpPbEJtbXdUN0M3VFRqa01EdjNDdFJadVhUX2ZUbWd5NFBxZTZkVGV0eTFralkzZFRYWjJ2eFZfVWtNV1BDMjFHckc3dHNoVzBFQ0xaMkVTNHN3V1ExNmdXQkUzVm5BMHE3dWNhNVZHeHJrUXBQWWZEamVaeUJkMjQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
         "flagged": true,
         "news": []
       }

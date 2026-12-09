@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:15:45.121434Z",
+  "generatedAt": "2026-12-09T22:15:57.774605Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeF9HSFQtR1FvU1Zxcm9kTWVSajFUeDcwZnFZaUl3Z01hX3BHUXdzdF9acVJSQTQ1Q3R5ZGRSZW02cVl6X1ZXVWJESm8ta2ZSeXVTeUhtSFF0bFNFRXlET0xwYWFwTE0tSHlXRUduSWJGeWFDSy1QQ2xqY09LWU5TR0NBcHFsaE4yTlBjTGtFbUliaTBUQlg5cW95RmJYbXhONG9ueGNlelVvZXFvUXFwSlhJQnB5SjQ2cnl3Z1BOeXNqTVlVVDF6b1VQYncwbHFjUVlxZUJJeUxpeXc0d09hcQ?oc=5"
+          "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
         },
         {
-          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
+          "title": "Nvidia Beats Deadline to File 10-Q to the SEC. The Stock Rises. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
         },
         {
-          "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5"
+          "title": "Nvidia cuts Huang salary to $1 per year, files 10-Q (NVDA:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnVIRmVVd1VqTHQ1RlFpUlpPbEJtbXdUN0M3VFRqa01EdjNDdFJadVhUX2ZUbWd5NFBxZTZkVGV0eTFralkzZFRYWjJ2eFZfVWtNV1BDMjFHckc3dHNoVzBFQ0xaMkVTNHN3V1ExNmdXQkUzVm5BMHE3dWNhNVZHeHJrUXBQWWZEamVaeUJkMjQ?oc=5"
         }
       ]
     },
@@ -43,25 +43,25 @@
     {
       "ticker": "1066.KL",
       "currentPrice": 7.16,
-      "weekAgoPrice": 7.650000095367432,
-      "percentChange": -6.41,
+      "weekAgoPrice": 7.599999904632568,
+      "percentChange": -5.79,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.09,
-      "weekAgoPrice": 1.159999966621399,
-      "percentChange": -6.03,
-      "flagged": true,
+      "weekAgoPrice": 1.1399999856948853,
+      "percentChange": -4.39,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.27,
-      "weekAgoPrice": 1.350000023841858,
-      "percentChange": -5.93,
-      "flagged": true,
+      "weekAgoPrice": 1.3300000429153442,
+      "percentChange": -4.51,
+      "flagged": false,
       "news": []
     },
     {
@@ -75,8 +75,8 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.03,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -1.9,
+      "weekAgoPrice": 1.059999942779541,
+      "percentChange": -2.83,
       "flagged": false,
       "news": []
     },
@@ -91,19 +91,19 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.25,
-      "weekAgoPrice": 1.350000023841858,
-      "percentChange": -7.41,
+      "weekAgoPrice": 1.3200000524520874,
+      "percentChange": -5.3,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.68,
-      "weekAgoPrice": 0.6899999976158142,
-      "percentChange": -1.45,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": -2.86,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 3
 }
