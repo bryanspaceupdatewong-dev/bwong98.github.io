@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:15:43.577019Z",
+  "generatedAt": "2026-12-09T12:15:49.611487Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5"
+        },
+        {
+          "title": "NVIDIA Stock Is Falling Wednesday: What's Going On? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWDNUYUVzTXhuaUk4TXU2aEg4Sk4wWE9hQmEyZzdwa08tRHBHTl9UbjEydi1za1pQZWJSME0tSkR3VThnZGVXdjJLRlJ1d3RsZnZZZThRc1VCUDE0V3VrZ0VtZXA1dzUxV1VBWHZYR01hY1N6UFExZzEyNTU5TExEY2NCcjVPbk4zeFVDeWdyZW9SUmNBWjlodjlqeGFGMGhm?oc=5"
+        },
+        {
           "title": "Nvidia's legal headache may only be beginning: Expert - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0NzV3NrS0g1V3o0bm1rQXp3WExQbktucG9qSHlaSDRhT3FkU3hDbGdMRVFiTGdzRWlyR1VqZy1QZEQyMmZtX1JqaHVubG52YjJzSmswUVZpLWJ4dVozUDZkdjk3WGg1WFZqa1VneEtLaFl3NUk1dEwxN2x4TWxObTNYMDA1NWlUWGJvWU16MnVaUkRIY3RmblBjU3NUV0NoaF81aElTbTZnTURu?oc=5"
-        },
-        {
-          "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5"
-        },
-        {
-          "title": "Nvidia\u2019s 10Q and Huang Baggage Are \u2018Distractions\u2019 But Here\u2019s Why The Stock Will Still Double - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
         }
       ]
     },
