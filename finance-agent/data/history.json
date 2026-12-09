@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T00:15:38.918860Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Dec 2026 452.500 put (MSFT261207P00452500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWGxrQlJ0V3g4ZTVUSGQtWlFxNHJ2WWxNY0puOHpDZWtjUWtJOTFvbXZvb0QzemdiRDZCbDZGWVc2aDhxc0JXUzVBUXNzQ3YzUjJNRlg1Q0dUWE9femtPcUw5REx1QQ?oc=5"
-          },
-          {
-            "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVhSdXhEU1lKQmpSN2RiMnZrbDM3NGVDQjdBRGFOM3hhZnpqMm5US0JZN0FzUkpxX0ZrMjRaRElKRFpXWnprV2tiYkJqUTkxX0tycmw1MkRMNGJBUVl5Y2lPaVh3NXdRaGJVSVpKRUI2eFpHYXNQQnBheGZEcVFmV19abExGQlRBcVl3ZVVzQ0V4bmZLTGQyZUc2T3pCZW44cFl4TlRydWE5eEhZUWNrZjlNaHJUX1I5UGgyRWYyTm56NWlHVlNoQl9lSm5ncDlvektN?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is NVDA stock a buy? - investingLive",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5"
-          },
-          {
-            "title": "\u2018It\u2019s Probably Not Too Late\u2019: Trump Eyes a Stake in Nvidia as Polymarket Puts the Odds at 50%. What It Means for NVDA Stock. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbld3dkN0cVVDb0J0MnlGemxiMHM2MWhaSWo2Smx4Z1pBaEJQNmlrWXQyNjNaYjFDU19BbDZZNndGZi12d3owYlRSaWZUQ01EOTNuR0JoaVg3bG9feXJZd1VoQVMyLTk3UWVIdjhjWmZQSm11Y0N5OGc4eXI3ZFBBTkU0Z3JTN1B3MmQ2S1A2OG5mT09URDF4OEpXZ3hGOTZoUTNRd1lEQTI1Nk9XMFNTU1dQX1lSS2JLdDBxRHNXeEFJR3JkajRDWWYzRWlPd3JZazJzNzlwb2F1TEhSQS0xWTdQZ1hXWFEtX0VUYU9ucDRTaFE?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T01:15:44.879298Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2909,6 +2861,49 @@
           {
             "title": "Nvidia cuts Huang salary to $1 per year, files 10-Q (NVDA:NASDAQ) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnVIRmVVd1VqTHQ1RlFpUlpPbEJtbXdUN0M3VFRqa01EdjNDdFJadVhUX2ZUbWd5NFBxZTZkVGV0eTFralkzZFRYWjJ2eFZfVWtNV1BDMjFHckc3dHNoVzBFQ0xaMkVTNHN3V1ExNmdXQkUzVm5BMHE3dWNhNVZHeHJrUXBQWWZEamVaeUJkMjQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T23:15:42.206173Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLWdVd0Y5bTVtSWp6OXBOczlST0k1dWZEUHZZdFFwTmVtOEd2d3pKbXduZmtSQUYyR05jM19QTlF3T1RfNFo5OTBXT05USjNrWWNlcE0tN1Z0VW90ejd6WFpmQm1Ubno0YkllX1ZQdVNpaXY1Z3lKNkt1Q2F1cnpjMU1GV1A5YktnaHdiNWxJb19UUG43OWNmeFE0V1RDTmgxWFRnMG91Umd1ak9GN1hjMEpNVllEY3pydFRreVBzQWItRFJ3YVFjOS1pQjZ1aFBfTW5pdHY2LUNkYzZiTDZKQXhUNHBmdGdRT2hWMjZKV0FleHV3SlVMMS1HM1FhZnVMbnV6S1FzckdTa2VXQnk4aFd0MzlWOFRtZ25xc1VnTzlTenZyVFJZ?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNlVfU05hQldYQWtuZ2VwVFNNampfSHBsVkt0SkY4dUZlb2RUSXl6NGpjTW5Ub1ppbHpZU2lMLW9kWnJEd0ZGbXB0QUItME9lVDljM0l5VFktQTNSQTZ6cjZBMEhSdkJGc1BmZC15ODJEZXRSSzgwWDg3TEoxZVA3X29IZjA4OFBXbUZmT0hpYUtqeGxVcnowNUpLY0tuSm5JSzBkVkljN1pXaDBsZGdwUGZMZEpDdlFKNDBHbVFKVlFqRVgtMG9HaVhLNGF5UEY0cU5ralZ5NXFoNm83SXNvNmtaSWZ4TVZSbU5vQWNPeUdiZnJmUk9FaVdSOC1jYWNsR1RBVQ?oc=5"
+          },
+          {
+            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRUF6d25melBCZ2N3V21ZamhNMkw2d0pjdGxKcWlMZXFUNWo1Qk5MTHhIZUJ0d0I3ZUtXZlV4NkpBQ2RXWU1WcFFWTGhocUJIMWtZMFpTRjhOb1pma0Q4M29EaGpOaXhLbFJpd0JqRWp3WFIxUTB4Rlc2YlA4Z3dVTkg4dWJjTy1uM1YyUXhyYU41TWQ4RDlBZmtRZlRXZUY0Q3luQlpxV2FtT043ZnZfQkFoU0lsMlpCYTRFSzE2X0dWQ3lmOFBVVnZxa0xPSHVRYVdOUEF4SWpyclFuemZYc244RFBBTTZPX3hSdV91bWUwR0ZVaVE?oc=5"
           }
         ]
       },
