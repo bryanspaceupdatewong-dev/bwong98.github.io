@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T16:15:56.224714Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 453.35,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -6.95,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZpVzd3dy1jeXRvbVZBbEgySWgtaXRKa01JS2JPS0t4bERjbHprOFRTdWRFTVNOWHJLQkZ4djJWanJlalVGUnowcUFWdEl2VzJYR2o3WFZpT2NIV0VCbGRNdDVyQ0NDcUpqa3dvSUk3UTFoUThfMmZoVFA3S0w0RW9fVlhCRTRyamItd0lwY0JoYVVtbHpOQ2tUcnV3dEpPV2VzbGJpdzkySVNRWTBnay1sLXdtRDBMX2R2OEVNOTdBS3Z1NlVR0gHMAUFVX3lxTE5na3FQeTVyV1hPbTg2SU5QUWNiT25JeU1TQ0tDUkw0UTRXQ3pIYjd4RTlDLXRDNl9DQldFYXFPbUFKbmh1YXRaUm9nbGFIcDUxV21NZDBsd05XYVV4UXd2V19YY29IOFBxcElBcTRpVEwyNGpCZ184UmRTMnFNQm9hRzQ1dGtWMThFVzhwMko1YjAxakNfR2toSS14RktnY1gtQUpWNXEwRXI2bU5NWEFJdTZpRTZUY0dMTUlHVGxFM2k1OGZrT1V1S1NUVg?oc=5"
-          },
-          {
-            "title": "Here is What to Know Beyond Why Microsoft Corporation (MSFT) is a Trending Stock - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2o0VDAtNjV1QXVsWjFab1RuV3E4QWxHMzBoaEFCWnY0WDNuT05KRFhvRWYxNXJyMm9nT2hrNV9JVVZ2TkQ4eFNwNFJ1Uk0zN2pRQWxSOGRLbGk1dXhLZWlFOVBpT0FJb2JjRGFMUDZiSXpsYXJ5WHZDYUpJTUdQNFVKRFp0ajFuQ1hsOFJUaFhxRVhiSTF4RzBNcE9oSnRrYUduUw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 131.785,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -13.61,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3BmT1A3Rkl6bmptZXY5ckNKeGVKSk83Zl9GRlFXbzJkVjI3U0U4UTlHQUxRR0tWR0NGazVrdVdOeE9mb2R1UWZhOFJuWlVDZ19rbGkwR3ZEMHd6T2RSR2JReXkzZy1IZlJyQno3WEl5RXZEcDI3aS03Z21lbzRhUm1tNE5VN2F6T1R5RFlPUjJnSE95UFFyRU45TmUwV2kx?oc=5"
-          },
-          {
-            "title": "Why Nvidia Stock Dropped on Monday - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T17:19:47.455594Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2869,6 +2821,65 @@
             "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T16:15:52.100496Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 133.23,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.19,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s 10-Q and Huang Baggage Are \u2018Distractions,\u2019 Why the Stock Will Still Double - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
+          },
+          {
+            "title": "Nvidia Rallies As Investors Brace For 10-Q Report - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
+          },
+          {
+            "title": "Here\u2019s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdERieVlGdktkdDZUSzBLTUJsMlA5OWl0YTVFOWx4UWN3RFNMaUtqcXBpRlRmNHpRS05PWXh1Q0VYbU9Ic2ozVldfMHBBMDVPYUctSTJuZ3NVZVJGMHpqdzNGTFBUVENsMDU2MWV2bEMtVG5GVmFwa19HcHNCNUlhM1RmclpzNFJsZWlLNVpHaVA0VFd0eVhqZHcyNTQxZmVrZG9yV2Z1czlnWmtwLVhQd2dLOA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -6.03,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.27,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -5.93,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -7.41,
+        "flagged": true,
+        "news": []
       }
     ]
   }
