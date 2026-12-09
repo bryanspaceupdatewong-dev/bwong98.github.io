@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T14:15:46.575835Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft (MSFT) Backed New Global AI Safeguards At King Charles Summit - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkZpVzd3dy1jeXRvbVZBbEgySWgtaXRKa01JS2JPS0t4bERjbHprOFRTdWRFTVNOWHJLQkZ4djJWanJlalVGUnowcUFWdEl2VzJYR2o3WFZpT2NIV0VCbGRNdDVyQ0NDcUpqa3dvSUk3UTFoUThfMmZoVFA3S0w0RW9fVlhCRTRyamItd0lwY0JoYVVtbHpOQ2tUcnV3dEpPV2VzbGJpdzkySVNRWTBnay1sLXdtRDBMX2R2OEVNOTdBS3Z1NlVR0gHMAUFVX3lxTE5na3FQeTVyV1hPbTg2SU5QUWNiT25JeU1TQ0tDUkw0UTRXQ3pIYjd4RTlDLXRDNl9DQldFYXFPbUFKbmh1YXRaUm9nbGFIcDUxV21NZDBsd05XYVV4UXd2V19YY29IOFBxcElBcTRpVEwyNGpCZ184UmRTMnFNQm9hRzQ1dGtWMThFVzhwMko1YjAxakNfR2toSS14RktnY1gtQUpWNXEwRXI2bU5NWEFJdTZpRTZUY0dMTUlHVGxFM2k1OGZrT1V1S1NUVg?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay - 24/7 Wall St.",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDNhcV9jRU9IWE9tM3I5YjZRdEVmSDVqbDY0c1FrRkVWV2prSUtIbUZVYnJvWGhQN3Z3VjFpMWotNG9aMG55dXdycXVtOTlLQzFBMm9QME02TVRJZkZPYmdhNFhyNTB6Y09fSDl6SmwyVjZScEVseFl6cEJmSDVhWktQZ0cxWFd3MzM1eEEydmVlTkEwNEt0LVJoSGFURlRlMmtnWDdqOFNBaTlJMGxxd2pTOU1IOW9GMlZ2dg?oc=5"
-          },
-          {
-            "title": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdkdzWmlnODkzcFRmTGhJVnlnc0g3ZDhNS2RWVThONVdSZW11MWFJd3BZTUtfZWt0UWk0ZHZ0aGNJVG95elhUWDcwNlRZbmQ4RENSYlBFZFFOa3VSNFFCcTBtN3NfMHNGSnRlcUpZXy1GWmMzVlU4WTVNYjczVVJoYjlEd0M2SktUOGNUV0RTNnNMZThQREJmOWNERHlST0NpUnhrem9xbWZKRXZTXzJfdjJ3c2E2U21ES2Fwd0YyRnE3aV9PNXd0dnhMX0hRcHppM2JiSnphTzBsNXJZN0E?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Why Is NVIDIA Stock Sinking Monday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3BvSjdGeW9UTTA2b2EteVZYSnJwVy1kWERJY3VJeEUzTmY3cGp4OVJWb0RuM1VCN211R0ltY1JsTGQ1UVQ5TkxtSjRxR1BBeGhzTHJUNDBNUVJZT0RMSlJxVDlmRUFoQXBHUFFOTE1kYVN3MkRFal93ZXpXbmtzRmhxVWlrUzNoZDFNXzVLV00?oc=5"
-          },
-          {
-            "title": "Nvidia leads chip stocks lower as Micron gets a downgrade - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5"
-          },
-          {
-            "title": "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T15:16:02.734692Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2846,6 +2798,54 @@
           {
             "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGd5ZVdjUTRZUC1HbEJseTNSYUQ3MWM5WjY2ZUxVRFJSRlM3UGNoUjhxTXcwT2lmamJWRTM2UzVzRWNtb0t0LWdKM2ZaU1ZxT0J2MVVUWHhjRXg3TUFJVTdtTGpJdXVNZmJSUlRsVFRWZjdoU2RCWU1xbkNsaDhjS0QyMEtFbE5TbGtuLXNUSV9BejJobkZqUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T15:16:09.699119Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.26,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.83,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1Jpd1Y5YmtZaUo2TUJ4bzFuYWd4bHQ1bE84eGc0X1VZWlFzZ2g3RjFQMGh3MUtXUlVyU0FHUURZV3V5ZVRFQlB3RFdrTlNSVkhJRXhwbDZWdnBjdzFzVmxudG52ZUJhaDdfVEl1bkdaSnpwUi1Yc3gxeFVTUHpXbTQwbEptWkhWTEFHai1HdTRhN2Nqbk1sSlFVd0FqWkxJYTAxYm50QzBQdjVCS0x2TF9BbDhGXzRTUjRXRkRSS2xkcTBRbG1mTXV2RXo1Q1UwdW1vSkRMVkVDSEM0dFE?oc=5"
+          },
+          {
+            "title": "Nvidia\u2019s Missing 10-Q: What\u2019s Behind the Delay and What It Means for NVDA Stock - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc21wMWl0Y3BQUUtHYk94V0pScGdveGdGcXBWRnpFZDI0VDk3M2Naa1dOVllfc2taNEcwN25hVmprclhzZEUteXplUDR0MUpSdjNJd0NBa0ZjN1RDcENlcUNDd1VWLTZjRG1NUFQ3QW1SQmN6LTBhcER2amx5WEJvdmxlMG5oSVdLZjhRUXRBeUhlZVFYUFc2YW1wY0JIaUw3ZVUtaFA2MDdRVTc3d2dyZnJHeWtrbWVFTHlNeQ?oc=5"
+          },
+          {
+            "title": "\u2018They\u2019re Going to Come Back to NVIDIA,\u2019 Says Deepwater\u2019s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVIDIA - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0REa281ck5mcG5qMzNSZW9Uc0xwOTlyaFAtbTR6RXA1blRYRjJISXpxOHlTRU9Gaks3b2EzNE01anZIUUdmNnltemZOTGE1cDdobWJkNU9URlNjNUhwdjZXZk5QMDNOV0pneGp4NThzY3NJcGpBTXlFVFQwV2lRVnNUeURVcFJncHlIcDFhelFBbjh3WUJV?oc=5"
           }
         ]
       },

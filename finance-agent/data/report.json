@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-09T14:15:57.485729Z",
+  "generatedAt": "2026-12-09T15:16:09.699119Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 476.88,
-      "weekAgoPrice": 475.4599914550781,
-      "percentChange": 0.3,
+      "currentPrice": 463.455,
+      "weekAgoPrice": 476.5400085449219,
+      "percentChange": -2.75,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 129.86,
-      "weekAgoPrice": 156.6699981689453,
-      "percentChange": -17.11,
+      "currentPrice": 132.26,
+      "weekAgoPrice": 151.72000122070312,
+      "percentChange": -12.83,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia's 10-Q Deadline Is Today: Will NVDA Stock Hold $125.87? - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHB5a0hwNXo3Y3ZOdkNqRXc1MWJ2VnZxMFlXeGdFMFZ0c2FrUlhSaUVTbk91R2djT01tVWZYZDJycVB3Wkhpek44STI0b3JrYi1IUWhKNVk2ODFPS0c2MGU5YmFQRk9LUjFGVmpSNlA3QXpNN2VwQkFCOEtlcW55NTVlcWZvSTNtNU5RR3pPcDRYZTlMRnRvOWhSSlQ3Rk9FNlMwZVBGVWViVjlHdGtHNVRaX2RvNlMwRDNncWpYcnYyelllTjJya1hSVDJaMTBKTTk1djIzWUFUUQ?oc=5"
+          "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1Jpd1Y5YmtZaUo2TUJ4bzFuYWd4bHQ1bE84eGc0X1VZWlFzZ2g3RjFQMGh3MUtXUlVyU0FHUURZV3V5ZVRFQlB3RFdrTlNSVkhJRXhwbDZWdnBjdzFzVmxudG52ZUJhaDdfVEl1bkdaSnpwUi1Yc3gxeFVTUHpXbTQwbEptWkhWTEFHai1HdTRhN2Nqbk1sSlFVd0FqWkxJYTAxYm50QzBQdjVCS0x2TF9BbDhGXzRTUjRXRkRSS2xkcTBRbG1mTXV2RXo1Q1UwdW1vSkRMVkVDSEM0dFE?oc=5"
         },
         {
-          "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5"
+          "title": "Nvidia\u2019s Missing 10-Q: What\u2019s Behind the Delay and What It Means for NVDA Stock - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc21wMWl0Y3BQUUtHYk94V0pScGdveGdGcXBWRnpFZDI0VDk3M2Naa1dOVllfc2taNEcwN25hVmprclhzZEUteXplUDR0MUpSdjNJd0NBa0ZjN1RDcENlcUNDd1VWLTZjRG1NUFQ3QW1SQmN6LTBhcER2amx5WEJvdmxlMG5oSVdLZjhRUXRBeUhlZVFYUFc2YW1wY0JIaUw3ZVUtaFA2MDdRVTc3d2dyZnJHeWtrbWVFTHlNeQ?oc=5"
         },
         {
-          "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGd5ZVdjUTRZUC1HbEJseTNSYUQ3MWM5WjY2ZUxVRFJSRlM3UGNoUjhxTXcwT2lmamJWRTM2UzVzRWNtb0t0LWdKM2ZaU1ZxT0J2MVVUWHhjRXg3TUFJVTdtTGpJdXVNZmJSUlRsVFRWZjdoU2RCWU1xbkNsaDhjS0QyMEtFbE5TbGtuLXNUSV9BejJobkZqUQ?oc=5"
+          "title": "\u2018They\u2019re Going to Come Back to NVIDIA,\u2019 Says Deepwater\u2019s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVIDIA - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0REa281ck5mcG5qMzNSZW9Uc0xwOTlyaFAtbTR6RXA1blRYRjJISXpxOHlTRU9Gaks3b2EzNE01anZIUUdmNnltemZOTGE1cDdobWJkNU9URlNjNUhwdjZXZk5QMDNOV0pneGp4NThzY3NJcGpBTXlFVFQwV2lRVnNUeURVcFJncHlIcDFhelFBbjh3WUJV?oc=5"
         }
       ]
     },
