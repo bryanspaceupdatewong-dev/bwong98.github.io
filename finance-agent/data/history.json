@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T17:19:47.455594Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 452.085,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -7.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "This Competitive Advantage Could Make the Stock a Long-Term Winner - 24/7 Wall St.",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjNCaGYtRWZfR2xIMXJvdjl2QkY5MG1QWFN2Uk5rSGZmb3ZZZDRmTGNSR3hudGM0T0R3eWJwNHRuR1daRFB1UHIxVHhfN2RaZVJPMUd2UFFXTXVmc2hTNENVRkpVQXVEZjJrb1pqMWgzQzYtbU03TEVnVUpnQ2s0dm8yVThZUGp5ZzRpYjhkdFk1YW5HcEw4NDBoVGNUUVlCVV82Y1ZyZHd4MFJkZnRV?oc=5"
-          },
-          {
-            "title": "(MSFT) Stock Market Analysis (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG1zNDgzWFhaOTd5MnhEYVN0blo3OTZXNFBWZWNBa3A2TVZmUHJLMG96RTVQM21PbDFwbmZDTVFtekRsRWVqVWcwNTNRYXVjOXlxUl9tLW1zbWIwSnM1U2JFUUtmVnVua2s3ai1zSTJ4WHpuNjBsWWRBa29PNy00VFFfeE5veFZtZEpXdg?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Isn\u2019t Nvidia But It\u2019s in the Same Slump. Why It\u2019s Still a Buy. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZVlqb3puYlpiTzhRQWVucEJOQlRMdEo0cjZYUi1Pd1EweXBxVGhpa21FQi1ydU1YMVVxMTE4cjFvY2RwM1Q1U2RBMlVIVVJoQVNhdWVPS1dHWUxtZ0NiYVR6aXJTZmNfNkd0TVVyRVdCdkc4YWc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.94,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS09wa2c3Qkp4eFFpREFNV3ZWX2tvMXQ4aXdnMjVVZDc4Y01VWXRkUXVxVW5IT3g2RlFBcS1XQ2tLZmZodVV1d2pOTmpUVHZ4cUQ3TUZaQlFkaXpFNzd5NU9MSU1EeWlDSVpNTkhPdUJlNElvUzV0R1FYMlF5bVl2UWE3bEM0cmdQSWRrZDNVTnV0bFJoMFZWVEpWalEyTFZsa0FMdVBxanpqbE12eF96bTYzbzFXdGM?oc=5"
-          },
-          {
-            "title": "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair's Dilemma - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ2xRVUpYRUc3VTUxSFk2VExaMjNjR2FFWHBwWDAyOXV1SlU1b2xDZVhUVTlEakdQV2FzalNPSHZPaGJDclpEQXdFUERuT0dlRXBSLVBsQWN0VzFjbU56c2RpTnAyVG5aRHN4dzdtR1NGUjh3eUJuc29jMG5pRTQyTU94bzJYVEROV1FQUjBmcG01anBQc2NjV25FbVJDeEdzNmtIUWxTUU9SY1JNem9ISS1VMXM4UTJObExDRnZBMDBsR0FWdVZMRkVCTmY5MWVyRGZ6SDd1OWZ6bGo5cGlKNURR?oc=5"
-          },
-          {
-            "title": "Oracle Stock Dips: What's Going On? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWxSbUhGMGdEcEtIMkxmNy1Zcm9tdDNaZy1JS0xGR1RSQk5HTUo0cEs3OGZiUXk2ZUJNQTNCaE1sZ21EUHRZbE5PTlZCenJTbFdLRXpCSUVCUU0tRjd1YU42NXhmUTRfVEsxWm5pbFpQdGdBVURtYWJiMHd5Y2hmOUVXOG9DcVJmUDdVZFJxaTRqOHJicTMzZg?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T18:19:36.940595Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2848,6 +2800,52 @@
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdERieVlGdktkdDZUSzBLTUJsMlA5OWl0YTVFOWx4UWN3RFNMaUtqcXBpRlRmNHpRS05PWXh1Q0VYbU9Ic2ozVldfMHBBMDVPYUctSTJuZ3NVZVJGMHpqdzNGTFBUVENsMDU2MWV2bEMtVG5GVmFwa19HcHNCNUlhM1RmclpzNFJsZWlLNVpHaVA0VFd0eVhqZHcyNTQxZmVrZG9yV2Z1czlnWmtwLVhQd2dLOA?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -6.03,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.27,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -5.93,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.350000023841858,
+        "percentChange": -7.41,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T17:16:00.075163Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.38,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.75,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "1066.KL",

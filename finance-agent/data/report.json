@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-09T16:15:52.100496Z",
+  "generatedAt": "2026-12-09T17:16:00.075163Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 460.58,
+      "currentPrice": 457.71,
       "weekAgoPrice": 476.5400085449219,
-      "percentChange": -3.35,
+      "percentChange": -3.95,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 133.23,
+      "currentPrice": 132.38,
       "weekAgoPrice": 151.72000122070312,
-      "percentChange": -12.19,
+      "percentChange": -12.75,
       "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia\u2019s 10-Q and Huang Baggage Are \u2018Distractions,\u2019 Why the Stock Will Still Double - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
-        },
-        {
-          "title": "Nvidia Rallies As Investors Brace For 10-Q Report - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
-        },
-        {
-          "title": "Here\u2019s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdERieVlGdktkdDZUSzBLTUJsMlA5OWl0YTVFOWx4UWN3RFNMaUtqcXBpRlRmNHpRS05PWXh1Q0VYbU9Ic2ozVldfMHBBMDVPYUctSTJuZ3NVZVJGMHpqdzNGTFBUVENsMDU2MWV2bEMtVG5GVmFwa19HcHNCNUlhM1RmclpzNFJsZWlLNVpHaVA0VFd0eVhqZHcyNTQxZmVrZG9yV2Z1czlnWmtwLVhQd2dLOA?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
