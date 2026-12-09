@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-09T19:15:48.464683Z",
+  "generatedAt": "2026-12-09T20:15:44.102463Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 455.13,
+      "currentPrice": 456.335,
       "weekAgoPrice": 476.5400085449219,
-      "percentChange": -4.49,
+      "percentChange": -4.24,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 131.01,
+      "currentPrice": 131.05,
       "weekAgoPrice": 151.72000122070312,
-      "percentChange": -13.65,
+      "percentChange": -13.62,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia\u2019s 10-Q and Huang Baggage Are \u2018Distractions,\u2019 Why the Stock Will Still Double - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
+          "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5"
         },
         {
-          "title": "As Nvidia Leans into AI Agents, Here Is How You Should Play Embattled NVDA Stock - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDVteEE5TGk0YWVNazAyUXMybk1iM2Rkc2JOeFlqMGozWE5DUGxKYVAxdVFSbDNpaXRFZFlHTU9TdlJ6TTZDMzZkaUpES1Y1OWctVjhBWUpzQWgxVEVnS1ZfbVdKdmZ2ZHAxa1Z3aHBGQ1FRY3Zoa0R2VjdrVVZ2ZHdyeGlnUnJ0d21UUExhYk02Ymh3YzdXS1RsN0tBUEJJajkwY00wc0VKd0ZKcDFQN0M0emliWnZLa0ZQdGFrOFM?oc=5"
+          "title": "CNBC\u2019s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjhxdzM4RkFoUXVPOWRNdFBvSmwzQ0lacHlHVXhCTWE5SFE4bEZ0bEVlV1l4cHd0Nk05QUV5cEpVb296am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3?oc=5"
         },
         {
-          "title": "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUcycHEwdWtlTWF2cEVWLVUyMDZxbHZDS19ZV1M1MWlYQ0lDLXZoWVdnRmdReC1GMENwbWY5YUhEc1g3RlRmbU5EQXBZYkg3aUdRLXYwQTE0NERZckNnQm92Q0c0VklyS2w3Tk02UHZ2M1FaSEVsTHM1X04tZEplWDBrdnJ4TmxjVWZHcllsWWtlLUpyTEUwdA?oc=5"
+          "title": "Own Nvidia At $130? Its Profits Haven\u2019t Moved - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3p0NVA1UzVZcFAxODZuWHNKNkItVk1JSjhSajBJM0s1XzRCMW1lR3prNGdaTlo4eURrWUFmX0gzV2lHRi15WUtzNW1pYUI4aDkzd1pBelJ3SlYxZElfTE1Hc3RGRkxyTmtwYXNuOUg0MmdIX1JXTmx5MzNYb2RmalBmMkN1MjU2ZlB5bGVHeXJ6eFh3YmYwNExMT0J2enE2R1p6OUpLVQ?oc=5"
         }
       ]
     },
