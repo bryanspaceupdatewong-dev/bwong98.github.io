@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-07T09:16:02.137001Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 450.0,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -8.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Anthropic, OpenAI May Face EU Scrutiny After Agentic AI Breaches This Summer - marketscreener.com",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZm1BRmw0Z2ZrMmNXX25DbTNjN3lkOVN3Zzd3ZmVneXJwaUFvU3c3dUp1dUVDWm1uaTZvWk13bzE2ZmU0RVk2TmhhYTFxTV9HR1lDNTNYOEZfWjVBeXNrWTk0NlB4WjdFY3dyczVwMjZJdUZOM3ZPbTE3RncybkhGNUVFZ3FHNjFQWVFMbmdvNXM3ajFxVHBPT2pGX2pXNHFyUWJYZUhXUldORkktLWgteGdRT29wWGJ0RVYzSFoxbjNST1pLREQw?oc=5"
-          },
-          {
-            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlRFZDM2dUFvNHRyejBrX2stNTNXM2EzdVNpSTAyLXA5M2RaVktuUGFhZHFhYzMxRDJuUlotZXlmZXB3cmp1YW5DTDEtX25wVDY5SXpNa0cyT3lzZkh5enh5TzNIbEZBaFJPbUZ1T0ZqRkR1Qlg2STJuS3Zpd29zUnJ5NmM4Qmd1TXN0b05HSnoyQkJENGp6SQ?oc=5"
-          },
-          {
-            "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHotVXl6MC1yRl83NG1xb3FIVmhBT3FzSVQ1RmwzVXBoM3daNFFVdUFfTkYyWHc1RlBaRGpLZkNUNE5Hc3dEUW9hbTdsQk9SMWpwM05SbVluOWVfWnk0Qk9sYkhuelNZekdvdWNyRmhWSDRLSmlkVW5LNmJ0bDQyVlljVnhNRjgxVzBCTW9OckFmSFo1QkpmZWxRMjlGYXcxNzEzcTdoVndZaU1rX3lsOHE3blJrTEJmdFZ6b3Z0LVhyUF8xSUJkczNRMmRPb0VkTVpXWUhrMFZ3OXc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.81,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOW9aTGJwdVFicERsVjFxemZLUEFlTGNIa3pqZklBeU4tZWdNQ296ZFBuLWdzUndCNWl1Um1FRlRTbWx2TjdkaEU5RjNqY1Z3RFU3bUlha0hSQzlWZFRBaUNlM3FPWDRzR3FnWEt4R3psM1FjSXZ6dXdIVjczTnNxWENlejZlWDVpRE9Bd3ZJZllyVkEwX25id2lvczJqSU05bmdaYQ?oc=5"
-          },
-          {
-            "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw \u2014 CEO Jensen Huang Faces Another Congressional Hearing - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTJ5NUo0Z0tYZUxYbGhGS2JGSFFaU285UHdYZGhyY1YyX29UNXlUTldnaGJCOWhiTDRpWnM0T2d4WkNJeHhCdHdrbk96Q1FpX19rLVJjRkRCd2RJaUdDOUN4ZWpTZHhfRGFqa2VOdkI3SGx5dHpoVW0wTDgzcWJ4cGVmWlVKOUMwaVJKa184S3dQbnJfWW5xVmdB?oc=5"
-          },
-          {
-            "title": "Shares slip in Asia, Nvidia reporting deadline looms - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-07T10:16:04.718627Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2875,6 +2827,54 @@
           {
             "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
             "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Price performance - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-09T10:15:40.231262Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 129.86,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -17.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s 10Q and Huang Baggage Are \u2018Distractions\u2019 But Here\u2019s Why The Stock Will Still Double - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock: Hold Your Nose and Wait. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5"
+          },
+          {
+            "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
           }
         ]
       },
