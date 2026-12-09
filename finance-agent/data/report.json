@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-09T17:16:00.075163Z",
+  "generatedAt": "2026-12-09T18:15:51.166138Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 457.71,
+      "currentPrice": 458.5,
       "weekAgoPrice": 476.5400085449219,
-      "percentChange": -3.95,
+      "percentChange": -3.79,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 132.38,
+      "currentPrice": 132.21,
       "weekAgoPrice": 151.72000122070312,
-      "percentChange": -12.75,
+      "percentChange": -12.86,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3BpX2tURzJyMGtZRjVsYURZUlFKM2dvNnRfSkJIT0dKVEIxUlFHdWZ5MW9nNDI3SmR2SXRZUXpqU1NxN2dvR0h5bS1MNzJhUVp0WnUtWC14M3ZpNHJHekx3bVU0TE9nSDc0TndhVW5wSDBqTkZJSzhvSHFxUzBzS042RkhxamF1TERoRUgxMEV6QQ?oc=5"
+        },
+        {
+          "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOEQyRmZDUDlCbjJTQWc1S2t5Ym90a2pQZXNfRVJVNXkzWXdoZEtTTko4cEY5MURsbDUwTC1JazdYUWRwYTNCb19rRVFRNjB6RldabkVkZ1BIUlpjME0wM2pTNkU?oc=5"
+        },
+        {
+          "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUG11czBqWFpKa2pBMDREZlQzdzdlMWNiTnhEQUdULVZIRzVocWtXckVIMDlwMk0xN3czbGNTOWZ1VlVqR2dJVjk1U0VsOE5qUDdncEVlUzNlUjhIbnNsdHZ3SzV0TUNLMDlhYmEwLUtaUUZvOHRiekNjNTRXLVpTY3ZVdDg1Y21FZW5WclFHZDQ1OGdTQnNYZ1Z1LWlGczByd1EzV1VObDJOWUZqZ1RlNU5USk5qQVNOOWMzMWFPX0FRRlNlWENsSmd3XzNWUHhrd1ZPQl91bHhqdw?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
