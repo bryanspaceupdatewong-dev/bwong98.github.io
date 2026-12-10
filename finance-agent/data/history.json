@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T01:15:44.879298Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -6.96,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Dec 2026 452.500 put (MSFT261207P00452500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWGxrQlJ0V3g4ZTVUSGQtWlFxNHJ2WWxNY0puOHpDZWtjUWtJOTFvbXZvb0QzemdiRDZCbDZGWVc2aDhxc0JXUzVBUXNzQ3YzUjJNRlg1Q0dUWE9femtPcUw5REx1QQ?oc=5"
-          },
-          {
-            "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVhSdXhEU1lKQmpSN2RiMnZrbDM3NGVDQjdBRGFOM3hhZnpqMm5US0JZN0FzUkpxX0ZrMjRaRElKRFpXWnprV2tiYkJqUTkxX0tycmw1MkRMNGJBUVl5Y2lPaVh3NXdRaGJVSVpKRUI2eFpHYXNQQnBheGZEcVFmV19abExGQlRBcVl3ZVVzQ0V4bmZLTGQyZUc2T3pCZW44cFl4TlRydWE5eEhZUWNrZjlNaHJUX1I5UGgyRWYyTm56NWlHVlNoQl9lSm5ncDlvektN?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -13.04,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM3FHeGhrZHB6VGZhU1JQWGVHMG5mdFJCaGEwNm1Qc0d1Q3dXN3cwOFQzRDVzWkJTSXFOMUUxUTktb2FZTUJaaTFrY0VmRno3SHVQREhaVkVTWW5nR3pkNHozSk5VMDZWNEY0a3JRY3h2Y3RDUE0xR0NkbGV4U215SU1xYVM3RXhGVTRnTkg2ZnFTNlhVdGJmVEpISk51MllCbnViZnVGbXFjdWJxbWZFODNDVzE3dGdfQUQzRlBlcTFxTjRVRHRoX2Q0ZVBkUmRmdWZRYnhDT2JYUmJsUUFRcEpGOG9fS1l0WmNGbi1PNF9ObUEwbUFqNG9CMVhBNENQWmt2eUF5UjdFdw?oc=5"
-          },
-          {
-            "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014 NVDA, TSLA, SPCX, MSFT In Focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5"
-          },
-          {
-            "title": "Is NVDA stock a buy? - investingLive",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T02:15:48.366730Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2904,6 +2848,49 @@
           {
             "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRUF6d25melBCZ2N3V21ZamhNMkw2d0pjdGxKcWlMZXFUNWo1Qk5MTHhIZUJ0d0I3ZUtXZlV4NkpBQ2RXWU1WcFFWTGhocUJIMWtZMFpTRjhOb1pma0Q4M29EaGpOaXhLbFJpd0JqRWp3WFIxUTB4Rlc2YlA4Z3dVTkg4dWJjTy1uM1YyUXhyYU41TWQ4RDlBZmtRZlRXZUY0Q3luQlpxV2FtT043ZnZfQkFoU0lsMlpCYTRFSzE2X0dWQ3lmOFBVVnZxa0xPSHVRYVdOUEF4SWpyclFuemZYc244RFBBTTZPX3hSdV91bWUwR0ZVaVE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T00:15:39.459339Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVR5SWdteHhSdW9ETWFPbTgxTWMtRDR2SEZMUWYzb1BTMDJ3ZjJQX0s3bFJTNTI0MGZCUjVNOVpETVJwOXNUeFlNY2RjXzVUbEdGVnJNUW10cG40RnF2QnQydFR6bFktbmJpQTJQam81NjBCaU84bUo2LVVGVThrNmZxU0dzSTAzLVJaOXBJVmpZMEdBb1ZLYUNmbDZpdw?oc=5"
+          },
+          {
+            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
+          },
+          {
+            "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
           }
         ]
       },
