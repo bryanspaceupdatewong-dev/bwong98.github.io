@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-10T17:15:56.667565Z",
+  "generatedAt": "2026-12-10T18:15:45.872075Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 448.07,
+      "currentPrice": 444.57,
       "weekAgoPrice": 467.1099853515625,
-      "percentChange": -4.08,
+      "percentChange": -4.83,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 126.94,
+      "currentPrice": 125.91,
       "weekAgoPrice": 150.57000732421875,
-      "percentChange": -15.69,
+      "percentChange": -16.38,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkwxSXU3M0dYTXNTVlhMYi1Zb2N2bVZuME9mbE9Ubk42YnFBUzdTLWpxLVRvWGkxWXZjV0RUVldmYk0zMGZfNm11SWZDRDQ0WTVVSmdQUGJfbXV4ZDNfSFhzRUZXZ3VLM3RWTW5tZG9xWWo3VGZlSzIxYjQ5ckN2YXFoTi1Ld1RBVngwRFNiOEY3Z21hQW0tN2Zqd29MRDQxX3NUREFVX2NES1I0Q3lWdkI2YnFvcHN2RnBoR2RnUHYxSXZhRlpzVkt6RzdpQmRveFNIempQZFFpR0RqSE5idWtn?oc=5"
+        },
+        {
+          "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1QN0lldTZTQkJEbUdKS1JQemdLdERHMzFRXzg1QXlZZnMyRklzSVNVYmpDVnVvcElzSGZjYVUyNFEtcjFQYzFIX3ZTa3o5NlNKV3N2VC1sbVVPYjNaOWZuZ0pIRTBkSUx3WVdfbUxpRktXcUxxOEhzckdWMGJIdmQwOGQtb09lNzM2ekg4R0Jmb2hBNjhjbUJ6cnltMTNhUThwVFVNMk00c3REcFFzLU1uWjA1c1RxRGdlZ0lB?oc=5"
+        },
+        {
+          "title": "Why Nvidia Stock\u2019s Jensen Huang Rally Has Faded - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -33,7 +46,12 @@
       "weekAgoPrice": 7.599999904632568,
       "percentChange": -5.39,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
+        }
+      ]
     },
     {
       "ticker": "4715.KL",

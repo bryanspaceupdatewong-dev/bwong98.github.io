@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T18:15:38.530721Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.95,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -16.42,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1ctZlpGWXhXMlEyVE5kVnEtZ0VLYVEyN01ReUhDUkVvcE5xX056UWJDZTZBQ2ctR2h3OUNFQ0wtRXlLNVUyV3QzSWQ3MVdZdTRPT1ZneGlkLURaNGxZbnVidHprQmkwYWlrQXI4QUwtMUlJN2tpdDVOUHFVOUw3MkNfU2ZKcXAxRWc1WTRNZEs?oc=5"
-          },
-          {
-            "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2wyWTkta25pMF8wSS1KSWl0dk9QN0xfOTV0Nk1sYTJLbjJDZWRFVmIzeEUyTmVMbTNCZUJiY1ZHeU8zWlJSSkJ2NlNYTVFnX1hWbU1neU9IdWVqNGxwQ1lOdWg2YzNKdFRvRXNYNTlxeFd6Nzh6QnJ2ZWtyNlJwSkFhZnNKVWp2TVh0NnVGandMMVE2Zk4wWFZCaXk1X2VvX1lfOXFFb3VYMEo3aWtLQlo2ZElEdjlURERB?oc=5"
-          },
-          {
-            "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here\u2019s What Would Happen If It Misses the Deadline. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPelVlSWptRTZodUNqOGd0U1RkYUNrVS1OcGx2WDI0V0ZGTkM0MVFqaEFKcTQtVkNjSUVHUG81TEdkR2FJQ05BUzJqb0lMLVczZEtVSnN0dDVrYWk1eGRZRkdtYkhGSkMyN2NQNi0wVmJDSm1NcVVJVG1Gem5Ha2dpMUpHOEg3MWhLYWFpV3lsNWpEMnRPTTlEa2U0OGI3Y05JUDJDRUVvTDN6bkI3SmtVR0RfY0FUMXVHcENjSnV2U2Nadzg2Mm5neFdXQ2pJT2s3MWVDdThVaUI1azFveldYSg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -6.06,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T19:15:50.303381Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2578,6 +2534,62 @@
         "percentChange": -5.39,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1399999856948853,
+        "percentChange": -6.14,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T18:15:45.872075Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.91,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.38,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkwxSXU3M0dYTXNTVlhMYi1Zb2N2bVZuME9mbE9Ubk42YnFBUzdTLWpxLVRvWGkxWXZjV0RUVldmYk0zMGZfNm11SWZDRDQ0WTVVSmdQUGJfbXV4ZDNfSFhzRUZXZ3VLM3RWTW5tZG9xWWo3VGZlSzIxYjQ5ckN2YXFoTi1Ld1RBVngwRFNiOEY3Z21hQW0tN2Zqd29MRDQxX3NUREFVX2NES1I0Q3lWdkI2YnFvcHN2RnBoR2RnUHYxSXZhRlpzVkt6RzdpQmRveFNIempQZFFpR0RqSE5idWtn?oc=5"
+          },
+          {
+            "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1QN0lldTZTQkJEbUdKS1JQemdLdERHMzFRXzg1QXlZZnMyRklzSVNVYmpDVnVvcElzSGZjYVUyNFEtcjFQYzFIX3ZTa3o5NlNKV3N2VC1sbVVPYjNaOWZuZ0pIRTBkSUx3WVdfbUxpRktXcUxxOEhzckdWMGJIdmQwOGQtb09lNzM2ekg4R0Jmb2hBNjhjbUJ6cnltMTNhUThwVFVNMk00c3REcFFzLU1uWjA1c1RxRGdlZ0lB?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock\u2019s Jensen Huang Rally Has Faded - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.39,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Oversea-Chinese Banking Corporation Limited (O39.SI) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
+          }
+        ]
       },
       {
         "ticker": "4715.KL",
