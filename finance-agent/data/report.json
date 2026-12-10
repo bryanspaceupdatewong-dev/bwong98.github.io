@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:15:53.265021Z",
+  "generatedAt": "2026-12-10T05:16:09.768541Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,24 +19,24 @@
       "flagged": true,
       "news": [
         {
+          "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTh1dDlzVzZCTzFkaVBnZVF0WEstNlVkTXY1Q2lWUkM1X1VsQ3F3MnIyeGk4TEhXS2lRUnhsQmo5T0hpM0puSzh0dGREUmdhWFhiTkdObzFHNGhHVE41MGE5bnFBQzdYdWxmTzhWOEV0TDZWSl9hVlVOQXhUT0JxMzRRMjB6NXd3NEdqMktnOVU?oc=5"
+        },
+        {
           "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
         },
         {
-          "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeERadU1WRzMzTGJCODl0bUhPR1JKa1RpS0VGNU9TUU1rQXljcEJONG1UeF9QLXppVDFkZTRLOVpBcGxob1NIZGNLbktreVAxXzRNMk1wODhCSnpQZGxISmRTQzkxT3RoeklGdGJDRl95UTlyODMzcndKN3N6d0xKLVZmZjhfb01FbURqZmxRTDEyVmc1Y0NR?oc=5"
-        },
-        {
-          "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5"
+          "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemliSHpLRENORnNWZFkwcV9OREk5VHpQV1VxR2VXSjRZd292MXVnTlZIVjNyc1NXaEZ3Z2kzN1lvVHBYSVZYMWxYM1lRSUY0RWNaMmNpaDNDbEY4UVdHYlhWSU1fbXBLZEpZbGhiMkYzSDEzc0cxWEZUUTdwWUZMNDVWTVpYTmpWcTVQSlY2V21zNEU5RTVEZFVPVDJaSUM4dGlnX3cxM0JnNGEtM3lqbFV5MTNHNnc?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.52,
+      "currentPrice": 4.51,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -3.83,
+      "percentChange": -4.04,
       "flagged": false,
       "news": []
     },
@@ -50,17 +50,17 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -5.31,
-      "flagged": true,
+      "percentChange": -4.42,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -5.88,
+      "percentChange": -6.62,
       "flagged": true,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.02,
+      "currentPrice": 1.01,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -5.56,
+      "percentChange": -6.48,
       "flagged": true,
       "news": []
     },
@@ -90,20 +90,20 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
+      "currentPrice": 1.23,
       "weekAgoPrice": 1.309999942779541,
-      "percentChange": -6.87,
+      "percentChange": -6.11,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.695,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.7099999785423279,
-      "percentChange": -2.11,
+      "percentChange": -1.41,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 6
+  "flaggedCount": 5
 }
