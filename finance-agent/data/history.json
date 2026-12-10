@@ -1,87 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T13:15:41.620769Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Where 3 AI Stocks Stand as OpenAI Revenue Stalls Near $50B - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZTNNVUdWUm1zcjNsYlZTWi1wVVpSanVpbXZUYXFaUWRqdGwyaDlIR19HOW1Mc2hFQktseXlDZThKNmJLcC1SSkJFZlIwZHVXdHRNMmpBeUZROW9rd2tqRHRsTGs5N2hVRWxJYm9XYU9fVl9I?oc=5"
-          },
-          {
-            "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGpxc1phcGk1QlFXd2gwdXRBenFtYjVtSnNaLUl3bWpITmV6QlVOUXFaZGhFdUNJSFUxczdycXh1YkhaZGc1dk53bHBKcFhsNlA0VVNqR0RHU0tMeU9JbU9VWDBEVjBxak9zT290UzZoTnBGeHVaazZyZnhxVENjWmI5ZjZwaFh2TmtTb3YwdmZ6bUVJM2ItajZ1bWREMFQwb081Mnd0d21KVWJZRDJwc2pMSzhCbFF3ZFFxMmZ0RlZERy0tczZCcWZ1Wm5WcHhoa3NndUM4VW1fR1R6?oc=5"
-          },
-          {
-            "title": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWE2ZGEta1BfWW9jMXB2cHAyWUVWOVNHTnRzN1FDakRPSDZqS0FLblB0WU1taEdzOEVYWV9JTFQ5QTUwMTB5ZlN5NFZSUXpwYWM2MEU2a0NELXROSXRVRFgzMjFHcUJIYlJ6SXVxVWMySW5IYWd1MWpYcVVrMmN3MUhKRDZoQ0U1aXNHeWt4OHpHaFlnMFYxTktXWlV1RGJhWFZHcHNZSVljZw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkVoZ2ZPMWxScEk1c09xTTg4T01LaU5CdTBxXzdDbDFFa2VXeWZtalNzaDhxS0JxQ19USTZOLXROMmFqTWxnb1NtRG0wSHd1VW5TVEQxM2o1UmpSd29pUTJ3cXoxMllvYlk3dDlGNUZXT1ZjU2xNY0NrOUg0ZUxuX1Y0U1ljWERUTkJQanhR?oc=5"
-          },
-          {
-            "title": "NVIDIA Stock Is Gaining Tuesday: What's Going On? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEozN0k1bDBEUnVWVUpEeVF0d1lsWk8tejJyUVZiV3lIS0tfdlRfeG1iRDNmamhmSVVFM280YmJIajRnWUtOSG1jUDRidjdGNEVJT2JUaDhzcDJ6WDJTa0paeWNiQWE0akZHV0h4aWQyakg5T1lDUE1jRGdIMnRkaERLVGFDX2xQcl81TUNTcy1tNGdya2E5MUlGVXpFVURK?oc=5"
-          },
-          {
-            "title": "Nvidia and the Stock Market Are in Dangerous Limbo - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2VMSExZSWxjOGVUaDhQSTVNdW9TSV9XcWVCYWN3aEFtUU82ZWE5NTdoX0wwdmtOWFdhbUlDdmQ1R2kwVjVmZTVGNEJEQTZuLU1pMUthOVhJTzlGN2pRT0ZSNGpheDhEUTIzZ1NXdF95RmFPSlh0QTRyRk8tU2R2UQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.23,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -5.49,
-        "flagged": true,
-        "news": [
-          {
-            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -8.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T14:15:37.814099Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2596,6 +2514,65 @@
           {
             "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.01,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1299999952316284,
+        "percentChange": -5.31,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.01,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": -6.48,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T12:15:45.264776Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today\u2019s Market - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock\u2019s 10-Q Relief Rally Is Already Fading - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+          },
+          {
+            "title": "Nvidia Shares Trade Near Flat as Delayed Quarterly Filing Discloses Potential Export-Control Fines and Financing Risks - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR1Z5YVJxVTdaa24xeVNndnZUYU0td2lVOXBxMzUySmZGOG1tbFlzY2RSUkowNzF6OXB4QXBfSzR2WTMxMWxRcWRkbGZHZXpBUk5UaXg3N3FXVnpyT181bzhKMjllc1h3MnF1eTdiZU0xUjdSNFZ0d1NuMER5X0xGb2k4Sm1rRW1ocVU2am5mZ1NOWHRnRmdFZA?oc=5"
           }
         ]
       },
