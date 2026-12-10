@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-10T00:15:39.459339Z",
+  "generatedAt": "2026-12-10T01:15:55.806855Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 457.89,
-      "weekAgoPrice": 476.5400085449219,
-      "percentChange": -3.91,
+      "weekAgoPrice": 475.4599914550781,
+      "percentChange": -3.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 132.82,
-      "weekAgoPrice": 151.72000122070312,
-      "percentChange": -12.46,
+      "weekAgoPrice": 156.6699981689453,
+      "percentChange": -15.22,
       "flagged": true,
       "news": [
         {
-          "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVR5SWdteHhSdW9ETWFPbTgxTWMtRDR2SEZMUWYzb1BTMDJ3ZjJQX0s3bFJTNTI0MGZCUjVNOVpETVJwOXNUeFlNY2RjXzVUbEdGVnJNUW10cG40RnF2QnQydFR6bFktbmJpQTJQam81NjBCaU84bUo2LVVGVThrNmZxU0dzSTAzLVJaOXBJVmpZMEdBb1ZLYUNmbDZpdw?oc=5"
+          "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5"
         },
         {
-          "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
+          "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
         },
         {
-          "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
+          "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.53,
+      "currentPrice": 4.55,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -3.62,
+      "percentChange": -3.19,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.16,
-      "weekAgoPrice": 7.599999904632568,
-      "percentChange": -5.79,
+      "currentPrice": 7.19,
+      "weekAgoPrice": 7.650000095367432,
+      "percentChange": -6.01,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
-      "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -4.39,
+      "currentPrice": 1.08,
+      "weekAgoPrice": 1.1299999952316284,
+      "percentChange": -4.42,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.27,
-      "weekAgoPrice": 1.3300000429153442,
-      "percentChange": -4.51,
-      "flagged": false,
+      "weekAgoPrice": 1.3600000143051147,
+      "percentChange": -6.62,
+      "flagged": true,
       "news": []
     },
     {
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
-      "weekAgoPrice": 1.059999942779541,
-      "percentChange": -2.83,
+      "currentPrice": 1.04,
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": -3.7,
       "flagged": false,
       "news": []
     },
@@ -105,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }

@@ -1,78 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T02:15:48.366730Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 492.8500061035156,
-        "percentChange": -6.96,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Dec 2026 452.500 put (MSFT261207P00452500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnWGxrQlJ0V3g4ZTVUSGQtWlFxNHJ2WWxNY0puOHpDZWtjUWtJOTFvbXZvb0QzemdiRDZCbDZGWVc2aDhxc0JXUzVBUXNzQ3YzUjJNRlg1Q0dUWE9femtPcUw5REx1QQ?oc=5"
-          },
-          {
-            "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVhSdXhEU1lKQmpSN2RiMnZrbDM3NGVDQjdBRGFOM3hhZnpqMm5US0JZN0FzUkpxX0ZrMjRaRElKRFpXWnprV2tiYkJqUTkxX0tycmw1MkRMNGJBUVl5Y2lPaVh3NXdRaGJVSVpKRUI2eFpHYXNQQnBheGZEcVFmV19abExGQlRBcVl3ZVVzQ0V4bmZLTGQyZUc2T3pCZW44cFl4TlRydWE5eEhZUWNrZjlNaHJUX1I5UGgyRWYyTm56NWlHVlNoQl9lSm5ncDlvektN?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUkZzVjVJWDNBZ2ZfSkVvVThwZjJkeWdJVmEwSElUZWFaZzhRUU1lZEJnR3pGam9lNnlCY3B2M1hjNmtlZk4xZnJNNko0blNkNEFobnZZSzhNNUlXWWMxZVFRMThoMzRYdXZFWkVOUGlzX0dZbkNTS05Jb0JRbnVtdHgyZnJRS0JGRGd1Y0ljLUFjOUtKeDFRT2p1VHlBN0ZjRHFreTZFRWREOGNSUFVydmtHUU5VNGVGOXF4eUhwMXdFa3lDdXZBVWhVM1JvU3l4T3JGR21YNGZfd3NCem80cVMxME1CTGwyZkstdVJzX09HMzBEZkxZNGEwZDdlVGpTSlN6bmtUTU1OQWlqOFVBOVFLQ3FhejNSTnQ2ZWJneEd2Zm1ZakZwMXBR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 150.49000549316406,
-        "percentChange": -13.04,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVpkbURSLTh1dTlLMVVRc3RtN0VDUnBsZXpFUW40Um1WMWkxQUNRUFNxTTVBWXVwM3pIZG94NEQ5M3NnRkV5ZHVKaUUwblNuR2NabHJvZnNfczhRc2JNeGMxWTJYNUEtU2FJclNmZ1JHdzZsWU4tLWV0amR4OEdiLXJldlNZemlIckNTRTB6dWlIRVJOUC1RQXFWcFRTMUZV?oc=5"
-          },
-          {
-            "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmJ1Slk1bFNqb294dnpzNGNaU2ZOR0ltWm0yU09LSVdNMmgxam1XSXc4cXlRR19IUi1zUE1sWmlnZm9tZm1zLW1EOXJiYWhkOEhpR1oxbXIyNFBnVURURFNtd29aYVNTRE00RXNTQUJUc1RkV05vWFhBYV95bEtnVkdxdkpfUGxEOG1uWnVVUVUtblNPb0J3VUgzbm96YkRfZkpSTXAwVzJTOHNmRjQ4cURCZTdYalViNHFrZkl3emdrR1kyNjNjVHRhRFFCWENGVkE?oc=5"
-          },
-          {
-            "title": "Is NVDA stock a buy? - investingLive",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.27,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -5.93,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T03:15:49.916321Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2899,6 +2826,57 @@
         "currentPrice": 7.16,
         "weekAgoPrice": 7.599999904632568,
         "percentChange": -5.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T01:15:55.806855Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 156.6699981689453,
+        "percentChange": -15.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5"
+          },
+          {
+            "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
+          },
+          {
+            "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.01,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.27,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -6.62,
         "flagged": true,
         "news": []
       },
