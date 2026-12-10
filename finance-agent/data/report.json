@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:15:51.178586Z",
+  "generatedAt": "2026-12-10T04:15:53.265021Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXRQMlBnT2FCUVQxU3BuVzhFcnNhYkdhZTZjZk1TYnRVbXpnV3NvdGJBRllpaHlScU11U2J1eHVuOUt4eFJrOHJibC1COTZXQzcyU0h3U3hIN05qcWhMUlZMbWtNYWxrTVlLVEUxb01ubVNOcThQNmM1eTM2cVVSc0s4QkUyTWI0ajVWOV9la2Q1QkdOek1WZElPVmdTdDBTeDA3VHQ5eVdxUTBuZDd6QV83TXpCbzh0VXNn?oc=5"
-        },
-        {
-          "title": "Nvidia Cuts Jensen Huang\u2019s Pay to $1 and Discloses New Legal Challenges - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5"
-        },
-        {
           "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
+        },
+        {
+          "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeERadU1WRzMzTGJCODl0bUhPR1JKa1RpS0VGNU9TUU1rQXljcEJONG1UeF9QLXppVDFkZTRLOVpBcGxob1NIZGNLbktreVAxXzRNMk1wODhCSnpQZGxISmRTQzkxT3RoeklGdGJDRl95UTlyODMzcndKN3N6d0xKLVZmZjhfb01FbURqZmxRTDEyVmc1Y0NR?oc=5"
+        },
+        {
+          "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5"
         }
       ]
     },
@@ -42,18 +42,18 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.18,
+      "currentPrice": 7.19,
       "weekAgoPrice": 7.650000095367432,
-      "percentChange": -6.14,
+      "percentChange": -6.01,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -4.42,
-      "flagged": false,
+      "percentChange": -5.31,
+      "flagged": true,
       "news": []
     },
     {
@@ -74,10 +74,10 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.02,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -4.63,
-      "flagged": false,
+      "percentChange": -5.56,
+      "flagged": true,
       "news": []
     },
     {
@@ -105,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 6
 }
