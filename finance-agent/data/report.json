@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:15:51.708686Z",
+  "generatedAt": "2026-12-10T22:06:04.211804Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
+        },
+        {
           "title": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnEyRVBmTFlqUEhFQy1IYjM5eUdrUGdjOTg0QkZPT0haR3pscHlmQmxpMDhEc05wVzRfRnRIMG0zOXQxQUZwQThoeEJVa2tWQ1p1MzFIM3dqamgwRkFaU0pNWFU5M01reHF1M1JobnFUWFROSXVCU2F5M01DRjVVSjd6NEVETjNhRnJsRmN2eGJqNXE3RzBEMzJYQ2xmRURHUUxDT1FwWkJvR0pMcGF5cVhpb2Mwd2J3ejYtcEFjZmVSeUZRV0k1R0t6ZHl3YU0?oc=5"
         },
         {
           "title": "I'm 58, Took Microsoft's Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA? - 24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcGkwZXBZc3J2MExRSWR0dlZXWFp1UDdHbjh4aHRsZE9ORzlPNkZHNXdmNjRnek5RUE1rSG9oZDRKVUpqaE9zRUlLLThDWFVEbUNicjNnOFVnYXYwTkc0RDFRQ091MGQyd202bXhUV2sxZGhhWUVpZ1NlSGlLendfbjA0d0wxWHg5TWN1SjNVcUtzWDRhaWlkV0Z4a1I4emVYN3FfdnBhcjBSS0lic1h3MUZCS2VDVGkxUDVyUjByOV9YRGtBbUluUDFCRjRTcW1jaW5xMU5Cck52b09fLXBQeDlYdDZBT1EwbjRmVXR5bnc?oc=5"
-        },
-        {
-          "title": "Microsoft Corp Stock (MSFT) Moved Down by 3.24% on Dec 10: Facts Behind the Movement - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGdSR3diRFZ2bHA4bFhWTExGeDh6anNsSmpCVnVmc0prb28zNDVLVkdWYkJic0NjY3kyTVFkd0dYcG9ITGZISHdJZ05wOHpMODZncWxOdDlqMkt6N25xa0EtYUVVY1NnckMyUEtqaVFlT3pmd3VmZGdhNC1FNkFSNFp6NUVfampHT09N?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit over hawkish Fed, financing worries - Yahoo Finance",
+          "title": "2 (Slightly) Concerning Numbers From Nvidia's Report - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWktdXphRDg5MFVBdlFmeFY0UGQ2eHBjaXJXOUJNOWFpQld3enJqNnl5Q3RMb1ZDejFQVzRXMVRGMUZyUTZORldRRkhYVWVUNzhNdG1UdWtKQjdwMk1VUjlaREtZX1VXM1ZnZUZiMHRFYWxRVW9WZ0FyLVVIamV5VnJHM2lndmxad09zNms2VDgya1FhRWNv?oc=5"
+        },
+        {
+          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5"
         },
         {
-          "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNCZzJicXZRRlpvSW5OZEF5WE1laXZMVTZFWHJIQlo3VWtHWDdqSUIzdFlyX3RpZW0tc2ltaEY4R19ISVRCdnVuazdvYVBUWVJ6c19rQ2g0TllIWThWc2VYQzYtWF9URnNWTmtlajZBamUxR28zeXJucTJoYXRTRllEcHVfajdPQ3YwTTFYWnZKb2lWdVdvUmZ1N25aWDdidFZZemJZRFhLU1Jydi1CcjJldHBzZlNtTnlCRU9jYlJBLWJ4UDc5TnRndlBJWG9FOFVDTEIzdTQ5MW8?oc=5"
-        },
-        {
-          "title": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang\u2019s Return - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5"
+          "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDdwZkNMQ00wdENBSlRNNDJrdzBhSmRBem5NRGtiei1vbGtyQjlIMUdCaEtZN0RCZmNIWWUxYTh1ZjFWWC1YclAwdWRLbnNyQ2IxRzN2MmNqX3RnMlZjek1IM3lvbF9FNXVnLXpHeVo1WEpvanBmZzljcE82aGFMNXc4c0FPN0ZtSEc4dWNJenRPY0VKUk16VmhRaw?oc=5"
         }
       ]
     },
@@ -56,41 +56,41 @@
     {
       "ticker": "1066.KL",
       "currentPrice": 7.19,
-      "weekAgoPrice": 7.599999904632568,
-      "percentChange": -5.39,
+      "weekAgoPrice": 7.650000095367432,
+      "percentChange": -6.01,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.07,
-      "weekAgoPrice": 1.1399999856948853,
-      "percentChange": -6.14,
+      "weekAgoPrice": 1.1299999952316284,
+      "percentChange": -5.31,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.28,
-      "weekAgoPrice": 1.3300000429153442,
-      "percentChange": -3.76,
-      "flagged": false,
+      "weekAgoPrice": 1.3600000143051147,
+      "percentChange": -5.88,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "5271.KL",
       "currentPrice": 1.42,
-      "weekAgoPrice": 1.399999976158142,
-      "percentChange": 1.43,
+      "weekAgoPrice": 1.4299999475479126,
+      "percentChange": -0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
       "currentPrice": 1.01,
-      "weekAgoPrice": 1.059999942779541,
-      "percentChange": -4.72,
-      "flagged": false,
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": -6.48,
+      "flagged": true,
       "news": []
     },
     {
@@ -104,19 +104,19 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.25,
-      "weekAgoPrice": 1.3200000524520874,
-      "percentChange": -5.3,
-      "flagged": true,
+      "weekAgoPrice": 1.309999942779541,
+      "percentChange": -4.58,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.71,
-      "weekAgoPrice": 0.699999988079071,
-      "percentChange": 1.43,
+      "weekAgoPrice": 0.7099999785423279,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 6
 }
