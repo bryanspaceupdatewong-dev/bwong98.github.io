@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T20:15:53.633841Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.81,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -16.51,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFrU1pmd0Y4N3JSanpIN2ppS05BSXVwQWJVMlJwX2lLVEVEemZabXNwbUc4dFVhVzBXb1pMcTVnSUhoaEJQVjJwSWNkMGhGN1RsaVZpbTc0Ym9kS0huYlVndE1nRWt1aTJsNmk1aXBFZ2hkZi1xVjZScjFJalFDaE9kelJKR2luNjZTN0d5SmpZUVNBVmFLaWZlTEhQeHR1SGJmV1RmajNXWWtOLTBFMWlqVVFPVmRtTWJyZWtOWmxGUQ?oc=5"
-          },
-          {
-            "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
-          },
-          {
-            "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMm93NVZNTl9XUU1SNVBfLXNoVmNzcGs4MnpTSkFSR3dfU1J1UWQybUlXOHJJUEVwM0ZURGVKUm1SNjRGVzNkaG1hbUljaUNJU3d2Z2NKYkc2cFNSeFhqcnJnZHpScUpxYnVWQTkzWmVkZXdzNDdQLXdKaDVtbUZ3RVN2a1ZYNDR1c3NmSlBDdWdyeU1HbTAybFpIdmRFUEgxcTFBb1RBZGFaV3UxN0NTSGJ0ZTItRGI0b0dwMUZIZ1dfWXhYUkswdzFkX1VUSDNqb2xKZll1MjZrQlpLdTF2OUt5WG1MZTk5QUt6aXdMdVA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -6.06,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T21:15:45.001596Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2623,6 +2579,78 @@
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BY0taMi1oSDg1ZnlEUjVkY2YzS05sQnBieGc4Z0lhQkRwQVZOOG5RV0xUREFLelh5LTJBbG43VHBmdE9tOHFKUWpOZjg1UWtuN3p1Zw?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1399999856948853,
+        "percentChange": -6.14,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T20:15:42.993477Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.81,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Corp Stock (MSFT) Moved Down by 3.24% on Dec 10: Facts Behind the Movement - TradingKey",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGdSR3diRFZ2bHA4bFhWTExGeDh6anNsSmpCVnVmc0prb28zNDVLVkdWYkJic0NjY3kyTVFkd0dYcG9ITGZISHdJZ05wOHpMODZncWxOdDlqMkt6N25xa0EtYUVVY1NnckMyUEtqaVFlT3pmd3VmZGdhNC1FNkFSNFp6NUVfampHT09N?oc=5"
+          },
+          {
+            "title": "Microsoft Stock (NASDAQ:MSFT) Sinks Despite Fixes for Unintended Consequences of Security Updates - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjQ1YVYyV2Z4aUN2MFNJeHZFNm9xUmEydFVleDlsVDBUeXF4QjdXYWRXN1RMZUV0TGpsUkhtd1Brc1c5V3VaeEhTTWtsZXV3TmVwR1FRaURBd1k0T2lqRWRFM3RfWkpVaXhRdXdSemNiY3Z2dVVfSWVFNkZycEdwRk5JeDhSa0VZVGRjZEY4TEtsTWV2MEtTZ0JPVTByZ1Y5X2V1a21nYzlhZkFWMGtwaUlaeVdtRTA0RllLTEF5bF9UZw?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why - BeInCrypto",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NDB0VjFJdDRUVEdKcEFaMTlNY2M3MEphR2xQVlBzNXRNTDNldkVBNWpOTnhFS1RMRkFuelBWZVNkWTc3X2tFVmZOaW9LRTNRNFVuR0xYbG1XSm95X1RVMHpIX1JvWjAyaVdJd2F3?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 126.17,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.21,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA Stock Rose After Nvidia Beat Its 10-Q Deadline by Less Than an Hour. Here\u2019s the Bad News Hidden Inside. - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWG5tVUptRUhUbmdzaE00QXYxRjBPakJ0UWFFWVNoNWJXSlJvbU1hQ19CNmhGMzI5cm1acUhkbzFnNDRDNkd0ZTFmakc5eG1CNXhVNV8wTFZpbTRlMmFPUkpDY2FhYW5HblA2OWljanNBWXNVTHV4Vk5yREVrZFdlQUEwMGxXNmlBeFhqT08zd2xUc3kzaGdEREljTjQxWE90RXBxVnNpVEV2R0NCY3V2UDZTQWhiZll0Um1iZm1ENzAwV3BUUXZISHI4QTlvMUtueGtWbGhYXzU2OEFBMkpndGp0SQ?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock\u2019s Jensen Huang Rally Has Faded - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+          },
+          {
+            "title": "Jensen Huang\u2019s Salary Slashed to $1: What It Means for NVDA Stock - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkZ1TlgwT0M4Z2thdkotTnNRTDNJMFNBbmw5c0p1Ty12U3M5Zmdzdi1UZWJnLUEwaVlYYTJqX3EzSS1qd0psUFp0VmZzdExPR0JBcll0TU9oZnRKV3c2c3QzbW5iWFJrRWlfcXYxU1pQWDVBQ2JqLWJuUmpVZmI4UUY1aEU0bDNDY05SSmlwcm5TLUZiR2ktYUNfSkV3V2dTZ1NvbFpDdG1sZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.39,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "4715.KL",
