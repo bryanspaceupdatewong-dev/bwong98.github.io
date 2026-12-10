@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-10T16:16:00.938899Z",
+  "generatedAt": "2026-12-10T17:15:56.667565Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 451.95,
+      "currentPrice": 448.07,
       "weekAgoPrice": 467.1099853515625,
-      "percentChange": -3.25,
+      "percentChange": -4.08,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 127.56,
+      "currentPrice": 126.94,
       "weekAgoPrice": 150.57000732421875,
-      "percentChange": -15.28,
+      "percentChange": -15.69,
       "flagged": true,
-      "news": [
-        {
-          "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmlIdlQyeGVFdzNBNXNWMDRDajNENXVjSHZLSXFXRGhPN2tuSU9NR1JXZ1ExTFRKOVRFYVpjSU9YNndCeHhGU1MwZnRNbDVGX0ZEQjBLQ1BVQlFxbkxQQ0VhdVNIWERJanFFQW9Xb0kzXzk5aDYwNzNJUlpodHZma3QxNDF0blJGVFFUQk9zaUx1VDdQc1ZHWDN2Njl6S2E4d21tVEVVR2cxd1EyaERsNmhTTUh4OU9TZGFndFNsUGFseDBfWFk4ZkRnYVZVY1V6?oc=5"
-        },
-        {
-          "title": "Nvidia Warns of \u2018Material\u2019 Fines Tied to One Customer and Taiwan - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5"
-        },
-        {
-          "title": "Why Nvidia Stock\u2019s 10-Q Relief Rally Is Already Fading - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",

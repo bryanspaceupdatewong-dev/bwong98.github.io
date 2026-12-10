@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T17:15:54.003288Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.93,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.07,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq wobble as chip stocks lose ground, bitcoin falls - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5"
-          },
-          {
-            "title": "Nvidia shares reverse premarket gains amid governance, regulatory concerns (NVDA:NASDAQ) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXo0MHNYTWx4WG1fRkkwVXVsTmViUi1vYmktYmIxUmhydGlOX1VLeTI4MkptcHU5RnY3WEQ0amtDaU41akpEeFA5T19IZGlzQ2kzWGh2V3dHTnItREs2dFpVQmhDcmNwa1Mxb21oNW9xYi1mc296Ylc1RXp3SklVcDYtbC1lcXlnZmhqeURWV1pHU0RZNzBCR3BVdlpLMGJLM2drVA?oc=5"
-          },
-          {
-            "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzlIM05hbFl0dXZiWkNCbWlFQ2pkM0w4bThwVUNzS0lYSHhzclJsV2dGLS1QWlJDdjYxTk93LWhWeDFfS3lBLXhrMUVNS2hsLW15SHBzcEE1eE96SWh5N2hwU3ROREJjVnZGN2MxVkJQYmVJcHNmOEFGUEc2RVZuSDYyUVRDcXhnUmFqOGt2bmd0WWE1WWhFeWt6Sy0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -6.06,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T18:15:38.530721Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2576,6 +2532,44 @@
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.599999904632568,
+        "percentChange": -5.39,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1399999856948853,
+        "percentChange": -6.14,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.25,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": -5.3,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T17:15:56.667565Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 126.94,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -15.69,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "1066.KL",
