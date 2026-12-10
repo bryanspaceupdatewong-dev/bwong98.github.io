@@ -1,34 +1,47 @@
 {
-  "generatedAt": "2026-12-10T18:15:45.872075Z",
+  "generatedAt": "2026-12-10T19:15:59.715692Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 444.57,
+      "currentPrice": 442.695,
       "weekAgoPrice": 467.1099853515625,
-      "percentChange": -4.83,
-      "flagged": false,
-      "news": []
-    },
-    {
-      "ticker": "NVDA",
-      "currentPrice": 125.91,
-      "weekAgoPrice": 150.57000732421875,
-      "percentChange": -16.38,
+      "percentChange": -5.23,
       "flagged": true,
       "news": [
         {
-          "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkwxSXU3M0dYTXNTVlhMYi1Zb2N2bVZuME9mbE9Ubk42YnFBUzdTLWpxLVRvWGkxWXZjV0RUVldmYk0zMGZfNm11SWZDRDQ0WTVVSmdQUGJfbXV4ZDNfSFhzRUZXZ3VLM3RWTW5tZG9xWWo3VGZlSzIxYjQ5ckN2YXFoTi1Ld1RBVngwRFNiOEY3Z21hQW0tN2Zqd29MRDQxX3NUREFVX2NES1I0Q3lWdkI2YnFvcHN2RnBoR2RnUHYxSXZhRlpzVkt6RzdpQmRveFNIempQZFFpR0RqSE5idWtn?oc=5"
+          "title": "Microsoft Stock (NASDAQ:MSFT) Sinks Despite Fixes for Unintended Consequences of Security Updates - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjQ1YVYyV2Z4aUN2MFNJeHZFNm9xUmEydFVleDlsVDBUeXF4QjdXYWRXN1RMZUV0TGpsUkhtd1Brc1c5V3VaeEhTTWtsZXV3TmVwR1FRaURBd1k0T2lqRWRFM3RfWkpVaXhRdXdSemNiY3Z2dVVfSWVFNkZycEdwRk5JeDhSa0VZVGRjZEY4TEtsTWV2MEtTZ0JPVTByZ1Y5X2V1a21nYzlhZkFWMGtwaUlaeVdtRTA0RllLTEF5bF9UZw?oc=5"
         },
         {
-          "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1QN0lldTZTQkJEbUdKS1JQemdLdERHMzFRXzg1QXlZZnMyRklzSVNVYmpDVnVvcElzSGZjYVUyNFEtcjFQYzFIX3ZTa3o5NlNKV3N2VC1sbVVPYjNaOWZuZ0pIRTBkSUx3WVdfbUxpRktXcUxxOEhzckdWMGJIdmQwOGQtb09lNzM2ekg4R0Jmb2hBNjhjbUJ6cnltMTNhUThwVFVNMk00c3REcFFzLU1uWjA1c1RxRGdlZ0lB?oc=5"
+          "title": "3 Digital Advertising Stocks to Watch as AI Changes Search in 2027 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOWp2QnpXNDZPZzh6QW43Z0c2d0ZGaTRNTXd3VF9sVktlQS1oVXJaUzdsT1hJWU1hUk1EWEs0Zi05SkVjX1BhUzNtb2ZKNWNONE4zWTFhVmFYSDBKWDdoZVlETThaY2JkTlVWRGZFWFRSeVdNNEczQmU4d01aNDhCS2QzYVVFc2dXenVQcnhPb1Z3bUdIVmdmX3hQUlJYRnNHNmIzUU9PNVRBcGNiQjY3VXczSUVWM0F2TlZwLWIyQ2ROX1JpWFBGNlVJY2tuTThUa2RfX3ZLNkFGc1RiQUI5am9RSmE3QQ?oc=5"
         },
         {
-          "title": "Why Nvidia Stock\u2019s Jensen Huang Rally Has Faded - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+          "title": "Microsoft Stock Could Be Poised for a Strong Comeback in 2027 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM1JobkpZWDFFRXlMUW1JSFgxYVJLV3pscVNIWTUyZFhGNHk2eV96azZCVDFORGxOYW9GYndOemZKZ19PRmFXU3plQWFwazdjdTNMdGFzdndfTXFnR3R5S0tlZXIzeGppWFQxazVFbWVOVmEwYUlRM25naDE4VlVXeExGTXpkS2hjNk90ZmdGN25hNzRXZHJNMDZJZWJCMGxHVzFLOUUxOTJzZkM4MmNNZXNWSjU2NjY5MFN5N2N6SWtwQWhxVVliNl9jVEt5UlhpZWNwNXpnRklQVzN0dnU0?oc=5"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "currentPrice": 126.2,
+      "weekAgoPrice": 150.57000732421875,
+      "percentChange": -16.19,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+        },
+        {
+          "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
+        },
+        {
+          "title": "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3NvSnJMeUpEZFpESG1xUHdjd2ZCQ3JMUUZHQi1XUk11Uk5PbVcwcGF2ZWFUZGR3dnhNekdjNmYwZkJjSXpMM1BsZ1U0WTdBekQ2bGM1NEhYbmJUZWhCcnNpRWR0eDV2R0tGX00yRnFGMUl0MFI0UTU3TFV6VVluS1VZbjI4Qk5ZNV9POFdRak10YWh1T0VrdUZDWW9yRGx6ZFQzTVBXdmFwOU50?oc=5"
         }
       ]
     },
@@ -110,5 +123,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 5
 }
