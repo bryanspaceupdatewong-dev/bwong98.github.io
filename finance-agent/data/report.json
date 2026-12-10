@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-10T20:15:42.993477Z",
+  "generatedAt": "2026-12-10T21:15:51.708686Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 441.81,
+      "currentPrice": 441.6,
       "weekAgoPrice": 467.1099853515625,
-      "percentChange": -5.42,
+      "percentChange": -5.46,
       "flagged": true,
       "news": [
         {
+          "title": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnEyRVBmTFlqUEhFQy1IYjM5eUdrUGdjOTg0QkZPT0haR3pscHlmQmxpMDhEc05wVzRfRnRIMG0zOXQxQUZwQThoeEJVa2tWQ1p1MzFIM3dqamgwRkFaU0pNWFU5M01reHF1M1JobnFUWFROSXVCU2F5M01DRjVVSjd6NEVETjNhRnJsRmN2eGJqNXE3RzBEMzJYQ2xmRURHUUxDT1FwWkJvR0pMcGF5cVhpb2Mwd2J3ejYtcEFjZmVSeUZRV0k1R0t6ZHl3YU0?oc=5"
+        },
+        {
+          "title": "I'm 58, Took Microsoft's Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcGkwZXBZc3J2MExRSWR0dlZXWFp1UDdHbjh4aHRsZE9ORzlPNkZHNXdmNjRnek5RUE1rSG9oZDRKVUpqaE9zRUlLLThDWFVEbUNicjNnOFVnYXYwTkc0RDFRQ091MGQyd202bXhUV2sxZGhhWUVpZ1NlSGlLendfbjA0d0wxWHg5TWN1SjNVcUtzWDRhaWlkV0Z4a1I4emVYN3FfdnBhcjBSS0lic1h3MUZCS2VDVGkxUDVyUjByOV9YRGtBbUluUDFCRjRTcW1jaW5xMU5Cck52b09fLXBQeDlYdDZBT1EwbjRmVXR5bnc?oc=5"
+        },
+        {
           "title": "Microsoft Corp Stock (MSFT) Moved Down by 3.24% on Dec 10: Facts Behind the Movement - TradingKey",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGdSR3diRFZ2bHA4bFhWTExGeDh6anNsSmpCVnVmc0prb28zNDVLVkdWYkJic0NjY3kyTVFkd0dYcG9ITGZISHdJZ05wOHpMODZncWxOdDlqMkt6N25xa0EtYUVVY1NnckMyUEtqaVFlT3pmd3VmZGdhNC1FNkFSNFp6NUVfampHT09N?oc=5"
-        },
-        {
-          "title": "Microsoft Stock (NASDAQ:MSFT) Sinks Despite Fixes for Unintended Consequences of Security Updates - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjQ1YVYyV2Z4aUN2MFNJeHZFNm9xUmEydFVleDlsVDBUeXF4QjdXYWRXN1RMZUV0TGpsUkhtd1Brc1c5V3VaeEhTTWtsZXV3TmVwR1FRaURBd1k0T2lqRWRFM3RfWkpVaXhRdXdSemNiY3Z2dVVfSWVFNkZycEdwRk5JeDhSa0VZVGRjZEY4TEtsTWV2MEtTZ0JPVTByZ1Y5X2V1a21nYzlhZkFWMGtwaUlaeVdtRTA0RllLTEF5bF9UZw?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why - BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NDB0VjFJdDRUVEdKcEFaMTlNY2M3MEphR2xQVlBzNXRNTDNldkVBNWpOTnhFS1RMRkFuelBWZVNkWTc3X2tFVmZOaW9LRTNRNFVuR0xYbG1XSm95X1RVMHpIX1JvWjAyaVdJd2F3?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 126.17,
+      "currentPrice": 125.57,
       "weekAgoPrice": 150.57000732421875,
-      "percentChange": -16.21,
+      "percentChange": -16.6,
       "flagged": true,
       "news": [
         {
-          "title": "NVDA Stock Rose After Nvidia Beat Its 10-Q Deadline by Less Than an Hour. Here\u2019s the Bad News Hidden Inside. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWG5tVUptRUhUbmdzaE00QXYxRjBPakJ0UWFFWVNoNWJXSlJvbU1hQ19CNmhGMzI5cm1acUhkbzFnNDRDNkd0ZTFmakc5eG1CNXhVNV8wTFZpbTRlMmFPUkpDY2FhYW5HblA2OWljanNBWXNVTHV4Vk5yREVrZFdlQUEwMGxXNmlBeFhqT08zd2xUc3kzaGdEREljTjQxWE90RXBxVnNpVEV2R0NCY3V2UDZTQWhiZll0Um1iZm1ENzAwV3BUUXZISHI4QTlvMUtueGtWbGhYXzU2OEFBMkpndGp0SQ?oc=5"
+          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit over hawkish Fed, financing worries - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5"
         },
         {
-          "title": "Why Nvidia Stock\u2019s Jensen Huang Rally Has Faded - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
+          "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNCZzJicXZRRlpvSW5OZEF5WE1laXZMVTZFWHJIQlo3VWtHWDdqSUIzdFlyX3RpZW0tc2ltaEY4R19ISVRCdnVuazdvYVBUWVJ6c19rQ2g0TllIWThWc2VYQzYtWF9URnNWTmtlajZBamUxR28zeXJucTJoYXRTRllEcHVfajdPQ3YwTTFYWnZKb2lWdVdvUmZ1N25aWDdidFZZemJZRFhLU1Jydi1CcjJldHBzZlNtTnlCRU9jYlJBLWJ4UDc5TnRndlBJWG9FOFVDTEIzdTQ5MW8?oc=5"
         },
         {
-          "title": "Jensen Huang\u2019s Salary Slashed to $1: What It Means for NVDA Stock - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkZ1TlgwT0M4Z2thdkotTnNRTDNJMFNBbmw5c0p1Ty12U3M5Zmdzdi1UZWJnLUEwaVlYYTJqX3EzSS1qd0psUFp0VmZzdExPR0JBcll0TU9oZnRKV3c2c3QzbW5iWFJrRWlfcXYxU1pQWDVBQ2JqLWJuUmpVZmI4UUY1aEU0bDNDY05SSmlwcm5TLUZiR2ktYUNfSkV3V2dTZ1NvbFpDdG1sZw?oc=5"
+          "title": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang\u2019s Return - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXY3V0kyRmlnN0RuQVducnlfa0VDM2ljQjl3UHFnOTgwTGxUYWx5VXBSOUxDcnVwcEJEOUNlX0NwTTQ3Xy1sOF9pOUNBdzc5cnpKMHZhYnZFcTZVYS1hdUtfc1ZQZ0FhV05GajBaNEFaZmF1YTY3NE9OZm44X3RmNnBSX1JVRlV5SDhZc2lvVWVnb0ljdXhOcXQwYTBDdGRta1lqWjhIZXVxb1J5MlI5S1RPSXR6MUdQUVlXOXM5T3NST01MZG5iQnk5REdmZ1FPUnBMM0c2Y2dBUzJSLW5HTUxfdXhzVGs4MWdXaFBSdG9PQ3RPTkhMaFRVeWZYVjIwLUVHWldTU2JSU0dFSlNEZHVlZlVrdkh2T1hZ?oc=5"
         }
       ]
     },
