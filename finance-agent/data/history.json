@@ -1,91 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T11:15:58.563608Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Where 3 AI Stocks Stand as OpenAI Revenue Stalls Near $50B - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZTNNVUdWUm1zcjNsYlZTWi1wVVpSanVpbXZUYXFaUWRqdGwyaDlIR19HOW1Mc2hFQktseXlDZThKNmJLcC1SSkJFZlIwZHVXdHRNMmpBeUZROW9rd2tqRHRsTGs5N2hVRWxJYm9XYU9fVl9I?oc=5"
-          },
-          {
-            "title": "BlackRock Spots 26 'Top-Ranking AI Adopters' in S&P 500 as Hyperscalers Including GOOGL, META, MSFT, AMZN - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNM0VPcTFNYjZDdlNkWVRkeTBEZ2pjZjNrdS01bnNXcDNFNFgzQVQ5TVNuSEQzOUFBdFJHZ3JtRzJQTFhDMW9tVmlLcEdKOUNJaG1wZ0taOExhZXRKUVRDTW12cExLNUFDQU5nN2RyeXo0UGsyRWFVZ3hFWFhFSVdfRzR1M2RsYnY3SFFGQUNDb3lxS2NzRWVJQU8takRsOTVvNUFnTWxaWGFReFlTNHViaEIyWWZrUlZBdEl6WnlSUURhZE1Dcl9Xa3ByV2FjZVJ4MVZVVTJzTmRIaEc2QTRiODR4eHpjMUJGNWF6cnBnUGprekJXSXA4emNFZ1p6MFE2LWhJcWtHY2xFOWRjQzczal9QNlAydEg2cVJrSkduU2g?oc=5"
-          },
-          {
-            "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTGpxc1phcGk1QlFXd2gwdXRBenFtYjVtSnNaLUl3bWpITmV6QlVOUXFaZGhFdUNJSFUxczdycXh1YkhaZGc1dk53bHBKcFhsNlA0VVNqR0RHU0tMeU9JbU9VWDBEVjBxak9zT290UzZoTnBGeHVaazZyZnhxVENjWmI5ZjZwaFh2TmtTb3YwdmZ6bUVJM2ItajZ1bWREMFQwb081Mnd0d21KVWJZRDJwc2pMSzhCbFF3ZFFxMmZ0RlZERy0tczZCcWZ1Wm5WcHhoa3NndUM4VW1fR1R6?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia shares rise in premarket after four-session losing streak (NVDA:NASDAQ) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXo0MHNYTWx4WG1fRkkwVXVsTmViUi1vYmktYmIxUmhydGlOX1VLeTI4MkptcHU5RnY3WEQ0amtDaU41akpEeFA5T19IZGlzQ2kzWGh2V3dHTnItREs2dFpVQmhDcmNwa1Mxb21oNW9xYi1mc296Ylc1RXp3SklVcDYtbC1lcXlnZmhqeURWV1pHU0RZNzBCR3BVdlpLMGJLM2drVA?oc=5"
-          },
-          {
-            "title": "Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Loses Its SpaceX (SPCX) Lifeline as Chips Drag the Nasdaq Lower - ChartMill",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFdhZ3BuWjctNFNncFRVWDUzcVBYbEFYM0Z6T19WQUc5NVRVd3BjZkh2N25HaW9fUE51MElDa0w1SjhmQWx6MnJFbEJ0M2tnX0JDdGtjdExhMk1ETXpHUzdZMTJDR0hmVnU1c2twSEVJNVpFalZYLXl4SGJqNXphUTRyc2I4am5OSENkTTBBaXIyclZIZzlaZjFQZUVpem8zT2NtU2x5bGJybGF0Nl9qV0xKdGoteGJFZG5RUW1qV2JkN1RYVWRFdTdvc3ktZEM1?oc=5"
-          },
-          {
-            "title": "Why Nvidia Stock Is Finding Overnight Trading a New Catalyst - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODctWWFBbmJVMWdCOExETkktTld1Q2wzeWN1Q3BVbkdMRGxrTDRFckZrck41aUtpc3NvS1djWVRES0hkTHhPZDE3MURLclBSZ2xkSkRyc25GaUFVaVFwWWhNUUIzNUxtejhSQXFmUGN3QUxGdVFNWnRza1RxeU1URXc5RG5fS2h1?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.23,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -5.49,
-        "flagged": true,
-        "news": [
-          {
-            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -8.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T12:15:49.388163Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2650,6 +2564,65 @@
           {
             "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.19,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.01,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1299999952316284,
+        "percentChange": -5.31,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.01,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": -6.48,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T10:15:53.909912Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
+          },
+          {
+            "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5"
+          },
+          {
+            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
           }
         ]
       },
