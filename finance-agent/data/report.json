@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-10T02:15:54.527620Z",
+  "generatedAt": "2026-12-10T03:15:51.178586Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 457.89,
-      "weekAgoPrice": 475.4599914550781,
-      "percentChange": -3.7,
+      "weekAgoPrice": 476.5400085449219,
+      "percentChange": -3.91,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 132.82,
-      "weekAgoPrice": 156.6699981689453,
-      "percentChange": -15.22,
+      "weekAgoPrice": 151.72000122070312,
+      "percentChange": -12.46,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Cuts Jensen Huang\u2019s Pay to $1 and Discloses New Legal Challenges - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5"
+          "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXRQMlBnT2FCUVQxU3BuVzhFcnNhYkdhZTZjZk1TYnRVbXpnV3NvdGJBRllpaHlScU11U2J1eHVuOUt4eFJrOHJibC1COTZXQzcyU0h3U3hIN05qcWhMUlZMbWtNYWxrTVlLVEUxb01ubVNOcThQNmM1eTM2cVVSc0s4QkUyTWI0ajVWOV9la2Q1QkdOek1WZElPVmdTdDBTeDA3VHQ5eVdxUTBuZDd6QV83TXpCbzh0VXNn?oc=5"
         },
         {
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmxwZ1N3VktrcllGOUtFdkt4bVpLNk5LeE5pTm45dExRaTJjNlpTVHlpVnN3em5CQW1WNkh2a2RqYk9CaExnMmFVLWVXa0VSN1JuTTJEdWxYOWVhUkVjV3Vja2t6cE80V3Nmb3pGWnFIUTVjM2w4THpETGxDMTJCa0VEM2JWdEdWWllTNm94aXVRVXBnS2dVb0NhT2N2UDlXaDRRSU5PMTd6N2NsdG9FRnhuSFZHMDZWVHU0aXBBdDNUZHF0?oc=5"
+          "title": "Nvidia Cuts Jensen Huang\u2019s Pay to $1 and Discloses New Legal Challenges - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5"
         },
         {
           "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
@@ -34,17 +34,17 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.51,
+      "currentPrice": 4.52,
       "weekAgoPrice": 4.699999809265137,
-      "percentChange": -4.04,
+      "percentChange": -3.83,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.18,
       "weekAgoPrice": 7.650000095367432,
-      "percentChange": -6.27,
+      "percentChange": -6.14,
       "flagged": true,
       "news": []
     },
@@ -74,10 +74,10 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.02,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -5.56,
-      "flagged": true,
+      "percentChange": -4.63,
+      "flagged": false,
       "news": []
     },
     {
@@ -98,12 +98,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.69,
+      "currentPrice": 0.695,
       "weekAgoPrice": 0.7099999785423279,
-      "percentChange": -2.82,
+      "percentChange": -2.11,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 4
 }
