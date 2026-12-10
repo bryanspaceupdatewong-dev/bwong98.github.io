@@ -1,91 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-08T09:15:48.914671Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.57,
-        "weekAgoPrice": 487.20001220703125,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHIzTUVfOGRCNjNYRTdwbk1RcXhJZlVDeXRybzBrSXVhTFlkWVFaQ2RkVzVmc2Y5dDQwZS1RXzFSRUFvOElvcC0zNmZNd2xMSGZaTzFTSTlhLV8xM3U4eFYwRWxOUWlhaTZHd0dHOU1fMjFHWHVrZm02XzllSDEweVNoaTVlTGtkeThzUWdnV2hhYVVsd1oyWUhVRzgtR1NZb19FY2paemlBSXBXRndZRGJLVThBdTBvSEJ4MVdSYTJnSVFzS1FoNXV1cWNZZVNCYWFyUFNBVl9IS1o2LTVr?oc=5"
-          },
-          {
-            "title": "Amazon and Microsoft have six months to comply with EU rules, EU regulators say - marketscreener.com",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTXBDakVqOFN5QWJYNjdHb0lQZHluM2dXRjVuLUdoeGJLVjV3R0lqOWVDYkhFVEUyRnFCQzRfYWN6VzFrcVV2cW1GTWtBeWlpOW1kb1NwN01iQVVBZmNrY1lubkd2b1ItMmNMRUNxMExJU3NwMVRlQXRPX3lBbDhPLUlxdktwUTY1MkFFcXk3UXJqeDFDLUdFU2l2Zk9BNGhidm9iRzNZNEpWeXJkN216a3gwVm1DdEY4bkVjVjY1TG96Sm1jdXY0d2t5WQ?oc=5"
-          },
-          {
-            "title": "Microsoft: The Market Is Dumping An OpenAI Proxy That No Longer Exists - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWE2ZGEta1BfWW9jMXB2cHAyWUVWOVNHTnRzN1FDakRPSDZqS0FLblB0WU1taEdzOEVYWV9JTFQ5QTUwMTB5ZlN5NFZSUXpwYWM2MEU2a0NELXROSXRVRFgzMjFHcUJIYlJ6SXVxVWMySW5IYWd1MWpYcVVrMmN3MUhKRDZoQ0U1aXNHeWt4OHpHaFlnMFYxTktXWlV1RGJhWFZHcHNZSVljZw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 130.87,
-        "weekAgoPrice": 152.5500030517578,
-        "percentChange": -14.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Where Will Nvidia Stock Be in 5 Years? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWpQZS1OS1E2ZVdJSWVaNE44c3RNa3NFZGZIUnYxN0ZpS2VDUzUwTUVIdWE0WHl5ckh2NlBGZG1iT25wNDI5cGV2UnJlbGtjdjJCQW03aml0V21Gck50NHlnNC1Cb3JteFFXUFVNajZFODBSSVhoS2xSa1FRdTVlb3hKTFZpVVR2R2dhcHJGVVBXWjdvclVvU0NXb0RRSGdRNnhrRFZYSk14aHJ2bnk5V0ptY0hRXzJrRGxfU1ItSQ?oc=5"
-          },
-          {
-            "title": "Where Will Nvidia Stock Be in 5 Years? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW5IbGNDNklpa192QndNT3UtNmlTTU9aei15UlJrUzhkczJhNFJBbFIzWkZlS0J2bnJXVDNjZ2lJV1o4WC11UFhnVm9HQnhYOHNRRXJHdXRMZXloZGlWS1hHSHF3bElpd04xOHoyUlgxdTNiU0pDb1RDM0lEX3MzUWJGeTBfbWxTZkFNQ2ZQSmtnZWdhbmc?oc=5"
-          },
-          {
-            "title": "Where Will Nvidia Stock Be in 5 Years? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXcwc2dxdVYxRnR2TmtObVBPbVJjbXM2VWdtM0REYlUydFV5SUkyTjRwYmpmRFI0YVpQMW9iY0JUY29sSzVGRFQ3eHQzUTlHUFUwRUtpXzZzeVlfb3dFZFNoYTFNNGdJUl9VS1VYSlVGdi11R0hZRTRRWDRmNUJITjYzaVNQZ2s?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.23,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -5.49,
-        "flagged": true,
-        "news": [
-          {
-            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.1,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -5.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -8.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          },
-          {
-            "title": "5352.KL interactive stock chart | MTTSL stock - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92TjNJRkV4cjBwc0VGamR4cDRvcTNNdkEtd2RCZkxjU0NmS3NDU0c2VTgyaFJRd3JqLV9OOWtPWXdSTXFuNmMyMXB5MWtNZXp0UjgyUA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-08T10:15:51.339406Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2724,6 +2638,73 @@
         "currentPrice": 1.29,
         "weekAgoPrice": 1.3600000143051147,
         "percentChange": -5.15,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.24,
+        "weekAgoPrice": 1.309999942779541,
+        "percentChange": -5.34,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T08:15:55.660206Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 132.82,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -12.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVVPbWpjbElHakhUUFREV1dYajFEME9lYVZlb3BrWXFjeXRIS1lnY0FZT24wekMwNUdBZUJQNS0wWEVONnFXTE9FQ21SNVBScWNGQXRRR3NDXzQ2NVBhZUtEZWI3UjR2MUZuVmxPNUxyUWpaNW5oY1hLNTJrT2pYRm1KcVEwdzBlTnNNWVR3THNINEtfTXRUeEhpdw?oc=5"
+          },
+          {
+            "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTh1dDlzVzZCTzFkaVBnZVF0WEstNlVkTXY1Q2lWUkM1X1VsQ3F3MnIyeGk4TEhXS2lRUnhsQmo5T0hpM0puSzh0dGREUmdhWFhiTkdObzFHNGhHVE41MGE5bnFBQzdYdWxmTzhWOEV0TDZWSl9hVlVOQXhUT0JxMzRRMjB6NXd3NEdqMktnOVU?oc=5"
+          },
+          {
+            "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.17,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.27,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1299999952316284,
+        "percentChange": -5.31,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.02,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": -5.56,
         "flagged": true,
         "news": []
       },
