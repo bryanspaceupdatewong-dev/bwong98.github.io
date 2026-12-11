@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:15:59.455912Z",
+  "generatedAt": "2026-12-11T00:15:46.219740Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,7 +9,20 @@
       "weekAgoPrice": 467.1099853515625,
       "percentChange": -5.46,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
+        },
+        {
+          "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
+        },
+        {
+          "title": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnEyRVBmTFlqUEhFQy1IYjM5eUdrUGdjOTg0QkZPT0haR3pscHlmQmxpMDhEc05wVzRfRnRIMG0zOXQxQUZwQThoeEJVa2tWQ1p1MzFIM3dqamgwRkFaU0pNWFU5M01reHF1M1JobnFUWFROSXVCU2F5M01DRjVVSjd6NEVETjNhRnJsRmN2eGJqNXE3RzBEMzJYQ2xmRURHUUxDT1FwWkJvR0pMcGF5cVhpb2Mwd2J3ejYtcEFjZmVSeUZRV0k1R0t6ZHl3YU0?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
@@ -17,7 +30,20 @@
       "weekAgoPrice": 150.57000732421875,
       "percentChange": -16.6,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpVNE9NN2dmVDdOS011dnR4azY0UG1DdWdKOE51d2VBOHktLXJ1b1VfdFNVcFJYUE1Sejk3UXp6YVY5ZS1PUkh1RHRDMjdyMGpfVl9nUzVSNDN2ekU5RjN3MlVtWFFWZkljODhXeVZtY3g4WHZEXzFMU09ST1ZaR0hENHh4c2U4U2lId0pHbnk5NzJlV0VrUTNVdXJkaGhDOUV2bk9SLTRFcFZuU3o0dS1lWkpLSENtdUZkaTJDbjE0MEk?oc=5"
+        },
+        {
+          "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+        },
+        {
+          "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1fVUVHdUFibUZ1cWpIVnd3c1NHVXU3N2VHaTVKZUp6RDZNTFVqTTZxVEpvWFhTNFlqTWhKVnRIZjkxcGxncGkzX0N4M3JPTmVsSlY1UFVaOVhiYnVSTFJkUGxYUVdKTEU5b21iT05FSG1rWk4xb2FGV3cwQnBuOG5KdUQ1VHZ6YlZDdXpQYXNBTFdjLUZWSWJCeXQtY19fMFp0MDZZd25lYjJSZ1EybGFmcjJIdFFC?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
