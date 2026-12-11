@@ -1,58 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T03:15:45.282479Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.86,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
-          },
-          {
-            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
-          },
-          {
-            "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": [
-          {
-            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.22,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -7.58,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T04:15:37.620378Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2766,6 +2713,70 @@
         "currentPrice": 7.13,
         "weekAgoPrice": 7.659999847412109,
         "percentChange": -6.92,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T03:16:00.123707Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ1ZwNE5oeDJRaU84ZWtQZ1lOSXktZ1BwUDhPVE1KNE5hdEY4b1pzcjRyTENtRVdLNGNSZzNBUXEtLUVIb3NCanlMLUszRWpKWVBfSlJucHZPa2hjUTZKendvVzBHVUdNTFppOGFSandfVHY3QmROR3VSaUM5Z3hZUGRURjN4SXE2c0hVMkhxU1Q1cGduY3RpY2Vnb3R3emtKNVE5QVZyTXIzZmdDc0VQRU5sY3BoNzd6UFQwcHZLWGlFSjB3ZWxZV1k2QUY0TXdyRVNaeEJ5aURqTi02c0V0MGxTMXlQcEFiR0dIaEduUQ?oc=5"
+          },
+          {
+            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
+          },
+          {
+            "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+          },
+          {
+            "title": "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5"
+          },
+          {
+            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.14,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.79,
         "flagged": true,
         "news": []
       },
