@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-11T18:16:31.940010Z",
+  "generatedAt": "2026-12-11T19:15:41.381936Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 441.78,
+      "currentPrice": 440.98,
       "weekAgoPrice": 450.0,
-      "percentChange": -1.83,
+      "percentChange": -2.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": null,
-      "weekAgoPrice": null,
-      "percentChange": null,
-      "flagged": false,
-      "news": []
+      "currentPrice": 128.109,
+      "weekAgoPrice": 138.80999755859375,
+      "percentChange": -7.71,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5"
+        },
+        {
+          "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlotUGJ4WkFkN3h4S1hFQlJLWnpIcmtmTGxGS3NtVXpjTHJIay1Zc3VKSkpSbEdJaTQtLUFOc2V4c09jYldHSTFxZE15eUVMUWtFZHc5bXYzZWY1amhXdTN4ZnFZUGtqTVpaV293cWFUUDd1c01ESVhmWGUyenBzTmpCSjNxUDVJT2tyUVRaOHZ1QTFyY2JOemhueUhSclBYTF9hS0R5dFRnZlBSazFQSXhNTk5oMkdmN3lmaFd4bThUbVc5Q2JlYTBDVjBOUXRM?oc=5"
+        },
+        {
+          "title": "Did Nvidia Just Change Its Business Model? - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb3g1MVVEQ0kzMmN1Y2JjbERiYzFERFlicDNvcWE3RkVXZWNIazJLWVZ2VnVtR0pKQmpWUGZLNXB0R2lTbmJMUmstY2xqNUhTUGsyS3VwU2hXVEpPLUROZXM3TzJuZTlIdGNLbjk0eE5PcTJNUjVFWHAzbG13ZFEzT2J4dUxlcUYwRFRr?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -92,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }

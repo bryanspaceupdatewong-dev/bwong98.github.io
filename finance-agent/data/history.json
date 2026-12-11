@@ -1,64 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T18:15:51.166138Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.21,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.86,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stocks Rise 1.25% as Delayed 10-Q Deadline Arrives With Controls Under Review - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3BpX2tURzJyMGtZRjVsYURZUlFKM2dvNnRfSkJIT0dKVEIxUlFHdWZ5MW9nNDI3SmR2SXRZUXpqU1NxN2dvR0h5bS1MNzJhUVp0WnUtWC14M3ZpNHJHekx3bVU0TE9nSDc0TndhVW5wSDBqTkZJSzhvSHFxUzBzS042RkhxamF1TERoRUgxMEV6QQ?oc=5"
-          },
-          {
-            "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today\u2019s Market - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOEQyRmZDUDlCbjJTQWc1S2t5Ym90a2pQZXNfRVJVNXkzWXdoZEtTTko4cEY5MURsbDUwTC1JazdYUWRwYTNCb19rRVFRNjB6RldabkVkZ1BIUlpjME0wM2pTNkU?oc=5"
-          },
-          {
-            "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUG11czBqWFpKa2pBMDREZlQzdzdlMWNiTnhEQUdULVZIRzVocWtXckVIMDlwMk0xN3czbGNTOWZ1VlVqR2dJVjk1U0VsOE5qUDdncEVlUzNlUjhIbnNsdHZ3SzV0TUNLMDlhYmEwLUtaUUZvOHRiekNjNTRXLVpTY3ZVdDg1Y21FZW5WclFHZDQ1OGdTQnNYZ1Z1LWlGczByd1EzV1VObDJOWUZqZ1RlNU5USk5qQVNOOWMzMWFPX0FRRlNlWENsSmd3XzNWUHhrd1ZPQl91bHhqdw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.09,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -6.03,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.27,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -5.93,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -7.41,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T19:15:48.464683Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2861,6 +2802,57 @@
     "generatedAt": "2026-12-11T18:16:31.940010Z",
     "thresholdPercent": 5.0,
     "flagged": [
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.8,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.22,
+        "weekAgoPrice": 1.309999942779541,
+        "percentChange": -6.87,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T19:15:41.381936Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 128.109,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -7.71,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5"
+          },
+          {
+            "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlotUGJ4WkFkN3h4S1hFQlJLWnpIcmtmTGxGS3NtVXpjTHJIay1Zc3VKSkpSbEdJaTQtLUFOc2V4c09jYldHSTFxZE15eUVMUWtFZHc5bXYzZWY1amhXdTN4ZnFZUGtqTVpaV293cWFUUDd1c01ESVhmWGUyenBzTmpCSjNxUDVJT2tyUVRaOHZ1QTFyY2JOemhueUhSclBYTF9hS0R5dFRnZlBSazFQSXhNTk5oMkdmN3lmaFd4bThUbVc5Q2JlYTBDVjBOUXRM?oc=5"
+          },
+          {
+            "title": "Did Nvidia Just Change Its Business Model? - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb3g1MVVEQ0kzMmN1Y2JjbERiYzFERFlicDNvcWE3RkVXZWNIazJLWVZ2VnVtR0pKQmpWUGZLNXB0R2lTbmJMUmstY2xqNUhTUGsyS3VwU2hXVEpPLUROZXM3TzJuZTlIdGNLbjk0eE5PcTJNUjVFWHAzbG13ZFEzT2J4dUxlcUYwRFRr?oc=5"
+          }
+        ]
+      },
       {
         "ticker": "1066.KL",
         "currentPrice": 7.13,
