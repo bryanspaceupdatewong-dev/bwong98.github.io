@@ -1,24 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T13:15:37.517792Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T14:15:57.485729Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2863,6 +2844,62 @@
           {
             "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.92,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T13:15:43.146748Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2VhemdpR3lVMC1QTFFsVTN4T2JFdlMxLXBVWUNsa0hfNXViWnhCZ1RkeEtKeGQtSEExYU5fUzFIVVBpSE5tcHVHTFFPVEZkZ2xFZXB2UFdNeUZYOFJINnZhLUxBS1doZEczeVRBWWI0X3R3eVd0S3hUVzVOUzY5UDdKVHRTdHpJYTVkNkpqVXJGWHBYMEp3NDhTNGJXRlo0dXhaU3BuMnJmOFRDcmg3YjVzMU5jdG1xVlk4RV91WjM2WXVTM25aeHFKMnFWcWpfWTlybDQ4N1Nmakk?oc=5"
+          },
+          {
+            "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
+          },
+          {
+            "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Latest forecasts: Nvidia stock can jump 84% by December 2027 - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3FZdlh5MFpyUUhqZG04ekx6MHE0SXNCV2U2cTJ2a2hQZTZjeXdXSjdmenFDdDg4ekotMGY5YjB1Q19NcVhKczJzaWEwVXlGSFkyd3dwdk9mVUFtLTFnVTFEb1pFeklrSEdGMmFTMk5CYm45VW15cW1OUUU0eDFiY1FDUURUaWgwWm9n?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS202ZmRsazFxNHVyTGJBZkxRVEkxTzBCR0dPdDJZeG9SMEowLUZsNzgzVEQySFdwQkpWWVRidVFKYUNQLUJ6bjhmRkNDdk9oLWNITkJJS3VhUDJHRkdCMXRqWjBuWDBkaFZGcXRRbE1rOXZtcUNZN2xMWTk1M0VHZnRJY0Nmel9WZVpBekRSWE9GbDlUbU13d1h4QWRlRWxu?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelVhQ3ltem1qT3o3V0JnOHZSS1BLTmg0dUZTMzYtdHVIcUZYNVRGdjBoOUtIU1phRzRVcF96NFRueDQwNnV2ZzB0eUhBWGtCeURRTnROTVFhUE9hcEVZTFlLUXBXOHR4RFFlX1F0enFTM1BLYUxkV3FsNFh6N3Z2VjluWDFuZw?oc=5"
           }
         ]
       },
