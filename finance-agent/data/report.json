@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:15:40.701920Z",
+  "generatedAt": "2026-12-11T09:15:46.221361Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
+        },
+        {
+          "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
+        },
+        {
           "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-        },
-        {
-          "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
-        },
-        {
-          "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
         }
       ]
     },
@@ -32,40 +32,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "How Risky Is Nvidia Stock Right Now? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTVBENTdsRF9lY1VVV3I5MGFiNjZ3dGVKRVdpNlN2X0pFQldDd3FYRnpWalFuYVVSU3B6Ym1MYkt6cFFaeFBqREhYWG1ENGdLdlJpVUhzSjczeXBiSmFFT0pfZzBrZmRaSkxkbkE2TVFWdw?oc=5"
+        },
+        {
           "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
         },
         {
           "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdjBFdzVGY1EtUWVPdjg3ZlZUSmd3UkZsazRFMXlfb2M2YUdEYmJUQzlmR3hadHBGemFtYmh3MjRSck9adm5MZURtUEFRdFdVX01CXzhXWU1FNnF0dmRHNHZhVkhLZkpZdExlYWFqMTA3ZnJ5N3NZYkxodjYwQVBKeHd3cmFUZjBhXzNRVTlkLU4wbkowX0pHczZRcWVHQmE2RTJ6VTM3Y0V2OW9tbmxmNVpjVzVjYUVWaUx5c2RIemZJVk94X0M4YVh4YmRxNWMyQjVIY2lzSzBIUEFhVjBqcjdMMUp1UjZuVUFYalFjMldvaFNVWjBvQjA5eUdLZW8yYUhlT1VQa3FYS01ubHA2b2Y1d2xRc29ZYm4xY085dEl2Zw?oc=5"
-        },
-        {
-          "title": "Nvidia Without Jensen Huang? 'A Disaster,' Says Analyst - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHE1ekFlYWdtTC05U3JEeDlQWmFnUmhsZmZQMDhpTDdrMkhFTjdmOEQ3WThCQmtCRU5JZnVCSFhEWFg1LXFZVU5OQkd2UmNha1VQLVVZVzdGTXd4ZW9VRUkxNTM1UUFjUEpfa1dQQk1fNlN0OVIzX2tXVjhnTGdtbWd4YmFzNVU?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.49,
+      "currentPrice": 4.48,
       "weekAgoPrice": 4.690000057220459,
-      "percentChange": -4.26,
+      "percentChange": -4.48,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.12,
+      "currentPrice": 7.13,
       "weekAgoPrice": 7.659999847412109,
-      "percentChange": -7.05,
+      "percentChange": -6.92,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -3.6,
+      "percentChange": -2.7,
       "flagged": false,
       "news": []
     },
@@ -95,10 +95,10 @@
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.215,
+      "currentPrice": 0.22,
       "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -6.52,
-      "flagged": true,
+      "percentChange": -4.35,
+      "flagged": false,
       "news": []
     },
     {
@@ -111,12 +111,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.705,
+      "currentPrice": 0.71,
       "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.17,
+      "percentChange": 2.9,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }
