@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:15:57.069254Z",
+  "generatedAt": "2026-12-11T22:15:46.987847Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,49 +19,49 @@
       "flagged": true,
       "news": [
         {
+          "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5"
+        },
+        {
+          "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5"
+        },
+        {
           "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmtESkFtdHJvQjd1Q2RWbk1sWFYxdkdlZ1pyR3JOOVdxZXkxUGlDd3I5OEhUZFZIZGhhWlJCWUtWZ0JSZE5mTDJCUldLTWJlQmJFY1Q1NzdlVmh2T0ltbXE1a2tBN1E0SWJfSk1PLTJWcmYwT2tEUTI4MWN1Y3RtZ1hDQzNFTHl2MnpYRnpkRDV3S2loZDZMVw?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXhvVUlibi1qamVmSXVPUTlkMXQ1LTY1SFFIenBTalFlNEFlS0x1WkVvV1BlOEY2VjFsVm5RRWRVZmh3MkNnLXNDQlVUdHR0ZkxHSzZhTjNOUEdQMGhEMEdMVk8tT1JZRnlfdE5USUtuTFJ0RHZueFFoT2psZ1FjbVhYakc5N2tuLXhjRmFRZkg5dHhyOXlQVDBtR2VVRXBRWmtzODBkS0pQckdibGQ3ZmEyNi1Dek0?oc=5"
-        },
-        {
-          "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhZSnBrYWFhc3FfZkt6WWJXa1pheUV5NVZpVGZOSnRIS2M0MGpDTlUxMUg4MFVnU3h6OGkySW8xbDI3VE5OdWxjWGRXcF9iRkNQVUdXTGNIbWtsU2JxSVBmaGlrZHplLUtiQnVIS1NDbTNINjhnTHdkZTNlRHhPRnhwZTdLNkRLZG11bmNUR0U4OWZQNXBj?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.48,
-      "weekAgoPrice": 4.699999809265137,
-      "percentChange": -4.68,
+      "weekAgoPrice": 4.690000057220459,
+      "percentChange": -4.48,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.13,
-      "weekAgoPrice": 7.650000095367432,
-      "percentChange": -6.8,
+      "weekAgoPrice": 7.659999847412109,
+      "percentChange": -6.92,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.08,
-      "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -4.42,
+      "weekAgoPrice": 1.1100000143051147,
+      "percentChange": -2.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.28,
-      "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -5.88,
-      "flagged": true,
+      "weekAgoPrice": 1.309999942779541,
+      "percentChange": -2.29,
+      "flagged": false,
       "news": []
     },
     {
@@ -75,35 +75,35 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.05,
-      "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -2.78,
+      "weekAgoPrice": 1.0499999523162842,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.22,
-      "weekAgoPrice": 0.2199999988079071,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.23000000417232513,
+      "percentChange": -4.35,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.22,
-      "weekAgoPrice": 1.309999942779541,
-      "percentChange": -6.87,
-      "flagged": true,
+      "weekAgoPrice": 1.2699999809265137,
+      "percentChange": -3.94,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.71,
-      "weekAgoPrice": 0.7099999785423279,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.6899999976158142,
+      "percentChange": 2.9,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 2
 }
