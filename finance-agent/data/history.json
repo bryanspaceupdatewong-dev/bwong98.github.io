@@ -1,45 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T06:15:50.364014Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.86,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock (NVDA) Falls 0.8% for 5th Straight Session (Dec 8) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kYm9aMEgwYjlpSE02S2k0WDVSckxwZWpnRURuZG4yckhfazVsVnlzX3Vja3JOWmt0Y0ZFVTJnb3RtVm8tY0lXUXJJXzFYZ3ZQSU5DbXFyUXQ5NGxtSEFTSVhmdEIzLU1SSGZiZ054Nk9KS1VVaTZLUFBzSXBIc1E?oc=5"
-          },
-          {
-            "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5"
-          },
-          {
-            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.23,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -6.82,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T07:16:08.055253Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2819,6 +2779,44 @@
             "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelRTTFIzQXAtUVJkUWV5SXJCVnNvaUc4Z1ZSaE5HeURhR2tlNndUaXBRdnBPX3lTUU9uRGZJZmJrOEw0M1VCMjBmRHJnSXhfOEJ3UVFhcGowLVo1cnZ1bWZXVHhhaWhRYXJnY2M0UjFaTDR3STJvM1ZRRUNTdWRqTA?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.14,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.79,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T06:16:07.505223Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.46,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "1066.KL",
