@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T14:15:57.485729Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.86,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia's 10-Q Deadline Is Today: Will NVDA Stock Hold $125.87? - TradingKey",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHB5a0hwNXo3Y3ZOdkNqRXc1MWJ2VnZxMFlXeGdFMFZ0c2FrUlhSaUVTbk91R2djT01tVWZYZDJycVB3Wkhpek44STI0b3JrYi1IUWhKNVk2ODFPS0c2MGU5YmFQRk9LUjFGVmpSNlA3QXpNN2VwQkFCOEtlcW55NTVlcWZvSTNtNU5RR3pPcDRYZTlMRnRvOWhSSlQ3Rk9FNlMwZVBGVWViVjlHdGtHNVRaX2RvNlMwRDNncWpYcnYyelllTjJya1hSVDJaMTBKTTk1djIzWUFUUQ?oc=5"
-          },
-          {
-            "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5"
-          },
-          {
-            "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGd5ZVdjUTRZUC1HbEJseTNSYUQ3MWM5WjY2ZUxVRFJSRlM3UGNoUjhxTXcwT2lmamJWRTM2UzVzRWNtb0t0LWdKM2ZaU1ZxT0J2MVVUWHhjRXg3TUFJVTdtTGpJdXVNZmJSUlRsVFRWZjdoU2RCWU1xbkNsaDhjS0QyMEtFbE5TbGtuLXNUSV9BejJobkZqUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T15:16:09.699119Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2900,6 +2852,62 @@
           {
             "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Nasdaq",
             "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelVhQ3ltem1qT3o3V0JnOHZSS1BLTmg0dUZTMzYtdHVIcUZYNVRGdjBoOUtIU1phRzRVcF96NFRueDQwNnV2ZzB0eUhBWGtCeURRTnROTVFhUE9hcEVZTFlLUXBXOHR4RFFlX1F0enFTM1BLYUxkV3FsNFh6N3Z2VjluWDFuZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.92,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T14:16:03.912741Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.46,
+        "flagged": true,
+        "news": [
+          {
+            "title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONmJqcjd0c2wyOHp2anNpMmVlb254U0g1VjBWQWFVekFXcVBCcHhYa2tmRktaSDVOa3pyaDJqVWFRSHc3RlZXeGRYNXlSd1ZuZnJMeHRjSkFKNFJuYkRHU21Pd3N6T2dfUUVkWDNQMEZ2dWEyY0FPSmZBd0ExeDNtcjlHSnZ0ZGtSLVY3LTdWRmVKNHdqQm0wWmtYVXpYTHBjWmUwMWpvMVdJbjlnUk9Qc2JEdUZxN0hWRUJqZHdDNG1uX29IVGloQUhNZnh0djFhdlBGd0dXLW04M0hmTFBHNGhJZjBPdTJlcUtZag?oc=5"
+          },
+          {
+            "title": "3 stocks to watch on Friday: MSFT, PFG, and APP - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmNZc3p5dVlSM1dEZFR5TWFYR01fS1ZITEloeDVfYnh2aTkyakdoYkNqSHd1OC0zS01KLXdiYm1nTno3SC1RQ0xRSXQzX1hGQjcxSEVURk5xQk1wVmY0NGNjb1lCY0V0Mk1rVU5JOERBUGtOTHhWN3J1YWJ4cTc3ZW0xUkd5M3ZHY0E?oc=5"
+          },
+          {
+            "title": "4 stocks to watch on Friday: ANT, MSFT, TSM, and COST (SP500:) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWd3cWtBM1ZvMGktMW1rek9UeDlUQUVDRnRfN2E3YWM0Q0FEdmZpYXhsTlNXVVNDZVhOUURnWk94cm1MSThVMFdJd0NJOFhncm8zX3htQnFMZG1qeEdra3dYaktaeDJSc09iUGRPeUNVNVNOT3M4Tk1EQVNjLTdwNHplTXc0R0xGZi15cDZIa1I?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "What's Going On With NVIDIA Stock Friday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFEdy1kY2dWRGd1RnhxcXlMNGp2elRLM3pZblpLS3NuSGZxbTdpYjR1NkVJTGJia3pBN2J0Q2RERUxUYk9kYkhGSXNvNEd3dnViYUJUblNfXzNSYTh5WktLbE81XzYzbVF5WUZuOUtjVWFDYWJQQTdtUE81MTRHcV9JTkxTeC1rOWNKOVJEOVZHcU5jRXBfdVNWOWFFTk1hUVVlZQ?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5"
+          },
+          {
+            "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron\u2019s Daily - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
           }
         ]
       },

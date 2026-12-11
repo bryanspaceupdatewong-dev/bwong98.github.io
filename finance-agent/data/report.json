@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:15:43.146748Z",
+  "generatedAt": "2026-12-11T14:16:03.912741Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2VhemdpR3lVMC1QTFFsVTN4T2JFdlMxLXBVWUNsa0hfNXViWnhCZ1RkeEtKeGQtSEExYU5fUzFIVVBpSE5tcHVHTFFPVEZkZ2xFZXB2UFdNeUZYOFJINnZhLUxBS1doZEczeVRBWWI0X3R3eVd0S3hUVzVOUzY5UDdKVHRTdHpJYTVkNkpqVXJGWHBYMEp3NDhTNGJXRlo0dXhaU3BuMnJmOFRDcmg3YjVzMU5jdG1xVlk4RV91WjM2WXVTM25aeHFKMnFWcWpfWTlybDQ4N1Nmakk?oc=5"
+          "title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONmJqcjd0c2wyOHp2anNpMmVlb254U0g1VjBWQWFVekFXcVBCcHhYa2tmRktaSDVOa3pyaDJqVWFRSHc3RlZXeGRYNXlSd1ZuZnJMeHRjSkFKNFJuYkRHU21Pd3N6T2dfUUVkWDNQMEZ2dWEyY0FPSmZBd0ExeDNtcjlHSnZ0ZGtSLVY3LTdWRmVKNHdqQm0wWmtYVXpYTHBjWmUwMWpvMVdJbjlnUk9Qc2JEdUZxN0hWRUJqZHdDNG1uX29IVGloQUhNZnh0djFhdlBGd0dXLW04M0hmTFBHNGhJZjBPdTJlcUtZag?oc=5"
         },
         {
-          "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
+          "title": "3 stocks to watch on Friday: MSFT, PFG, and APP - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmNZc3p5dVlSM1dEZFR5TWFYR01fS1ZITEloeDVfYnh2aTkyakdoYkNqSHd1OC0zS01KLXdiYm1nTno3SC1RQ0xRSXQzX1hGQjcxSEVURk5xQk1wVmY0NGNjb1lCY0V0Mk1rVU5JOERBUGtOTHhWN3J1YWJ4cTc3ZW0xUkd5M3ZHY0E?oc=5"
         },
         {
-          "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
+          "title": "4 stocks to watch on Friday: ANT, MSFT, TSM, and COST (SP500:) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWd3cWtBM1ZvMGktMW1rek9UeDlUQUVDRnRfN2E3YWM0Q0FEdmZpYXhsTlNXVVNDZVhOUURnWk94cm1MSThVMFdJd0NJOFhncm8zX3htQnFMZG1qeEdra3dYaktaeDJSc09iUGRPeUNVNVNOT3M4Tk1EQVNjLTdwNHplTXc0R0xGZi15cDZIa1I?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Latest forecasts: Nvidia stock can jump 84% by December 2027 - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3FZdlh5MFpyUUhqZG04ekx6MHE0SXNCV2U2cTJ2a2hQZTZjeXdXSjdmenFDdDg4ekotMGY5YjB1Q19NcVhKczJzaWEwVXlGSFkyd3dwdk9mVUFtLTFnVTFEb1pFeklrSEdGMmFTMk5CYm45VW15cW1OUUU0eDFiY1FDUURUaWgwWm9n?oc=5"
+          "title": "What's Going On With NVIDIA Stock Friday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFEdy1kY2dWRGd1RnhxcXlMNGp2elRLM3pZblpLS3NuSGZxbTdpYjR1NkVJTGJia3pBN2J0Q2RERUxUYk9kYkhGSXNvNEd3dnViYUJUblNfXzNSYTh5WktLbE81XzYzbVF5WUZuOUtjVWFDYWJQQTdtUE81MTRHcV9JTkxTeC1rOWNKOVJEOVZHcU5jRXBfdVNWOWFFTk1hUVVlZQ?oc=5"
         },
         {
-          "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS202ZmRsazFxNHVyTGJBZkxRVEkxTzBCR0dPdDJZeG9SMEowLUZsNzgzVEQySFdwQkpWWVRidVFKYUNQLUJ6bjhmRkNDdk9oLWNITkJJS3VhUDJHRkdCMXRqWjBuWDBkaFZGcXRRbE1rOXZtcUNZN2xMWTk1M0VHZnRJY0Nmel9WZVpBekRSWE9GbDlUbU13d1h4QWRlRWxu?oc=5"
+          "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5"
         },
         {
-          "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNelVhQ3ltem1qT3o3V0JnOHZSS1BLTmg0dUZTMzYtdHVIcUZYNVRGdjBoOUtIU1phRzRVcF96NFRueDQwNnV2ZzB0eUhBWGtCeURRTnROTVFhUE9hcEVZTFlLUXBXOHR4RFFlX1F0enFTM1BLYUxkV3FsNFh6N3Z2VjluWDFuZw?oc=5"
+          "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron\u2019s Daily - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
         }
       ]
     },
