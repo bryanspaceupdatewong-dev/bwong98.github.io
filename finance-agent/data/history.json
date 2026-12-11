@@ -1,58 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T02:01:16.030629Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.86,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5"
-          },
-          {
-            "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5"
-          },
-          {
-            "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.39,
-        "flagged": true,
-        "news": [
-          {
-            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -6.06,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T02:15:56.841666Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2760,6 +2707,62 @@
         "currentPrice": 1.01,
         "weekAgoPrice": 1.0800000429153442,
         "percentChange": -6.48,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T01:15:53.018869Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 476.5400085449219,
+        "percentChange": -7.33,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
+          },
+          {
+            "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
+          },
+          {
+            "title": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnEyRVBmTFlqUEhFQy1IYjM5eUdrUGdjOTg0QkZPT0haR3pscHlmQmxpMDhEc05wVzRfRnRIMG0zOXQxQUZwQThoeEJVa2tWQ1p1MzFIM3dqamgwRkFaU0pNWFU5M01reHF1M1JobnFUWFROSXVCU2F5M01DRjVVSjd6NEVETjNhRnJsRmN2eGJqNXE3RzBEMzJYQ2xmRURHUUxDT1FwWkJvR0pMcGF5cVhpb2Mwd2J3ejYtcEFjZmVSeUZRV0k1R0t6ZHl3YU0?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 151.72000122070312,
+        "percentChange": -17.24,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+          },
+          {
+            "title": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpVNE9NN2dmVDdOS011dnR4azY0UG1DdWdKOE51d2VBOHktLXJ1b1VfdFNVcFJYUE1Sejk3UXp6YVY5ZS1PUkh1RHRDMjdyMGpfVl9nUzVSNDN2ekU5RjN3MlVtWFFWZkljODhXeVZtY3g4WHZEXzFMU09ST1ZaR0hENHh4c2U4U2lId0pHbnk5NzJlV0VrUTNVdXJkaGhDOUV2bk9SLTRFcFZuU3o0dS1lWkpLSENtdUZkaTJDbjE0MEk?oc=5"
+          },
+          {
+            "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVTc0SUNqVWg0UEFnWkg1a3dPSkRDeTFNYTRpMlBfZ1hMM3M2dnFvdUNZUlE2UEFtZ0ctMkhwRnNuS3ZFV3ZxaDN3Y0lldS1hN1JiNkNEYXN5eHdiUFZlZnBhdERUMC1zNGRua1VqR05pSDhUamhDM2xDenZKWVVHeS1XTUQ2OWhqUzFRODhNdGVHMng5dnYwNDc4UWlFdlplT0VfX1dvRjhnOUdseFhDYlg4VVVxbWEtUFVRYWc3cHc4YWdwbGQ3WUhQTG5naFVmU0hkZWt4OEl0TlpWNlZmeXFSUERZeHRsZHVjOGpNemRNT0VqY2o4RFI0Z3VNdmthVXpzMHRwamx3eVp0cHNHWVNLZ1pSVTJ2VzAtRjE3alR4bmxnX0ZORHZHNVhGU1NhemNvV3dIN2dPZlE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.17,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.4,
         "flagged": true,
         "news": []
       }

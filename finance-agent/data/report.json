@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T00:15:46.219740Z",
+  "generatedAt": "2026-12-11T01:15:53.018869Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 441.6,
-      "weekAgoPrice": 467.1099853515625,
-      "percentChange": -5.46,
+      "weekAgoPrice": 476.5400085449219,
+      "percentChange": -7.33,
       "flagged": true,
       "news": [
         {
@@ -27,54 +27,54 @@
     {
       "ticker": "NVDA",
       "currentPrice": 125.57,
-      "weekAgoPrice": 150.57000732421875,
-      "percentChange": -16.6,
+      "weekAgoPrice": 151.72000122070312,
+      "percentChange": -17.24,
       "flagged": true,
       "news": [
-        {
-          "title": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpVNE9NN2dmVDdOS011dnR4azY0UG1DdWdKOE51d2VBOHktLXJ1b1VfdFNVcFJYUE1Sejk3UXp6YVY5ZS1PUkh1RHRDMjdyMGpfVl9nUzVSNDN2ekU5RjN3MlVtWFFWZkljODhXeVZtY3g4WHZEXzFMU09ST1ZaR0hENHh4c2U4U2lId0pHbnk5NzJlV0VrUTNVdXJkaGhDOUV2bk9SLTRFcFZuU3o0dS1lWkpLSENtdUZkaTJDbjE0MEk?oc=5"
-        },
         {
           "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
         },
         {
-          "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1fVUVHdUFibUZ1cWpIVnd3c1NHVXU3N2VHaTVKZUp6RDZNTFVqTTZxVEpvWFhTNFlqTWhKVnRIZjkxcGxncGkzX0N4M3JPTmVsSlY1UFVaOVhiYnVSTFJkUGxYUVdKTEU5b21iT05FSG1rWk4xb2FGV3cwQnBuOG5KdUQ1VHZ6YlZDdXpQYXNBTFdjLUZWSWJCeXQtY19fMFp0MDZZd25lYjJSZ1EybGFmcjJIdFFC?oc=5"
+          "title": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpVNE9NN2dmVDdOS011dnR4azY0UG1DdWdKOE51d2VBOHktLXJ1b1VfdFNVcFJYUE1Sejk3UXp6YVY5ZS1PUkh1RHRDMjdyMGpfVl9nUzVSNDN2ekU5RjN3MlVtWFFWZkljODhXeVZtY3g4WHZEXzFMU09ST1ZaR0hENHh4c2U4U2lId0pHbnk5NzJlV0VrUTNVdXJkaGhDOUV2bk9SLTRFcFZuU3o0dS1lWkpLSENtdUZkaTJDbjE0MEk?oc=5"
+        },
+        {
+          "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVTc0SUNqVWg0UEFnWkg1a3dPSkRDeTFNYTRpMlBfZ1hMM3M2dnFvdUNZUlE2UEFtZ0ctMkhwRnNuS3ZFV3ZxaDN3Y0lldS1hN1JiNkNEYXN5eHdiUFZlZnBhdERUMC1zNGRua1VqR05pSDhUamhDM2xDenZKWVVHeS1XTUQ2OWhqUzFRODhNdGVHMng5dnYwNDc4UWlFdlplT0VfX1dvRjhnOUdseFhDYlg4VVVxbWEtUFVRYWc3cHc4YWdwbGQ3WUhQTG5naFVmU0hkZWt4OEl0TlpWNlZmeXFSUERZeHRsZHVjOGpNemRNT0VqY2o4RFI0Z3VNdmthVXpzMHRwamx3eVp0cHNHWVNLZ1pSVTJ2VzAtRjE3alR4bmxnX0ZORHZHNVhGU1NhemNvV3dIN2dPZlE?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.5,
-      "weekAgoPrice": 4.699999809265137,
-      "percentChange": -4.26,
+      "currentPrice": 4.47,
+      "weekAgoPrice": 4.690000057220459,
+      "percentChange": -4.69,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.19,
-      "weekAgoPrice": 7.650000095367432,
-      "percentChange": -6.01,
+      "currentPrice": 7.17,
+      "weekAgoPrice": 7.659999847412109,
+      "percentChange": -6.4,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.07,
-      "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -5.31,
-      "flagged": true,
+      "weekAgoPrice": 1.1100000143051147,
+      "percentChange": -3.6,
+      "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.28,
-      "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -5.88,
-      "flagged": true,
+      "currentPrice": 1.27,
+      "weekAgoPrice": 1.309999942779541,
+      "percentChange": -3.05,
+      "flagged": false,
       "news": []
     },
     {
@@ -87,10 +87,10 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.01,
-      "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -6.48,
-      "flagged": true,
+      "currentPrice": 1.0,
+      "weekAgoPrice": 1.0499999523162842,
+      "percentChange": -4.76,
+      "flagged": false,
       "news": []
     },
     {
@@ -103,9 +103,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.25,
-      "weekAgoPrice": 1.309999942779541,
-      "percentChange": -4.58,
+      "currentPrice": 1.22,
+      "weekAgoPrice": 1.2699999809265137,
+      "percentChange": -3.94,
       "flagged": false,
       "news": []
     },
@@ -118,5 +118,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 6
+  "flaggedCount": 3
 }
