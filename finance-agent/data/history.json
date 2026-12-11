@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T22:15:57.774605Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5"
-          },
-          {
-            "title": "Nvidia Beats Deadline to File 10-Q to the SEC. The Stock Rises. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
-          },
-          {
-            "title": "Nvidia cuts Huang salary to $1 per year, files 10-Q (NVDA:NASDAQ) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnVIRmVVd1VqTHQ1RlFpUlpPbEJtbXdUN0M3VFRqa01EdjNDdFJadVhUX2ZUbWd5NFBxZTZkVGV0eTFralkzZFRYWjJ2eFZfVWtNV1BDMjFHckc3dHNoVzBFQ0xaMkVTNHN3V1ExNmdXQkUzVm5BMHE3dWNhNVZHeHJrUXBQWWZEamVaeUJkMjQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T23:15:42.206173Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2816,6 +2773,41 @@
           {
             "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmtESkFtdHJvQjd1Q2RWbk1sWFYxdkdlZ1pyR3JOOVdxZXkxUGlDd3I5OEhUZFZIZGhhWlJCWUtWZ0JSZE5mTDJCUldLTWJlQmJFY1Q1NzdlVmh2T0ltbXE1a2tBN1E0SWJfSk1PLTJWcmYwT2tEUTI4MWN1Y3RtZ1hDQzNFTHl2MnpYRnpkRDV3S2loZDZMVw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.92,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T23:15:45.427397Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5"
+          },
+          {
+            "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX21OSmp6alZXekd0eEEwSVZBNV9CdGUydUxDZDNfUzV5U2hNakkzQklOd25nNjBkX0FUU2FJTTNyQ25SVThia3Bka0duTjhLMWJrTk5QN1hWa1ppOElJMzVvVUlwNHlMRmEtTEZUTnVaX3RnbEJXZGE2Z01BVGljajVBM3hQVGV3aFR6VW9FYjE4XzdrUWo1LXFCWkVfcVktY0dSbnRrbzdFZlh2dkVBYjYxTER0cDFpUWxadVJ2V3B1dUdDZ3pLVTF5QnhRZHF0RE5RR1dMempUenBlblJ3Y05aMDdXZ0Q5RkdKSHg4di1nalI0ZmQwaEVGVHhNREJHNlA4MFhPY0c?oc=5"
           }
         ]
       },
