@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-11T15:15:41.441574Z",
+  "generatedAt": "2026-12-11T16:15:56.692165Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 439.195,
+      "currentPrice": 441.81,
       "weekAgoPrice": 450.0,
-      "percentChange": -2.4,
+      "percentChange": -1.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 125.105,
+      "currentPrice": 125.95,
       "weekAgoPrice": 138.80999755859375,
-      "percentChange": -9.87,
+      "percentChange": -9.26,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia vs. SK Hynix: Which AI Stock Is a Better Buy for 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNandoLW9NTmczdkt0b0RQZU9xQXRTQWduRWlqQWRIS010TmdyYXZNLTRJWWVDeDdFdEFXcEM3NE01R1Jtd0djbGhGUzJxOTJJNzF4b003SGRITElVOGtfc3FoQjJBM2VaTXd3VXlDdWZQN25OMVZ0Tlo5R3dHT2dxRUFHRWRpWTY1OVN0ZExpVE9NLTdpUjNvekpGTHYtbG1Jc1JUMTNhQ3BuR2ZIYW1MRg?oc=5"
+          "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue. - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5"
         },
         {
-          "title": "Nvidia stock slips as chip sector attempts to stabalize - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5"
+          "title": "Prediction: This Is How Nvidia Stock Will Finish the Month of December - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWYyYTRDM2tvMzZyX0J4em9CMGpBa1J0U1hCY3pXS2RVNUw0elAwNW5YdHBjb1JMTkUwb0V4ekpCbFh1amFDcHJBekhPcUtGOXVWVFpnWGlOalhvbVVMU1Q2bzQyQnFYeXFsbHgxaGdkbFc5SDNVQnpNblBHT2NCOHprVDhmaU9NSEdGRXYwMjVaU1E1LWg1VURhTmhmNHhNejlfTXRGb1J6U25za3FBX0NB?oc=5"
         },
         {
-          "title": "Nvidia Stock Is Now Back Where It Was Before Huang Returned - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjNtMHBpclRZeHlMbFczWHJidzRjU2lMckdqRVRpWlZ0Q0VObk9CUko3Qk9vX2hkRnV3cWZRZ09LWXJBcnFOZzllRnJHbGtLZnZWU056UlVXSUI4LWJqTERvNFN3LWYwaGRldE80Ym1rWU9oVWZCWktId1A3ckFrQUMtMXRmYlZxQ0Y4VkU2R2ExMks2NnZrelYya2puRks1SE1uUlZ0aVpVeDBvdWtQQkZvQXZnSVlNU1RWX1liaWVnTy1IbTAyZjNmVVM4Q1Z2elhwcnRlb29xbTZM?oc=5"
+          "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.48,
-      "weekAgoPrice": 4.690000057220459,
-      "percentChange": -4.48,
+      "weekAgoPrice": 4.699999809265137,
+      "percentChange": -4.68,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.13,
-      "weekAgoPrice": 7.659999847412109,
-      "percentChange": -6.92,
+      "weekAgoPrice": 7.650000095367432,
+      "percentChange": -6.8,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.08,
-      "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -2.7,
+      "weekAgoPrice": 1.1299999952316284,
+      "percentChange": -4.42,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.28,
-      "weekAgoPrice": 1.309999942779541,
-      "percentChange": -2.29,
-      "flagged": false,
+      "weekAgoPrice": 1.3600000143051147,
+      "percentChange": -5.88,
+      "flagged": true,
       "news": []
     },
     {
@@ -75,35 +75,35 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.05,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": -2.78,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.22,
-      "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -4.35,
+      "weekAgoPrice": 0.2199999988079071,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.22,
-      "weekAgoPrice": 1.2699999809265137,
-      "percentChange": -3.94,
-      "flagged": false,
+      "weekAgoPrice": 1.309999942779541,
+      "percentChange": -6.87,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.71,
-      "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.9,
+      "weekAgoPrice": 0.7099999785423279,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 4
 }
