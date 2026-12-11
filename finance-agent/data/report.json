@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-11T17:15:58.356955Z",
+  "generatedAt": "2026-12-11T18:16:31.940010Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 441.42,
+      "currentPrice": 441.78,
       "weekAgoPrice": 450.0,
-      "percentChange": -1.91,
+      "percentChange": -1.83,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 126.605,
-      "weekAgoPrice": 138.80999755859375,
-      "percentChange": -8.79,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia's stock bounce fades under congressional scrutiny, legal risks - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZE5GUFlEUHFkRGc2blh0LTlJeVg3TzBXeUt0NGhDekQxR2h0SUFSZ2w5cWRVU3FubmhpeGhiVTVhRTJyMUIzeW55cGRnSVBIUzZpTmpCVDR2dWI0UDVKZEhmT1VNWFk0bWFsMTdJWnN2SDNjT21BTzlDZDdEc2dVOTB1N0hUNlU0M0FTX3ZQcmhtMjh6S3NmZUNta2hHdw?oc=5"
-        },
-        {
-          "title": "Nvidia Hasn\u2019t Been This Cheap in Over a Decade. Is It the Most Obvious Buy Heading Into 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGhZLUd0V3VSalhYU21rR3ZpaFhfa0hkeVdVeXg2T0JvZzgzTVRjWEZXaXEtXy0yRXNMS1pIVVBsT1hKN19uTlNTMmhqSHhFY2VJYjY3cncySlhDV1hSYWF6c2xPdDFOa0ZLODJQM1IyNGg1XzVNUDRLbjV2akhFcUkweUtXYlBkZS1CdTg1MDBIbEJlTl9EWFVVXzJSWldmWEJ1bFdxX24ta3RqVEZOU1VCdGFxeDdjc3BFcU14R2lwV2kxVU9DbDJTelJXYVU?oc=5"
-        },
-        {
-          "title": "Prediction: This Is How Nvidia Stock Will Finish the Month of December - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVk3RHptdXJFQXNmYUh4TDBnUWVNOG1sUFdOTHBKVjdpQVNmQ1dZdi1POXN3Zllua3Q1X0k0bUlWSUI5QlZ1U2VIZU1wSlNJYnV4SGhqa0x4VHZUWC1pOWlUQnBhMnk3ZUh0NGEzX3o1UndlZTFtTHJaWjNSbHZCWEV3MEFLSmVBcVlkaTRtVU9FaW5xSmRXOXZhUU9jS3hUaExF?oc=5"
-        }
-      ]
+      "currentPrice": null,
+      "weekAgoPrice": null,
+      "percentChange": null,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -105,5 +92,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }

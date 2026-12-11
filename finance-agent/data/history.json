@@ -1,51 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T17:16:00.075163Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.38,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.75,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.09,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -6.03,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.27,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -5.93,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -7.41,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T18:15:51.166138Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2877,6 +2831,36 @@
           }
         ]
       },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.8,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.22,
+        "weekAgoPrice": 1.309999942779541,
+        "percentChange": -6.87,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T18:16:31.940010Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
       {
         "ticker": "1066.KL",
         "currentPrice": 7.13,
