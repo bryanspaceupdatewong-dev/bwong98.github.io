@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:15:53.018869Z",
+  "generatedAt": "2026-12-11T02:15:39.709201Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOb21BbUZub0F5M1RVWHV6R2xDYlVMSlQ0VmFuUDZvaV9ZMGpkM1lmZ2VMN2NWZlE3X08wTDhLUEt1US14OVRjTFVHMURqOUx2SzRBem4tVDJoVUZWckIyOVVCcXBabGJxT1F6amR0aDN0MjhMU0p1VjRqd2ZVUkdkek9wSXppZG9sRzNtME00YW12SjMtVl9KajJwNnc0a0lpcEx1SjlLQlRFM2s1T0hDWFNJZlotNmdrQVNoV0ctQ1o3LUI2V21wTEtyTXRBc082ZE40S2JDRHo2aXBxNGxjZ0w2WjJ0cGtTRUZwVjlva0cwWXVpSjJJ?oc=5"
+        },
+        {
+          "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
+        },
+        {
           "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
-        },
-        {
-          "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
-        },
-        {
-          "title": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds while AI Costs Rise - FXLeaders",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZnEyRVBmTFlqUEhFQy1IYjM5eUdrUGdjOTg0QkZPT0haR3pscHlmQmxpMDhEc05wVzRfRnRIMG0zOXQxQUZwQThoeEJVa2tWQ1p1MzFIM3dqamgwRkFaU0pNWFU5M01reHF1M1JobnFUWFROSXVCU2F5M01DRjVVSjd6NEVETjNhRnJsRmN2eGJqNXE3RzBEMzJYQ2xmRURHUUxDT1FwWkJvR0pMcGF5cVhpb2Mwd2J3ejYtcEFjZmVSeUZRV0k1R0t6ZHl3YU0?oc=5"
         }
       ]
     },
@@ -36,36 +36,36 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
         },
         {
-          "title": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpVNE9NN2dmVDdOS011dnR4azY0UG1DdWdKOE51d2VBOHktLXJ1b1VfdFNVcFJYUE1Sejk3UXp6YVY5ZS1PUkh1RHRDMjdyMGpfVl9nUzVSNDN2ekU5RjN3MlVtWFFWZkljODhXeVZtY3g4WHZEXzFMU09ST1ZaR0hENHh4c2U4U2lId0pHbnk5NzJlV0VrUTNVdXJkaGhDOUV2bk9SLTRFcFZuU3o0dS1lWkpLSENtdUZkaTJDbjE0MEk?oc=5"
+          "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
         },
         {
-          "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVTc0SUNqVWg0UEFnWkg1a3dPSkRDeTFNYTRpMlBfZ1hMM3M2dnFvdUNZUlE2UEFtZ0ctMkhwRnNuS3ZFV3ZxaDN3Y0lldS1hN1JiNkNEYXN5eHdiUFZlZnBhdERUMC1zNGRua1VqR05pSDhUamhDM2xDenZKWVVHeS1XTUQ2OWhqUzFRODhNdGVHMng5dnYwNDc4UWlFdlplT0VfX1dvRjhnOUdseFhDYlg4VVVxbWEtUFVRYWc3cHc4YWdwbGQ3WUhQTG5naFVmU0hkZWt4OEl0TlpWNlZmeXFSUERZeHRsZHVjOGpNemRNT0VqY2o4RFI0Z3VNdmthVXpzMHRwamx3eVp0cHNHWVNLZ1pSVTJ2VzAtRjE3alR4bmxnX0ZORHZHNVhGU1NhemNvV3dIN2dPZlE?oc=5"
+          "title": "Nvidia\u2019s stock gives back its Huang bump entirely - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.47,
+      "currentPrice": 4.49,
       "weekAgoPrice": 4.690000057220459,
-      "percentChange": -4.69,
+      "percentChange": -4.26,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.13,
       "weekAgoPrice": 7.659999847412109,
-      "percentChange": -6.4,
+      "percentChange": -6.92,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -3.6,
+      "percentChange": -4.5,
       "flagged": false,
       "news": []
     },
@@ -87,18 +87,18 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.0,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -4.76,
+      "percentChange": -1.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.2199999988079071,
-      "percentChange": -4.55,
-      "flagged": false,
+      "weekAgoPrice": 0.23000000417232513,
+      "percentChange": -8.7,
+      "flagged": true,
       "news": []
     },
     {
@@ -111,12 +111,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.71,
-      "weekAgoPrice": 0.7099999785423279,
-      "percentChange": 0.0,
+      "currentPrice": 0.715,
+      "weekAgoPrice": 0.6899999976158142,
+      "percentChange": 3.62,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
