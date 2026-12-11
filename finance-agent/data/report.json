@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:15:39.885203Z",
+  "generatedAt": "2026-12-11T05:15:41.736615Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ1ZwNE5oeDJRaU84ZWtQZ1lOSXktZ1BwUDhPVE1KNE5hdEY4b1pzcjRyTENtRVdLNGNSZzNBUXEtLUVIb3NCanlMLUszRWpKWVBfSlJucHZPa2hjUTZKendvVzBHVUdNTFppOGFSandfVHY3QmROR3VSaUM5Z3hZUGRURjN4SXE2c0hVMkhxU1Q1cGduY3RpY2Vnb3R3emtKNVE5QVZyTXIzZmdDc0VQRU5sY3BoNzd6UFQwcHZLWGlFSjB3ZWxZV1k2QUY0TXdyRVNaeEJ5aURqTi02c0V0MGxTMXlQcEFiR0dIaEduUQ?oc=5"
-        },
-        {
           "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
         },
         {
           "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
+        },
+        {
+          "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
         }
       ]
     },
@@ -36,12 +36,12 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
         },
         {
-          "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
+          "title": "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5"
         },
         {
-          "title": "Nvidia\u2019s stock gives back its Huang bump entirely - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
+          "title": "Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10) - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelRTTFIzQXAtUVJkUWV5SXJCVnNvaUc4Z1ZSaE5HeURhR2tlNndUaXBRdnBPX3lTUU9uRGZJZmJrOEw0M1VCMjBmRHJnSXhfOEJ3UVFhcGowLVo1cnZ1bWZXVHhhaWhRYXJnY2M0UjFaTDR3STJvM1ZRRUNTdWRqTA?oc=5"
         }
       ]
     },
@@ -71,9 +71,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.27,
+      "currentPrice": 1.28,
       "weekAgoPrice": 1.309999942779541,
-      "percentChange": -3.05,
+      "percentChange": -2.29,
       "flagged": false,
       "news": []
     },
