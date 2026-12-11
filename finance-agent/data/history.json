@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T10:15:40.231262Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 129.86,
-        "weekAgoPrice": 156.6699981689453,
-        "percentChange": -17.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia\u2019s 10Q and Huang Baggage Are \u2018Distractions\u2019 But Here\u2019s Why The Stock Will Still Double - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock: Hold Your Nose and Wait. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5"
-          },
-          {
-            "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T11:15:43.577019Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2844,6 +2796,49 @@
           {
             "title": "How Risky Is Nvidia Stock Right Now? - Nasdaq",
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTVBENTdsRF9lY1VVV3I5MGFiNjZ3dGVKRVdpNlN2X0pFQldDd3FYRnpWalFuYVVSU3B6Ym1MYkt6cFFaeFBqREhYWG1ENGdLdlJpVUhzSjczeXBiSmFFT0pfZzBrZmRaSkxkbkE2TVFWdw?oc=5"
+          },
+          {
+            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdjBFdzVGY1EtUWVPdjg3ZlZUSmd3UkZsazRFMXlfb2M2YUdEYmJUQzlmR3hadHBGemFtYmh3MjRSck9adm5MZURtUEFRdFdVX01CXzhXWU1FNnF0dmRHNHZhVkhLZkpZdExlYWFqMTA3ZnJ5N3NZYkxodjYwQVBKeHd3cmFUZjBhXzNRVTlkLU4wbkowX0pHczZRcWVHQmE2RTJ6VTM3Y0V2OW9tbmxmNVpjVzVjYUVWaUx5c2RIemZJVk94X0M4YVh4YmRxNWMyQjVIY2lzSzBIUEFhVjBqcjdMMUp1UjZuVUFYalFjMldvaFNVWjBvQjA5eUdLZW8yYUhlT1VQa3FYS01ubHA2b2Y1d2xRc29ZYm4xY085dEl2Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.92,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T10:15:47.474808Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 441.6,
+        "weekAgoPrice": 467.1099853515625,
+        "percentChange": -5.46,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 125.57,
+        "weekAgoPrice": 150.57000732421875,
+        "percentChange": -16.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "How Risky Is Nvidia Stock Right Now? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0FWOXdJMTd5T2V0ZkVjbTAzdFZxRDN4OUNjV3VJaWRlNk5jNHZsWGF2OVl3T1drcndQTDd2em50REswYV9XSUtvU1VRZnhZZDFKSDBHdkh1WEkwRWVXMlBYdXUzSDhNVm9HUTZpSm9FcmpiVFpzLVVNNlZOcWZxcnZHdXZVaU1qQ1VtTXBIUTJ1X3RLX3k0Q2o1bnBleG1Gd1R3RVJRMW1IaWJpZ3QtSlpxQUJ0M2ViZl9pQw?oc=5"
           },
           {
             "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:15:46.221361Z",
+  "generatedAt": "2026-12-11T10:15:47.474808Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,20 +9,7 @@
       "weekAgoPrice": 467.1099853515625,
       "percentChange": -5.46,
       "flagged": true,
-      "news": [
-        {
-          "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
-        },
-        {
-          "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
-        },
-        {
-          "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
@@ -32,8 +19,8 @@
       "flagged": true,
       "news": [
         {
-          "title": "How Risky Is Nvidia Stock Right Now? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTVBENTdsRF9lY1VVV3I5MGFiNjZ3dGVKRVdpNlN2X0pFQldDd3FYRnpWalFuYVVSU3B6Ym1MYkt6cFFaeFBqREhYWG1ENGdLdlJpVUhzSjczeXBiSmFFT0pfZzBrZmRaSkxkbkE2TVFWdw?oc=5"
+          "title": "How Risky Is Nvidia Stock Right Now? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0FWOXdJMTd5T2V0ZkVjbTAzdFZxRDN4OUNjV3VJaWRlNk5jNHZsWGF2OVl3T1drcndQTDd2em50REswYV9XSUtvU1VRZnhZZDFKSDBHdkh1WEkwRWVXMlBYdXUzSDhNVm9HUTZpSm9FcmpiVFpzLVVNNlZOcWZxcnZHdXZVaU1qQ1VtTXBIUTJ1X3RLX3k0Q2o1bnBleG1Gd1R3RVJRMW1IaWJpZ3QtSlpxQUJ0M2ViZl9pQw?oc=5"
         },
         {
           "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
