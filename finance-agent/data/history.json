@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T20:15:44.102463Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 131.05,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -13.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5"
-          },
-          {
-            "title": "CNBC\u2019s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjhxdzM4RkFoUXVPOWRNdFBvSmwzQ0lacHlHVXhCTWE5SFE4bEZ0bEVlV1l4cHd0Nk05QUV5cEpVb296am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3?oc=5"
-          },
-          {
-            "title": "Own Nvidia At $130? Its Profits Haven\u2019t Moved - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3p0NVA1UzVZcFAxODZuWHNKNkItVk1JSjhSajBJM0s1XzRCMW1lR3prNGdaTlo4eURrWUFmX0gzV2lHRi15WUtzNW1pYUI4aDkzd1pBelJ3SlYxZElfTE1Hc3RGRkxyTmtwYXNuOUg0MmdIX1JXTmx5MzNYb2RmalBmMkN1MjU2ZlB5bGVHeXJ6eFh3YmYwNExMT0J2enE2R1p6OUpLVQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.09,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -6.03,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.27,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -5.93,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.350000023841858,
-        "percentChange": -7.41,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Price performance - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EVUlfd0YxZXN0cWNqN3E4NmZpSXBZY1UyZTJHbEhmZ1puczUycWhsWnEwQzk1dlNUUXNtNHRuNGljbmJVNFAxR3M0QlVGMmp2dmYta1FaRQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-09T21:15:45.121434Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2837,6 +2773,57 @@
           {
             "title": "SA Asks: Is Nvidia's stock a buy right now? (NVDA:NASDAQ) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXgzY3FaSk9ra3pteV84MFlpNExZVnAwOVgzR0lnc3VpN1JNcUh5VkVVUV9oZVFzbGZuazdPdGN0TXpIRE0yNV8zZENITlZRR2dIT3ZSS2dtVGJFblBVdS1hcnFXTjJmcmtiY1poSzY5STZ5Y0lqU0FuanZvWTNkZnJyQ3Y?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.650000095367432,
+        "percentChange": -6.8,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.22,
+        "weekAgoPrice": 1.309999942779541,
+        "percentChange": -6.87,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-11T21:15:57.069254Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmtESkFtdHJvQjd1Q2RWbk1sWFYxdkdlZ1pyR3JOOVdxZXkxUGlDd3I5OEhUZFZIZGhhWlJCWUtWZ0JSZE5mTDJCUldLTWJlQmJFY1Q1NzdlVmh2T0ltbXE1a2tBN1E0SWJfSk1PLTJWcmYwT2tEUTI4MWN1Y3RtZ1hDQzNFTHl2MnpYRnpkRDV3S2loZDZMVw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXhvVUlibi1qamVmSXVPUTlkMXQ1LTY1SFFIenBTalFlNEFlS0x1WkVvV1BlOEY2VjFsVm5RRWRVZmh3MkNnLXNDQlVUdHR0ZkxHSzZhTjNOUEdQMGhEMEdMVk8tT1JZRnlfdE5USUtuTFJ0RHZueFFoT2psZ1FjbVhYakc5N2tuLXhjRmFRZkg5dHhyOXlQVDBtR2VVRXBRWmtzODBkS0pQckdibGQ3ZmEyNi1Dek0?oc=5"
+          },
+          {
+            "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhZSnBrYWFhc3FfZkt6WWJXa1pheUV5NVZpVGZOSnRIS2M0MGpDTlUxMUg4MFVnU3h6OGkySW8xbDI3VE5OdWxjWGRXcF9iRkNQVUdXTGNIbWtsU2JxSVBmaGlrZHplLUtiQnVIS1NDbTNINjhnTHdkZTNlRHhPRnhwZTdLNkRLZG11bmNUR0U4OWZQNXBj?oc=5"
           }
         ]
       },
