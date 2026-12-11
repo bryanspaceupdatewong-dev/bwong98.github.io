@@ -1,47 +1,34 @@
 {
-  "generatedAt": "2026-12-11T14:16:03.912741Z",
+  "generatedAt": "2026-12-11T15:15:41.441574Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 441.6,
-      "weekAgoPrice": 467.1099853515625,
-      "percentChange": -5.46,
-      "flagged": true,
-      "news": [
-        {
-          "title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONmJqcjd0c2wyOHp2anNpMmVlb254U0g1VjBWQWFVekFXcVBCcHhYa2tmRktaSDVOa3pyaDJqVWFRSHc3RlZXeGRYNXlSd1ZuZnJMeHRjSkFKNFJuYkRHU21Pd3N6T2dfUUVkWDNQMEZ2dWEyY0FPSmZBd0ExeDNtcjlHSnZ0ZGtSLVY3LTdWRmVKNHdqQm0wWmtYVXpYTHBjWmUwMWpvMVdJbjlnUk9Qc2JEdUZxN0hWRUJqZHdDNG1uX29IVGloQUhNZnh0djFhdlBGd0dXLW04M0hmTFBHNGhJZjBPdTJlcUtZag?oc=5"
-        },
-        {
-          "title": "3 stocks to watch on Friday: MSFT, PFG, and APP - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmNZc3p5dVlSM1dEZFR5TWFYR01fS1ZITEloeDVfYnh2aTkyakdoYkNqSHd1OC0zS01KLXdiYm1nTno3SC1RQ0xRSXQzX1hGQjcxSEVURk5xQk1wVmY0NGNjb1lCY0V0Mk1rVU5JOERBUGtOTHhWN3J1YWJ4cTc3ZW0xUkd5M3ZHY0E?oc=5"
-        },
-        {
-          "title": "4 stocks to watch on Friday: ANT, MSFT, TSM, and COST (SP500:) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWd3cWtBM1ZvMGktMW1rek9UeDlUQUVDRnRfN2E3YWM0Q0FEdmZpYXhsTlNXVVNDZVhOUURnWk94cm1MSThVMFdJd0NJOFhncm8zX3htQnFMZG1qeEdra3dYaktaeDJSc09iUGRPeUNVNVNOT3M4Tk1EQVNjLTdwNHplTXc0R0xGZi15cDZIa1I?oc=5"
-        }
-      ]
+      "currentPrice": 439.195,
+      "weekAgoPrice": 450.0,
+      "percentChange": -2.4,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 125.57,
-      "weekAgoPrice": 150.57000732421875,
-      "percentChange": -16.6,
+      "currentPrice": 125.105,
+      "weekAgoPrice": 138.80999755859375,
+      "percentChange": -9.87,
       "flagged": true,
       "news": [
         {
-          "title": "What's Going On With NVIDIA Stock Friday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFEdy1kY2dWRGd1RnhxcXlMNGp2elRLM3pZblpLS3NuSGZxbTdpYjR1NkVJTGJia3pBN2J0Q2RERUxUYk9kYkhGSXNvNEd3dnViYUJUblNfXzNSYTh5WktLbE81XzYzbVF5WUZuOUtjVWFDYWJQQTdtUE81MTRHcV9JTkxTeC1rOWNKOVJEOVZHcU5jRXBfdVNWOWFFTk1hUVVlZQ?oc=5"
+          "title": "Nvidia vs. SK Hynix: Which AI Stock Is a Better Buy for 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNandoLW9NTmczdkt0b0RQZU9xQXRTQWduRWlqQWRIS010TmdyYXZNLTRJWWVDeDdFdEFXcEM3NE01R1Jtd0djbGhGUzJxOTJJNzF4b003SGRITElVOGtfc3FoQjJBM2VaTXd3VXlDdWZQN25OMVZ0Tlo5R3dHT2dxRUFHRWRpWTY1OVN0ZExpVE9NLTdpUjNvekpGTHYtbG1Jc1JUMTNhQ3BuR2ZIYW1MRg?oc=5"
         },
         {
-          "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5"
+          "title": "Nvidia stock slips as chip sector attempts to stabalize - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5"
         },
         {
-          "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron\u2019s Daily - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
+          "title": "Nvidia Stock Is Now Back Where It Was Before Huang Returned - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjNtMHBpclRZeHlMbFczWHJidzRjU2lMckdqRVRpWlZ0Q0VObk9CUko3Qk9vX2hkRnV3cWZRZ09LWXJBcnFOZzllRnJHbGtLZnZWU056UlVXSUI4LWJqTERvNFN3LWYwaGRldE80Ym1rWU9oVWZCWktId1A3ckFrQUMtMXRmYlZxQ0Y4VkU2R2ExMks2NnZrelYya2puRks1SE1uUlZ0aVpVeDBvdWtQQkZvQXZnSVlNU1RWX1liaWVnTy1IbTAyZjNmVVM4Q1Z2elhwcnRlb29xbTZM?oc=5"
         }
       ]
     },
@@ -118,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 2
 }
