@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-14T18:15:38.529436Z",
+  "generatedAt": "2026-12-14T19:15:52.211297Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 431.94,
+      "currentPrice": 431.492,
       "weekAgoPrice": 458.57000732421875,
-      "percentChange": -5.81,
+      "percentChange": -5.9,
       "flagged": true,
       "news": [
         {
+          "title": "Salesforce vs. IBM: Which Tech Stock Is a Better Buy for 2027? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjRLVExlVlFQaEh0UTQ1Y1pVTk1GdWdWcFo1SS1nelRuUHZxTjY3Z1JoRndrZ3JSa0Jma2tPNFJWSVFyTXg1YU9jTG5pSEdlVWpaTXd5T0k4c194M2xZa0pzQXpRZnFTSi1Jb1cxYWRwY2dQNHNrVDlKVVJaeXA1UW0taWJ3Nmo4Z2ljS3Q3SkY0S3pBcjBNdURQUm1DTzVUYUtyNU9kWm15dDR0ZWdZOWQ5UEtQMURQTnczeHdPZzRJQW5NNGFlT09LY2NpSU9OQ1M1a3pqWXlmNUJ5U0FF?oc=5"
+        },
+        {
+          "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkZDdTlVY2E5eVNRR0xMakxkQWJDODZ0dmhOZmZuTnBQNElYeDJlcDdCbVgtd0VTRml6Vk80SjlQdVVQZTllYmVNb003RmF1eG53TVc3MlllcGk0UnNEWFpoWXFzTGtqZDFuQWg4RGZNcUNIQjFsek5qb1ZtNF9mdU5TU1pfNWh2czEtSVpRb0diX0hMOUhUb1FqeWs2NjZ1MExqTnJHWWRPMTFwakVzTDZUcjJBNlVqVEQyLWxCdHBoVzY0Vy1OQWhpZVNOQV9TT3VOMHNGQk0wenJqT215UnlyM1N2eFdUcVR6am53?oc=5"
+        },
+        {
           "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
-        },
-        {
-          "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
-        },
-        {
-          "title": "Should You Buy, Sell or Hold Microsoft Stock at a P/E of 20.27X? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDBFRnFrVk04dURUUUw4Y1FPR3daNnBiSHo2ZkFaZkUwcTBrcVVRN0JpQ0pGS1VuOFN5cFhRRC1IdnpOMmZ0ZWNNVFp3al96Ti0yNmVSaFlPMUc5cWRYSVpIS25WUHNtczl5ckdYaTdmWTlsNjAxRWxTT2dNTHZmc1FBVWR4VGxWTlFGWVFRc0dzWjBndmlQSjhiSHAxRlZtcGFNN1hQY1ZtTENjVktlRXBYdXdjeVdiM3o0QTVURXlsRFY0aUlyQlhfQ2tBVldQbExTckxXRGJmYWJCQXc?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 125.047,
+      "currentPrice": 126.19,
       "weekAgoPrice": 130.8699951171875,
-      "percentChange": -4.45,
+      "percentChange": -3.58,
       "flagged": false,
       "news": []
     },
