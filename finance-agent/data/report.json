@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:15:50.274075Z",
+  "generatedAt": "2026-12-14T02:15:44.624242Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,8 +19,8 @@
       "flagged": true,
       "news": [
         {
-          "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXBWQjFYbVhRb19kTnF3bml2N2pRa0loQmVfNjFZOWxZZy0taGVuUF9KalBjUm1yTjFvb1VndE5DTUkwR0pKLVJDNldXRk0tUUxCV2pnbjZYQVpIYkxCbjYzN3JfYnUzWmdRVnotUWQ5Wk1QUDZvSlF1Zll2UWlUbmhMbnVkaS1QRlVIbjV0X2ViNGhS?oc=5"
+          "title": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
         },
         {
           "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem - TIKR.com",
@@ -34,33 +34,33 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.47,
+      "currentPrice": 4.43,
       "weekAgoPrice": 4.610000133514404,
-      "percentChange": -3.04,
+      "percentChange": -3.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.14,
+      "currentPrice": 7.11,
       "weekAgoPrice": 7.320000171661377,
-      "percentChange": -2.46,
+      "percentChange": -2.87,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -1.82,
+      "percentChange": -3.64,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": -1.54,
+      "percentChange": -2.31,
       "flagged": false,
       "news": []
     },
@@ -74,36 +74,36 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.05,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 0.0,
+      "currentPrice": 1.04,
+      "weekAgoPrice": 1.0700000524520874,
+      "percentChange": -2.8,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.22,
+      "currentPrice": 0.21,
       "weekAgoPrice": 0.22499999403953552,
-      "percentChange": -2.22,
-      "flagged": false,
+      "percentChange": -6.67,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.23,
+      "currentPrice": 1.21,
       "weekAgoPrice": 1.2599999904632568,
-      "percentChange": -2.38,
+      "percentChange": -3.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.705,
-      "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.17,
+      "weekAgoPrice": 0.7049999833106995,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 1
+  "flaggedCount": 2
 }
