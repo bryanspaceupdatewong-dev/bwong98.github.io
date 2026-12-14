@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:15:51.025626Z",
+  "generatedAt": "2026-12-14T09:15:44.549728Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,64 +19,64 @@
       "flagged": true,
       "news": [
         {
-          "title": "Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTR4V2FLQ3BLWmh5WHdlRzh0aUZpbUJ2TjV1SVZSaFQ0bndOWHJsM0s1Z3JyZ3BBQ19NeVY4MGY3eUpWTDlORm0xTUtjZXFUSFRGUmV5cjlpWUtHeWlIR1A2bmtQcnRaZUxRcG9WZ1VnS0lCS2ZrZGN2Z3hPQTYyNXNKeGltN3Z0ZHdpbElkdEtjcFZpSmJIRXNJaGJEMGlaWkUxQjJwWmxvMDBIekVHR0Nnb2wwYkROUzZmTWQzTTJoRlFPclpQZG1n?oc=5"
+          "title": "Nvidia Paid $7.13B for Mellanox; in NVDA Stock, $122B Now - FourWeekMBA",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjItT2dtWVUtZ1pYWXJNWGtPM3NDaUc4VU05N2l0UkhYMnF6anlDQ0E0ZldDMk9ValI3cEdlR3JPT281UmVqWU04SHROc0xxM2NfTzdlb3o3MFc4TjhNNmx6M0h5MWVSLUREV2g5c18xaDlCN2R0WGxFSjVldjlSeDBmTlNlMlpV?oc=5"
         },
         {
-          "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
+          "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5"
         },
         {
-          "title": "Did The Market Read Nvidia Stock Right? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5"
+          "title": "NVDA, MSFT, ORCL: Fed\u2019s Kashkari Dismisses \u201cAI Bubble\u201d Fears. Which AI Stock Has the Most Upside? - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJLVENDUF9RRVp5NmhZa0oxWU1yOXpiVTJaVmFmM3g3S19DaEttVzVvSHMyYUY5U0piNE1PZnUwSFJTWWRVeTA2blo0NkhITmJQTmlNVUZJeHNMa2NvUjBtc0Z2WnpwbEhqSkVYNi1EX25Ib3lMd2MwdE5aNlpsbzBpb1NUd3JhVHFuM2FoQ3BSOEpCdS1sNmFBdFZ3R1ZDX1ZqM183VUFnZThfY0ZGa0xyTDBiWDEwMS1N?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.44,
+      "currentPrice": 4.43,
       "weekAgoPrice": 4.610000133514404,
-      "percentChange": -3.69,
+      "percentChange": -3.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.16,
       "weekAgoPrice": 7.320000171661377,
-      "percentChange": -2.05,
+      "percentChange": -2.19,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.1,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -1.82,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": 0.77,
+      "percentChange": 1.54,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.41,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4299999475479126,
-      "percentChange": -1.4,
+      "percentChange": -0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0700000524520874,
-      "percentChange": -2.8,
+      "percentChange": -3.74,
       "flagged": false,
       "news": []
     },
