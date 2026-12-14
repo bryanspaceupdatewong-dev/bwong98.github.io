@@ -1,56 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T16:16:00.938899Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.56,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -15.28,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmlIdlQyeGVFdzNBNXNWMDRDajNENXVjSHZLSXFXRGhPN2tuSU9NR1JXZ1ExTFRKOVRFYVpjSU9YNndCeHhGU1MwZnRNbDVGX0ZEQjBLQ1BVQlFxbkxQQ0VhdVNIWERJanFFQW9Xb0kzXzk5aDYwNzNJUlpodHZma3QxNDF0blJGVFFUQk9zaUx1VDdQc1ZHWDN2Njl6S2E4d21tVEVVR2cxd1EyaERsNmhTTUh4OU9TZGFndFNsUGFseDBfWFk4ZkRnYVZVY1V6?oc=5"
-          },
-          {
-            "title": "Nvidia Warns of \u2018Material\u2019 Fines Tied to One Customer and Taiwan - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5"
-          },
-          {
-            "title": "Why Nvidia Stock\u2019s 10-Q Relief Rally Is Already Fading - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MREhJU2dPclhOUzBjaTZqUDRIazRQbFlIX1E1dzd4ejR4bWx3VFc2RFZudy02aWJ2YjEwcnA0OFF0cGdVMmVKMHg3UE05T3NaQ3Q1TVNCTGhIOFhjT2VSVHN5Z3Y3dmZZLW1uLU9za3VkdEd2Sl9nUE54d04?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.39,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1399999856948853,
-        "percentChange": -6.14,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T17:15:56.667565Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2382,6 +2331,46 @@
         "currentPrice": 0.21,
         "weekAgoPrice": 0.22499999403953552,
         "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T16:09:02.387811Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "1295.KL",
+        "currentPrice": 4.43,
+        "weekAgoPrice": 4.690000057220459,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.53,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
         "flagged": true,
         "news": []
       }
