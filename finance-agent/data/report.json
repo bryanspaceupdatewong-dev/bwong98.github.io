@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:15:36.423749Z",
+  "generatedAt": "2026-12-14T08:15:51.025626Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,48 +19,48 @@
       "flagged": true,
       "news": [
         {
+          "title": "Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQTR4V2FLQ3BLWmh5WHdlRzh0aUZpbUJ2TjV1SVZSaFQ0bndOWHJsM0s1Z3JyZ3BBQ19NeVY4MGY3eUpWTDlORm0xTUtjZXFUSFRGUmV5cjlpWUtHeWlIR1A2bmtQcnRaZUxRcG9WZ1VnS0lCS2ZrZGN2Z3hPQTYyNXNKeGltN3Z0ZHdpbElkdEtjcFZpSmJIRXNJaGJEMGlaWkUxQjJwWmxvMDBIekVHR0Nnb2wwYkROUzZmTWQzTTJoRlFPclpQZG1n?oc=5"
+        },
+        {
           "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
         },
         {
           "title": "Did The Market Read Nvidia Stock Right? - Trefis",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5"
-        },
-        {
-          "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.45,
+      "currentPrice": 4.44,
       "weekAgoPrice": 4.610000133514404,
-      "percentChange": -3.47,
+      "percentChange": -3.69,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.16,
+      "currentPrice": 7.17,
       "weekAgoPrice": 7.320000171661377,
-      "percentChange": -2.19,
+      "percentChange": -2.05,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -3.64,
+      "percentChange": -1.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.27,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": -2.31,
+      "percentChange": 0.77,
       "flagged": false,
       "news": []
     },
@@ -74,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0700000524520874,
-      "percentChange": -3.74,
+      "percentChange": -2.8,
       "flagged": false,
       "news": []
     },
