@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-09T23:15:42.206173Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLWdVd0Y5bTVtSWp6OXBOczlST0k1dWZEUHZZdFFwTmVtOEd2d3pKbXduZmtSQUYyR05jM19QTlF3T1RfNFo5OTBXT05USjNrWWNlcE0tN1Z0VW90ejd6WFpmQm1Ubno0YkllX1ZQdVNpaXY1Z3lKNkt1Q2F1cnpjMU1GV1A5YktnaHdiNWxJb19UUG43OWNmeFE0V1RDTmgxWFRnMG91Umd1ak9GN1hjMEpNVllEY3pydFRreVBzQWItRFJ3YVFjOS1pQjZ1aFBfTW5pdHY2LUNkYzZiTDZKQXhUNHBmdGdRT2hWMjZKV0FleHV3SlVMMS1HM1FhZnVMbnV6S1FzckdTa2VXQnk4aFd0MzlWOFRtZ25xc1VnTzlTenZyVFJZ?oc=5"
-          },
-          {
-            "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNlVfU05hQldYQWtuZ2VwVFNNampfSHBsVkt0SkY4dUZlb2RUSXl6NGpjTW5Ub1ppbHpZU2lMLW9kWnJEd0ZGbXB0QUItME9lVDljM0l5VFktQTNSQTZ6cjZBMEhSdkJGc1BmZC15ODJEZXRSSzgwWDg3TEoxZVA3X29IZjA4OFBXbUZmT0hpYUtqeGxVcnowNUpLY0tuSm5JSzBkVkljN1pXaDBsZGdwUGZMZEpDdlFKNDBHbVFKVlFqRVgtMG9HaVhLNGF5UEY0cU5ralZ5NXFoNm83SXNvNmtaSWZ4TVZSbU5vQWNPeUdiZnJmUk9FaVdSOC1jYWNsR1RBVQ?oc=5"
-          },
-          {
-            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRUF6d25melBCZ2N3V21ZamhNMkw2d0pjdGxKcWlMZXFUNWo1Qk5MTHhIZUJ0d0I3ZUtXZlV4NkpBQ2RXWU1WcFFWTGhocUJIMWtZMFpTRjhOb1pma0Q4M29EaGpOaXhLbFJpd0JqRWp3WFIxUTB4Rlc2YlA4Z3dVTkg4dWJjTy1uM1YyUXhyYU41TWQ4RDlBZmtRZlRXZUY0Q3luQlpxV2FtT043ZnZfQkFoU0lsMlpCYTRFSzE2X0dWQ3lmOFBVVnZxa0xPSHVRYVdOUEF4SWpyclFuemZYc244RFBBTTZPX3hSdV91bWUwR0ZVaVE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T00:15:39.459339Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2818,6 +2775,46 @@
         "percentChange": -6.92,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T00:15:52.084595Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0FSSVRqRWpFaVJ1M2dYNUxKQ01vUFRNQWxmZFFvMXZGSUgybm1sZk1NbUhhRVplQ0x2NTkzM2NBWjgxbW9oWEtBWVNRc0FfV3ZtTVQ2WEp1cmpWWHcwX1J5c01xa0VZSER6WmI4YzgtaWRxTlMtVlk4Rmt1akpkQ3g2ZW04SGVqNkFmcktsZnpBaUV5d3JIYml0eFJWSTkxQmJlMw?oc=5"
+          },
+          {
+            "title": "A Critical Stock Buying Signal Has \u201cOnly Happened Four Times in 50 Years\u201d \u2013 and It\u2019s Flashing Right Now. - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS21GbVdja21najVLSzJ5MU02cU1jU2ZFOTdZbWJtbzVtSko5SDRzeUYxNmR3bGdIaFVhdmV6Ny1RN2J2NWhpazdWaFRDZllvSmx6anNRQV9lMDl6YTJoNXVBOWxENmljX0ZtUmR0SXZQS2hDaWlIV1hfTnlPSWhHa0pDYmZTUmd2alhGNmRlVzVmTlhKZUt2cFIwd3cxbER3UlNhdXRGZGswc1kxaHpRUDQzd3lUbWFORl80Q3haRjRjQQ?oc=5"
+          },
+          {
+            "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.13,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.92,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
       }
     ]
   }

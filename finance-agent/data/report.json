@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:15:45.427397Z",
+  "generatedAt": "2026-12-14T00:15:52.084595Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5"
+          "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal (NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0FSSVRqRWpFaVJ1M2dYNUxKQ01vUFRNQWxmZFFvMXZGSUgybm1sZk1NbUhhRVplQ0x2NTkzM2NBWjgxbW9oWEtBWVNRc0FfV3ZtTVQ2WEp1cmpWWHcwX1J5c01xa0VZSER6WmI4YzgtaWRxTlMtVlk4Rmt1akpkQ3g2ZW04SGVqNkFmcktsZnpBaUV5d3JIYml0eFJWSTkxQmJlMw?oc=5"
         },
         {
-          "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5"
+          "title": "A Critical Stock Buying Signal Has \u201cOnly Happened Four Times in 50 Years\u201d \u2013 and It\u2019s Flashing Right Now. - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS21GbVdja21najVLSzJ5MU02cU1jU2ZFOTdZbWJtbzVtSko5SDRzeUYxNmR3bGdIaFVhdmV6Ny1RN2J2NWhpazdWaFRDZllvSmx6anNRQV9lMDl6YTJoNXVBOWxENmljX0ZtUmR0SXZQS2hDaWlIV1hfTnlPSWhHa0pDYmZTUmd2alhGNmRlVzVmTlhKZUt2cFIwd3cxbER3UlNhdXRGZGswc1kxaHpRUDQzd3lUbWFORl80Q3haRjRjQQ?oc=5"
         },
         {
-          "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX21OSmp6alZXekd0eEEwSVZBNV9CdGUydUxDZDNfUzV5U2hNakkzQklOd25nNjBkX0FUU2FJTTNyQ25SVThia3Bka0duTjhLMWJrTk5QN1hWa1ppOElJMzVvVUlwNHlMRmEtTEZUTnVaX3RnbEJXZGE2Z01BVGljajVBM3hQVGV3aFR6VW9FYjE4XzdrUWo1LXFCWkVfcVktY0dSbnRrbzdFZlh2dkVBYjYxTER0cDFpUWxadVJ2V3B1dUdDZ3pLVTF5QnhRZHF0RE5RR1dMempUenBlblJ3Y05aMDdXZ0Q5RkdKSHg4di1nalI0ZmQwaEVGVHhNREJHNlA4MFhPY0c?oc=5"
+          "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
         }
       ]
     },
@@ -46,7 +46,12 @@
       "weekAgoPrice": 7.659999847412109,
       "percentChange": -6.92,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "4715.KL",
