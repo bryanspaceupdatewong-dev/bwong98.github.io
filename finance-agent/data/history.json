@@ -1,72 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T04:15:53.265021Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
-          },
-          {
-            "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeERadU1WRzMzTGJCODl0bUhPR1JKa1RpS0VGNU9TUU1rQXljcEJONG1UeF9QLXppVDFkZTRLOVpBcGxob1NIZGNLbktreVAxXzRNMk1wODhCSnpQZGxISmRTQzkxT3RoeklGdGJDRl95UTlyODMzcndKN3N6d0xKLVZmZjhfb01FbURqZmxRTDEyVmc1Y0NR?oc=5"
-          },
-          {
-            "title": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.01,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.02,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": -5.56,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.22,
-        "weekAgoPrice": 1.309999942779541,
-        "percentChange": -6.87,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T05:16:09.768541Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2725,6 +2658,41 @@
           {
             "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXBWQjFYbVhRb19kTnF3bml2N2pRa0loQmVfNjFZOWxZZy0taGVuUF9KalBjUm1yTjFvb1VndE5DTUkwR0pKLVJDNldXRk0tUUxCV2pnbjZYQVpIYkxCbjYzN3JfYnUzWmdRVnotUWQ5Wk1QUDZvSlF1Zll2UWlUbmhMbnVkaS1QRlVIbjV0X2ViNGhS?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T04:15:52.352042Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXRQRWE2SlhkNjJvMFlsWjZQZEoxVENsM0Fsb3ZGVHJLUUtSM1VOVFlubUdrVFk4VE4wQ2w0cXlyMEpqQWUxSlBxeldPcm1CMGlpdkgwSEdQVm1oNmlycllYTHRobjg5SmE2VllxS0cwSE5yM3paNmhnUXh2LXNabmRXQWRBOWRBTE9nY1VBa2R5ZzFZNU41OWpaU3diV3hGeE9fcWtCSXI?oc=5"
+          },
+          {
+            "title": "Nvidia Stock (NVDA) Rises 1.6% as Chip Stocks Rebound (Dec 11) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVdkalpuZXVncnF6eTEtY2t0ZUl0SG10Q0NCbmlVd0RlRFZIU19fZ0twZHBabzd3dXRodHd3R1c1eFU0Rk1QelJvV0pRanhHRXJJQm12YzlMckl6U0o4bFZVT3FrdS1iSERmaWVVQ0tMNkpEdE9NZnJDN1p5NFRTQw?oc=5"
+          },
+          {
+            "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjcxQmFSMmNFWHJEY3RWUjR3ZXZ5RUlYNU81QlZWZ2Y4engtODhseGlIbVhnbTA1Rjd5eDZobWpTdnJWeWdNTHhaVjRPdjlDSy1DUmNOMkhCaXBUcXRNNmxwLWZWSWdyZDNrbkhyS2pjQVlXSEdELXdxblZWYl9XRGVkY2g4UUNUalg3ckE3LXB1UQ?oc=5"
           }
         ]
       },

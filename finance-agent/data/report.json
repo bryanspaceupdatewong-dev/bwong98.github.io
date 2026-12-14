@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:15:49.927027Z",
+  "generatedAt": "2026-12-14T04:15:52.352042Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXRQRWE2SlhkNjJvMFlsWjZQZEoxVENsM0Fsb3ZGVHJLUUtSM1VOVFlubUdrVFk4VE4wQ2w0cXlyMEpqQWUxSlBxeldPcm1CMGlpdkgwSEdQVm1oNmlycllYTHRobjg5SmE2VllxS0cwSE5yM3paNmhnUXh2LXNabmRXQWRBOWRBTE9nY1VBa2R5ZzFZNU41OWpaU3diV3hGeE9fcWtCSXI?oc=5"
+        },
+        {
+          "title": "Nvidia Stock (NVDA) Rises 1.6% as Chip Stocks Rebound (Dec 11) - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVdkalpuZXVncnF6eTEtY2t0ZUl0SG10Q0NCbmlVd0RlRFZIU19fZ0twZHBabzd3dXRodHd3R1c1eFU0Rk1QelJvV0pRanhHRXJJQm12YzlMckl6U0o4bFZVT3FrdS1iSERmaWVVQ0tMNkpEdE9NZnJDN1p5NFRTQw?oc=5"
+        },
+        {
           "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjcxQmFSMmNFWHJEY3RWUjR3ZXZ5RUlYNU81QlZWZ2Y4engtODhseGlIbVhnbTA1Rjd5eDZobWpTdnJWeWdNTHhaVjRPdjlDSy1DUmNOMkhCaXBUcXRNNmxwLWZWSWdyZDNrbkhyS2pjQVlXSEdELXdxblZWYl9XRGVkY2g4UUNUalg3ckE3LXB1UQ?oc=5"
-        },
-        {
-          "title": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
-        },
-        {
-          "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXBWQjFYbVhRb19kTnF3bml2N2pRa0loQmVfNjFZOWxZZy0taGVuUF9KalBjUm1yTjFvb1VndE5DTUkwR0pKLVJDNldXRk0tUUxCV2pnbjZYQVpIYkxCbjYzN3JfYnUzWmdRVnotUWQ5Wk1QUDZvSlF1Zll2UWlUbmhMbnVkaS1QRlVIbjV0X2ViNGhS?oc=5"
         }
       ]
     },
@@ -42,25 +42,25 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.12,
+      "currentPrice": 7.16,
       "weekAgoPrice": 7.320000171661377,
-      "percentChange": -2.73,
+      "percentChange": -2.19,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -3.64,
+      "percentChange": -2.73,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.25,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": -3.08,
+      "percentChange": -3.85,
       "flagged": false,
       "news": []
     },
