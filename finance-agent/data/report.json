@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-14T17:15:46.851979Z",
+  "generatedAt": "2026-12-14T18:15:38.529436Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 434.76,
+      "currentPrice": 431.94,
       "weekAgoPrice": 458.57000732421875,
-      "percentChange": -5.19,
+      "percentChange": -5.81,
       "flagged": true,
       "news": [
         {
-          "title": "Stock of the Day: Is Microsoft About to Drop? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2cxLXhXQzV2WWFVVElabGNvVzZYQl9TU2tOYm1VTnVROGNtLURMWS1kQzBmNWpWTkVOX1loSXRqend6aktfWFYzM2c3MXRiaTRPUS1sekVJcnBLb3VNdUxYYUFJQjE2NnBkRGhPdGRXNGVmdjNWQlMxcU1SUzlyR19QYTViTF9iRE9DTkdjWnNKRWp6MUpRX0RoTG0xZzNxYUdwSkFja3hWMXNR?oc=5"
+          "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
         },
         {
-          "title": "Stock of the Day: Is Microsoft About to Drop? - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEVOQ2R1WUw4UjJ5UGN3ckNUdWhrZ1BVOGNVaXliVHpQY1RSNWVRTE10XzRHemc4SUllMGUxYVZjZmxfQnBIajVwQllCYzFucmFlUXRBcF9VQUFfcE5iRExJT1J2dTBzaUItOWlZdVRWVmZhMW05WWR0N2ZwYXJFVTFNUG92eFZZdTRkU2ZtaHVCXy1yelM0ZkJPNTI4ajl4VEQ5TA?oc=5"
+          "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
         },
         {
-          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGU0S1ZNbHZ3MlMwdjlnWjVRQVozRnNFX1ZDZ1R3NnFPZFNvZURjSWhROEtILTRFTnItdDMwekl0c1dvQlVBTGg2SVdpUXYwLVhYVEo2SVRPRC1fRkw5RGw0c3BmeGxTYlBZcmJsNXNTcGVjRnpXQlZ0OThoWU1mYWstcUN1c1c2RHViWXRJTzBQbVctYjNHeUpzMEc4NlpiaVFiVFdJdWlyRHlLblM3VXR3VVU2ZDZJVVRrLXBEbnJMSmZWbVVUekNCdkJUQVgwWkJBMnBOZzFuQQ?oc=5"
+          "title": "Should You Buy, Sell or Hold Microsoft Stock at a P/E of 20.27X? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDBFRnFrVk04dURUUUw4Y1FPR3daNnBiSHo2ZkFaZkUwcTBrcVVRN0JpQ0pGS1VuOFN5cFhRRC1IdnpOMmZ0ZWNNVFp3al96Ti0yNmVSaFlPMUc5cWRYSVpIS25WUHNtczl5ckdYaTdmWTlsNjAxRWxTT2dNTHZmc1FBVWR4VGxWTlFGWVFRc0dzWjBndmlQSjhiSHAxRlZtcGFNN1hQY1ZtTENjVktlRXBYdXdjeVdiM3o0QTVURXlsRFY0aUlyQlhfQ2tBVldQbExTckxXRGJmYWJCQXc?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 125.775,
+      "currentPrice": 125.047,
       "weekAgoPrice": 130.8699951171875,
-      "percentChange": -3.89,
+      "percentChange": -4.45,
       "flagged": false,
       "news": []
     },
