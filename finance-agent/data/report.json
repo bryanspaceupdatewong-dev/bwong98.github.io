@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:15:52.697456Z",
+  "generatedAt": "2026-12-14T13:15:39.697946Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,20 +17,7 @@
       "weekAgoPrice": 138.80999755859375,
       "percentChange": -8.13,
       "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Paid $21.2B for 10 Deals; in NVDA Stock, $451B Now - FourWeekMBA",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTkVlUW43ZklYNUdzNVc5UlE0S2o0aThtM1ZRbU5zOXN5cFRmVkJFUWhaanQ0MlBVX012cnE0RUw0Wk1obnk5YWs2ZkJzTklsalZZa1FDYlk1bi1yZ0pXdHpVT05UYW5nOERtanFaMTRmVkJfWXJuQjBHRmZUdVVnNUNGeXdmNmcx?oc=5"
-        },
-        {
-          "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia) - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTGVWZXB0cGk0bENHb1UwVjV3NjFDSFRwaGd2YU5rYV94cTByQ3QydTV0SkdZeVoydzJ2UGNSbzZlRnRTWGxmSzk5M0NFNHVBVHU2X1VnSmxSaGdjQU5mSjNHY3ZING16Sk9WcHFNVmVSQlI5cE5OU2Q1NGREUU42cE1CU3NzQ3hiX3l1R09HdVVmRkpUcFQ4bXhuLXpNa3FvX1NZdE5KNXp2azNDNDVZYmJ4dnBNWnAwNXZJcGNjOFRtdzFUQ2Q5VU1Ubm53Sm1DUFFnSGotbFE?oc=5"
-        },
-        {
-          "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
