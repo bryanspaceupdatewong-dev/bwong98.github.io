@@ -1,64 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T15:15:41.781624Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 128.58,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -14.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide amid persistent inflation, Jensen Huang's congressional hearing - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmlIdlQyeGVFdzNBNXNWMDRDajNENXVjSHZLSXFXRGhPN2tuSU9NR1JXZ1ExTFRKOVRFYVpjSU9YNndCeHhGU1MwZnRNbDVGX0ZEQjBLQ1BVQlFxbkxQQ0VhdVNIWERJanFFQW9Xb0kzXzk5aDYwNzNJUlpodHZma3QxNDF0blJGVFFUQk9zaUx1VDdQc1ZHWDN2Njl6S2E4d21tVEVVR2cxd1EyaERsNmhTTUh4OU9TZGFndFNsUGFseDBfWFk4ZkRnYVZVY1V6?oc=5"
-          },
-          {
-            "title": "What's Going On With NVIDIA Stock Thursday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzB1aldfaW1BMWVxNWVpQ3RPeXgteW5WSGlObENHcGxuLXlocjQ0NFV4Z3lpNGpNYXg5cEhHbE5qRHl5ZHFnWHFXT3JQMW9vS0lDeTlzRDlRbDNQS2ZVUVQtdTZ1QWZDQnZoaGYzMjFRZF9jXzR4OVJqSzNlNjUyNHhoVlZtbUU2d2Z2YlZ2NmdjbzU2b3VTYi12X0c?oc=5"
-          },
-          {
-            "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.01,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.01,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": -6.48,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T16:16:00.938899Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2422,6 +2363,20 @@
           }
         ]
       },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T15:15:44.179436Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
       {
         "ticker": "0397.KL",
         "currentPrice": 0.21,

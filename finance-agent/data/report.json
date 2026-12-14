@@ -1,36 +1,23 @@
 {
-  "generatedAt": "2026-12-14T14:15:38.049843Z",
+  "generatedAt": "2026-12-14T15:15:44.179436Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 439.91,
-      "weekAgoPrice": 450.0,
-      "percentChange": -2.24,
+      "currentPrice": 438.39,
+      "weekAgoPrice": 458.57000732421875,
+      "percentChange": -4.4,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 127.53,
-      "weekAgoPrice": 138.80999755859375,
-      "percentChange": -8.13,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Stock Forecast: Can NVDA Recover After Losing 8% in a Single Week? - Coinpaper",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTJ1ZEYzQWlfV1ZNNjgzbGhndnZYWFBTc2t5Ukp5amtfWjJZMHlYNjhSN3JhTnkxWXF4Y1BMdUNvQjNMenpyaGt5YTRLbGlNNlVfN0lnN2d1WjRLbDBfc1ZCWlFZT0JLWGRRcFk1bnFMRFIyS08yOUNORXplRGRHUzFwdi1TdmdQSXcwRHQzTW5FdGJjdHhnUU90YXpUTk0?oc=5"
-        },
-        {
-          "title": "Nvidia Stock\u2019s Next Big Catalyst Is in Washington, Not Wall Street - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5"
-        },
-        {
-          "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
-        }
-      ]
+      "currentPrice": 127.245,
+      "weekAgoPrice": 130.8699951171875,
+      "percentChange": -2.77,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -105,5 +92,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }
