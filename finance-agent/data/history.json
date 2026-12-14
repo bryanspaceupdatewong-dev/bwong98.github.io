@@ -1,43 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T17:15:56.667565Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 126.94,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -15.69,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.39,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1399999856948853,
-        "percentChange": -6.14,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T18:15:45.872075Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2338,6 +2300,46 @@
   },
   {
     "generatedAt": "2026-12-14T16:09:02.387811Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "1295.KL",
+        "currentPrice": 4.43,
+        "weekAgoPrice": 4.690000057220459,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "1066.KL",
+        "currentPrice": 7.16,
+        "weekAgoPrice": 7.659999847412109,
+        "percentChange": -6.53,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T16:15:48.952194Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
