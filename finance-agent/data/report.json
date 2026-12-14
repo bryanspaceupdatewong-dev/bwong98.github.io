@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T20:15:47.208402Z",
+  "generatedAt": "2026-12-14T21:15:40.291135Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 428.885,
+      "currentPrice": 428.19,
       "weekAgoPrice": 458.57000732421875,
-      "percentChange": -6.47,
+      "percentChange": -6.62,
       "flagged": true,
       "news": [
         {
@@ -26,11 +26,24 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 125.53,
+      "currentPrice": 123.62,
       "weekAgoPrice": 130.8699951171875,
-      "percentChange": -4.08,
-      "flagged": false,
-      "news": []
+      "percentChange": -5.54,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Cathie Wood\u2019s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbmVqdUNjanZJbXp4N0tPc3pUMERsbWsxT0VKakVXVUdBSnhSeUxpRFl5eUpLVDQzdFlobFU5aHpJaFNZb0k5UEZuRmRQbGJIVGhWR2ZCZW9WN0NqdHFfcVMtV0pJcjhueEFrbTluTlFhMVlGaDFJaWFPcEI0TEVtRzdxSy13ZWV0WDY1eFFHRG9rV245NGpKamFXLXhLM0U5aHVCQV9PU3ZqYXpQcGREZmdzTmJoQ2pnakVyelV6dk9CRlA2UF8yM0xtLTdRVnpGYXBxbThGMWdhNzcxbEtrVTk5dTBuY3QwOHJCWmdibWo3WG5jcXpjeFhHZUlvQ2lFQUtUWDZPdTRFRkFZLTVlc3U5bnZMUTZvVVhrcFVxLXpobGV2cEFZWWVhV1lCeTIzM2NCXzhybkRac25ISUQw?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTgzLVFVeHh3QjRkT0NFOXFqZm9nN0l2VkxKMTNuVTJZYkJWdWVMS1hlNlNRdGJCYjU4bm5IektHVjJtOWRJUXRwNWhFdzR6VlJUclBCYlo0NXZvOVpud3ZBMjZZSi12RHM2dkZMMnhmUkVsQWhQZzYzMGpZT2NGUWVfWkcxV0VHSWlMd3dES00zMWVL?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -120,5 +133,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 5
 }
