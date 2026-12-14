@@ -1,64 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T07:16:00.217750Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "NVIDIA Corporation (NVDA) Stock Forecasts - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTh1dDlzVzZCTzFkaVBnZVF0WEstNlVkTXY1Q2lWUkM1X1VsQ3F3MnIyeGk4TEhXS2lRUnhsQmo5T0hpM0puSzh0dGREUmdhWFhiTkdObzFHNGhHVE41MGE5bnFBQzdYdWxmTzhWOEV0TDZWSl9hVlVOQXhUT0JxMzRRMjB6NXd3NEdqMktnOVU?oc=5"
-          },
-          {
-            "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5"
-          },
-          {
-            "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.17,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.27,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.24,
-        "weekAgoPrice": 1.309999942779541,
-        "percentChange": -5.34,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T08:15:55.660206Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2634,6 +2575,41 @@
         "percentChange": -8.13,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T07:15:36.423749Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
+          },
+          {
+            "title": "Did The Market Read Nvidia Stock Right? - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5"
+          },
+          {
+            "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5"
+          }
+        ]
       },
       {
         "ticker": "0397.KL",

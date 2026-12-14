@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:15:53.443365Z",
+  "generatedAt": "2026-12-14T07:15:36.423749Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,37 +17,50 @@
       "weekAgoPrice": 138.80999755859375,
       "percentChange": -8.13,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
+        },
+        {
+          "title": "Did The Market Read Nvidia Stock Right? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5"
+        },
+        {
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.44,
+      "currentPrice": 4.45,
       "weekAgoPrice": 4.610000133514404,
-      "percentChange": -3.69,
+      "percentChange": -3.47,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.14,
+      "currentPrice": 7.16,
       "weekAgoPrice": 7.320000171661377,
-      "percentChange": -2.46,
+      "percentChange": -2.19,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -2.73,
+      "percentChange": -3.64,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.26,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.2999999523162842,
-      "percentChange": -3.08,
+      "percentChange": -2.31,
       "flagged": false,
       "news": []
     },
