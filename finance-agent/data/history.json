@@ -1,64 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T10:15:53.909912Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
-          },
-          {
-            "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5"
-          },
-          {
-            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.01,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.01,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": -6.48,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T11:16:00.499615Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2552,6 +2493,41 @@
           {
             "title": "NVDA, MSFT, ORCL: Fed\u2019s Kashkari Dismisses \u201cAI Bubble\u201d Fears. Which AI Stock Has the Most Upside? - TipRanks",
             "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJLVENDUF9RRVp5NmhZa0oxWU1yOXpiVTJaVmFmM3g3S19DaEttVzVvSHMyYUY5U0piNE1PZnUwSFJTWWRVeTA2blo0NkhITmJQTmlNVUZJeHNMa2NvUjBtc0Z2WnpwbEhqSkVYNi1EX25Ib3lMd2MwdE5aNlpsbzBpb1NUd3JhVHFuM2FoQ3BSOEpCdS1sNmFBdFZ3R1ZDX1ZqM183VUFnZThfY0ZGa0xyTDBiWDEwMS1N?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T10:15:47.565527Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXZjSlBRa3l6QWo4dFUzTm1zN0VPbVIzX3gwcU01Ymh1Ukh6YkNGZlROeVE2VC1Vd2NVWFVoWjR1U3BFdmdQcHhOTGpwUHczcVpNNkR0aTRkX0FqSjR5UnJjS1pGazk3d3pvQ24xRnllS0NzQkRYQXlZaTVWZGZZQTNCLXpoTUhxQXhuaDl1TS1VNnhDNUpFbzJUbWY?oc=5"
+          },
+          {
+            "title": "Nvidia Paid $7.13B for Mellanox; in NVDA Stock, $122B Now - FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjItT2dtWVUtZ1pYWXJNWGtPM3NDaUc4VU05N2l0UkhYMnF6anlDQ0E0ZldDMk9ValI3cEdlR3JPT281UmVqWU04SHROc0xxM2NfTzdlb3o3MFc4TjhNNmx6M0h5MWVSLUREV2g5c18xaDlCN2R0WGxFSjVldjlSeDBmTlNlMlpV?oc=5"
+          },
+          {
+            "title": "Nvidia\u2019s Fall \u201cHas Already Been Steeper\u201d Than Cisco\u2019s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUR4ck9RV29YRzA4VTZsQUlyVEdxU0w0LW5ydzVOM01lcVBqeWswQ3NNZkdORXBfNEJKZkpRRjdwUWpuMnBybXhZRVRPeGhaV0p5aGZIUlV5MVMyR0Nrc1Y0S1hEZFE5Z3plMzhLTUI3eWhOOFdRN3NRYVV0TFZlZUVzeVlMbllWRm96Ni1YUXRpOWx1RF9OalE3TlpoQ1E?oc=5"
           }
         ]
       },
