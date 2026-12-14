@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:16:03.441230Z",
+  "generatedAt": "2026-12-14T06:15:53.443365Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,20 +17,7 @@
       "weekAgoPrice": 138.80999755859375,
       "percentChange": -8.13,
       "flagged": true,
-      "news": [
-        {
-          "title": "\u2018Big Short\u2019 Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang \u2014 But Says Too Soon To Call Bottom In NVDA Stock - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNXVxUU9zY3NGOFBEVFkyMy03NlRUcUk1SlBQdTBCSWxheGhJbWdfczNuUkRkVy00N05HclpialJkbGdXbDlMVVp6RmR4OEpXRWpFOGR4NW02M0IwU1NZTk1fWWQwWk4yUWdSSUFDSE1EU3A0UGRZZnBOV1E1TTdWWkN1SnFHcXFjbWMyYUR1bHlBczBfd1RwSXUtUTBPS19xZk9XaUNiRWRKMWVHdWtWcUItSVZpd29qd0QtUlk4Z0l4R3NYQndYMFh5MVBZTS1SUVlXSFBTZ1hTQVkzWU1XWEMwQmljNlVaTkowNVA3ODVYTEtiLTc1SGlFX2NnOVhtRkJlQ09XdXpvamds?oc=5"
-        },
-        {
-          "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmFyZ1BiVkR6eVQzUGVVWURqZGJGZW9TenplUXFTQWRaSi1IemhoWHZQVktQenpPVzFsRms4TnpoRlBXX0FDZm9HNFBqZDkyaDIwaS1jTXBpSEVTU3VBazJoaFJqcjVCNVBYb296bnVjZmJlRFJYUkp0NG9yekxMLW4wVm84WWZQblk1VkdVTlRMNllWLU1vVUVWQ1BnTVFEajdZdlREVHBwMmlYaHRBQjVnNDJycmdWa0VuVkJSSHVKeEJnYWxETUVmUEhCTFh2dGpKR01rNXF4bmEzM0N0ZHFPcWJUdw?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXRQRWE2SlhkNjJvMFlsWjZQZEoxVENsM0Fsb3ZGVHJLUUtSM1VOVFlubUdrVFk4VE4wQ2w0cXlyMEpqQWUxSlBxeldPcm1CMGlpdkgwSEdQVm1oNmlycllYTHRobjg5SmE2VllxS0cwSE5yM3paNmhnUXh2LXNabmRXQWRBOWRBTE9nY1VBa2R5ZzFZNU41OWpaU3diV3hGeE9fcWtCSXI?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
