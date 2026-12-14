@@ -1,59 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T23:15:59.455912Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.01,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.01,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": -6.48,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T00:15:46.219740Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2350,6 +2296,49 @@
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T23:15:54.291308Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "If a Bear Market Arrives in 2027, History Says Investors Who Do This 1 Thing Can Still Win Out - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObWZndnBfOS1lQ3Y1VFdQWEdGNFJhMFBBODZLY1dMenpKMTJQUkpUTS1CM2FxTm1VWnRNekxaeXd1bVZmN0tTdTV2VGVpQ1IxZzF3VjdBM0ppWG5BX0t6eWJvOXg5M0g5RlJQVG9EQUpUdTF1dU1UUDNSZl9naWxCRDgtMk9Hdmpxd0x0emtySjZMdmE4RS1hNWxIMFBMSTBoalFfaUwyWW9BUVhxWldyZUlvNXlYTzMyeW51TENhRFhpYXEweFJpajRMZThZSTRFVDFnazFFcFZBemZMMGIxS1hBaWdldEZtT0Uxb0FCR0VlcGdyRDlidVY4dHFpVzZWVG1ySXJwcTZZWFNI?oc=5"
+          },
+          {
+            "title": "Microsoft Azure Outages Send MSFT Stock Toward Key Support - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblE3TGwtM2xpNGU1d0hFdERlNjZTUmYyOWhBbGdGVGpNNTJiZUpIWGNSY0JGQ0lvcHRrc3QxU0dORHNjYTFQRGJEQzJYUnE0RS1TVmNsOU84ZmZoa0pIbjE4MXFQX0pTRVNHQkFLM2hiMkl0MU9pTURzbW1lZWswdXF2QTJDVlRhVWl3UXJLMG5Ub0UwVVhfYnJNZUhtRmhETldj?oc=5"
+          },
+          {
+            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
       }
     ]
   }
