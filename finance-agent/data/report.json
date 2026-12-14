@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:15:21.453852Z",
+  "generatedAt": "2026-12-14T01:15:50.274075Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,24 +19,24 @@
       "flagged": true,
       "news": [
         {
+          "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXBWQjFYbVhRb19kTnF3bml2N2pRa0loQmVfNjFZOWxZZy0taGVuUF9KalBjUm1yTjFvb1VndE5DTUkwR0pKLVJDNldXRk0tUUxCV2pnbjZYQVpIYkxCbjYzN3JfYnUzWmdRVnotUWQ5Wk1QUDZvSlF1Zll2UWlUbmhMbnVkaS1QRlVIbjV0X2ViNGhS?oc=5"
+        },
+        {
           "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem - TIKR.com",
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRHB6cGhEb3didUJSYnBpYUN1c09kaEJCR3A3NUhZbXBGYUJMRUxySlJzYnNDTjI5UnVXUFFVcXVfcjFHVUVneFBMSDgwaHV1Q3NzVjBTV3dNNzhMNjRGTUsyZ0VxYkNjbEszeVlodlZKTnZCU2M5TUJQOURrMUN6MnZ5TV9ITGlVOGFWaGEybnk0eC1IR2p2WnNFaTVNSE9CaUpRYUNrSTNlQ3J6MnlZdm1OTmstWjJqUkphVWNFbU45U2JQQXcyT1cwNk8xQWVNcFRSb0txaEJ4WDNBbGdKTjloczE1Wk1jR2NBU053bzlfWV85Q0JObXZWaWdkenlNMWRGU0Y0MA?oc=5"
         },
         {
           "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44bjVnZWtWYWhINmN5TjVET3RWMXppN1gybjdsbERTU0tMN0tWMllURzYtTDV2bUNzTVVhcEtwR2lyVUtIekZ4V2dMdVhDMDFZWGt6WE5VZWxwOGh5ZkVnR19XSkVPYlhsdWI1MWQyOA?oc=5"
-        },
-        {
-          "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.48,
+      "currentPrice": 4.47,
       "weekAgoPrice": 4.610000133514404,
-      "percentChange": -2.82,
+      "percentChange": -3.04,
       "flagged": false,
       "news": []
     },
@@ -59,8 +59,8 @@
     {
       "ticker": "3182.KL",
       "currentPrice": 1.28,
-      "weekAgoPrice": 1.309999942779541,
-      "percentChange": -2.29,
+      "weekAgoPrice": 1.2999999523162842,
+      "percentChange": -1.54,
       "flagged": false,
       "news": []
     },
