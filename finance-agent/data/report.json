@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-14T19:15:52.211297Z",
+  "generatedAt": "2026-12-14T20:15:47.208402Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 431.492,
+      "currentPrice": 428.885,
       "weekAgoPrice": 458.57000732421875,
-      "percentChange": -5.9,
+      "percentChange": -6.47,
       "flagged": true,
       "news": [
         {
-          "title": "Salesforce vs. IBM: Which Tech Stock Is a Better Buy for 2027? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjRLVExlVlFQaEh0UTQ1Y1pVTk1GdWdWcFo1SS1nelRuUHZxTjY3Z1JoRndrZ3JSa0Jma2tPNFJWSVFyTXg1YU9jTG5pSEdlVWpaTXd5T0k4c194M2xZa0pzQXpRZnFTSi1Jb1cxYWRwY2dQNHNrVDlKVVJaeXA1UW0taWJ3Nmo4Z2ljS3Q3SkY0S3pBcjBNdURQUm1DTzVUYUtyNU9kWm15dDR0ZWdZOWQ5UEtQMURQTnczeHdPZzRJQW5NNGFlT09LY2NpSU9OQ1M1a3pqWXlmNUJ5U0FF?oc=5"
-        },
-        {
-          "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkZDdTlVY2E5eVNRR0xMakxkQWJDODZ0dmhOZmZuTnBQNElYeDJlcDdCbVgtd0VTRml6Vk80SjlQdVVQZTllYmVNb003RmF1eG53TVc3MlllcGk0UnNEWFpoWXFzTGtqZDFuQWg4RGZNcUNIQjFsek5qb1ZtNF9mdU5TU1pfNWh2czEtSVpRb0diX0hMOUhUb1FqeWs2NjZ1MExqTnJHWWRPMTFwakVzTDZUcjJBNlVqVEQyLWxCdHBoVzY0Vy1OQWhpZVNOQV9TT3VOMHNGQk0wenJqT215UnlyM1N2eFdUcVR6am53?oc=5"
+          "title": "Billionaire Bill Ackman Says His Stocks Are the Cheapest Since March 2020. Here Are 3 He's Making the Case For - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbmRJNVVIQzl3Qk95TFVpMl84RUpacUxWMU83X3U3YngzT01qSmFJWmctY3Y0cFJ0LU1fS3VqVk1PTHlJSzFONFg4bWtfd1Z6d2Z5RWxqRm0yZ1dFTFFXM2V6RzVZdXFqY2xLSTlOaHY4OWhMemU3NUFZMk45Uk5odnRNdkR1RHM3OVFUYlhHLVFXMl9NV24tN1VWaHpNUnJ5b0lwdk52MkRLQ3JoRW90ZzItdXBFbHkxTFhkWmlmMmQxOVU0MURGVlhnM1FONkFLM05hQ3RvTmRYRFFPXzV2RXVjUzJ1RExfNEo0WUFnS1ZNZVZJY1VlYUtqMzVTNUhqZE9nek5OMU9ldElBRVgwaU9hQmFNNFIySXZON2VDSXBoQQ?oc=5"
         },
         {
           "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
+        },
+        {
+          "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 126.19,
+      "currentPrice": 125.53,
       "weekAgoPrice": 130.8699951171875,
-      "percentChange": -3.58,
+      "percentChange": -4.08,
       "flagged": false,
       "news": []
     },
