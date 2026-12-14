@@ -1,64 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T14:15:39.505487Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Is at the Heart of the AI Trade\u2019s Next Big Threat Too - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMlNDcW1FYWs5MzJRYVRicEoyNHJmTl9tUzZjUTZ2QWh2U1NQVF9HSEhEc05FcDU0RmMtTzBDcUdUMDdFVXRsb3ZEQTlfSEwtWWdyS0NmQ1lUSXBtRFlnSFF1Tkx3djRZNTRXZlllc2Z3MHJpa0hqZHpBeFRmNGZFRQ?oc=5"
-          },
-          {
-            "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
-          },
-          {
-            "title": "What's Going On With NVIDIA Stock Thursday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzB1aldfaW1BMWVxNWVpQ3RPeXgteW5WSGlObENHcGxuLXlocjQ0NFV4Z3lpNGpNYXg5cEhHbE5qRHl5ZHFnWHFXT3JQMW9vS0lDeTlzRDlRbDNQS2ZVUVQtdTZ1QWZDQnZoaGYzMjFRZF9jXzR4OVJqSzNlNjUyNHhoVlZtbUU2d2Z2YlZ2NmdjbzU2b3VTYi12X0c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.19,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.01,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.1299999952316284,
-        "percentChange": -5.31,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.01,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": -6.48,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T15:15:41.781624Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2445,6 +2386,41 @@
         "percentChange": -8.13,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T14:15:38.049843Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Forecast: Can NVDA Recover After Losing 8% in a Single Week? - Coinpaper",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTJ1ZEYzQWlfV1ZNNjgzbGhndnZYWFBTc2t5Ukp5amtfWjJZMHlYNjhSN3JhTnkxWXF4Y1BMdUNvQjNMenpyaGt5YTRLbGlNNlVfN0lnN2d1WjRLbDBfc1ZCWlFZT0JLWGRRcFk1bnFMRFIyS08yOUNORXplRGRHUzFwdi1TdmdQSXcwRHQzTW5FdGJjdHhnUU90YXpUTk0?oc=5"
+          },
+          {
+            "title": "Nvidia Stock\u2019s Next Big Catalyst Is in Washington, Not Wall Street - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5"
+          },
+          {
+            "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
+          }
+        ]
       },
       {
         "ticker": "0397.KL",
