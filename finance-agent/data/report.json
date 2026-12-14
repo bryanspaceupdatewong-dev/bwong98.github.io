@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:15:40.291135Z",
+  "generatedAt": "2026-12-14T22:15:49.431508Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -40,50 +40,40 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTgzLVFVeHh3QjRkT0NFOXFqZm9nN0l2VkxKMTNuVTJZYkJWdWVMS1hlNlNRdGJCYjU4bm5IektHVjJtOWRJUXRwNWhFdzR6VlJUclBCYlo0NXZvOVpud3ZBMjZZSi12RHM2dkZMMnhmUkVsQWhQZzYzMGpZT2NGUWVfWkcxV0VHSWlMd3dES00zMWVL?oc=5"
         },
         {
-          "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
+          "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNThScExWUkZXMlAyZXA4YktJeDZXNmJBakF0cklTQ2dWb0t6WDA4a3R5ci13dXAwTXZOb1lxMFVEZy12WEU0cGlsSElPMHFqaUpYY0lyRDFmSGE2MGZVbEEtMUZWT21BQ0k1aVJHTHp2cTJsVmh6MXQxM2FKTkY3QnJtRmZaS2tuQWtzOFY0NmxJRG9N?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.43,
-      "weekAgoPrice": 4.690000057220459,
-      "percentChange": -5.54,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 4.610000133514404,
+      "percentChange": -3.9,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.16,
-      "weekAgoPrice": 7.659999847412109,
-      "percentChange": -6.53,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 7.320000171661377,
+      "percentChange": -2.19,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.1,
-      "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -0.9,
+      "weekAgoPrice": 1.100000023841858,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.32,
-      "weekAgoPrice": 1.309999942779541,
-      "percentChange": 0.76,
+      "weekAgoPrice": 1.2999999523162842,
+      "percentChange": 1.54,
       "flagged": false,
       "news": []
     },
@@ -98,16 +88,16 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.03,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -1.9,
+      "weekAgoPrice": 1.0700000524520874,
+      "percentChange": -3.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -8.7,
+      "weekAgoPrice": 0.22499999403953552,
+      "percentChange": -6.67,
       "flagged": true,
       "news": [
         {
@@ -119,19 +109,19 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.22,
-      "weekAgoPrice": 1.2699999809265137,
-      "percentChange": -3.94,
+      "weekAgoPrice": 1.2599999904632568,
+      "percentChange": -3.17,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.7,
-      "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 1.45,
+      "weekAgoPrice": 0.7049999833106995,
+      "percentChange": -0.71,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 3
 }
