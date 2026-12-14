@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:15:52.084595Z",
+  "generatedAt": "2026-12-14T01:15:21.453852Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,45 +19,40 @@
       "flagged": true,
       "news": [
         {
-          "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0FSSVRqRWpFaVJ1M2dYNUxKQ01vUFRNQWxmZFFvMXZGSUgybm1sZk1NbUhhRVplQ0x2NTkzM2NBWjgxbW9oWEtBWVNRc0FfV3ZtTVQ2WEp1cmpWWHcwX1J5c01xa0VZSER6WmI4YzgtaWRxTlMtVlk4Rmt1akpkQ3g2ZW04SGVqNkFmcktsZnpBaUV5d3JIYml0eFJWSTkxQmJlMw?oc=5"
+          "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRHB6cGhEb3didUJSYnBpYUN1c09kaEJCR3A3NUhZbXBGYUJMRUxySlJzYnNDTjI5UnVXUFFVcXVfcjFHVUVneFBMSDgwaHV1Q3NzVjBTV3dNNzhMNjRGTUsyZ0VxYkNjbEszeVlodlZKTnZCU2M5TUJQOURrMUN6MnZ5TV9ITGlVOGFWaGEybnk0eC1IR2p2WnNFaTVNSE9CaUpRYUNrSTNlQ3J6MnlZdm1OTmstWjJqUkphVWNFbU45U2JQQXcyT1cwNk8xQWVNcFRSb0txaEJ4WDNBbGdKTjloczE1Wk1jR2NBU053bzlfWV85Q0JObXZWaWdkenlNMWRGU0Y0MA?oc=5"
         },
         {
-          "title": "A Critical Stock Buying Signal Has \u201cOnly Happened Four Times in 50 Years\u201d \u2013 and It\u2019s Flashing Right Now. - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS21GbVdja21najVLSzJ5MU02cU1jU2ZFOTdZbWJtbzVtSko5SDRzeUYxNmR3bGdIaFVhdmV6Ny1RN2J2NWhpazdWaFRDZllvSmx6anNRQV9lMDl6YTJoNXVBOWxENmljX0ZtUmR0SXZQS2hDaWlIV1hfTnlPSWhHa0pDYmZTUmd2alhGNmRlVzVmTlhKZUt2cFIwd3cxbER3UlNhdXRGZGswc1kxaHpRUDQzd3lUbWFORl80Q3haRjRjQQ?oc=5"
+          "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44bjVnZWtWYWhINmN5TjVET3RWMXppN1gybjdsbERTU0tMN0tWMllURzYtTDV2bUNzTVVhcEtwR2lyVUtIekZ4V2dMdVhDMDFZWGt6WE5VZWxwOGh5ZkVnR19XSkVPYlhsdWI1MWQyOA?oc=5"
         },
         {
-          "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
+          "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.48,
-      "weekAgoPrice": 4.690000057220459,
-      "percentChange": -4.48,
+      "weekAgoPrice": 4.610000133514404,
+      "percentChange": -2.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.13,
-      "weekAgoPrice": 7.659999847412109,
-      "percentChange": -6.92,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-        }
-      ]
+      "currentPrice": 7.14,
+      "weekAgoPrice": 7.320000171661377,
+      "percentChange": -2.46,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.08,
-      "weekAgoPrice": 1.1100000143051147,
-      "percentChange": -2.7,
+      "weekAgoPrice": 1.100000023841858,
+      "percentChange": -1.82,
       "flagged": false,
       "news": []
     },
@@ -88,27 +83,27 @@
     {
       "ticker": "0397.KL",
       "currentPrice": 0.22,
-      "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -4.35,
+      "weekAgoPrice": 0.22499999403953552,
+      "percentChange": -2.22,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
-      "weekAgoPrice": 1.2699999809265137,
-      "percentChange": -3.94,
+      "currentPrice": 1.23,
+      "weekAgoPrice": 1.2599999904632568,
+      "percentChange": -2.38,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.71,
+      "currentPrice": 0.705,
       "weekAgoPrice": 0.6899999976158142,
-      "percentChange": 2.9,
+      "percentChange": 2.17,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }

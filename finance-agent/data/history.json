@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-10T00:15:39.459339Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 132.82,
-        "weekAgoPrice": 151.72000122070312,
-        "percentChange": -12.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVR5SWdteHhSdW9ETWFPbTgxTWMtRDR2SEZMUWYzb1BTMDJ3ZjJQX0s3bFJTNTI0MGZCUjVNOVpETVJwOXNUeFlNY2RjXzVUbEdGVnJNUW10cG40RnF2QnQydFR6bFktbmJpQTJQam81NjBCaU84bUo2LVVGVThrNmZxU0dzSTAzLVJaOXBJVmpZMEdBb1ZLYUNmbDZpdw?oc=5"
-          },
-          {
-            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5"
-          },
-          {
-            "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.599999904632568,
-        "percentChange": -5.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.25,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": -5.3,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-10T01:15:55.806855Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2813,6 +2770,33 @@
           {
             "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-14T01:15:21.453852Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 127.53,
+        "weekAgoPrice": 138.80999755859375,
+        "percentChange": -8.13,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRHB6cGhEb3didUJSYnBpYUN1c09kaEJCR3A3NUhZbXBGYUJMRUxySlJzYnNDTjI5UnVXUFFVcXVfcjFHVUVneFBMSDgwaHV1Q3NzVjBTV3dNNzhMNjRGTUsyZ0VxYkNjbEszeVlodlZKTnZCU2M5TUJQOURrMUN6MnZ5TV9ITGlVOGFWaGEybnk0eC1IR2p2WnNFaTVNSE9CaUpRYUNrSTNlQ3J6MnlZdm1OTmstWjJqUkphVWNFbU45U2JQQXcyT1cwNk8xQWVNcFRSb0txaEJ4WDNBbGdKTjloczE1Wk1jR2NBU053bzlfWV85Q0JObXZWaWdkenlNMWRGU0Y0MA?oc=5"
+          },
+          {
+            "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44bjVnZWtWYWhINmN5TjVET3RWMXppN1gybjdsbERTU0tMN0tWMllURzYtTDV2bUNzTVVhcEtwR2lyVUtIekZ4V2dMdVhDMDFZWGt6WE5VZWxwOGh5ZkVnR19XSkVPYlhsdWI1MWQyOA?oc=5"
+          },
+          {
+            "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5"
           }
         ]
       }
