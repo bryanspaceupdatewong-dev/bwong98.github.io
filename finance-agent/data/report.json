@@ -1,21 +1,34 @@
 {
-  "generatedAt": "2026-12-14T16:15:48.952194Z",
+  "generatedAt": "2026-12-14T17:15:46.851979Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 436.62,
+      "currentPrice": 434.76,
       "weekAgoPrice": 458.57000732421875,
-      "percentChange": -4.79,
-      "flagged": false,
-      "news": []
+      "percentChange": -5.19,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Stock of the Day: Is Microsoft About to Drop? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2cxLXhXQzV2WWFVVElabGNvVzZYQl9TU2tOYm1VTnVROGNtLURMWS1kQzBmNWpWTkVOX1loSXRqend6aktfWFYzM2c3MXRiaTRPUS1sekVJcnBLb3VNdUxYYUFJQjE2NnBkRGhPdGRXNGVmdjNWQlMxcU1SUzlyR19QYTViTF9iRE9DTkdjWnNKRWp6MUpRX0RoTG0xZzNxYUdwSkFja3hWMXNR?oc=5"
+        },
+        {
+          "title": "Stock of the Day: Is Microsoft About to Drop? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEVOQ2R1WUw4UjJ5UGN3ckNUdWhrZ1BVOGNVaXliVHpQY1RSNWVRTE10XzRHemc4SUllMGUxYVZjZmxfQnBIajVwQllCYzFucmFlUXRBcF9VQUFfcE5iRExJT1J2dTBzaUItOWlZdVRWVmZhMW05WWR0N2ZwYXJFVTFNUG92eFZZdTRkU2ZtaHVCXy1yelM0ZkJPNTI4ajl4VEQ5TA?oc=5"
+        },
+        {
+          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGU0S1ZNbHZ3MlMwdjlnWjVRQVozRnNFX1ZDZ1R3NnFPZFNvZURjSWhROEtILTRFTnItdDMwekl0c1dvQlVBTGg2SVdpUXYwLVhYVEo2SVRPRC1fRkw5RGw0c3BmeGxTYlBZcmJsNXNTcGVjRnpXQlZ0OThoWU1mYWstcUN1c1c2RHViWXRJTzBQbVctYjNHeUpzMEc4NlpiaVFiVFdJdWlyRHlLblM3VXR3VVU2ZDZJVVRrLXBEbnJMSmZWbVVUekNCdkJUQVgwWkJBMnBOZzFuQQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 127.76,
+      "currentPrice": 125.775,
       "weekAgoPrice": 130.8699951171875,
-      "percentChange": -2.38,
+      "percentChange": -3.89,
       "flagged": false,
       "news": []
     },
@@ -83,7 +96,12 @@
       "weekAgoPrice": 0.23000000417232513,
       "percentChange": -8.7,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5352.KL",
@@ -102,5 +120,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
