@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-15T15:15:40.123546Z",
+  "generatedAt": "2026-12-15T16:15:55.338877Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 430.23,
+      "currentPrice": 428.2,
       "weekAgoPrice": 476.8800048828125,
-      "percentChange": -9.78,
+      "percentChange": -10.21,
       "flagged": true,
       "news": [
         {
-          "title": "Why is Microsoft stock rising in premarket trading on Tuesday? - Invezz",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRG1zdE9XUThGVDJmbTZiVy1ISlQyWFNfTXFuLTlvUjhXbjVsXzIyMzRPdmptczJBRGQ3dko0b283a2xhLThIbGdfV1RVa2lCSml1Q25JVThuTnYydUxrekIzeVBCM2pWeG9rdDhuekJMb3Z2RDZZRVVaT1o3UThNbmhweWZUejZFRDRQWHp6UFpjX3h4M3kwQUhEZmoyWFptTy1FZjhn?oc=5"
+          "title": "Stock Market News for Dec 15, 2026 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3IwYlhEWk40RTBQd3NDQmRpS1NaTWhreF9wQldFOV9CcHVJV0QycmlHV0dSckVqZThoZjY3TUMxUGZjaXNYdU8zdGxZVkZKTHhnWmI5eC1kcm9JUEdGSkFRUGpXVWRBVXBrS3J6RnVTWlhnYW4xT3ZiejdsZFI2eEZpcUhsSVk1TnVVWHRCNllWYXVYcDQzQmp3MXcyblNjbi1TRkFqSnNORXZkWXJMZ19fZjIyYWRnMmc?oc=5"
         },
         {
-          "title": "MSFT climbs as sellers lose momentum with oversold technical conditions - Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenVORWRUTWk5SHdZdGNRbTNsNFlWa3hacmtuQklNcGR0YTR3SXZEQzMxMUpybTVteHprN2lxenZYaXhTMXpyRUpFSDI1S252Nms3ai1BeVdOQVI3RHd1cENUUVc0LUNNQVBTSlZRSmc1amxELUNPYnJHRm5Za3FlTVVFU09Cc05oQXlLR2RSekQ?oc=5"
+          "title": "Is Oracle Stock a Hold as AI Infrastructure Capex Weighs on Cash Flow? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY1hKWWxuR3NESnhnUGlZYmRsM2ZYcEhYNlJmeGpCRzBHSVp2SkxyOXZBaHVqX1FPb3NpQk1Bc2xtUHJDbmNhTlBVRC10ejZDUWRUazZQSkZObjFHNVVmcW96UHU4WWFCX1FqbWFKUTEtX2xJS094ZVVMWVFGbXNGR2lyQ0JKbW5TOGpETFVxVXpXNE45c0JkN2U1LXhac1pSVXBGMURYUHNPanAxQnk1cnZjRnJqRDE5czI3TjhHRE1RdUJTSEYxYVplS3VoTnM1aUZpTFhaUExpMC1MTGtOVGhzWlBoTkVvdkE?oc=5"
         },
         {
-          "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWE1uel9IMV9PZ2hYdWZUVU54QXJHWEhNR2pqdFBMeFg5c1RXVW12RFQwLXpTeFU0YjBrUWZBOERnYlo3UXpnbUwtQTg1SFZPU1podFJtY3RSRzNjZWhENnoxb0t6ekQ3amV3UjhwYjBFYldaRXlXR3J6MG9mZVpSSWh3dmFVVmdGdTg4eXI4LS1GUkU3ekRVeDMzSk9KTXV4LTREV25LV3hNN3NfcmFfSWZoTVpxTHpCd1RFeDloSzJZcGRiWnRHU21pc2VmRWtRRV9PZzY1alZrUXpUTUg4b3kwNDVYUy14bzV0Vk41NkpiRUhiYlFF?oc=5"
+          "title": "Microsoft Stock Called Oversold After Service Outages - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdRWi1nd3VHMV9WM1JsckFuWVRjNkFnMjQ1N2ZVVE5nUXFpb2RqM05hWDU4TjdzT3VZaF9Hb3RLeFp3ekJITlR5MTBnQ1VSWDFHZ3lfUk5aQ25vVHdnYkJfM1gxNjl2RGFPMTQzS01iZmUtak43cENFTnQ1amlvcWo2THJObGd5NlBDdl90NkJPcmI3ZWdtcXVpSWQ?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 119.93,
+      "currentPrice": 121.435,
       "weekAgoPrice": 129.86000061035156,
-      "percentChange": -7.65,
+      "percentChange": -6.49,
       "flagged": true,
       "news": [
         {
-          "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxONmNYTEZwNTlaVWc2YU4wd3MzeG82aDkzRV9tY2gyWXZaTE5pdHBhc3A3ZVNZMnNfTGprVnNQanR5bTlZWFkyWTFXRnVzSU1laXBwUVpncXB2NlZIZmc0alE0ZU5UOGdqdkpMYWR4ZlRRM2o5Q3NLNFhNd0hpQUVIM3BZcWd0ZllyaWgzUVQzeHQwaEhHUVdwME80ZXlwc3ZNbVRBbmo2bk80Rkt0UF96QUUzX1NsQXNteGtqOGRPbEhFcklJUEwxaTJzZjdWQlQtVm1rVng1NTNCWC1ibmVhV2dYRGVEV3BneUZMQi1zUDIxM1lZclYxLU1NRDZMX2p4eEh3QTJJLXJGMHU2S2VoZTBsNlVNQTZTczJfUVU5MEZNa2VLTU5ZWjJfclp1djdzZEJvVEZJbUo3UWRxc0phVjhkYVBLX3Z4RURibzNoWTdwYjg4VUtpa25rQUgtdTRwZF9OZmRCZWNaYmJuLUxqQmxBdVM?oc=5"
+          "title": "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5"
         },
         {
-          "title": "Oracle Just Delivered Great News for Nvidia - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazRxM190ZnFmbU9WYXRrVTdHbVJvWGNMc3lIYWw4RmI1UnZxZTlRZ1RQLXIwU1JXNG40eUlXcWdHazQ5d3ZmSHBVcUc0c0s3eThEWFc5MG9nQU1rZ18zWnV5TU0xWC1MZzVTbU9FMUxPa2VmRjFWc25Kel84MG8yUHUzUDl1aktDcjZNLTlPNA?oc=5"
+          "title": "I\u2019m 70 Years Old And Buying Nvidia - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWE4OE9KeHdpTE1HaE5sZ01XODU1Z3B2TUM2QUd1WTJWbFVpME5ubW91YTN3bzFwUW02SXE4TlZMRXZEVkpEY1p2UXFZNEJrd0FYalRzc2JvdTc3dFlpcFZ4Tk1ENjdyVGJDTEI0MmNWVG14MUwydWYwdmx2S19MRW0tNjR5RWNvNzdLYXhzS3FQcGcydEpSOTJwdlU1N3RFWmQxLWFYdGlTZ3BSMkNPN2dVcGE4V2hF?oc=5"
         },
         {
-          "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWhRV3hMSGIzS29tTDQ5UHNiRnhtM1RQU0ZtY3d1WXVSdzQ0WkYyclZoUERjNVVBenQ4UG42Tkw0emFHQkQtZTBncG9QVENwWGppTmRmdkFmUV9pWkJyRmhubkRacXVnNVJpNGt2RnREZHpkdzV4bHVOUi04YTFhV1hfZmMwWWtyNWhIb3ppaEZDb1dvNjhVcmtR?oc=5"
+          "title": "Nvidia stopping shipments of approved AI chips to China: Report - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXZVVFZhZ2NDdlQ0NlRfaTZHMzFqYk1rakF5MDNDa0VvTnU2ZVFmbUVJaWRUU29KUzhWSF9wTTBIY191NWF3dTBFdF9sd1hXbmZnR2xQQ3plVmIwUFZWbFh6YzJiNUdMNUhvb2daQ04tU1lDUTcyeXpPeWdLTGMyVmMyaE5PWVpGT0tnNXRTWGx5SGwzWTB2RVpVTnBLcE9pM3gybzQzY29wWkRuWVktY0NmbkVUYkZ1NGpsZUVCTQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.42,
-      "weekAgoPrice": 4.559999942779541,
-      "percentChange": -3.07,
+      "weekAgoPrice": 4.610000133514404,
+      "percentChange": -4.12,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.17,
-      "weekAgoPrice": 7.230000019073486,
-      "percentChange": -0.83,
+      "weekAgoPrice": 7.320000171661377,
+      "percentChange": -2.05,
       "flagged": false,
       "news": []
     },
@@ -72,32 +72,32 @@
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.2999999523162842,
+      "percentChange": -0.77,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
       "currentPrice": 1.42,
-      "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.4299999475479126,
+      "percentChange": -0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
       "currentPrice": 1.03,
-      "weekAgoPrice": 1.0399999618530273,
-      "percentChange": -0.96,
+      "weekAgoPrice": 1.0700000524520874,
+      "percentChange": -3.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -8.7,
+      "weekAgoPrice": 0.22499999403953552,
+      "percentChange": -6.67,
       "flagged": true,
       "news": [
         {
@@ -109,16 +109,16 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.21,
-      "weekAgoPrice": 1.2400000095367432,
-      "percentChange": -2.42,
+      "weekAgoPrice": 1.2599999904632568,
+      "percentChange": -3.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.7,
-      "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.7049999833106995,
+      "percentChange": -0.71,
       "flagged": false,
       "news": []
     }
