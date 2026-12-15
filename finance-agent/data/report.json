@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T20:15:47.919471Z",
+  "generatedAt": "2026-12-15T21:15:51.678040Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 425.715,
+      "currentPrice": 422.28,
       "weekAgoPrice": 476.8800048828125,
-      "percentChange": -10.73,
+      "percentChange": -11.45,
       "flagged": true,
       "news": [
         {
@@ -19,29 +19,29 @@
           "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOY3FBSVZ0dUxhT1MzSlpPODlnNjd1V1UtbGZHNkpWR1c4Z2lMcXBDdDFnMS1ZUGwxdHE0ZFBvd1BzMkNBQzBMZ0ZhS3lNQmhsb3JwRUVRUnVqcEpjdmk4YjBMelpOVy1aUXFoR3dmeGZ2LUVvQ0NhbjJFZGNoanpkZ0YxYmRyV0wyWnBsQWkzTEk5VWlBNXBzckpHTWZCbmkzTm1jUFRNZXNXSHBYNU1ZVW5oM2ViNkNaT3JXY0x1aU9mOG1uSE5UTnkzdXFTLTNKa0FZZTFUVS1IU1RPci1QWGc3N1EwY1JWTG9ja25aaWd2OHRxSUJPMEhsRmQ2SGZjZjhRMzFFVHRoTWxqQ0UwXzNuck93MVRkc3JaVUU2aUkxbEFKOTd2eFN5cThDdw?oc=5"
         },
         {
-          "title": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWFlsdlFHNTRqMXZsNVJoU1NsXy1NckUwUWJHcVNzUXBCN2hzMjRLc25XTWtjYzhRN0R5NS1QR1RBdk1SXzVFWVAxMzVtc2ZQM0JwaDJuVWNCUTIwR2k1XzNobWVSb0NkU0NXelhHV25xSUJMa094MXlFa3gxQmYzbW9KRlIyUHZPUThzSy1URjFuQkwyWnUzbC1tMl9kRnFpMFU4RmQwbzZyTjVQcWhnTE10UmNaeUczQlVLT0ZRY28zNV8xeTgzTURNa2R6aDViM0VjT1ExS1ZSazNrUjFOcjBQVnYwWkpXT2t2SVJlM0ppRmNwcGQxMjd6cnRMdGlqb1Axc0s1cHMwTGNVMUp3cnQtMTdTT3l4?oc=5"
+          "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcEhwZXJpNV9DalNGWjBfN1hwTU5fQjlPN2xZb3VBS3lqRzVaMklNUTlyY1VwQUVmUVZ5N19jVFhKRTg5VjgydWg1c2xnWHpEa3kyNFdzODF2ZXZqN2lVWF9EZXJIaVBvRFl5djk2OXVhdkV2LVlVbjVoS3VtTWVobTJrUjRiMXQ1XzdZT3VURjdfVUFxaFhiVnYwZktZbW5aSnVJUjZmLThNdGtLWGdKbGlwTmExT3ZuU1U0d0pfWEtLc3NJaHRVX2lKOF9hV1BhRmR2cHJaZmZWdTVmaGtCa1c0M3o5QnlwS3kwNjNJcw?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 120.581,
+      "currentPrice": 119.22,
       "weekAgoPrice": 129.86000061035156,
-      "percentChange": -7.15,
+      "percentChange": -8.19,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
+          "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
         },
         {
-          "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5"
+          "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmdmdFQxV1JHeFBwV0lvOXBxMUVIVHpQTzZTSW80eTFEMFppM1ZaYm1Nd2QyR011dW4wbzl2MVZlUmFabE5ycXdLUnp5ajJLQUhnaE5VdTdzQkZfNjk0eUVGOXhYTGZLMHZHamxjTTBIMHR3VDlSUkUxNnZRTnhKMEtBMDBKUjZGNlNjUzRVTW13VnNZOHFBclM4MThwOFppNUVnR0ZCTXlrQ0I1TXdIS2pWTWRqamxSSUNjQV9yV3pBSUNxT2FzMzh2amhJWUNJS3AxajRpYlpTTWVVSEZVX0pyQ2ZDSzNtUDEzclM4OA?oc=5"
         },
         {
-          "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdiS2RzVnhGRlFRdFp5WVozRUtTUmNhTnhUblZHTDg5cXB4aGlRQjhGV2w0MG5XSVNoQW5YN0xCMGN3WGxZZXRibGoySml3X0dlNFBJcDBxbjhZd3dRTDZna3ZkWGdYdFhhMnZOTldrMkJ1ZUFTd2VvNFN5eDhXZHp5R1dZTF9KazA1ZkoxQ3ZOUVhwdVJ1WEtrS0ZhUWs?oc=5"
+          "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5"
         }
       ]
     },
