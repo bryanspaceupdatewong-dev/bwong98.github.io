@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T11:15:51.807577Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
-          },
-          {
-            "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
-          },
-          {
-            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
-          },
-          {
-            "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3FTNURLRHhQbE5BTFBGTWJuT3ZiWC1kY3p1OENPdUFhT1lJNlJ5OFlZYlAybU05UVZTclhIVDRWcXpUenR4QjA4a3YxY3ZBTGRUVFQ1YlFYeVhJQVJ2dVRIeW9XU1VCSjBDVFdmNnhNU21MdE12dDFvY2d1VmpHcHRHREVhdEZjMjZMX1gtWGwxdnNHTkhBTzdUd2RaTVk?oc=5"
-          },
-          {
-            "title": "Own Nvidia? Its Profit Is Still Climbing - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjhSTXVFTjRvNFk5blBXQnhnWVgyazhCUlVFbTZLQnVGei1wYlVlWXV2V1pINU95SElQQWhDbWZENGV3UDdrdkFobm1hdjdPWmhGcVIzUVEwTGVsaXpDNm5nbjZtNXE5dVdTMV9pQkdRRmlRM1pyWFlmaG9QbnJvT1lta0tMWmJ1aGEyNzkzX2dSYVQ4M3g4ZHk3S01xaXEtTkE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.92,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T12:15:54.028971Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2273,6 +2217,67 @@
           {
             "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T11:15:46.253582Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5 Things Oracle Revealed on Its Q2 Earnings Call - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWx6aDdLM25JQklqNm04WEs0NGt0ZGw0My15SldyQUNKaUtPazRsVWRMSlpmX1JSQ0pFS1hpTVgzSDZZUTZYdjAzTGNBVGZtZTJ0bzZwSC1KMnBycnRrcjJ0TjZHbVE0VFlvZXViX0lWNmtFZTJQWXZUX1F3YmQ3ZHQ1NklsNUM3eTdUQnZDdXJDVFp1Qlg2ODNYdzhkZ2dxRlR4R2dwcWNDdzB4eGVHb3F1TVZEYjZzb29oQ1BhdXBCdXdNdkFMVzQ2N3hJWXc2?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Lands Key Role in $42.5 Million Quantum Computing Project - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3M3dHlxMGYzMjJSOUlFS3NNNTNHSTNCajQ4OE9NRW03YnBIb2xjUlBrTnk5S29weVBHTnE3NkZFV0ZFMXI1bjJqNW5JVmhpZWEyVEtPU2JJMVhVc0FfQV9QcFRVaWVheC1rdWJlLTVuT2JQZjhOd0ZpZWZPMmw2eFdpQlIwUzNCdFk2TTY2UEFJWTliTldBMU1adlpEYnloTmY4?oc=5"
+          },
+          {
+            "title": "Bill Gates\u2019 Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft\u2019s $150 Million Would Be Worth About $340 Billion. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQVjg5aGlGQU9zeEJHRGZVa09iRWZLbzg5aVE2VFAzWjgzWmlhWG5lcTQxSUlfa3ZMUnQweDNPYUhrQ1VaRGotTW1JaHRya0szSGlNOHA3Vkl0WWRzOER0RUdhclkyaXo1MGNzS2pYbHBCZWtQWEVxdVM0R0c1TWo1Y3F1bWtfeERRX3pjWlpPSGpJODRQQm16Y0dIcGM0R2NjSjFnXzFXdG1vTE5JclIzWFhxNEQ2dFk1TkF5dnFqZEd5QzhLU003WHRCdHpVZ05oVzdSQXRJcjhYd1lsM2N5Zk1Id08wd21XVWIzQ2NNVkFTV25FNXgyOGV5ckFyOFMyUlQ1M09RbnptNUxhSWFJd0JtUVBYXzJlZUhlV2hRa2NEWHA3Z0ltZWtYUHEwZWZUdnZ3OFBDRERxbUNtbnp6SjUxRUhCRWJweW5YUnpINzFIQTIxbUZjWkd4WjNwZ1g0X3ZrRlFlUXN0YUlqekU5c0pKT1VFU0wxTHhyMi1qMkNVREt0aUVwSFVIMDFxeXdBWEhJdXluRWFXYWpEZFI2a3JhSDZLQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Chinese executive accused in Nvidia chip smuggling case resigns (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW9BYktHTFdWMFZ4bGIxRlAwT1pBMDl5YTdfcGotSUFTaU5JWWN2SlNySmFyZjl2ZzNVQzJPSXQxNjRWZHdWR20tWTdFMVJNX05FVE9CWmUtNjdsbnMxTHVZVEl3X1hnajhWemdXT0F0ZWptalpmbFItbXNYS2xZbllpbWh4V01XSDE4dExWV0ZaMVBnT1M1dUxDRXFYb0twM1Rn?oc=5"
+          },
+          {
+            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVHpvUGNNdEw4dHZ5YnBpZ0JqY0dIeUNwd0xDMW1LQUtnWHN2RDQ0M1R0VjJQZWZQVnBwLVBrSl9BX3hJUGZtNGNQRlZHejJuSDhyYlcyVXZjRHJNSkdjaHJLT2JCdFFlNmU0aGVrcmM0MUVFU042ZmF3akNSMU1XcjhlTzFneHowbWRKbEYtc1B6b3MwZENQUVVmWVVyX2pWRjFiTlExSlJRT09WUmNRZlh1UU1PSzk0TldMS1pTV2Y3Z2lRSkcxc3JCSTQxS2dCM0g3TTZLMmJhbWl5RnlPWjNCc1lXUlVlNTc3SlcxWWVER1lnZGlF?oc=5"
+          },
+          {
+            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTVVcWRYa1gxLW9pbkxxVWNWUEpPY1NIbVZtbUVWckcxamd3VjZ6N2l4b25PcmlSeGc2UjhjLXRjWWpKSThCMld1aW53ckI3dlNDNWVJeFRzSmFvSHlmUEh0ekVkdXJ6aWdfZzBYOWJGSzREQ0RTMnRnMEJYbjl0ZmoxTFRxWkdvQXpIeGNCekYyTUtOVnBWd2lfNV9IYVE?oc=5"
           }
         ]
       },
