@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T14:16:03.912741Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONmJqcjd0c2wyOHp2anNpMmVlb254U0g1VjBWQWFVekFXcVBCcHhYa2tmRktaSDVOa3pyaDJqVWFRSHc3RlZXeGRYNXlSd1ZuZnJMeHRjSkFKNFJuYkRHU21Pd3N6T2dfUUVkWDNQMEZ2dWEyY0FPSmZBd0ExeDNtcjlHSnZ0ZGtSLVY3LTdWRmVKNHdqQm0wWmtYVXpYTHBjWmUwMWpvMVdJbjlnUk9Qc2JEdUZxN0hWRUJqZHdDNG1uX29IVGloQUhNZnh0djFhdlBGd0dXLW04M0hmTFBHNGhJZjBPdTJlcUtZag?oc=5"
-          },
-          {
-            "title": "3 stocks to watch on Friday: MSFT, PFG, and APP - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmNZc3p5dVlSM1dEZFR5TWFYR01fS1ZITEloeDVfYnh2aTkyakdoYkNqSHd1OC0zS01KLXdiYm1nTno3SC1RQ0xRSXQzX1hGQjcxSEVURk5xQk1wVmY0NGNjb1lCY0V0Mk1rVU5JOERBUGtOTHhWN3J1YWJ4cTc3ZW0xUkd5M3ZHY0E?oc=5"
-          },
-          {
-            "title": "4 stocks to watch on Friday: ANT, MSFT, TSM, and COST (SP500:) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWd3cWtBM1ZvMGktMW1rek9UeDlUQUVDRnRfN2E3YWM0Q0FEdmZpYXhsTlNXVVNDZVhOUURnWk94cm1MSThVMFdJd0NJOFhncm8zX3htQnFMZG1qeEdra3dYaktaeDJSc09iUGRPeUNVNVNOT3M4Tk1EQVNjLTdwNHplTXc0R0xGZi15cDZIa1I?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "What's Going On With NVIDIA Stock Friday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFEdy1kY2dWRGd1RnhxcXlMNGp2elRLM3pZblpLS3NuSGZxbTdpYjR1NkVJTGJia3pBN2J0Q2RERUxUYk9kYkhGSXNvNEd3dnViYUJUblNfXzNSYTh5WktLbE81XzYzbVF5WUZuOUtjVWFDYWJQQTdtUE81MTRHcV9JTkxTeC1rOWNKOVJEOVZHcU5jRXBfdVNWOWFFTk1hUVVlZQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5"
-          },
-          {
-            "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron\u2019s Daily - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.92,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T15:15:41.441574Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2288,6 +2232,67 @@
           {
             "title": "Nvidia\u2019s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFRmcXB6TWdpVG84Z1dZcXBCdUo3MXo2WnJZNGtNMzd0TTRHaUlFTEwyanl1dEprYjJvdjdUVVAzUGFzMnVURF9rS3RJeDVSUWZiM1VpUTI5TGhHVGF3VUluZ0hneGVrWWNXLWI5TjNxOEJkSnIwRjBlYy15OWhtMDRGYjlqRXVUMkZfYVIwSWJycjdXWjZlN0J5SG1WUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T14:15:45.804259Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown \u2014 Here\u2019s Why The Analyst Is Bullish - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONFhLNDNTLUg0ZnNvM1Vyb1J5VzJfcFlkUmJ3QzF4NVh2b2VxRFF1eHlITTJ5bXVtT2Q1MjBjMWtQNWFGQ2xWUkNvRUdMUlFoUUwzVXNMNmNid1FLbno5Z3hKdUxaMG1jcHVGR2g1TnAzbmZBZ21DQjBVWEFhcFlWeEhXMmxlOGJzbjBxRDNTc1ZzS3lPOThkLWFZU25lQjMyOVRlSGRNeFF1V0lJUkd4RDNwT1JZUVVpWXoxUV9VMXRTcXREdjZ5NDViSm1JZUhEd3JJaDRiT0YxOXVFNUM2NDdHY2N6UzRiNU5SeW9IcUZMV3JCYXVHZkxIM1RfcXhZam02YjdtNmNnVDl5eWoteGFkZ1h6dXp3?oc=5"
+          },
+          {
+            "title": "Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS25oeU5NcHNmODdSMHdyelZxWmoyaDV2Rm03RWp5U19zTU1UM1hFOVdURnMtbzBaTkhET0ZDMXBSdUNkMjVwM19tMk56cG1UOGNPeE81OHBxaXBuTUN4UThZTVhaM19UcWZKcm50MDdjVERad2xqZENQb2syeWNCU0FWSkdiQ3Y1RHF1RFpTVldESlNjUWc0?oc=5"
+          },
+          {
+            "title": "Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32% - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2F5TW51U0ZnMk02RnRUV3hYQ0htWFN1dkdhV3NDMERHNFpwSEpZT2VIeEpWYklJenNVZ2k4al81SVpabDhwNzhrZ3d0bFM2TlYxY3pvZGZKM2lHTWxGcGNfQW9EVzR4MEpod0FvZ2poejZIM1JxTmlQdUNINlNzRkhHY29MdFF6a3N1OUIwZjlGSUFacmFfTFZ4TG9MRFUyanNZdEQyQlRzSE5nWjN6cEhlNGdrLXIwVGxSTm0tZmQ1VHdqOXRZLXJoN3lIbFJhWGIxblFlckhQV29pRnFoUHV0VkJrQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "What Is Going On With NVIDIA Stock on Tuesday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenJkdzNLOHNKQUtDRFZDWU8yUVdJbFZZX2xmMFNHV3ZpamNmNVRETFQxRWlSVlI2ejNrUFI2S1VYNlVaZk9rcWQwVWlvcWU2MEgwRjVXbkJmNWw3YTEyTGJXVUx4d1JWWE1XRkFkMi0xaWZhMEdhdWJIODZvdms3bHVJZnZoRzJ1RHdNZHFiTVBiU2JONms2dHFRRHh2NkJZZUE?oc=5"
+          },
+          {
+            "title": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzJQWG9VUzZKMmN5SmpsZV9OOWpQZElIdGphQ1RmWHA2cmNCbkxNOWJCTXVJYWV2QThRcXliWWdZTXJabHVud2pkZkJSbENjUUFFR1oyT3hTTDkyY01JYnd1NzY5b18xRXRuWU1SVk9PTEZYTVdKLWdOLS1KSzJmSXhxeDlTLWlsV1hnWkd3aHNoZDduX2JFRDRaZU1XdUtRR080?oc=5"
+          },
+          {
+            "title": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDQ3FWTlcwMnRVNWg5dmthTGVBMWR1Q1dHaFlsTXJfT1JCVEUzMWl6LUYxX184Q2VOZ3NOd2c5X2N1ZHItekZmZ0FVLW5qb3ZHY0E4VmhDQXNkZ2huSjluVDRUejRza3ZXYnhlYVpiOEh3TnZ5QUZYVU00aGlVZU1hWWJjSFUzeDdSRzV2Ml9tcXdCeExDNVIzZnpZRV96Q0JNeFFKLXE?oc=5"
           }
         ]
       },
