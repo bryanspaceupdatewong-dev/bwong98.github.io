@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T23:15:45.427397Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5"
-          },
-          {
-            "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3I5dlpNWnp0bDZwdW9SekxSQlVhY1ZnejJfNk9rSUZFSkxoNmxGYW56cFpJYVYwbVFWcVFSS3NnOVlGR0FJbFpyUEZoZENmVlZuWEh6VV9PUmw3QnF2ZndZbGZCVWdESHBuU0RUQ3FVbG5xY2FicUVpQTZDQmZqMlFkNnFRMUV6bnFaMmtvaHFXMFRVNi0yUk1WUQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX21OSmp6alZXekd0eEEwSVZBNV9CdGUydUxDZDNfUzV5U2hNakkzQklOd25nNjBkX0FUU2FJTTNyQ25SVThia3Bka0duTjhLMWJrTk5QN1hWa1ppOElJMzVvVUlwNHlMRmEtTEZUTnVaX3RnbEJXZGE2Z01BVGljajVBM3hQVGV3aFR6VW9FYjE4XzdrUWo1LXFCWkVfcVktY0dSbnRrbzdFZlh2dkVBYjYxTER0cDFpUWxadVJ2V3B1dUdDZ3pLVTF5QnhRZHF0RE5RR1dMempUenBlblJ3Y05aMDdXZ0Q5RkdKSHg4di1nalI0ZmQwaEVGVHhNREJHNlA4MFhPY0c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.92,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T00:15:52.084595Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2413,6 +2378,67 @@
           {
             "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T23:15:48.396587Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 476.8800048828125,
+        "percentChange": -11.45,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft\u2019s Coleman Uses 36 Shares for Exercise or Tax - StockTitan",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2xRSzdpeTVJRjNXY1J3QjBfN2VYNnZTSVN1MkszclNIOXVFSVRneXkxbXlvT2RMbTZhRFZFc01sY1hQdGg1dzlmQnZFVWdHbkhvZWhHRFdCejN3QlFsVDNObkNFNlU1SDJTWTNKaXFucFJoQlNld1V3Y29TRnNLQkwxWTYxV0RfUFVlZmRhTkdLaTNfZkd2U0t0V0lJYzFDNHotTkVhZEZUTXVx?oc=5"
+          },
+          {
+            "title": "Microsoft Director Collison Reports 0 Direct Common Shares - StockTitan",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjktZFVEbS1KdmlFZkw1NG9IZGVlN0c0RGFNQmFhRW15ODlJSnBIYWtHdk4wYlhBVGU0alVCQ05ISE9keGtUWTc4ekozOU9LVmViSkVJWDc5MUF5em94ZHY4ajByY2JZd2VHX0FxbUNCWk5haFo5N2VPanJJNUdpN1ZVTW9BZTdBUU5ZU01MYUJwcTRXRHRkbWkyVmNIeVdBbHVlWkVtenZMSjIyT2s2NTg0UTNVRlhsMmpxMGxfM0VEMGc?oc=5"
+          },
+          {
+            "title": "JPMorgan Sets Microsoft Stock Price Target for 12 Months - Coinpedia",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmdmZUphUFBWNDR0QWdmbTRhT3pzYndSbzBRb21wV3hhdC1ieS1pVjBTNjlTRXZuZC1SakdHTEswVlp3TzBKTnpNSlN3QUo5a2ItTzhJaVZBZG9iQlVKMXhlVzNaVHJaYVRNU2dLQ2xSMWVrWUNOMERENkJqZW43a09hclAzUDQzd2NJUtIBkgFBVV95cUxOMzJTR0dISEhSWlFlRnFjRWNVLWJKNWg1MnhVRmswZl9JaEQxVmFSR0RxY0pmSm1sU3dSbnNEaFY0a3hWV2tndUlwV2hxc0VtYlNtQU1vV2hiUTJJV2VjUWZmcVM1ZC11T3BEQjNaZHZXZ1lHY05mZ2xNcW4tSWNKeHhLRllhekRnNWJZb2NvaWlvZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 129.86000061035156,
+        "percentChange": -8.19,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5"
+          },
+          {
+            "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5"
+          },
+          {
+            "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5"
           }
         ]
       },
