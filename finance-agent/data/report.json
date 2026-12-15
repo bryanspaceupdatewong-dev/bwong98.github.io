@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:15:49.529594Z",
+  "generatedAt": "2026-12-15T13:15:58.787543Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS25oeU5NcHNmODdSMHdyelZxWmoyaDV2Rm03RWp5U19zTU1UM1hFOVdURnMtbzBaTkhET0ZDMXBSdUNkMjVwM19tMk56cG1UOGNPeE81OHBxaXBuTUN4UThZTVhaM19UcWZKcm50MDdjVERad2xqZENQb2syeWNCU0FWSkdiQ3Y1RHF1RFpTVldESlNjUWc0?oc=5"
+        },
+        {
           "title": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm - Barchart.com",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThTTkJkSGtSVWtSc1N2R09CTzA4RWdNQkxNTllWMEdIejF1dG1QY3BQRGNzOGtYbnRSSlVSNS1WYWZxX2JyVzNPMGN6ZEV2VEFBdlcydmdzWEJRZUhySlk5Nm8xSnlBZElZVG9UQmFFZGc3QzhWYjJnLU5fdGdmNU9HOWVnUDJnT3luWDRnUl9yUlktTkJJa2xMRHVKYm53QXY0?oc=5"
         },
         {
-          "title": "5 Things Oracle Revealed on Its Q2 Earnings Call - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkU4LUJmUHhCNnNSTVYzUUUyUEpWQi1oTGItWEJMamJ1anM5U2l1SFFfOWdEazZsd2N6b0xYenMycmxwMFdLVUd0aVBOa0plMFV5OHhYMUpCaGJ6d0tiS3MxMVBYb0xXZ056R3FDU2JLWnViSjBXbDZSdWJNRVk0TjhWQmY3Vk5FbTllR0ZtY2F5RV9IdElta3JUaXJGcjRqc2R0eTdrTDh1eEItZVNGMTZUTFIxb0ZIRzlZM3RRV2tTNFhRb1M0bGpObVJ0dw?oc=5"
-        },
-        {
-          "title": "Microsoft (MSFT) Lands Key Role in $42.5 Million Quantum Computing Project - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3M3dHlxMGYzMjJSOUlFS3NNNTNHSTNCajQ4OE9NRW03YnBIb2xjUlBrTnk5S29weVBHTnE3NkZFV0ZFMXI1bjJqNW5JVmhpZWEyVEtPU2JJMVhVc0FfQV9QcFRVaWVheC1rdWJlLTVuT2JQZjhOd0ZpZWZPMmw2eFdpQlIwUzNCdFk2TTY2UEFJWTliTldBMU1adlpEYnloTmY4?oc=5"
+          "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ1JOUGJEeWhtNml5aHd6RWFwRlFnTlE1TC1HWkNQLUhQanVVU0VfdG5LVVNmOFJXN1BGWWoxLUYyMm1QYjVZMTdCX1FSTGFxdVlZOUdkZzZSUE0yUGREeWRfNE1jenJ5MzVBTVdEQ21HVEJHMjl4QXo2Y0plQnlFVEpYS0NlT1BRSG93bm4wRUR3R011YnpCczlVRmlCUXl3c0I4NjlVaFBJdTBueWY0R2VlMkRvWWNObWFzenhvTEp2WEQ5X21TdnBQcHhQMWhLTVBUSlItUTc3NTJ4TjNJNHY1V0ZEUFE2WjFEOEpmQU5HS2cw?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDQ3FWTlcwMnRVNWg5dmthTGVBMWR1Q1dHaFlsTXJfT1JCVEUzMWl6LUYxX184Q2VOZ3NOd2c5X2N1ZHItekZmZ0FVLW5qb3ZHY0E4VmhDQXNkZ2huSjluVDRUejRza3ZXYnhlYVpiOEh3TnZ5QUZYVU00aGlVZU1hWWJjSFUzeDdSRzV2Ml9tcXdCeExDNVIzZnpZRV96Q0JNeFFKLXE?oc=5"
+        },
+        {
           "title": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM05obm0wYTc1dTgwdkxBZ2pTNExmSGkxNjk1THVqZ041akJsd2JqVk9NaUozQ1VvQ2pzelNydm1zdlRRSGZQRzJFSy01RGlsWVF1Rm5CNzF4bmU0bml4SjhwYTVaS0hGSEMtZ1RTOEVGbjlGNUl6MHJGNV92SGg3VEtXM0g4d19KcmJHdlVfRlZQV25ncGVEZTNnUThHdw?oc=5"
         },
         {
-          "title": "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd243TTBCdFZnbDJmLVRjZVhNRV9aTzNfMVJ3TDNEWmxzYmdJZGdKM1p0YVpiWjZ3bGVvc2VqVEtSWnRLZHhMcmdmNHRyNFhIaVdCNTVTUUNUX0phUWVfamRhWE8zRnZYV3dfandrTlcxQ2JJajFnYkZCeU1waEJpQm9HNEdkZDVfVVFxcE9hazlpUzBjN1loOA?oc=5"
-        },
-        {
-          "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVHpvUGNNdEw4dHZ5YnBpZ0JqY0dIeUNwd0xDMW1LQUtnWHN2RDQ0M1R0VjJQZWZQVnBwLVBrSl9BX3hJUGZtNGNQRlZHejJuSDhyYlcyVXZjRHJNSkdjaHJLT2JCdFFlNmU0aGVrcmM0MUVFU042ZmF3akNSMU1XcjhlTzFneHowbWRKbEYtc1B6b3MwZENQUVVmWVVyX2pWRjFiTlExSlJRT09WUmNRZlh1UU1PSzk0TldMS1pTV2Y3Z2lRSkcxc3JCSTQxS2dCM0g3TTZLMmJhbWl5RnlPWjNCc1lXUlVlNTc3SlcxWWVER1lnZGlF?oc=5"
+          "title": "Nvidia\u2019s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFRmcXB6TWdpVG84Z1dZcXBCdUo3MXo2WnJZNGtNMzd0TTRHaUlFTEwyanl1dEprYjJvdjdUVVAzUGFzMnVURF9rS3RJeDVSUWZiM1VpUTI5TGhHVGF3VUluZ0hneGVrWWNXLWI5TjNxOEJkSnIwRjBlYy15OWhtMDRGYjlqRXVUMkZfYVIwSWJycjdXWjZlN0J5SG1WUQ?oc=5"
         }
       ]
     },
