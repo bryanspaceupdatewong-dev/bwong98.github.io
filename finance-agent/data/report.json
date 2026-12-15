@@ -1,34 +1,47 @@
 {
-  "generatedAt": "2026-12-15T17:15:57.798209Z",
+  "generatedAt": "2026-12-15T18:15:38.560006Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 424.14,
+      "currentPrice": 423.67,
       "weekAgoPrice": 476.8800048828125,
-      "percentChange": -11.06,
-      "flagged": true,
-      "news": []
-    },
-    {
-      "ticker": "NVDA",
-      "currentPrice": 121.17,
-      "weekAgoPrice": 129.86000061035156,
-      "percentChange": -6.69,
+      "percentChange": -11.16,
       "flagged": true,
       "news": [
         {
-          "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5"
+          "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Microsoft 365 Flaw Discovery - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemxmWEVNVlpEaVo1eTNSQlFiVzhuVXdFR2w4X1NLNWJQU001STVhM3NDeEM3bTJJME9FeWZQcDJFLTU5T1hQS1BNbHlTcG1KY0FUMEVaeVdDWVhBZlg1Y3FSR0Z5YUdUUHlWYnlSS2ROVC1TZHdSOGNucDc3MUlkYUprcTA0NU5wTmM3Z3FLekdraGx4TGxUS0xvbXA?oc=5"
         },
         {
-          "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
+          "title": "Is Microsoft Stock a Buy Before OpenAI's IPO? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdjVzdEdKUTdlQmlfVHhFOVBfcElXT2Z6eDVYY0U5SW9vZWhhUUVmRlNpaVZLam16RDVzaElEMVRLdjNrMGJqYnFQU010Vy1XcnY5TzkzVXdvVUZ5NzZKM3pFdjF6YnRqaEgtdXF2NVNvamZDVnhHdTh6RlJTcnotaThlekFUR29jLVZIU3d1N0YtcWI0NHdDbHVQTWUtT3RiblVwTmU5UTlnNlJQY0RtS1RyQXZDUF85Z01YOU10aGxZakNtZzlzd0NqSQ?oc=5"
         },
         {
-          "title": "VTI is down 0.5% today, on NVDA stock price movement - Quiver Quantitative",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGxVb3pVbThtcVZFQXAyNVFVYkpsZnZFbTlXV01SNmFTSTFNb0poRkYwQVczaENVRXd0dG92ZGxvZGplQmdaV1VIVTU3VEJJenI5eFFNRXJqMERDaEtYQTVkQW9lMzZpRzY1VEVQaUxZREh2UERWMTNZejh1UW9pekhDMUxiMXdxeHRrZUFUbk5sc1k?oc=5"
+          "title": "SA analyst upgrades/downgrades: MSFT, QCOM, TTD, AVGO - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWtoYVhoOG5JLXVzME5MUk5ESFpORE1XVWs5RzU1SG1ZVXJmX2FpMm5OR0NHTi1OOUdQS3FMS0h4NG1FVjZtMXhENHBkM0huVXRkMG1EQnBYVUJVRERDR0J5c0xPMFpKSTllVUhPQ3FLeU54Q3NPenFiRThtSHNYb2R4a1l5dlNLVkJRTkRJdw?oc=5"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "currentPrice": 121.27,
+      "weekAgoPrice": 129.86000061035156,
+      "percentChange": -6.61,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside. - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFE2WVh1MVBBNFJnTW9UcDcxZnVHa2FDTFNKTmpha1BoZEUtSVJtOGhRLUZwWkFOVkxvU3hUbWh5ckF3a3ZRY3NCWm1DWHUwOGdvazdEOTFuMGJ2eXVFcGFNSTVDRmUtTFB3NjhFVHZ2Zm5PNVMya3N0OW9sbmcwOTZqTVB3clBDcTdTc1psd3lyM3VpQ21sdnhxelFFb0Jz?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1BxSmc3NUFXS1R2eXEybG9TUVl5MjlRNkdVZXBDdUpObGRyUWRNMmlzRUVtTGRISlJCNEozM1VmNlZab3BoUTh3cUxBQVF3ZXlScFJfUlhXZmFkVV90THdna2ZYY3FxLUpYVE5uR0hMY3lPd3BXcVVCTE9LMHlNY3dVQ3Ntb0hIbmlabHhmbw?oc=5"
+        },
+        {
+          "title": "BofA Sees a Durable Edge at Nvidia (NVDA). What Is It? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2NLdEcyU1dZd3pYYTZsVWRMSTY3bGZ0WGY5bm1IY2VVaVdxX1FxeUx6T1dYaXN2Z2NzY3lUQnBZVlFTNjBsRnJHWlZMTU8tRnZOdjZSMjFOYklwSjRxQWFNX3BYTW1NVUN4S2NRenVRU3REYUFUQzhCVXU1aGNraGNQR1Q1ZmJualVQc1kwQW5oZ3B1dF8tSndB?oc=5"
         }
       ]
     },
