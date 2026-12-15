@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T04:15:39.885203Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ1ZwNE5oeDJRaU84ZWtQZ1lOSXktZ1BwUDhPVE1KNE5hdEY4b1pzcjRyTENtRVdLNGNSZzNBUXEtLUVIb3NCanlMLUszRWpKWVBfSlJucHZPa2hjUTZKendvVzBHVUdNTFppOGFSandfVHY3QmROR3VSaUM5Z3hZUGRURjN4SXE2c0hVMkhxU1Q1cGduY3RpY2Vnb3R3emtKNVE5QVZyTXIzZmdDc0VQRU5sY3BoNzd6UFQwcHZLWGlFSjB3ZWxZV1k2QUY0TXdyRVNaeEJ5aURqTi02c0V0MGxTMXlQcEFiR0dIaEduUQ?oc=5"
-          },
-          {
-            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-          },
-          {
-            "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
-          },
-          {
-            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-          },
-          {
-            "title": "Nvidia\u2019s stock gives back its Huang bump entirely - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ2lRN2JKX3N0a25OdlB2LXpSUWFtY2RNWlZqczZ3a3hHbXJuLWZ0ZkZHRDJvRWZXS3RPTWp0UTcwR2VWR3R6V0tpbllKUHRmTTJYTWcxVVktNmJxTjZDWDJhR3Y0V1k0a3gta2VZMkFUandvSzl4QXFxREhDVEZCMWFYWklsRDdHdVFmZS1hTThvYkE0LUxLR2tR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.14,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T05:15:41.736615Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2262,6 +2198,67 @@
           {
             "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHp5eWtwMlRna2h3ZDI3MHVXRWUycFJaN2M4c0VBOVVUNmVBZU9YdG1lWTBUaHdoVGpwT0UwckpWNllCT25oQmxjV29LamhNbEV1ZFhsSExVODg5d1lLUTNTNjdOaWVWUFVXNDl2b0RjVGN3bjdRSnRTZVdsbFprNXUwZUxTSXIyRVVRbXUxYzFONFY1WkJXSlVVMnpIb2VESmxrTFRkU3pkeFVmVXp5Q0E0REw1dw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T04:15:50.049204Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock (MSFT) Falls 2.7% After Azure Outages (Dec 14) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUE5QjFKOThSWnhnRnByX1pxdllXOFExaG15eE14QVdoQzdqTnNWYUNIWU5aT1gtcXNldTFTa2JLOW9fMGg2c2wzYWVlbVlJcDhPQVNoM3B5UjJIYVhrT3Zua3pzN1lVVWUtd084N0VGTVVEMUQwelVqRlVQWGRsTVZ3V0Q?oc=5"
+          },
+          {
+            "title": "Microsoft Azure Outages Send MSFT Stock Toward A Key Support - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWhPVGtFUG82dzZOWUdSRk9GQ2pvSGt1dFpnZVgzTDZTUDFMcEJwVzVXbXpKNFhVeTB0bTRkMFFRQ1hUUHIwLS1lMDd0MW4xT0N1ZlhIemExX200bjFGU0k5QmREelV4b3JoaGo3NmtjQzhtcXRoa1JLejhmUW5OT3dMT1ZXWmpNUllPV3BYUU9CQnl2Z1g3MTNWZ3loQ0VXOVRaTVJn?oc=5"
+          },
+          {
+            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5"
+          },
+          {
+            "title": "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXNCcGt0ZlB2ZDlhYkZqOVozX1Q3VENFUWkxeGtMVlJ4N2NHQXFPQ0E5MWpoVmNvZ2xKemdQenRQYS01dXFLTjVkS2dqTXRSSXMwMXNZNVdaRm96dGpnRUZBc3hpUnJiRkYxNVRnb3MwSk9SR0lFcS1TM0pwMHh0RVFHYzdVOFhUWE1vRVFhZU4yT2FJTHY1Ng?oc=5"
+          },
+          {
+            "title": "\u2018Bank of Nvidia\u2019 is closed and top analysts are finally noticing - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dpN2dmbzVtdEtzRkpvcFN1alJOM0hhWHo2Y3lHSmZmeTRUaUJxNWtmQzd2YjJjWHBmTXhsU0VYbWJneE1IdlVXYXh1MTFObUVnU3BUOVhGcUNfV05QS2lMcC1FNllWNEtHMWpkM0d6cGRsVmQ2WDhHa0ZfZmNuMW9yOFFURmc?oc=5"
           }
         ]
       },

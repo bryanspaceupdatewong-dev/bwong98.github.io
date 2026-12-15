@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:15:34.948381Z",
+  "generatedAt": "2026-12-15T04:15:50.049204Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft Stock (MSFT) Falls 2.7% After Azure Outages (Dec 14) - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUE5QjFKOThSWnhnRnByX1pxdllXOFExaG15eE14QVdoQzdqTnNWYUNIWU5aT1gtcXNldTFTa2JLOW9fMGg2c2wzYWVlbVlJcDhPQVNoM3B5UjJIYVhrT3Zua3pzN1lVVWUtd084N0VGTVVEMUQwelVqRlVQWGRsTVZ3V0Q?oc=5"
+        },
+        {
           "title": "Microsoft Azure Outages Send MSFT Stock Toward A Key Support - FXLeaders",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWhPVGtFUG82dzZOWUdSRk9GQ2pvSGt1dFpnZVgzTDZTUDFMcEJwVzVXbXpKNFhVeTB0bTRkMFFRQ1hUUHIwLS1lMDd0MW4xT0N1ZlhIemExX200bjFGU0k5QmREelV4b3JoaGo3NmtjQzhtcXRoa1JLejhmUW5OT3dMT1ZXWmpNUllPV3BYUU9CQnl2Z1g3MTNWZ3loQ0VXOVRaTVJn?oc=5"
         },
         {
           "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
-        },
-        {
-          "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOanJONmxIdlNnZi1qVEYxQWxOemZJVjJIUWtPUzJpOW1PRG1UbG4tUnNaeDN0UExSUmlORU9OV2RfUnVIR3RkT0c1SGFYdUpXRWpCbkNVMEkwNVRTRHJMWlB6TW9VUkprLWJoMHR0d04tNjlqYXB5YkJUa3BEbE1ueHAwQVBLcEJwZ2RPdUZuRVAydGRNXzJRNDE5aWc4dEk2dlM1SXFkOG5QbU9RdV9lUy10R0NyaFJITjVuY1hsNmF6SUpJWkZNMTNnSmtoQnlobElwcFF0NkRhMDNtdUVrVm4yN0xZSWRpdVE?oc=5"
+          "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5"
         },
         {
-          "title": "'That Stock Could Go Down Considerably,' Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock's 7 Worst Days Since October - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSUMzVU55QWhwXzh2aE9SUFc1eXZIRDRFenNnRFp1bUdvN1BvZjlQaGJyR0RvWkdjckdVc2lPTnZzTW1mbk1rOHUweGV0MVVRZjRpQXN3OXJ5Ri1VeFd0QXhDRjg2THRpNlVDQkJBd1hCQUVVTmxXZkhJT0ZPNlhwVENDYWZNRjNxTHFGTDB1N0hmd2tHUkg1ZG1HQkNTNnJELVNyaDg4UkVmWkY0Vktia0JmVHRpWnQ4aURoMmtqZmZPcDM5UGlWZjBIcklqS0dmRVU4ZnBPWWNwTEJtR3JaMDI5X1h2aEpYX1V3V2ZRX3JjWGx1eVZUWmZQREN3cGQ2UzJlcXBZSVZ5WWtaelNHN3A1WkJvSTI0OWp3a1pMYTFCSHl6S0t3Uk16YjByMEZ4Rnc5c244SUNLa0pYRVVN?oc=5"
+          "title": "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXNCcGt0ZlB2ZDlhYkZqOVozX1Q3VENFUWkxeGtMVlJ4N2NHQXFPQ0E5MWpoVmNvZ2xKemdQenRQYS01dXFLTjVkS2dqTXRSSXMwMXNZNVdaRm96dGpnRUZBc3hpUnJiRkYxNVRnb3MwSk9SR0lFcS1TM0pwMHh0RVFHYzdVOFhUWE1vRVFhZU4yT2FJTHY1Ng?oc=5"
         },
         {
-          "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHp5eWtwMlRna2h3ZDI3MHVXRWUycFJaN2M4c0VBOVVUNmVBZU9YdG1lWTBUaHdoVGpwT0UwckpWNllCT25oQmxjV29LamhNbEV1ZFhsSExVODg5d1lLUTNTNjdOaWVWUFVXNDl2b0RjVGN3bjdRSnRTZVdsbFprNXUwZUxTSXIyRVVRbXUxYzFONFY1WkJXSlVVMnpIb2VESmxrTFRkU3pkeFVmVXp5Q0E0REw1dw?oc=5"
+          "title": "\u2018Bank of Nvidia\u2019 is closed and top analysts are finally noticing - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dpN2dmbzVtdEtzRkpvcFN1alJOM0hhWHo2Y3lHSmZmeTRUaUJxNWtmQzd2YjJjWHBmTXhsU0VYbWJneE1IdlVXYXh1MTFObUVnU3BUOVhGcUNfV05QS2lMcC1FNllWNEtHMWpkM0d6cGRsVmQ2WDhHa0ZfZmNuMW9yOFFURmc?oc=5"
         }
       ]
     },
@@ -63,9 +63,9 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -1.82,
+      "percentChange": -0.91,
       "flagged": false,
       "news": []
     },
@@ -79,9 +79,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.7,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
