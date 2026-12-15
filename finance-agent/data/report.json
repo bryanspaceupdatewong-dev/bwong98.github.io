@@ -1,47 +1,34 @@
 {
-  "generatedAt": "2026-12-15T16:15:55.338877Z",
+  "generatedAt": "2026-12-15T17:15:57.798209Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 428.2,
+      "currentPrice": 424.14,
       "weekAgoPrice": 476.8800048828125,
-      "percentChange": -10.21,
+      "percentChange": -11.06,
       "flagged": true,
-      "news": [
-        {
-          "title": "Stock Market News for Dec 15, 2026 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3IwYlhEWk40RTBQd3NDQmRpS1NaTWhreF9wQldFOV9CcHVJV0QycmlHV0dSckVqZThoZjY3TUMxUGZjaXNYdU8zdGxZVkZKTHhnWmI5eC1kcm9JUEdGSkFRUGpXVWRBVXBrS3J6RnVTWlhnYW4xT3ZiejdsZFI2eEZpcUhsSVk1TnVVWHRCNllWYXVYcDQzQmp3MXcyblNjbi1TRkFqSnNORXZkWXJMZ19fZjIyYWRnMmc?oc=5"
-        },
-        {
-          "title": "Is Oracle Stock a Hold as AI Infrastructure Capex Weighs on Cash Flow? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY1hKWWxuR3NESnhnUGlZYmRsM2ZYcEhYNlJmeGpCRzBHSVp2SkxyOXZBaHVqX1FPb3NpQk1Bc2xtUHJDbmNhTlBVRC10ejZDUWRUazZQSkZObjFHNVVmcW96UHU4WWFCX1FqbWFKUTEtX2xJS094ZVVMWVFGbXNGR2lyQ0JKbW5TOGpETFVxVXpXNE45c0JkN2U1LXhac1pSVXBGMURYUHNPanAxQnk1cnZjRnJqRDE5czI3TjhHRE1RdUJTSEYxYVplS3VoTnM1aUZpTFhaUExpMC1MTGtOVGhzWlBoTkVvdkE?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Called Oversold After Service Outages - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdRWi1nd3VHMV9WM1JsckFuWVRjNkFnMjQ1N2ZVVE5nUXFpb2RqM05hWDU4TjdzT3VZaF9Hb3RLeFp3ekJITlR5MTBnQ1VSWDFHZ3lfUk5aQ25vVHdnYkJfM1gxNjl2RGFPMTQzS01iZmUtak43cENFTnQ1amlvcWo2THJObGd5NlBDdl90NkJPcmI3ZWdtcXVpSWQ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 121.435,
+      "currentPrice": 121.17,
       "weekAgoPrice": 129.86000061035156,
-      "percentChange": -6.49,
+      "percentChange": -6.69,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia stock forecast 2027: Wall Street cuts targets as NVDA hits new lows - Beinsure",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWVhRlJ6VDMxbC1rbkZjYktpQzhlTURKUzRKV1VaYmFWUHJlRkJjTDdrek80UGEwanlfdWM0UVh1OXN0bWhCMThiNHYzVmpoWHR4cVV6dmNSRTdSQmZTTHhJd2dlQV93S2pYTVZaMzZTeXkydGctMWdGcHMxMUlMMmpfbi05cVlSbUNMMUdsVWE1MFlzSHlOanQ2TXc5Vml6Z1E?oc=5"
+          "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5"
         },
         {
-          "title": "I\u2019m 70 Years Old And Buying Nvidia - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWE4OE9KeHdpTE1HaE5sZ01XODU1Z3B2TUM2QUd1WTJWbFVpME5ubW91YTN3bzFwUW02SXE4TlZMRXZEVkpEY1p2UXFZNEJrd0FYalRzc2JvdTc3dFlpcFZ4Tk1ENjdyVGJDTEI0MmNWVG14MUwydWYwdmx2S19MRW0tNjR5RWNvNzdLYXhzS3FQcGcydEpSOTJwdlU1N3RFWmQxLWFYdGlTZ3BSMkNPN2dVcGE4V2hF?oc=5"
+          "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
         },
         {
-          "title": "Nvidia stopping shipments of approved AI chips to China: Report - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXZVVFZhZ2NDdlQ0NlRfaTZHMzFqYk1rakF5MDNDa0VvTnU2ZVFmbUVJaWRUU29KUzhWSF9wTTBIY191NWF3dTBFdF9sd1hXbmZnR2xQQ3plVmIwUFZWbFh6YzJiNUdMNUhvb2daQ04tU1lDUTcyeXpPeWdLTGMyVmMyaE5PWVpGT0tnNXRTWGx5SGwzWTB2RVpVTnBLcE9pM3gybzQzY29wWkRuWVktY0NmbkVUYkZ1NGpsZUVCTQ?oc=5"
+          "title": "VTI is down 0.5% today, on NVDA stock price movement - Quiver Quantitative",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGxVb3pVbThtcVZFQXAyNVFVYkpsZnZFbTlXV01SNmFTSTFNb0poRkYwQVczaENVRXd0dG92ZGxvZGplQmdaV1VIVTU3VEJJenI5eFFNRXJqMERDaEtYQTVkQW9lMzZpRzY1VEVQaUxZREh2UERWMTNZejh1UW9pekhDMUxiMXdxeHRrZUFUbk5sc1k?oc=5"
         }
       ]
     },
