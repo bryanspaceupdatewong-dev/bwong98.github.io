@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T15:15:41.441574Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.105,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -9.87,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia vs. SK Hynix: Which AI Stock Is a Better Buy for 2027? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNandoLW9NTmczdkt0b0RQZU9xQXRTQWduRWlqQWRIS010TmdyYXZNLTRJWWVDeDdFdEFXcEM3NE01R1Jtd0djbGhGUzJxOTJJNzF4b003SGRITElVOGtfc3FoQjJBM2VaTXd3VXlDdWZQN25OMVZ0Tlo5R3dHT2dxRUFHRWRpWTY1OVN0ZExpVE9NLTdpUjNvekpGTHYtbG1Jc1JUMTNhQ3BuR2ZIYW1MRg?oc=5"
-          },
-          {
-            "title": "Nvidia stock slips as chip sector attempts to stabalize - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is Now Back Where It Was Before Huang Returned - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjNtMHBpclRZeHlMbFczWHJidzRjU2lMckdqRVRpWlZ0Q0VObk9CUko3Qk9vX2hkRnV3cWZRZ09LWXJBcnFOZzllRnJHbGtLZnZWU056UlVXSUI4LWJqTERvNFN3LWYwaGRldE80Ym1rWU9oVWZCWktId1A3ckFrQUMtMXRmYlZxQ0Y4VkU2R2ExMks2NnZrelYya2puRks1SE1uUlZ0aVpVeDBvdWtQQkZvQXZnSVlNU1RWX1liaWVnTy1IbTAyZjNmVVM4Q1Z2elhwcnRlb29xbTZM?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.92,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T16:15:56.692165Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2293,6 +2258,67 @@
           {
             "title": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDQ3FWTlcwMnRVNWg5dmthTGVBMWR1Q1dHaFlsTXJfT1JCVEUzMWl6LUYxX184Q2VOZ3NOd2c5X2N1ZHItekZmZ0FVLW5qb3ZHY0E4VmhDQXNkZ2huSjluVDRUejRza3ZXYnhlYVpiOEh3TnZ5QUZYVU00aGlVZU1hWWJjSFUzeDdSRzV2Ml9tcXdCeExDNVIzZnpZRV96Q0JNeFFKLXE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T15:15:40.123546Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 430.23,
+        "weekAgoPrice": 476.8800048828125,
+        "percentChange": -9.78,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Why is Microsoft stock rising in premarket trading on Tuesday? - Invezz",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRG1zdE9XUThGVDJmbTZiVy1ISlQyWFNfTXFuLTlvUjhXbjVsXzIyMzRPdmptczJBRGQ3dko0b283a2xhLThIbGdfV1RVa2lCSml1Q25JVThuTnYydUxrekIzeVBCM2pWeG9rdDhuekJMb3Z2RDZZRVVaT1o3UThNbmhweWZUejZFRDRQWHp6UFpjX3h4M3kwQUhEZmoyWFptTy1FZjhn?oc=5"
+          },
+          {
+            "title": "MSFT climbs as sellers lose momentum with oversold technical conditions - Traders Union",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenVORWRUTWk5SHdZdGNRbTNsNFlWa3hacmtuQklNcGR0YTR3SXZEQzMxMUpybTVteHprN2lxenZYaXhTMXpyRUpFSDI1S252Nms3ai1BeVdOQVI3RHd1cENUUVc0LUNNQVBTSlZRSmc1amxELUNPYnJHRm5Za3FlTVVFU09Cc05oQXlLR2RSekQ?oc=5"
+          },
+          {
+            "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWE1uel9IMV9PZ2hYdWZUVU54QXJHWEhNR2pqdFBMeFg5c1RXVW12RFQwLXpTeFU0YjBrUWZBOERnYlo3UXpnbUwtQTg1SFZPU1podFJtY3RSRzNjZWhENnoxb0t6ekQ3amV3UjhwYjBFYldaRXlXR3J6MG9mZVpSSWh3dmFVVmdGdTg4eXI4LS1GUkU3ekRVeDMzSk9KTXV4LTREV25LV3hNN3NfcmFfSWZoTVpxTHpCd1RFeDloSzJZcGRiWnRHU21pc2VmRWtRRV9PZzY1alZrUXpUTUg4b3kwNDVYUy14bzV0Vk41NkpiRUhiYlFF?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.93,
+        "weekAgoPrice": 129.86000061035156,
+        "percentChange": -7.65,
+        "flagged": true,
+        "news": [
+          {
+            "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxONmNYTEZwNTlaVWc2YU4wd3MzeG82aDkzRV9tY2gyWXZaTE5pdHBhc3A3ZVNZMnNfTGprVnNQanR5bTlZWFkyWTFXRnVzSU1laXBwUVpncXB2NlZIZmc0alE0ZU5UOGdqdkpMYWR4ZlRRM2o5Q3NLNFhNd0hpQUVIM3BZcWd0ZllyaWgzUVQzeHQwaEhHUVdwME80ZXlwc3ZNbVRBbmo2bk80Rkt0UF96QUUzX1NsQXNteGtqOGRPbEhFcklJUEwxaTJzZjdWQlQtVm1rVng1NTNCWC1ibmVhV2dYRGVEV3BneUZMQi1zUDIxM1lZclYxLU1NRDZMX2p4eEh3QTJJLXJGMHU2S2VoZTBsNlVNQTZTczJfUVU5MEZNa2VLTU5ZWjJfclp1djdzZEJvVEZJbUo3UWRxc0phVjhkYVBLX3Z4RURibzNoWTdwYjg4VUtpa25rQUgtdTRwZF9OZmRCZWNaYmJuLUxqQmxBdVM?oc=5"
+          },
+          {
+            "title": "Oracle Just Delivered Great News for Nvidia - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazRxM190ZnFmbU9WYXRrVTdHbVJvWGNMc3lIYWw4RmI1UnZxZTlRZ1RQLXIwU1JXNG40eUlXcWdHazQ5d3ZmSHBVcUc0c0s3eThEWFc5MG9nQU1rZ18zWnV5TU0xWC1MZzVTbU9FMUxPa2VmRjFWc25Kel84MG8yUHUzUDl1aktDcjZNLTlPNA?oc=5"
+          },
+          {
+            "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWhRV3hMSGIzS29tTDQ5UHNiRnhtM1RQU0ZtY3d1WXVSdzQ0WkYyclZoUERjNVVBenQ4UG42Tkw0emFHQkQtZTBncG9QVENwWGppTmRmdkFmUV9pWkJyRmhubkRacXVnNVJpNGt2RnREZHpkdzV4bHVOUi04YTFhV1hfZmMwWWtyNWhIb3ppaEZDb1dvNjhVcmtR?oc=5"
           }
         ]
       },
