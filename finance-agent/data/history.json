@@ -1,43 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T06:16:07.505223Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.14,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T07:15:54.737210Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2258,6 +2220,62 @@
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T06:16:03.279107Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3U2RXlFOFVLOGcwS1pjTFBkdDlpU0Mwcmo5MHFXdGxoNENnLVRLOUJ5Y3FNY2sydXVZSHRzQ3JmTTM1cFlIYnBzMjcydHRKYnlNWW5KcHZZWWtnYWQ5Y0pDR09NR3NsUkt2V05mMC1Yb3pleGE1VlF6RHBFSnNLWndyNW1UZEFJV0g3Y2dWZW5telA2bDN2TGx3SHVLMDFXdEE?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNOXJFckdnc19OS1NVVjdLd0ROeTlFYi00eXZTYlpkR2U3X19ieDhNRE9DeEozZzl2REhKTzUyRkdPUUlDclJKVWtGV3RJb25veGQwX2JMM2d1WmVjUjlKcG5GV09VelpGbkRycmsxelEtUUFBWVkwY3daeTdtZHJIUVpKRXZTTDFSMy1OTWhqTGo5SDN5NDlYTzNoQjV1bkVPa0FaSkkyazhSdUNoUUxkV0FrMGh3b3VudVRzZTJEdDU4elh5VHdZUjYwUnFpRFZ6d01scE9NMlBWTDRjel93SmN1VEJXWjdGTVc3ZVktdVViY2ltZkJJRDNMb0lrQzlMTHUxSFcweWx2OFJVT3JRcU9PQTc0UHFhS2Rj?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOXBGeDZYRV9obmQ1dy1vZ094ajczMkEyLU41MmtYRzBZRFAtMXdwR3czNUtTU0JZZm44YlZRdk1QbFFiZkxiM2ZZb2Y3azFCYTF6TTVPYnNqMzY2NHZNNDJ6NEY0TExPb3I4bzhvZ21QTVBVeFF4ZTZSeTYtbm9NWDV4V2VVRGgwN1JYbV9xU1R0NERTaDBSNTh6OGUwZnJHTTl3WGpVY1JwYlBKU0lXT1lpaG8tTkZLZVJoX3gtc1JxZlFBbjN4REVKQVpLa0lRdDg1SW9Pa0hjeEN3QVlXUlRpTQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdDR6NkhhWXRjMkhBeDFVZ1N1V3lOUVlpTW52RHR4aXpyN0pqUjVpSFFrVG5mRGEyLXZwUWFmOFRkSkFsWFVDY2xFQzdVUjdJMXE5RVF2VE84b1RSZnBUWkY3U2F0QkNTcjNnMi1hR1I4S19wbURjaWNHVVpLSFQtdWJ5Qk85OFR1UWtfRW1CT2I4UDk2dVBuaEczXzZrTGx0Z0N3UklNenZwQV90a2xqNzhtM2Y5MlpvbjN2UjN1VkZnYUhRaFVxOGpTZVhpZmhUSktkZlNpRzlhQlA0bkNOQ0lJdlZHQ0hMR0pad2ZBaFBMdlcyMW1jMTRLNWUzUmxqempEZldfNXo5UWo0bHBSUWU4VHZETnRNWkhJOWJRd3FkSXlZY1NaWGJUUHR0LVRxQUZsVWhNMVlpWWRHQ2RjX01keGQ5T0dFd1dzckZaekg?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSk1UQ3pTZVdadFl4WjRZUXd6NENfXzZqZGZUMGpBV3N4UkNMc3FRa0h2am5zWTBscGg3VEZHMXRHdUd6Y1h6OUpiSHh5ZS1xNmtvTmR5Rjl6b215RDc5czYzTmJqSVEyZjNDd2JNaERyLVZKS19GcTluXzVVNWFxVW1aTDFRYWtMWWtVcUdWN1FtVFBLeG95WGNCQWhfcm41eEdTcFB2YmxaTjM4Zk9FdGZ0eFZXbGo2TnM4ZjNB?oc=5"
+          },
+          {
+            "title": "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXNCcGt0ZlB2ZDlhYkZqOVozX1Q3VENFUWkxeGtMVlJ4N2NHQXFPQ0E5MWpoVmNvZ2xKemdQenRQYS01dXFLTjVkS2dqTXRSSXMwMXNZNVdaRm96dGpnRUZBc3hpUnJiRkYxNVRnb3MwSk9SR0lFcS1TM0pwMHh0RVFHYzdVOFhUWE1vRVFhZU4yT2FJTHY1Ng?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": []
       }
     ]
   }
