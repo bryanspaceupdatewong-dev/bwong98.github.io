@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T12:15:54.028971Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2VhemdpR3lVMC1QTFFsVTN4T2JFdlMxLXBVWUNsa0hfNXViWnhCZ1RkeEtKeGQtSEExYU5fUzFIVVBpSE5tcHVHTFFPVEZkZ2xFZXB2UFdNeUZYOFJINnZhLUxBS1doZEczeVRBWWI0X3R3eVd0S3hUVzVOUzY5UDdKVHRTdHpJYTVkNkpqVXJGWHBYMEp3NDhTNGJXRlo0dXhaU3BuMnJmOFRDcmg3YjVzMU5jdG1xVlk4RV91WjM2WXVTM25aeHFKMnFWcWpfWTlybDQ4N1Nmakk?oc=5"
-          },
-          {
-            "title": "Microsoft rushes security update for second critical flaw this week - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThuN1BtOTQ3RGZjalJpdGg3bl8zSEgxZGNaVFRnQWxLY295aXQ2R1Q2YVJMdlpXOEhXSGVlQjJ3M3QzNTFHRDFmc0NpaUczeU1aOGR5cXpmMjd1d00tNGcwVFk2UENtam80TnhyNng2Z1g1NGd6Y1pnUUVZUFdZcFVVeVFZRnpwUVg1bC1FTHk0Z0dyalF0dGw4a3d5NFd1WUp5ejZtRnc?oc=5"
-          },
-          {
-            "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2NBQXBKUHJVQXRWUjlyU2lSZDdoYUZ4MzlEV3l1WTFEWXp5ZlktN0tMZGZtU0pLUjhKdDFMbTliTEFzd1VuUWJZckoyNnhYMEFNRUdRMjBHaDlhX0gzODBVdTRDdHlNV1N0QXlPamZwWHlZWjJySlBQaXRXQWU0R192U2lKYTluY3c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return - MarketWatch",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1fVUVHdUFibUZ1cWpIVnd3c1NHVXU3N2VHaTVKZUp6RDZNTFVqTTZxVEpvWFhTNFlqTWhKVnRIZjkxcGxncGkzX0N4M3JPTmVsSlY1UFVaOVhiYnVSTFJkUGxYUVdKTEU5b21iT05FSG1rWk4xb2FGV3cwQnBuOG5KdUQ1VHZ6YlZDdXpQYXNBTFdjLUZWSWJCeXQtY19fMFp0MDZZd25lYjJSZ1EybGFmcjJIdFFC?oc=5"
-          },
-          {
-            "title": "Nvidia Shares Fall to $124.30 as AI Infrastructure Financing and Regulatory Concerns Persist - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHNnNHVBM2E1ay1jdDhNX1RrVHNkNjJFQ3RrMTZobHU2ZVY4dWdZbW42SG5ZQnZMM3RRY1RHVkZBODlUNDVtelZQb1lwbkxvMUJCR1F1bl9CdnRrTlBFU0NENmFjajN1SktzckxCYk1NREF5dWxBbnA4a04xekJnSUt4UWlCa0twY2JoSlN3MDFJLTg?oc=5"
-          },
-          {
-            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.92,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T13:15:43.146748Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2278,6 +2222,67 @@
           {
             "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTVVcWRYa1gxLW9pbkxxVWNWUEpPY1NIbVZtbUVWckcxamd3VjZ6N2l4b25PcmlSeGc2UjhjLXRjWWpKSThCMld1aW53ckI3dlNDNWVJeFRzSmFvSHlmUEh0ekVkdXJ6aWdfZzBYOWJGSzREQ0RTMnRnMEJYbjl0ZmoxTFRxWkdvQXpIeGNCekYyTUtOVnBWd2lfNV9IYVE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T12:15:49.529594Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThTTkJkSGtSVWtSc1N2R09CTzA4RWdNQkxNTllWMEdIejF1dG1QY3BQRGNzOGtYbnRSSlVSNS1WYWZxX2JyVzNPMGN6ZEV2VEFBdlcydmdzWEJRZUhySlk5Nm8xSnlBZElZVG9UQmFFZGc3QzhWYjJnLU5fdGdmNU9HOWVnUDJnT3luWDRnUl9yUlktTkJJa2xMRHVKYm53QXY0?oc=5"
+          },
+          {
+            "title": "5 Things Oracle Revealed on Its Q2 Earnings Call - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTkU4LUJmUHhCNnNSTVYzUUUyUEpWQi1oTGItWEJMamJ1anM5U2l1SFFfOWdEazZsd2N6b0xYenMycmxwMFdLVUd0aVBOa0plMFV5OHhYMUpCaGJ6d0tiS3MxMVBYb0xXZ056R3FDU2JLWnViSjBXbDZSdWJNRVk0TjhWQmY3Vk5FbTllR0ZtY2F5RV9IdElta3JUaXJGcjRqc2R0eTdrTDh1eEItZVNGMTZUTFIxb0ZIRzlZM3RRV2tTNFhRb1M0bGpObVJ0dw?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Lands Key Role in $42.5 Million Quantum Computing Project - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3M3dHlxMGYzMjJSOUlFS3NNNTNHSTNCajQ4OE9NRW03YnBIb2xjUlBrTnk5S29weVBHTnE3NkZFV0ZFMXI1bjJqNW5JVmhpZWEyVEtPU2JJMVhVc0FfQV9QcFRVaWVheC1rdWJlLTVuT2JQZjhOd0ZpZWZPMmw2eFdpQlIwUzNCdFk2TTY2UEFJWTliTldBMU1adlpEYnloTmY4?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM05obm0wYTc1dTgwdkxBZ2pTNExmSGkxNjk1THVqZ041akJsd2JqVk9NaUozQ1VvQ2pzelNydm1zdlRRSGZQRzJFSy01RGlsWVF1Rm5CNzF4bmU0bml4SjhwYTVaS0hGSEMtZ1RTOEVGbjlGNUl6MHJGNV92SGg3VEtXM0g4d19KcmJHdlVfRlZQV25ncGVEZTNnUThHdw?oc=5"
+          },
+          {
+            "title": "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd243TTBCdFZnbDJmLVRjZVhNRV9aTzNfMVJ3TDNEWmxzYmdJZGdKM1p0YVpiWjZ3bGVvc2VqVEtSWnRLZHhMcmdmNHRyNFhIaVdCNTVTUUNUX0phUWVfamRhWE8zRnZYV3dfandrTlcxQ2JJajFnYkZCeU1waEJpQm9HNEdkZDVfVVFxcE9hazlpUzBjN1loOA?oc=5"
+          },
+          {
+            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVHpvUGNNdEw4dHZ5YnBpZ0JqY0dIeUNwd0xDMW1LQUtnWHN2RDQ0M1R0VjJQZWZQVnBwLVBrSl9BX3hJUGZtNGNQRlZHejJuSDhyYlcyVXZjRHJNSkdjaHJLT2JCdFFlNmU0aGVrcmM0MUVFU042ZmF3akNSMU1XcjhlTzFneHowbWRKbEYtc1B6b3MwZENQUVVmWVVyX2pWRjFiTlExSlJRT09WUmNRZlh1UU1PSzk0TldMS1pTV2Y3Z2lRSkcxc3JCSTQxS2dCM0g3TTZLMmJhbWl5RnlPWjNCc1lXUlVlNTc3SlcxWWVER1lnZGlF?oc=5"
           }
         ]
       },
