@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T05:15:41.736615Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 441.6,
-        "weekAgoPrice": 467.1099853515625,
-        "percentChange": -5.46,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5"
-          },
-          {
-            "title": "Where are the Opportunities in (MSFT) (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkxraFZNUHVhZFBfUHdHUUZtWncxUE91TV9NVUNCdEJBZG9ZNXZtRElQX2MzSHJ2UGN3U3ZvUzdDZWRrOFBfU0QxVFNaWlFHT3phWkxibXNHb2l4RURUMU1ybFdqMGE1aDRnalRJUjlJT1JMS3dSOF9PQXEtMk9zSTZ1eXNJckJGcTdsMHptMkZPbXFMQXhqWQ?oc=5"
-          },
-          {
-            "title": "MSFT Stock Has the Most at Stake as OpenAI\u2019s Sales Stall. Sam Altman Warned \u2018Someone Is Going to Lose a Phenomenal Amount of Money\u2019 on AI. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FFTjgxU2h1Wkp1bEl5RERBM0ViZlAzMUVhRUlqZUNKdkM5MGJOQ18yVGJFcllkNEJHdk94dGstMUh0NVhXUUp5NEpMcVFaTWVlVVA3aE1LM3BNRlZqcnVvQ3BIUVBMRFJfR3NZZTZfNUlfdVNrUnJmWW1wVGZ6RlNROXNrcTdSVklzVkRuRkpNcmpENUs4OE9zY3B3bFVPeWN3eHJFSEh2d2REa0pvWWlxb194dkQxX2E5V0w0OW9SaHEzRUpFZjltNDd3QkY5eHAwY195bGJYRjh6YTlqanBRYlBDMFByakNYZWhMdERkOXpyS0p6S1QxaXRZUjJrakZnQXdHOXQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 125.57,
-        "weekAgoPrice": 150.57000732421875,
-        "percentChange": -16.6,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5"
-          },
-          {
-            "title": "Tech Futures Fall After Bearish Market Move; What To Do - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5"
-          },
-          {
-            "title": "Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelRTTFIzQXAtUVJkUWV5SXJCVnNvaUc4Z1ZSaE5HeURhR2tlNndUaXBRdnBPX3lTUU9uRGZJZmJrOEw0M1VCMjBmRHJnSXhfOEJ3UVFhcGowLVo1cnZ1bWZXVHhhaWhRYXJnY2M0UjFaTDR3STJvM1ZRRUNTdWRqTA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.14,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.79,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T06:16:07.505223Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2259,6 +2195,54 @@
           {
             "title": "\u2018Bank of Nvidia\u2019 is closed and top analysts are finally noticing - Yahoo Finance Singapore",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dpN2dmbzVtdEtzRkpvcFN1alJOM0hhWHo2Y3lHSmZmeTRUaUJxNWtmQzd2YjJjWHBmTXhsU0VYbWJneE1IdlVXYXh1MTFObUVnU3BUOVhGcUNfV05QS2lMcC1FNllWNEtHMWpkM0d6cGRsVmQ2WDhHa0ZfZmNuMW9yOFFURmc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T05:15:57.194560Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 428.19,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -6.62,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.62,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -5.54,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSk1UQ3pTZVdadFl4WjRZUXd6NENfXzZqZGZUMGpBV3N4UkNMc3FRa0h2am5zWTBscGg3VEZHMXRHdUd6Y1h6OUpiSHh5ZS1xNmtvTmR5Rjl6b215RDc5czYzTmJqSVEyZjNDd2JNaERyLVZKS19GcTluXzVVNWFxVW1aTDFRYWtMWWtVcUdWN1FtVFBLeG95WGNCQWhfcm41eEdTcFB2YmxaTjM4Zk9FdGZ0eFZXbGo2TnM4ZjNB?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5"
           }
         ]
       },
