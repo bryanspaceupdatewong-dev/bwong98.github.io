@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:15:52.498302Z",
+  "generatedAt": "2026-12-15T02:15:40.056487Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,24 +19,24 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHp5eWtwMlRna2h3ZDI3MHVXRWUycFJaN2M4c0VBOVVUNmVBZU9YdG1lWTBUaHdoVGpwT0UwckpWNllCT25oQmxjV29LamhNbEV1ZFhsSExVODg5d1lLUTNTNjdOaWVWUFVXNDl2b0RjVGN3bjdRSnRTZVdsbFprNXUwZUxTSXIyRVVRbXUxYzFONFY1WkJXSlVVMnpIb2VESmxrTFRkU3pkeFVmVXp5Q0E0REw1dw?oc=5"
+          "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOanJONmxIdlNnZi1qVEYxQWxOemZJVjJIUWtPUzJpOW1PRG1UbG4tUnNaeDN0UExSUmlORU9OV2RfUnVIR3RkT0c1SGFYdUpXRWpCbkNVMEkwNVRTRHJMWlB6TW9VUkprLWJoMHR0d04tNjlqYXB5YkJUa3BEbE1ueHAwQVBLcEJwZ2RPdUZuRVAydGRNXzJRNDE5aWc4dEk2dlM1SXFkOG5QbU9RdV9lUy10R0NyaFJITjVuY1hsNmF6SUpJWkZNMTNnSmtoQnlobElwcFF0NkRhMDNtdUVrVm4yN0xZSWRpdVE?oc=5"
         },
         {
-          "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQV8ySTRFVzdRUUY0QU9EcFJHd0p3TWJoTFQyaFJCZnVvNzlIOXlkbDVkdXhWMk5FWEljUEhXaUtXb3FoazVYSkN1T0tkcEE2WmFFdFkxbmpnY1lPZXNsWVNEQWxWQVB6Z2RrZUN5bVBnMld6TmtoVHktc3I0QzZXek5PRTF1bXM0QS10V0p3bmdjUDg3VXhR?oc=5"
+          "title": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTV8tOW5ON0I2cE5mLW9IWWM0QmpsV3dUNlJTekZWSU1NeG9FZkxBNE5fa041cWtodV9oeUtDRXAzTlFlNkxxVjBPdTBZOGJSa0Mwdnh0ck1JOG9GX2RDSnVycWhzWlNwRGh2ek5yZVZJRTJvcFBpay1RQjZPSnhaNElfUU9sN0k4TE5ZSjVjQ2tKdw?oc=5"
         },
         {
-          "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa3ROS0lhV2JzSjZ4YlVSVGJvcnM5WWlITmdhQUVKTDdUeVYwYUhyX3JZdGdWZ1FNY01qYUxRVEVmZDEtcEZaQ2VIc1d0X1RqZUdOU2w2U1cwT0ZhWXRKUS1LZHRqbkJxbnMxLWNqazBxVWlwemR1MU9tM3picjRGY0dfYXVqSjhZV1hVT3k1MkxMa0p0QzR1Ny1qdUtHYUJYMFpPYncxZzNLeWVGT1hqcldyWlZ2aERSTnJyUTJXYzQ0Q21lbEV1ekhzTQ?oc=5"
+          "title": "'That Stock Could Go Down Considerably,' Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock's 7 Worst Days Since October - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSUMzVU55QWhwXzh2aE9SUFc1eXZIRDRFenNnRFp1bUdvN1BvZjlQaGJyR0RvWkdjckdVc2lPTnZzTW1mbk1rOHUweGV0MVVRZjRpQXN3OXJ5Ri1VeFd0QXhDRjg2THRpNlVDQkJBd1hCQUVVTmxXZkhJT0ZPNlhwVENDYWZNRjNxTHFGTDB1N0hmd2tHUkg1ZG1HQkNTNnJELVNyaDg4UkVmWkY0Vktia0JmVHRpWnQ4aURoMmtqZmZPcDM5UGlWZjBIcklqS0dmRVU4ZnBPWWNwTEJtR3JaMDI5X1h2aEpYX1V3V2ZRX3JjWGx1eVZUWmZQREN3cGQ2UzJlcXBZSVZ5WWtaelNHN3A1WkJvSTI0OWp3a1pMYTFCSHl6S0t3Uk16YjByMEZ4Rnc5c244SUNLa0pYRVVN?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.42,
+      "currentPrice": 4.43,
       "weekAgoPrice": 4.559999942779541,
-      "percentChange": -3.07,
+      "percentChange": -2.85,
       "flagged": false,
       "news": []
     },
@@ -50,33 +50,33 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": -0.0,
+      "percentChange": -1.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.32,
+      "currentPrice": 1.29,
       "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 2.33,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.42,
-      "weekAgoPrice": 1.4299999475479126,
-      "percentChange": -0.7,
+      "currentPrice": 1.43,
+      "weekAgoPrice": 1.4199999570846558,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
-      "weekAgoPrice": 1.0700000524520874,
-      "percentChange": -3.74,
+      "currentPrice": 1.04,
+      "weekAgoPrice": 1.0399999618530273,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -95,9 +95,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
-      "weekAgoPrice": 1.2599999904632568,
-      "percentChange": -3.17,
+      "currentPrice": 1.2,
+      "weekAgoPrice": 1.2400000095367432,
+      "percentChange": -3.23,
       "flagged": false,
       "news": []
     },
