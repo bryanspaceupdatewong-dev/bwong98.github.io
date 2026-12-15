@@ -1,56 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-11T20:15:49.129746Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.947,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -7.83,
-        "flagged": true,
-        "news": [
-          {
-            "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQXzZRNF9WdXlqV2FBTU9vbGVCTm81a3dtdUsyNE1iSzllVFdQUWFZZXdiejJZVU1sWVBRRFc4TC1VZ0R1MGdrc0loVEtGOFJyeGxhNXdsbEF4dlZxYVBBX1B4ZVh2NUMxbG1yVS1rWXZVaTZRcHc0R2hNbGVESHp1RUUya1lzREFES3hLVFB1dGo?oc=5"
-          },
-          {
-            "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0pCdjlxUGhONlpSWjByZmk0cDRBV3pFMmtqNHk2WjZnM3BkYnczdGtraDgwLTZHM3k3WHA0SUtFc2RYWEQ4NU9QUkYwNlJYdnI5TDlTS0ZiVmM3S1cxd3F4WGlISXE1TXA3WHo2eXl5TnVVb2lxalh2bXZxNi1HZXF4QmtJVUl5Tm1yM0U2cXp1Q21vNm9qTWJUUXpEMXhOdzBwMw?oc=5"
-          },
-          {
-            "title": "SA Asks: Is Nvidia's stock a buy right now? (NVDA:NASDAQ) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXgzY3FaSk9ra3pteV84MFlpNExZVnAwOVgzR0lnc3VpN1JNcUh5VkVVUV9oZVFzbGZuazdPdGN0TXpIRE0yNV8zZENITlZRR2dIT3ZSS2dtVGJFblBVdS1hcnFXTjJmcmtiY1poSzY5STZ5Y0lqU0FuanZvWTNkZnJyQ3Y?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.13,
-        "weekAgoPrice": 7.650000095367432,
-        "percentChange": -6.8,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.22,
-        "weekAgoPrice": 1.309999942779541,
-        "percentChange": -6.87,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-11T21:15:57.069254Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2367,6 +2316,67 @@
           {
             "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.22499999403953552,
+        "percentChange": -6.67,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-15T20:15:47.919471Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 425.715,
+        "weekAgoPrice": 476.8800048828125,
+        "percentChange": -10.73,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock. - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakdKUUhyMUVoLUMwWm1EaWVSSkozNGNXX0tEV1pKd1ZnZUVtRHNOOXMyc0tRQ0otTlRTQko2Z2tZSm5oNHN4VXQ2MTJmNTV1T3BWMlhiTUJUdXNucWdUbXdrcDZ4TUNQUERtWUZjb2ZuWVR6QzdGOUdteW5raXVadTFoblVuaHVnTFloMGxrNWdJNEVpTWR3TEROTXJvSHdlM2IxaXVyMXBzc25rSC1CLXRlOUZfLVVIQk9GSEc5Nkp6VHJvUjVqRzdOOVp4dlRBRkpGSXlQNFlkTXVMMnN3NlhWck03VVJGbDI4?oc=5"
+          },
+          {
+            "title": "Oracle Jumps 11% as Cloud Infrastructure Revenue Surges 146%, Even as the Market Falls. The Stock Is Still Down 43% This Year - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOY3FBSVZ0dUxhT1MzSlpPODlnNjd1V1UtbGZHNkpWR1c4Z2lMcXBDdDFnMS1ZUGwxdHE0ZFBvd1BzMkNBQzBMZ0ZhS3lNQmhsb3JwRUVRUnVqcEpjdmk4YjBMelpOVy1aUXFoR3dmeGZ2LUVvQ0NhbjJFZGNoanpkZ0YxYmRyV0wyWnBsQWkzTEk5VWlBNXBzckpHTWZCbmkzTm1jUFRNZXNXSHBYNU1ZVW5oM2ViNkNaT3JXY0x1aU9mOG1uSE5UTnkzdXFTLTNKa0FZZTFUVS1IU1RPci1QWGc3N1EwY1JWTG9ja25aaWd2OHRxSUJPMEhsRmQ2SGZjZjhRMzFFVHRoTWxqQ0UwXzNuck93MVRkc3JaVUU2aUkxbEFKOTd2eFN5cThDdw?oc=5"
+          },
+          {
+            "title": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWFlsdlFHNTRqMXZsNVJoU1NsXy1NckUwUWJHcVNzUXBCN2hzMjRLc25XTWtjYzhRN0R5NS1QR1RBdk1SXzVFWVAxMzVtc2ZQM0JwaDJuVWNCUTIwR2k1XzNobWVSb0NkU0NXelhHV25xSUJMa094MXlFa3gxQmYzbW9KRlIyUHZPUThzSy1URjFuQkwyWnUzbC1tMl9kRnFpMFU4RmQwbzZyTjVQcWhnTE10UmNaeUczQlVLT0ZRY28zNV8xeTgzTURNa2R6aDViM0VjT1ExS1ZSazNrUjFOcjBQVnYwWkpXT2t2SVJlM0ppRmNwcGQxMjd6cnRMdGlqb1Axc0s1cHMwTGNVMUp3cnQtMTdTT3l4?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 120.581,
+        "weekAgoPrice": 129.86000061035156,
+        "percentChange": -7.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
+          },
+          {
+            "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5"
+          },
+          {
+            "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdiS2RzVnhGRlFRdFp5WVozRUtTUmNhTnhUblZHTDg5cXB4aGlRQjhGV2w0MG5XSVNoQW5YN0xCMGN3WGxZZXRibGoySml3X0dlNFBJcDBxbjhZd3dRTDZna3ZkWGdYdFhhMnZOTldrMkJ1ZUFTd2VvNFN5eDhXZHp5R1dZTF9KazA1ZkoxQ3ZOUVhwdVJ1WEtrS0ZhUWs?oc=5"
           }
         ]
       },
