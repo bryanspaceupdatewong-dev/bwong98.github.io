@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T04:15:52.352042Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXRQRWE2SlhkNjJvMFlsWjZQZEoxVENsM0Fsb3ZGVHJLUUtSM1VOVFlubUdrVFk4VE4wQ2w0cXlyMEpqQWUxSlBxeldPcm1CMGlpdkgwSEdQVm1oNmlycllYTHRobjg5SmE2VllxS0cwSE5yM3paNmhnUXh2LXNabmRXQWRBOWRBTE9nY1VBa2R5ZzFZNU41OWpaU3diV3hGeE9fcWtCSXI?oc=5"
-          },
-          {
-            "title": "Nvidia Stock (NVDA) Rises 1.6% as Chip Stocks Rebound (Dec 11) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeVdkalpuZXVncnF6eTEtY2t0ZUl0SG10Q0NCbmlVd0RlRFZIU19fZ0twZHBabzd3dXRodHd3R1c1eFU0Rk1QelJvV0pRanhHRXJJQm12YzlMckl6U0o4bFZVT3FrdS1iSERmaWVVQ0tMNkpEdE9NZnJDN1p5NFRTQw?oc=5"
-          },
-          {
-            "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjcxQmFSMmNFWHJEY3RWUjR3ZXZ5RUlYNU81QlZWZ2Y4engtODhseGlIbVhnbTA1Rjd5eDZobWpTdnJWeWdNTHhaVjRPdjlDSy1DUmNOMkhCaXBUcXRNNmxwLWZWSWdyZDNrbkhyS2pjQVlXSEdELXdxblZWYl9XRGVkY2g4UUNUalg3ckE3LXB1UQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T05:16:03.441230Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2580,6 +2545,67 @@
           {
             "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
             "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYWxCSUlVajZESXFwQklxVXg3ODJINzNiNU5uT1RuQ3NId094T2YzOHE0WXpLTERtdjFjenpWQlBDUGlYa1dKYWtONTd4RURaeW5ua21MMmY4S013bnM5UEZCQkhDSGpWUDlBZjlZejQ4ZnZTNVJ3VVBPd3IwamktWGdrTlZFSlZWRjFXTEtxV3dWV0RjQnBqSnZHMWpLdTBILXFqT3pNTDZWdERqM1NRbEl4ZGFPZEVGX09halRwVTV4SXpCT3JEajR6bDgyQ3cwSDV5emxqZExnMlNnWWFXbGZCWENDNTVVN1FZb19QSQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T05:15:57.317618Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -7.91,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock Suffers Second Deep Correction of the Year as AI Competition Adds New Variables - NAI500",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWRrc09kQlVKVnhMMUY5c0o1ZjdzOXRUWXlTSUJwTnFCdU9xYnJQbHh4aS1OQTY1X0gtNEdhNkRqeUxoSXp1eUZaNWNDcTcxQlF5SmZXMlB6N1pnQzl2Yk5lbTVfN2ZLYlh1bU1WNTREc3dTcE5aX1prbkJxNXZsaDRUVHdycjZsOUFzZnhoa19zSi1KbERGdEtrdXM0ZXpSS1Q0MExQYTZ4NFBMVldlRC1yYWJfMkVWSmd6VmxGeEphRU1QQlgw?oc=5"
+          },
+          {
+            "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
+          },
+          {
+            "title": "Microsoft\u2019s Jolla Uses 123 Shares for Exercise or Tax - StockTitan",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXdKblE3bi1FdFZROVdjWU42alctNXFLWFJncVRiQ0FfM29tRDU3amF4Q3EyNDBnZS13REszekNkM2NuTFhEdGE3dHd6Y2dJSVVDWkFSLWkxSWlPVDh0NlgyY2VLakhXUDlqRHQ0bjA0QUVRUU5HWVB0bGNWUkxNcE1xMDVqZ25OLVEtUXN4cXNXQUo0cEhXWVVxeUpiTG1kbFJHdkRJRno0bnhH?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -8.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock (NVDA) Falls 3.6% on Reports of China Chip Halt (Dec 15) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc2o5bWtqR3pWeFNiRGI4c240dXpaeUdYZl80YlNXVS13ZmUwTFl1MUozeld4UFZQamxjOU5CVzVlTl8tSkhLOHhYbDdrYXJUY0lpcXRxNTdyOHI3cUxYQXRmX1kyTHBTZjAyZlZhNWFvNURpT1pYY0YzcG43LTVaQQ?oc=5"
+          },
+          {
+            "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYWxCSUlVajZESXFwQklxVXg3ODJINzNiNU5uT1RuQ3NId094T2YzOHE0WXpLTERtdjFjenpWQlBDUGlYa1dKYWtONTd4RURaeW5ua21MMmY4S013bnM5UEZCQkhDSGpWUDlBZjlZejQ4ZnZTNVJ3VVBPd3IwamktWGdrTlZFSlZWRjFXTEtxV3dWV0RjQnBqSnZHMWpLdTBILXFqT3pNTDZWdERqM1NRbEl4ZGFPZEVGX09halRwVTV4SXpCT3JEajR6bDgyQ3cwSDV5emxqZExnMlNnWWFXbGZCWENDNTVVN1FZb19QSQ?oc=5"
+          },
+          {
+            "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5"
           }
         ]
       },
