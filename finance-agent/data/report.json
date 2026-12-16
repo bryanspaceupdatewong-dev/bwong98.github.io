@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:15:54.771209Z",
+  "generatedAt": "2026-12-16T23:15:58.961760Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -12,7 +12,7 @@
       "news": [
         {
           "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUFtVTROXzhHQTljUGx5Z1FXZTRuOHJSR0VfODJyWm1TdkhvXzRrMWxZUHFlMXN5SXdEU09QWk4xbE92V285WlFSLXJmUmplZ3pMUzVaVDUzNGJEajBoWFFLUmZoWEtTWU1LRlo5dDVlR1htX01fVUlReExtbnhmMFdOT1pJMjh0eHBfRnFjZnZnQ1hjNk1FRVRWbnNuMWhlTXBTUmp0dXY4TV85MWN3TGcxbl8teDZpcEl1NTc2RXB6ZDRLRHFpV0FwbnRUajhDTmF0MnZmM0NSTW9pU2lVQS1BVkw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
         },
         {
           "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5"
+        },
+        {
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5"
+        },
+        {
           "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnZzVkNSbDJzdFdYM3FtbDV2QzBwTXRjTWE3Mm5reHVCMkdmUlVKQ1ZVQVJlT0MxcDFTUmhNSG5QQ3hGS1pZOE55bmh3Slp3OXozOG1BMlFqQ3IwQ1RaOEgwU3ljV0RTOUhTSEY5S0FXQ0hPcFBHaGxxSVc1YzRKc3J3c3dZQnFfbmRLTWxBX25NcXdDLW9ORVFwNlBtUXcwUGhpYUdEdTNhZE0zTlhJZzJQdFNYbXZiVUNCem9ac3pUbkdxWWxOQzFTQUh3ck8tX1U4RzFpcFNEVW5xNmxFSG1NR2licXBRQmVHa1hwZzZZSFpRbUd6SEZ5RjdOekJoaTBDVzhuLUFIRWc?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBfUWpXSjAyVlV2b3p0eTFfT0xmZDZmUzdwWXVfS1dkZE1QNm1YbnF5c1VBdUM4dGd0OEdDc1g2TnJISkNWcXlfT0ZJWWRWT1pGNnFtR0t5VVByT2xPaUNlMEF2TTdISlhGeWVIS1lfNE9hTUdQd0QySWFBbWZtU2FsWWd1RTA5Sl96SEVVOEI4S0hobU9GNk5B?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5"
         }
       ]
     },
