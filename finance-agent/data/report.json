@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-16T20:15:56.226994Z",
+  "generatedAt": "2026-12-16T21:15:45.982251Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 424.845,
+      "currentPrice": 422.29,
       "weekAgoPrice": 457.8900146484375,
-      "percentChange": -7.22,
+      "percentChange": -7.77,
       "flagged": true,
       "news": [
+        {
+          "title": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGZOamlsQThuUDk2SGRqMVpNYWVrbGxoQXRLTTltc1A4bGs3Z1l5Y3QxOTdWT0V5RGVVUFNjM1hTcGYyOXJMRXBvNV9sc2ttbFJ0amhCNEtQMTRUTnVaVnpidTBYQzFxcC1iaXVQU3JnaVhJMkNTUXl4dExteExrZUVhSEVBYjg4TFRLeC1nY2NzN1E0M1ZsMmIzcURscXlqcW02dlhfV0NScUlKNFFqcWxjVUthN2ZCVlppZ2Ntak1WX3h3TlZjYlk4OFYySTJPNTJSQnBmellZWFJFOVdJcXhUWjJzRGJxcTBRS0ZaOTVzOTBPaVFn?oc=5"
+        },
         {
           "title": "Is Adobe Stock a Buy Under $200? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdBUERCZVlkWHZYSThnOG9nV244NEtVYkE4cmlwSC1MdDBpbVZtSDV4aVowOC02WVpsZTRFdDQxbEtWNnNkYktOMUlfbVlwRmduOTdfTXR5WGpsd0ltZThXczB3NExpZVBHbGI3dVRkMHNXMUgxZHhUVzZDdzg3Qld6X012M2RjSUhRLTB3VmVITVFIeVdXYWpCX2c2YmFiby1jN0hqbUtDXzdTQkcxZkxlaGVhQQ?oc=5"
@@ -17,31 +21,27 @@
         {
           "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjd5c3F4TEFFMHZMVXhrendxUTNjSXNxUmJKNjZMak1xX0I1ajRFY0Vha09DMjR0ZmotdDBuMmQwQmt3dTVwRkN6alExX0RHMi1jdGdKSjV3M2J5TDJJU29Gelp1UUtxbWtBdmpKLU82Q1RvdHRJQ1NSeHpqaUwxZGpNeG9MNzVLekFFRTg1WHRNcVpsNzhJamd1ZzBfQU5kMWpteW81ME1rN0ZXVmc1ZHVfNEdwOHZ2NW1LUW1fQ19LSldKNWhkVldWbExFX1o1NEdEMUk4dFRkZVMxXzhOTk96ZEx5T2xl?oc=5"
-        },
-        {
-          "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 122.968,
+      "currentPrice": 123.28,
       "weekAgoPrice": 132.82000732421875,
-      "percentChange": -7.42,
+      "percentChange": -7.18,
       "flagged": true,
       "news": [
         {
+          "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an \u2018Extended Bear Market\u2019 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0pkaGJxWVhrS0FsaWxxWUNSdGZ4ZjQ0NkF1c19pSS1vNjNYOEpLNGtZd0JYS09CQWc1R0VWS1ozRlhzcFlfYTdtSUZlcHI0OG80UkNEajdmdk1HdURwelpMMTRXM1VXZWNpdWtocndVZ3JOZXk3Q3I5WklHR2FyTkFaRnBtRTZMYkxfVkhXRUdTRm02RW56NHZyakhTX2Nq?oc=5"
+        },
+        {
+          "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market' - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbWZXeHlMYjdZMDYyS2c4cnV3NWFTcWp0cG83Z3VUSHdsbS1KRWItUkFGZl9EcFVIR21Yd1RweVpGRWNEUXdXQzRlQThuQVhKVEF4LTRodjZxbmdDRFcyclNleFo0cXBPck1vSkJzRkI0YTQwcTUzQ0JLWmtuUnZRb0R3MkIyZmZ5NnZ6dmR6NUJ5QkYtOHA3NUVEekM0SklLdGU5MGJvTjZJa2l3TVQ2ZWlscG0zSmN3NXdnSmZ5eE9qWGI1NXJ6TmFmQlkxd1dmUGtoSUt2RjJraXlURng5cEJTbzJyUFAwUVgwcnNfT0tnejNWbkhtdEhnOGlFUDB1S3E2cUhQa056OVE?oc=5"
+        },
+        {
           "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock - TheStreet",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFwcXFIdlBTZTVUQXNUbExZalREX3Y5bmtlTURUTDhxZ0ZXWGxnMS1vN21Wc20ydURSQzEtdTFlUmVYTE1sd19FQzRiRVVsLXF2ZURQZWpYN2JvRjctM01Pa2otMlpJbmRCN0ZqYVlzMUhBZ0NyVTc3TnlETUFTZEdvblN0QmdRanhvOTAwWDVJYmt6RllmcVkwOTVxU2VTS3dmTkpxRW1LLXZ6YXF5NmlmUTEtQXhP?oc=5"
-        },
-        {
-          "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5"
-        },
-        {
-          "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDFiYlpBdkFjYTJ5UVkzMVhTN2xqZU45MWhzU25vZkM2Zk9CNTh5SXNYdDF1SmpyWVJOUkJIUEIzdWRMekd1Z0lSSms1SWYwY1pTWTg4NGJnY0xPbWN3VWhKZzFMQjd0WHpZTUxlTHRkeDItRlV3SXp3bTUtdDZER1o5aFhXbFM2b25QbFNSOXVxbjZLLTVySg?oc=5"
         }
       ]
     },
@@ -99,12 +99,7 @@
       "weekAgoPrice": 0.23000000417232513,
       "percentChange": -8.7,
       "flagged": true,
-      "news": [
-        {
-          "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5352.KL",

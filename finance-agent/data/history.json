@@ -1,92 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T21:15:40.291135Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Billionaire Bill Ackman Says His Stocks Are the Cheapest Since March 2020. Here Are 3 He's Making the Case For - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbmRJNVVIQzl3Qk95TFVpMl84RUpacUxWMU83X3U3YngzT01qSmFJWmctY3Y0cFJ0LU1fS3VqVk1PTHlJSzFONFg4bWtfd1Z6d2Z5RWxqRm0yZ1dFTFFXM2V6RzVZdXFqY2xLSTlOaHY4OWhMemU3NUFZMk45Uk5odnRNdkR1RHM3OVFUYlhHLVFXMl9NV24tN1VWaHpNUnJ5b0lwdk52MkRLQ3JoRW90ZzItdXBFbHkxTFhkWmlmMmQxOVU0MURGVlhnM1FONkFLM05hQ3RvTmRYRFFPXzV2RXVjUzJ1RExfNEo0WUFnS1ZNZVZJY1VlYUtqMzVTNUhqZE9nek5OMU9ldElBRVgwaU9hQmFNNFIySXZON2VDSXBoQQ?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Cathie Wood\u2019s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbmVqdUNjanZJbXp4N0tPc3pUMERsbWsxT0VKakVXVUdBSnhSeUxpRFl5eUpLVDQzdFlobFU5aHpJaFNZb0k5UEZuRmRQbGJIVGhWR2ZCZW9WN0NqdHFfcVMtV0pJcjhueEFrbTluTlFhMVlGaDFJaWFPcEI0TEVtRzdxSy13ZWV0WDY1eFFHRG9rV245NGpKamFXLXhLM0U5aHVCQV9PU3ZqYXpQcGREZmdzTmJoQ2pnakVyelV6dk9CRlA2UF8yM0xtLTdRVnpGYXBxbThGMWdhNzcxbEtrVTk5dTBuY3QwOHJCWmdibWo3WG5jcXpjeFhHZUlvQ2lFQUtUWDZPdTRFRkFZLTVlc3U5bnZMUTZvVVhrcFVxLXpobGV2cEFZWWVhV1lCeTIzM2NCXzhybkRac25ISUQw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTgzLVFVeHh3QjRkT0NFOXFqZm9nN0l2VkxKMTNuVTJZYkJWdWVMS1hlNlNRdGJCYjU4bm5IektHVjJtOWRJUXRwNWhFdzR6VlJUclBCYlo0NXZvOVpud3ZBMjZZSi12RHM2dkZMMnhmUkVsQWhQZzYzMGpZT2NGUWVfWkcxV0VHSWlMd3dES00zMWVL?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1295.KL",
-        "currentPrice": 4.43,
-        "weekAgoPrice": 4.690000057220459,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.53,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T22:15:49.431508Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2994,6 +2907,70 @@
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T21:15:45.982251Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUGZOamlsQThuUDk2SGRqMVpNYWVrbGxoQXRLTTltc1A4bGs3Z1l5Y3QxOTdWT0V5RGVVUFNjM1hTcGYyOXJMRXBvNV9sc2ttbFJ0amhCNEtQMTRUTnVaVnpidTBYQzFxcC1iaXVQU3JnaVhJMkNTUXl4dExteExrZUVhSEVBYjg4TFRLeC1nY2NzN1E0M1ZsMmIzcURscXlqcW02dlhfV0NScUlKNFFqcWxjVUthN2ZCVlppZ2Ntak1WX3h3TlZjYlk4OFYySTJPNTJSQnBmellZWFJFOVdJcXhUWjJzRGJxcTBRS0ZaOTVzOTBPaVFn?oc=5"
+          },
+          {
+            "title": "Is Adobe Stock a Buy Under $200? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdBUERCZVlkWHZYSThnOG9nV244NEtVYkE4cmlwSC1MdDBpbVZtSDV4aVowOC02WVpsZTRFdDQxbEtWNnNkYktOMUlfbVlwRmduOTdfTXR5WGpsd0ltZThXczB3NExpZVBHbGI3dVRkMHNXMUgxZHhUVzZDdzg3Qld6X012M2RjSUhRLTB3VmVITVFIeVdXYWpCX2c2YmFiby1jN0hqbUtDXzdTQkcxZkxlaGVhQQ?oc=5"
+          },
+          {
+            "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjd5c3F4TEFFMHZMVXhrendxUTNjSXNxUmJKNjZMak1xX0I1ajRFY0Vha09DMjR0ZmotdDBuMmQwQmt3dTVwRkN6alExX0RHMi1jdGdKSjV3M2J5TDJJU29Gelp1UUtxbWtBdmpKLU82Q1RvdHRJQ1NSeHpqaUwxZGpNeG9MNzVLekFFRTg1WHRNcVpsNzhJamd1ZzBfQU5kMWpteW81ME1rN0ZXVmc1ZHVfNEdwOHZ2NW1LUW1fQ19LSldKNWhkVldWbExFX1o1NEdEMUk4dFRkZVMxXzhOTk96ZEx5T2xl?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an \u2018Extended Bear Market\u2019 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0pkaGJxWVhrS0FsaWxxWUNSdGZ4ZjQ0NkF1c19pSS1vNjNYOEpLNGtZd0JYS09CQWc1R0VWS1ozRlhzcFlfYTdtSUZlcHI0OG80UkNEajdmdk1HdURwelpMMTRXM1VXZWNpdWtocndVZ3JOZXk3Q3I5WklHR2FyTkFaRnBtRTZMYkxfVkhXRUdTRm02RW56NHZyakhTX2Nq?oc=5"
+          },
+          {
+            "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market' - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbWZXeHlMYjdZMDYyS2c4cnV3NWFTcWp0cG83Z3VUSHdsbS1KRWItUkFGZl9EcFVIR21Yd1RweVpGRWNEUXdXQzRlQThuQVhKVEF4LTRodjZxbmdDRFcyclNleFo0cXBPck1vSkJzRkI0YTQwcTUzQ0JLWmtuUnZRb0R3MkIyZmZ5NnZ6dmR6NUJ5QkYtOHA3NUVEekM0SklLdGU5MGJvTjZJa2l3TVQ2ZWlscG0zSmN3NXdnSmZ5eE9qWGI1NXJ6TmFmQlkxd1dmUGtoSUt2RjJraXlURng5cEJTbzJyUFAwUVgwcnNfT0tnejNWbkhtdEhnOGlFUDB1S3E2cUhQa056OVE?oc=5"
+          },
+          {
+            "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock - TheStreet",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFwcXFIdlBTZTVUQXNUbExZalREX3Y5bmtlTURUTDhxZ0ZXWGxnMS1vN21Wc20ydURSQzEtdTFlUmVYTE1sd19FQzRiRVVsLXF2ZURQZWpYN2JvRjctM01Pa2otMlpJbmRCN0ZqYVlzMUhBZ0NyVTc3TnlETUFTZEdvblN0QmdRanhvOTAwWDVJYmt6RllmcVkwOTVxU2VTS3dmTkpxRW1LLXZ6YXF5NmlmUTEtQXhP?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2899999618530273,
+        "percentChange": 5.43,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": []
       }
     ]
   }
