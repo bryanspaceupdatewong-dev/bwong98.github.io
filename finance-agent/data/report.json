@@ -1,120 +1,125 @@
 {
-  "generatedAt": "2026-12-16T15:15:34.511388Z",
+  "generatedAt": "2026-12-16T16:15:42.711564Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 422.15,
+      "currentPrice": 419.85,
       "weekAgoPrice": 457.8900146484375,
-      "percentChange": -7.81,
+      "percentChange": -8.31,
       "flagged": true,
       "news": [
         {
+          "title": "Company News for Dec 16, 2026 - Zacks Investment Research",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xaDRUTUtWUUE0dnlTbHF1amUwenotUC1zUlBGcTdCNWRYeVBPY2hPVFRmLTJzWUx2QjkyNml0aHJ1aVVOa3FJbzk3cmJzRllCM0ZFR2k5R3BDVTJTcHpPdWZBRXBjYnFfTUZXVXlOcTRvdXhvS1JhVQ?oc=5"
+        },
+        {
+          "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN1ZEV0VEZ3EtZnBqRENwTDNrWmlXby1sWllGU25Dd0Z5VWtIQ1dhcnNsd0doSnJJTDU1UTZFYUktb19IMDRVMHlqd2NYSjJ5UGJmTE1qdUMza0szeUVFRjdNaFU1LWgyODl2Rl9fQ0NOcHIwUS1COTZfVnlacC00aUxZQ1BFMkFsTTdUYjhua0FjODBEY3lzeUFDSmNEeWw5SmFRUzd2WE5MTnBVUEtUMUFSN1pEREJNU0dRZURkZVBHNVQ0dVg1NDZEWWM2RzluR21TcHNXQmdIMElBVzNYNUdrRUtDZlVXcUMxQ3ZTcjFwYnM?oc=5"
+        },
+        {
           "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030? - 24/7 Wall St.",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFp6N2luRFo0QW1YMGtnUmwzMzZxclEtWEVLRGtrMmk3U1Z4RzZEbE5PbXdZdVpyUDk5RjJMcGJqX2pTTlVGNmdNaFNYUDJsQW15d2RCRWpyVExRRFd3TEtPLXRFeHdTM2JfQklGUTRDRUZSek1Ea191dXM3Zlo0cEloeTdqQXEwSjJjTTFBYzdfQkNwSGhZMjBFYTJKaTE4d3R6d3JuRFh5eGVwUV81VmFyYmJrMG9hQklHQQ?oc=5"
-        },
-        {
-          "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here\u2019s Why Some Analysts Are Wary - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQlBURl9La3kyTW4yWFYxZ3pvM1pwcnlTcDhsNEVzaDVUVXVrWWJQMUxja0pFMGpMTHpzdWJ4WFJHOURVOHRhdUl3dWpZQkRHMnZycnZNWWRYcld1NUVaeXpSZU8wQWpoZl9DbWhNUUY5R0w4RnZfY1NzdWs0VDNxcDJBNTBEcm40eFpTc0NFMTB6ek1KVGI3WWMxaXJsVEpOOFQzVzRzZVlsYmJQdzQ4Q1ZEY0gybTVkcmg2WU1hVzl0eDI1MGdFNXdLdWtOOFkzRHNFNlY1Rm9UbHZHNF9IcTNWZzFyMzVmRExZQU5jM3FZUnBNVUlzZjBscjNqdTBSM0QzeGpLU2RJWDVKUklsTXRSQ3Rubjk3?oc=5"
-        },
-        {
-          "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 121.4,
+      "currentPrice": 118.8,
       "weekAgoPrice": 132.82000732421875,
-      "percentChange": -8.6,
+      "percentChange": -10.56,
       "flagged": true,
       "news": [
         {
-          "title": "Jensen Huang Couldn't Save Nvidia's Stock in 2026. Here's What Could in 2027. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPalBtUDV4dEpvWUwxRk5hR2VaVENPZUVxbExod1FsX3NBSi1PNzlOYXVQRVUtcDR5dFFlN0tKdm1LcDQ1Sl83elJRdUJaSHVubmxXSXB6ODBNSXUzMTNtQ0V0NTg3eFVUbkRRUEpxeVJqSldhS3BMYUpvNGVKemw0RXNxLS11T1NWX2xwT1VUWDVJMjUtUU5BNHk3WFhZXy0yajZQYk5tZlFnRTd0Q2o4NmVRUzRnNU9oOXNvMVMtQUpobG1kUGR1UUo1RmJNRTNja0V0a1lwc2tWYWNPT19xOEd0WlpfMmRWUFpWZzhPbXY0LXUy?oc=5"
+          "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5"
         },
         {
-          "title": "Here's How Much $1,000 Invested In NVIDIA 10 Years Ago Would Be Worth Today - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTjN1NEUzZ00wenNoRFhyTG5LSmh1MkhoT3N0WUdmRWozTHZMX29CRTh5RjhGdjhQdkE0VjJPS1RKaWhsQ3QydjhuRnhWZXBTZXRVTVRDQ3RZc0dQQmJmR3hwbF9qNHJwcFZ2SDFlRVZ3MXR0LVVyWlhjdkVZTDdOV19CamJ5ZGltcV84eFBIRGQta0luNGhEQW9IMUdaUWdVOTcyOFhjT1ZULTJ0N0w4Q3pOaTY0MHRn?oc=5"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as tech leads shaky recovery, Nvidia stock rebounds - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5"
         },
         {
-          "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5"
+          "title": "Nvidia Stock Bounces Back\u2014But Huang\u2019s Battle for Survival Isn\u2019t Over - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.36,
-      "weekAgoPrice": 4.53000020980835,
-      "percentChange": -3.75,
+      "weekAgoPrice": 4.559999942779541,
+      "percentChange": -4.39,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.15,
-      "weekAgoPrice": 7.159999847412109,
-      "percentChange": -0.14,
+      "weekAgoPrice": 7.230000019073486,
+      "percentChange": -1.11,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.12,
-      "weekAgoPrice": 1.090000033378601,
-      "percentChange": 2.75,
+      "weekAgoPrice": 1.100000023841858,
+      "percentChange": 1.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.36,
-      "weekAgoPrice": 1.2699999809265137,
-      "percentChange": 7.09,
+      "weekAgoPrice": 1.2899999618530273,
+      "percentChange": 5.43,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "5271.KL",
       "currentPrice": 1.42,
-      "weekAgoPrice": 1.4299999475479126,
-      "percentChange": -0.7,
+      "weekAgoPrice": 1.4199999570846558,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
       "currentPrice": 1.03,
-      "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.0399999618530273,
+      "percentChange": -0.96,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.2199999988079071,
-      "percentChange": -4.55,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 0.23000000417232513,
+      "percentChange": -8.7,
+      "flagged": true,
+      "news": [
+        {
+          "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.21,
-      "weekAgoPrice": 1.25,
-      "percentChange": -3.2,
+      "weekAgoPrice": 1.2400000095367432,
+      "percentChange": -2.42,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
       "currentPrice": 0.73,
-      "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 7.35,
-      "flagged": true,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": 4.29,
+      "flagged": false,
       "news": []
     }
   ],
