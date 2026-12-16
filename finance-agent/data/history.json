@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T14:15:38.049843Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Forecast: Can NVDA Recover After Losing 8% in a Single Week? - Coinpaper",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTJ1ZEYzQWlfV1ZNNjgzbGhndnZYWFBTc2t5Ukp5amtfWjJZMHlYNjhSN3JhTnkxWXF4Y1BMdUNvQjNMenpyaGt5YTRLbGlNNlVfN0lnN2d1WjRLbDBfc1ZCWlFZT0JLWGRRcFk1bnFMRFIyS08yOUNORXplRGRHUzFwdi1TdmdQSXcwRHQzTW5FdGJjdHhnUU90YXpUTk0?oc=5"
-          },
-          {
-            "title": "Nvidia Stock\u2019s Next Big Catalyst Is in Washington, Not Wall Street - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5"
-          },
-          {
-            "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T15:15:44.179436Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2827,6 +2792,70 @@
           {
             "title": "NVDA: President Trump Calls Jensen Huang 10 Years Ahead of Rivals - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZLVzRQTkdrUHduS2FEb3FaUWpYeS1YbUtwTVFGamlGMVZvZ1pEaXc4am4xeFNIektyTk1UV1VzcjM2LVRQbWlXSzlMVXkyTjM3XzVkQnNMQlZuVFdPWF9pQTMzX05USWJVeVNHZVo4NlU1X1RjaFZCV3dqa3NMc3JqOW90bktjVVRYNFJvZnEwUmlqelBnSTRB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 7.09,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.73,
+        "weekAgoPrice": 0.6800000071525574,
+        "percentChange": 7.35,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T14:15:55.964804Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 476.8800048828125,
+        "percentChange": -11.45,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here\u2019s Why Some Analysts Are Wary - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQlBURl9La3kyTW4yWFYxZ3pvM1pwcnlTcDhsNEVzaDVUVXVrWWJQMUxja0pFMGpMTHpzdWJ4WFJHOURVOHRhdUl3dWpZQkRHMnZycnZNWWRYcld1NUVaeXpSZU8wQWpoZl9DbWhNUUY5R0w4RnZfY1NzdWs0VDNxcDJBNTBEcm40eFpTc0NFMTB6ek1KVGI3WWMxaXJsVEpOOFQzVzRzZVlsYmJQdzQ4Q1ZEY0gybTVkcmg2WU1hVzl0eDI1MGdFNXdLdWtOOFkzRHNFNlY1Rm9UbHZHNF9IcTNWZzFyMzVmRExZQU5jM3FZUnBNVUlzZjBscjNqdTBSM0QzeGpLU2RJWDVKUklsTXRSQ3Rubjk3?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5"
+          },
+          {
+            "title": "AI Stocks Have Plunged. Did the AI Bubble Already Pop? Here's What It Means for Investors. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONXVOQmFBY28xMXJ6UVRqMHFCYnhZNUNxNVE2dGxHWkplNWVFNzZoMU1KUWlDdkJ4MHVvNVpkcjlRMmZWaldBYldidjFmVXhqeVdGTkVlS0l6Rm95YVNjd2x1ZUVVRFhHOWl6Zk9ESzJpc0JyY2ZSZVJuYVN5UWZTNG9KSHBBNVF5LU1pamYyS1h1WHZaQUxMb0UtZElrUUFVM253eExKcU91bF9RWmc1RTlSUmRHckU2ak9PUTlycEtsS01fVXRHa3ZKV0JUQTVCdFFIT3hGNUU4Y1I2RWFBMExOOHFZZlozN2dvZS1IU0pUbU1Sam9zNURwbEQ1R3N2?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 129.86000061035156,
+        "percentChange": -8.19,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzdfNTZDUzFaZkQ4aGhhZEpSaFRBcHBxRmNQWTF6c2JoVUx2eXAxQ3QwejZIdlUtSVpGc000b2V2VUc4TW1sOTJwa0pYVjJsQUFELW90RDVoSnhURjBHazBlTWVPNWw1Rkg5bTliYldNWTVZWWdVUDVESUdwdmE2UHJEbVlEc09pWnJNR1doRzZ6anpxUlVfeWwtN0pVcFRzQ1p2a21fQUNGZw?oc=5"
+          },
+          {
+            "title": "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5"
           }
         ]
       },

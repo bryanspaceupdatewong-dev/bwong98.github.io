@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-16T13:15:41.309969Z",
+  "generatedAt": "2026-12-16T14:15:55.964804Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 422.28,
-      "weekAgoPrice": 458.57000732421875,
-      "percentChange": -7.91,
+      "weekAgoPrice": 476.8800048828125,
+      "percentChange": -11.45,
       "flagged": true,
       "news": [
         {
-          "title": "Strategy\u2019s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ2ptcVJXNjZlZjkwWHY3Q3p3OGQzSWl2TmFpUFlNYnNrWm80Y3l3aWVvekdlLTB1dzZmUWt4UUtWTVFEVlpQdnJ5UzNNZkhCME14Vmt3UE9KQm5DMF9Gb2NjbVA5SFpfUE1Rc1dlOXVsVHRaY05kWGs3MnVOT0ozRTVmVlZkQ21oQ2xhWkhiTl9QczV3MHVkTjBvLU5lQVNFa1ByZ21xNzJhaGN4WWh5MWh0VHlxTktoN0lhVzhRMlZTUktQeTU0alNVSnlwZmFSVjBpdTEya3lXWHd0M05wdm0yZWpLSzFoMm1LVzExdkk?oc=5"
+          "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here\u2019s Why Some Analysts Are Wary - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQlBURl9La3kyTW4yWFYxZ3pvM1pwcnlTcDhsNEVzaDVUVXVrWWJQMUxja0pFMGpMTHpzdWJ4WFJHOURVOHRhdUl3dWpZQkRHMnZycnZNWWRYcld1NUVaeXpSZU8wQWpoZl9DbWhNUUY5R0w4RnZfY1NzdWs0VDNxcDJBNTBEcm40eFpTc0NFMTB6ek1KVGI3WWMxaXJsVEpOOFQzVzRzZVlsYmJQdzQ4Q1ZEY0gybTVkcmg2WU1hVzl0eDI1MGdFNXdLdWtOOFkzRHNFNlY1Rm9UbHZHNF9IcTNWZzFyMzVmRExZQU5jM3FZUnBNVUlzZjBscjNqdTBSM0QzeGpLU2RJWDVKUklsTXRSQ3Rubjk3?oc=5"
         },
         {
-          "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjZacnFIVFh0MzB1dUg0SW4zSWhuZk9JWjVBZGQ3bU1qUTVGbkluWnp1NGkyc2EzTWliU01abmVEQ3NGUUlhYTJ0Q1NoRXFrUVBzNVNkX3pKLWprdndXRjlsaFRrZEsyY3d6Y1JMam90SHVDZEtJZXZPOXcxZWRtNkF2UlYwOWxMa0JNc2s2b0huMGYyVDA4a2ZYcWo3dl9qNDk3N2V0ZXVmWC1nX2xReWRteWdnU19PaTA4ZVpfUURneTduVFNwMGRxdDRyYWpIRmhkWVd4T19YeDJmT0QtTHE0OE85UmM3UkRSSFhB?oc=5"
+          "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5"
         },
         {
-          "title": "Microsoft Stock At $422: Can Your Money Wait Years? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEg0NHlhSERTYVJSLVE5V19BZnFmR0RTaXZXRGFoTHB3aHQ4azNtVHkyQnZUVXZlTVZ5VzBILUJIWlhPX2l4cXlPWGE1cGE0RFVyZnVRSFVnRnR3QTB4dDNxRmpUbHZtNDdHUEtpWEtXYWhfalZVV1ppUVVMM1hsbzdtSXlwRkRIeFR4cWsxcEk4czdheXJGOF9jbm1jU0g5MzZwUHRuY1JOS3Y3d3c?oc=5"
+          "title": "AI Stocks Have Plunged. Did the AI Bubble Already Pop? Here's What It Means for Investors. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONXVOQmFBY28xMXJ6UVRqMHFCYnhZNUNxNVE2dGxHWkplNWVFNzZoMU1KUWlDdkJ4MHVvNVpkcjlRMmZWaldBYldidjFmVXhqeVdGTkVlS0l6Rm95YVNjd2x1ZUVVRFhHOWl6Zk9ESzJpc0JyY2ZSZVJuYVN5UWZTNG9KSHBBNVF5LU1pamYyS1h1WHZaQUxMb0UtZElrUUFVM253eExKcU91bF9RWmc1RTlSUmRHckU2ak9PUTlycEtsS01fVXRHa3ZKV0JUQTVCdFFIT3hGNUU4Y1I2RWFBMExOOHFZZlozN2dvZS1IU0pUbU1Sam9zNURwbEQ1R3N2?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
       "currentPrice": 119.22,
-      "weekAgoPrice": 130.8699951171875,
-      "percentChange": -8.9,
+      "weekAgoPrice": 129.86000061035156,
+      "percentChange": -8.19,
       "flagged": true,
       "news": [
         {
-          "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk1vZmJNNWVtYVBhc0JWTC1raENteDBKc2pvWXIzN2xreTBTMHhPOEY1TWZHNFBxZDJsZU1YVWpuckJBTV9MdnViSUVyM3d6amM3MjRBSC1SNW03amZqaDJrYTBweVRjU3JFcG5sNlk1dmdQbzNkYzRUMlZueURlVDdXWUNBN2R5NXhXby13TkRrSGdxUG1yekp2aHpGS2lSTlpn?oc=5"
+          "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5"
         },
         {
-          "title": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? - Coinpedia",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1VTd3dxd3ZWMUNjZFNuT1I5N0NZY3NTZW0xVlRMa25wS1BGb29ydW9vWUloT0RYT2JRd2I0eDNjdVItVm9Pajg2b1dqWmstRzBZdGd0RzM5YTk3Zm9XSWE5RDRrUW8wOXZhb2FINVBVNnBRcnk0QkN2MzhtZWxYZkZsOU45d9IBiwFBVV95cUxQWFJKbTM5RGRXemxjRHdxUzFMbm55WVh1M3daSFZSZWxVREsyQThiVDZsbG82Y3J6RDZfOFFjV3lwczRzeUlJRnZkQlF6bUQtMklwVEZoSUVTdmdlWkl1V1IxU0F1QVNlWFNhSmJLOW5FaTFjVVl0RTZydHliZU5lN1ZJcHpYcjFjLXpj?oc=5"
+          "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzdfNTZDUzFaZkQ4aGhhZEpSaFRBcHBxRmNQWTF6c2JoVUx2eXAxQ3QwejZIdlUtSVpGc000b2V2VUc4TW1sOTJwa0pYVjJsQUFELW90RDVoSnhURjBHazBlTWVPNWw1Rkg5bTliYldNWTVZWWdVUDVESUdwdmE2UHJEbVlEc09pWnJNR1doRzZ6anpxUlVfeWwtN0pVcFRzQ1p2a21fQUNGZw?oc=5"
         },
         {
-          "title": "NVDA: President Trump Calls Jensen Huang 10 Years Ahead of Rivals - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZLVzRQTkdrUHduS2FEb3FaUWpYeS1YbUtwTVFGamlGMVZvZ1pEaXc4am4xeFNIektyTk1UV1VzcjM2LVRQbWlXSzlMVXkyTjM3XzVkQnNMQlZuVFdPWF9pQTMzX05USWJVeVNHZVo4NlU1X1RjaFZCV3dqa3NMc3JqOW90bktjVVRYNFJvZnEwUmlqelBnSTRB?oc=5"
+          "title": "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5"
         }
       ]
     },
