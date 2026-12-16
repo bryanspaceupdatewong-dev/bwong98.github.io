@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T09:15:44.549728Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Paid $7.13B for Mellanox; in NVDA Stock, $122B Now - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjItT2dtWVUtZ1pYWXJNWGtPM3NDaUc4VU05N2l0UkhYMnF6anlDQ0E0ZldDMk9ValI3cEdlR3JPT281UmVqWU04SHROc0xxM2NfTzdlb3o3MFc4TjhNNmx6M0h5MWVSLUREV2g5c18xaDlCN2R0WGxFSjVldjlSeDBmTlNlMlpV?oc=5"
-          },
-          {
-            "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5"
-          },
-          {
-            "title": "NVDA, MSFT, ORCL: Fed\u2019s Kashkari Dismisses \u201cAI Bubble\u201d Fears. Which AI Stock Has the Most Upside? - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJLVENDUF9RRVp5NmhZa0oxWU1yOXpiVTJaVmFmM3g3S19DaEttVzVvSHMyYUY5U0piNE1PZnUwSFJTWWRVeTA2blo0NkhITmJQTmlNVUZJeHNMa2NvUjBtc0Z2WnpwbEhqSkVYNi1EX25Ib3lMd2MwdE5aNlpsbzBpb1NUd3JhVHFuM2FoQ3BSOEpCdS1sNmFBdFZ3R1ZDX1ZqM183VUFnZThfY0ZGa0xyTDBiWDEwMS1N?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T10:15:47.565527Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2698,6 +2663,70 @@
         "currentPrice": 0.72,
         "weekAgoPrice": 0.6800000071525574,
         "percentChange": 5.88,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T09:15:45.292718Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -7.91,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWkhSNHJjYTZzQ21kdXp6ejBVS3JTY3RxckJMRmp6MEVoaTdPUEIwUzhESHY4ZmdIWkRJQUdhMzB5TkhHWW5LbjlVUUU2bFJPdmtMZXV1MVJEZmwzNVdlQnZpXy1uQURyRnhTd0x6NGNjU0RrN3BNVm1LX0NJSlpIUzZtVU5yU0ZUZVk5cS14RzF5ZjFGQmpfV3dicEhxTkwydFU4eUtjV01pY3cxbGdBYURjc3dyMllVUVFxTHpWZlFaV0tfSmxpdEJPeC1mVm5XZHVXZFpVeENKWXVzNXhLVXNnV3lDN0hMa2FQbUpOTnhjXzY2LTV0QmFpc1Y?oc=5"
+          },
+          {
+            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG1WMnZJdVFpSTB2WlplaWNRY0pXenAtdFdjR0kzNmFuUXJyTmdocGpVY3VWNldoY0M5ZExLQlNUdGRmMDg4WlNnRlRnUWMzLU9fdVk5MkgzZE54aDlhMmhlYWZaa3R0S1h1NWNGdEZzcmd2bEplek1rWEs3eFFwbnVEZk9vdUd6dURMZ05QMmFPQQ?oc=5"
+          },
+          {
+            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHM0NnJmdGZIZlpiREtVeWlBSkoxQWd1eDBsdUI2RkxOQmlMRTVpcndVRjdEZ2wxNGdkX2lfYTVteGRkOVMwaHhRR2lDa21aZUhYemQxOEVrczdkWmhTcFB6eVJKZmlGMGpEOTZoSjJMaGw0Sk9Mdk1WaExNU3VaSFk5RzhTV0IwOVlrTUx0a2djMkZ0MERUTDVtZGhTcGhvX3dlVE1wNHhCTTNZclpTcHQ2MEVRdk5GOTd1bmR2LU45S0lPSmJmS0ZPNW1uRTVuSmFYbmRSbkJVQy0tOXk5TXk0cUVPMU9lbVZrM2lTNEtsT09uSHZwQVdURFl2OEJYM2tUTA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -8.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Where Will Nvidia Stock Be in 3 Years? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndpeURHU3FoMm9ZUmN2ZkN4OWtESDJjczRBYXdnVUFGOE9rRmRWZ1hPblRaVHhlMkdPcWhtb0JWSmFXdkhQUVhmN1c5dUd3ZDdGUkpwS0lqQjNLbk8xWG1tSmtRVUNybEV0NzM2cFVRdFdRdnhPbWYxQzRhWnQ3TFBYTi1RNkE?oc=5"
+          },
+          {
+            "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlE3aGRRYU1tWEdqSFdkUml3NnJTNGk0S0c0VnJTZjZXb3pyd2I3RmJnbzVvWmJubldqUm9WT09IRkJnalZRLXlXOWVmS3JLUVFXNzN4bFBwSVdkdkFwMllsUmtuUERNYUxrSHd0Y214aGNLU3o3NXJpSzhlQno1ZWN5YlFqZzJOY1RUZDAwYw?oc=5"
+          },
+          {
+            "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1UzNFVCek02a2VqNGdHWWdDYkpQRms2SjJIRzYzdWN3T0RHQUk1aFNTZlRhTmhrY3RNM2ZtdkZNcU1qTXBiQjRMN18xbG5FcWlha3FqY3JpVGt1dlE4V1FRM0U0T3NLY2haSDNpS3dtVWdqS3BiWERlMGMtMGFiTGJpTjlGQ0o0eG1EM2xHTE5xY0JrTmVzRkctQWVwZUFlZURoVVU4QlhjbjVmWDI4anc0bG01dG9MeENQMUdWRFVzUFJocEZF?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 7.09,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.73,
+        "weekAgoPrice": 0.6800000071525574,
+        "percentChange": 7.35,
         "flagged": true,
         "news": []
       }
