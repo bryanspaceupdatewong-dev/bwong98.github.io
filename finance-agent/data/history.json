@@ -1,19 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T15:15:44.179436Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T16:09:02.387811Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2856,6 +2842,70 @@
           {
             "title": "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch - The Economic Times",
             "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 7.09,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.73,
+        "weekAgoPrice": 0.6800000071525574,
+        "percentChange": 7.35,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T15:15:34.511388Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.15,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.81,
+        "flagged": true,
+        "news": [
+          {
+            "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFp6N2luRFo0QW1YMGtnUmwzMzZxclEtWEVLRGtrMmk3U1Z4RzZEbE5PbXdZdVpyUDk5RjJMcGJqX2pTTlVGNmdNaFNYUDJsQW15d2RCRWpyVExRRFd3TEtPLXRFeHdTM2JfQklGUTRDRUZSek1Ea191dXM3Zlo0cEloeTdqQXEwSjJjTTFBYzdfQkNwSGhZMjBFYTJKaTE4d3R6d3JuRFh5eGVwUV81VmFyYmJrMG9hQklHQQ?oc=5"
+          },
+          {
+            "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here\u2019s Why Some Analysts Are Wary - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQlBURl9La3kyTW4yWFYxZ3pvM1pwcnlTcDhsNEVzaDVUVXVrWWJQMUxja0pFMGpMTHpzdWJ4WFJHOURVOHRhdUl3dWpZQkRHMnZycnZNWWRYcld1NUVaeXpSZU8wQWpoZl9DbWhNUUY5R0w4RnZfY1NzdWs0VDNxcDJBNTBEcm40eFpTc0NFMTB6ek1KVGI3WWMxaXJsVEpOOFQzVzRzZVlsYmJQdzQ4Q1ZEY0gybTVkcmg2WU1hVzl0eDI1MGdFNXdLdWtOOFkzRHNFNlY1Rm9UbHZHNF9IcTNWZzFyMzVmRExZQU5jM3FZUnBNVUlzZjBscjNqdTBSM0QzeGpLU2RJWDVKUklsTXRSQ3Rubjk3?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 121.4,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -8.6,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Jensen Huang Couldn't Save Nvidia's Stock in 2026. Here's What Could in 2027. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPalBtUDV4dEpvWUwxRk5hR2VaVENPZUVxbExod1FsX3NBSi1PNzlOYXVQRVUtcDR5dFFlN0tKdm1LcDQ1Sl83elJRdUJaSHVubmxXSXB6ODBNSXUzMTNtQ0V0NTg3eFVUbkRRUEpxeVJqSldhS3BMYUpvNGVKemw0RXNxLS11T1NWX2xwT1VUWDVJMjUtUU5BNHk3WFhZXy0yajZQYk5tZlFnRTd0Q2o4NmVRUzRnNU9oOXNvMVMtQUpobG1kUGR1UUo1RmJNRTNja0V0a1lwc2tWYWNPT19xOEd0WlpfMmRWUFpWZzhPbXY0LXUy?oc=5"
+          },
+          {
+            "title": "Here's How Much $1,000 Invested In NVIDIA 10 Years Ago Would Be Worth Today - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTjN1NEUzZ00wenNoRFhyTG5LSmh1MkhoT3N0WUdmRWozTHZMX29CRTh5RjhGdjhQdkE0VjJPS1RKaWhsQ3QydjhuRnhWZXBTZXRVTVRDQ3RZc0dQQmJmR3hwbF9qNHJwcFZ2SDFlRVZ3MXR0LVVyWlhjdkVZTDdOV19CamJ5ZGltcV84eFBIRGQta0luNGhEQW9IMUdaUWdVOTcyOFhjT1ZULTJ0N0w4Q3pOaTY0MHRn?oc=5"
+          },
+          {
+            "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5"
           }
         ]
       },
