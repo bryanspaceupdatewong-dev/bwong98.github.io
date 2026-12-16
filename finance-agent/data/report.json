@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:15:39.554055Z",
+  "generatedAt": "2026-12-16T13:15:41.309969Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Strategy\u2019s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ2ptcVJXNjZlZjkwWHY3Q3p3OGQzSWl2TmFpUFlNYnNrWm80Y3l3aWVvekdlLTB1dzZmUWt4UUtWTVFEVlpQdnJ5UzNNZkhCME14Vmt3UE9KQm5DMF9Gb2NjbVA5SFpfUE1Rc1dlOXVsVHRaY05kWGs3MnVOT0ozRTVmVlZkQ21oQ2xhWkhiTl9QczV3MHVkTjBvLU5lQVNFa1ByZ21xNzJhaGN4WWh5MWh0VHlxTktoN0lhVzhRMlZTUktQeTU0alNVSnlwZmFSVjBpdTEya3lXWHd0M05wdm0yZWpLSzFoMm1LVzExdkk?oc=5"
+        },
+        {
+          "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjZacnFIVFh0MzB1dUg0SW4zSWhuZk9JWjVBZGQ3bU1qUTVGbkluWnp1NGkyc2EzTWliU01abmVEQ3NGUUlhYTJ0Q1NoRXFrUVBzNVNkX3pKLWprdndXRjlsaFRrZEsyY3d6Y1JMam90SHVDZEtJZXZPOXcxZWRtNkF2UlYwOWxMa0JNc2s2b0huMGYyVDA4a2ZYcWo3dl9qNDk3N2V0ZXVmWC1nX2xReWRteWdnU19PaTA4ZVpfUURneTduVFNwMGRxdDRyYWpIRmhkWVd4T19YeDJmT0QtTHE0OE85UmM3UkRSSFhB?oc=5"
+        },
+        {
           "title": "Microsoft Stock At $422: Can Your Money Wait Years? - Trefis",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEg0NHlhSERTYVJSLVE5V19BZnFmR0RTaXZXRGFoTHB3aHQ4azNtVHkyQnZUVXZlTVZ5VzBILUJIWlhPX2l4cXlPWGE1cGE0RFVyZnVRSFVnRnR3QTB4dDNxRmpUbHZtNDdHUEtpWEtXYWhfalZVV1ppUVVMM1hsbzdtSXlwRkRIeFR4cWsxcEk4czdheXJGOF9jbm1jU0g5MzZwUHRuY1JOS3Y3d3c?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWkhSNHJjYTZzQ21kdXp6ejBVS3JTY3RxckJMRmp6MEVoaTdPUEIwUzhESHY4ZmdIWkRJQUdhMzB5TkhHWW5LbjlVUUU2bFJPdmtMZXV1MVJEZmwzNVdlQnZpXy1uQURyRnhTd0x6NGNjU0RrN3BNVm1LX0NJSlpIUzZtVU5yU0ZUZVk5cS14RzF5ZjFGQmpfV3dicEhxTkwydFU4eUtjV01pY3cxbGdBYURjc3dyMllVUVFxTHpWZlFaV0tfSmxpdEJPeC1mVm5XZHVXZFpVeENKWXVzNXhLVXNnV3lDN0hMa2FQbUpOTnhjXzY2LTV0QmFpc1Y?oc=5"
-        },
-        {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG1WMnZJdVFpSTB2WlplaWNRY0pXenAtdFdjR0kzNmFuUXJyTmdocGpVY3VWNldoY0M5ZExLQlNUdGRmMDg4WlNnRlRnUWMzLU9fdVk5MkgzZE54aDlhMmhlYWZaa3R0S1h1NWNGdEZzcmd2bEplek1rWEs3eFFwbnVEZk9vdUd6dURMZ05QMmFPQQ?oc=5"
         }
       ]
     },
@@ -32,12 +32,12 @@
       "flagged": true,
       "news": [
         {
-          "title": "UBS delivers telling verdict to Nvidia stock investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmhhUk00Q1p2bFNjV3JXXzlVa3Q3MzJ3dUlkTHl6VEhtQmNqXzZOckpMT0dzYzV4QlFINmdzWHBqQVY1dFc1cm9hQk9MUDVrOUhhdnNnMWlEbVhORk9kQS0ybVF6U2Y3eEVxMElHQ3p2clp0S0pwaDhHdmhRdGtScnN0c0U2ZDV2NTlHSnYzMnBwQ1JrdnB4cmJIUFBCQlpkM0E?oc=5"
-        },
-        {
           "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk1vZmJNNWVtYVBhc0JWTC1raENteDBKc2pvWXIzN2xreTBTMHhPOEY1TWZHNFBxZDJsZU1YVWpuckJBTV9MdnViSUVyM3d6amM3MjRBSC1SNW03amZqaDJrYTBweVRjU3JFcG5sNlk1dmdQbzNkYzRUMlZueURlVDdXWUNBN2R5NXhXby13TkRrSGdxUG1yekp2aHpGS2lSTlpn?oc=5"
+        },
+        {
+          "title": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? - Coinpedia",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1VTd3dxd3ZWMUNjZFNuT1I5N0NZY3NTZW0xVlRMa25wS1BGb29ydW9vWUloT0RYT2JRd2I0eDNjdVItVm9Pajg2b1dqWmstRzBZdGd0RzM5YTk3Zm9XSWE5RDRrUW8wOXZhb2FINVBVNnBRcnk0QkN2MzhtZWxYZkZsOU45d9IBiwFBVV95cUxQWFJKbTM5RGRXemxjRHdxUzFMbm55WVh1M3daSFZSZWxVREsyQThiVDZsbG82Y3J6RDZfOFFjV3lwczRzeUlJRnZkQlF6bUQtMklwVEZoSUVTdmdlWkl1V1IxU0F1QVNlWFNhSmJLOW5FaTFjVVl0RTZydHliZU5lN1ZJcHpYcjFjLXpj?oc=5"
         },
         {
           "title": "NVDA: President Trump Calls Jensen Huang 10 Years Ahead of Rivals - Yahoo Finance",
