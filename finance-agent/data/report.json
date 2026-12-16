@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:15:47.823881Z",
+  "generatedAt": "2026-12-16T08:15:49.529571Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,7 +9,20 @@
       "weekAgoPrice": 458.57000732421875,
       "percentChange": -7.91,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG1WMnZJdVFpSTB2WlplaWNRY0pXenAtdFdjR0kzNmFuUXJyTmdocGpVY3VWNldoY0M5ZExLQlNUdGRmMDg4WlNnRlRnUWMzLU9fdVk5MkgzZE54aDlhMmhlYWZaa3R0S1h1NWNGdEZzcmd2bEplek1rWEs3eFFwbnVEZk9vdUd6dURMZ05QMmFPQQ?oc=5"
+        },
+        {
+          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHM0NnJmdGZIZlpiREtVeWlBSkoxQWd1eDBsdUI2RkxOQmlMRTVpcndVRjdEZ2wxNGdkX2lfYTVteGRkOVMwaHhRR2lDa21aZUhYemQxOEVrczdkWmhTcFB6eVJKZmlGMGpEOTZoSjJMaGw0Sk9Mdk1WaExNU3VaSFk5RzhTV0IwOVlrTUx0a2djMkZ0MERUTDVtZGhTcGhvX3dlVE1wNHhCTTNZclpTcHQ2MEVRdk5GOTd1bmR2LU45S0lPSmJmS0ZPNW1uRTVuSmFYbmRSbkJVQy0tOXk5TXk0cUVPMU9lbVZrM2lTNEtsT09uSHZwQVdURFl2OEJYM2tUTA?oc=5"
+        },
+        {
+          "title": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdXhYXzZnOFhyWlRPY0Q2NExNN00xZ2dPUGJMdm82UVlUY2tTc3ZnSWo2blczRWNwYkh2MGlMSzNuZGw1eDVSbVdzVC13aHFrTUVxZXNoVTdYcW8xcnVZYjBOWTlZZDR4N3p1SHV3OXJQX3NKMFc4T0NucUxzdjhPazEyMEtHaWQzaVV2UXVHZVM1QmRvczhodzJGYUVPUzlMUGROaFJERFMwZmZpMjM0MWZXVjUzenhrc0HSAb8BQVVfeXFMT1dtUk54enVfTThWX2FKemxOS3NqN2g5TmdHc19vdlc1QzY5MjM2M2JTSkVEbGFFYVcyY2ljQUxGOUtqSjRzdE5UWU1yMkEzS1FTR2Nfc05va0RPVXU0WVNySEhPRkthZmJMY0lsUDhzdlVHWXQ3cEphSFBUMzJnN3BnQnA4MUtBUlM3MXZuTWRZWjB5N09wOW11OXI0djctQUdOT3YxS3RtQlBGODRQYUNtWVlUNkdfYUdmQ0tYZ2s?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
@@ -17,13 +30,26 @@
       "weekAgoPrice": 130.8699951171875,
       "percentChange": -8.9,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Where Will Nvidia Stock Be in 3 Years? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndpeURHU3FoMm9ZUmN2ZkN4OWtESDJjczRBYXdnVUFGOE9rRmRWZ1hPblRaVHhlMkdPcWhtb0JWSmFXdkhQUVhmN1c5dUd3ZDdGUkpwS0lqQjNLbk8xWG1tSmtRVUNybEV0NzM2cFVRdFdRdnhPbWYxQzRhWnQ3TFBYTi1RNkE?oc=5"
+        },
+        {
+          "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1UzNFVCek02a2VqNGdHWWdDYkpQRms2SjJIRzYzdWN3T0RHQUk1aFNTZlRhTmhrY3RNM2ZtdkZNcU1qTXBiQjRMN18xbG5FcWlha3FqY3JpVGt1dlE4V1FRM0U0T3NLY2haSDNpS3dtVWdqS3BiWERlMGMtMGFiTGJpTjlGQ0o0eG1EM2xHTE5xY0JrTmVzRkctQWVwZUFlZURoVVU4QlhjbjVmWDI4anc0bG01dG9MeENQMUdWRFVzUFJocEZF?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZrZE1IRXZQM0dxbFI5ZVMzQ1BfMEUyTXZXMnVLLVNlNmVnaWNqQjNQMmxqZ0VSWUlIV1kxQlRmaFpLekllSzVxTV9NazlRNmdWRGRQWlRWR0xRRTJmWG5SdUZUOG9WWXM5aXFxS0tpeDF2TXQwQWlHcmFHNzZYZ29MVzlRaDE3Rk9XT1N3cW9Wa1pXVjExWENOcWw?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.37,
+      "currentPrice": 4.36,
       "weekAgoPrice": 4.53000020980835,
-      "percentChange": -3.53,
+      "percentChange": -3.75,
       "flagged": false,
       "news": []
     },
@@ -45,25 +71,25 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.37,
+      "currentPrice": 1.38,
       "weekAgoPrice": 1.2699999809265137,
-      "percentChange": 7.87,
+      "percentChange": 8.66,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.43,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4299999475479126,
-      "percentChange": 0.0,
+      "percentChange": -0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 0.0,
+      "percentChange": 0.97,
       "flagged": false,
       "news": []
     },
@@ -77,17 +103,17 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.21,
+      "currentPrice": 1.2,
       "weekAgoPrice": 1.25,
-      "percentChange": -3.2,
+      "percentChange": -4.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.73,
+      "currentPrice": 0.72,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 7.35,
+      "percentChange": 5.88,
       "flagged": true,
       "news": []
     }
