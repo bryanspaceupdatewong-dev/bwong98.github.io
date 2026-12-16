@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T12:15:52.697456Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Paid $21.2B for 10 Deals; in NVDA Stock, $451B Now - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTkVlUW43ZklYNUdzNVc5UlE0S2o0aThtM1ZRbU5zOXN5cFRmVkJFUWhaanQ0MlBVX012cnE0RUw0Wk1obnk5YWs2ZkJzTklsalZZa1FDYlk1bi1yZ0pXdHpVT05UYW5nOERtanFaMTRmVkJfWXJuQjBHRmZUdVVnNUNGeXdmNmcx?oc=5"
-          },
-          {
-            "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia) - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTGVWZXB0cGk0bENHb1UwVjV3NjFDSFRwaGd2YU5rYV94cTByQ3QydTV0SkdZeVoydzJ2UGNSbzZlRnRTWGxmSzk5M0NFNHVBVHU2X1VnSmxSaGdjQU5mSjNHY3ZING16Sk9WcHFNVmVSQlI5cE5OU2Q1NGREUU42cE1CU3NzQ3hiX3l1R09HdVVmRkpUcFQ4bXhuLXpNa3FvX1NZdE5KNXp2azNDNDVZYmJ4dnBNWnAwNXZJcGNjOFRtdzFUQ2Q5VU1Ubm53Sm1DUFFnSGotbFE?oc=5"
-          },
-          {
-            "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T13:15:39.697946Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2756,6 +2721,70 @@
           {
             "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 7.09,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.73,
+        "weekAgoPrice": 0.6800000071525574,
+        "percentChange": 7.35,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T12:15:39.554055Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -7.91,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock At $422: Can Your Money Wait Years? - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEg0NHlhSERTYVJSLVE5V19BZnFmR0RTaXZXRGFoTHB3aHQ4azNtVHkyQnZUVXZlTVZ5VzBILUJIWlhPX2l4cXlPWGE1cGE0RFVyZnVRSFVnRnR3QTB4dDNxRmpUbHZtNDdHUEtpWEtXYWhfalZVV1ppUVVMM1hsbzdtSXlwRkRIeFR4cWsxcEk4czdheXJGOF9jbm1jU0g5MzZwUHRuY1JOS3Y3d3c?oc=5"
+          },
+          {
+            "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWkhSNHJjYTZzQ21kdXp6ejBVS3JTY3RxckJMRmp6MEVoaTdPUEIwUzhESHY4ZmdIWkRJQUdhMzB5TkhHWW5LbjlVUUU2bFJPdmtMZXV1MVJEZmwzNVdlQnZpXy1uQURyRnhTd0x6NGNjU0RrN3BNVm1LX0NJSlpIUzZtVU5yU0ZUZVk5cS14RzF5ZjFGQmpfV3dicEhxTkwydFU4eUtjV01pY3cxbGdBYURjc3dyMllVUVFxTHpWZlFaV0tfSmxpdEJPeC1mVm5XZHVXZFpVeENKWXVzNXhLVXNnV3lDN0hMa2FQbUpOTnhjXzY2LTV0QmFpc1Y?oc=5"
+          },
+          {
+            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG1WMnZJdVFpSTB2WlplaWNRY0pXenAtdFdjR0kzNmFuUXJyTmdocGpVY3VWNldoY0M5ZExLQlNUdGRmMDg4WlNnRlRnUWMzLU9fdVk5MkgzZE54aDlhMmhlYWZaa3R0S1h1NWNGdEZzcmd2bEplek1rWEs3eFFwbnVEZk9vdUd6dURMZ05QMmFPQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -8.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "UBS delivers telling verdict to Nvidia stock investors - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmhhUk00Q1p2bFNjV3JXXzlVa3Q3MzJ3dUlkTHl6VEhtQmNqXzZOckpMT0dzYzV4QlFINmdzWHBqQVY1dFc1cm9hQk9MUDVrOUhhdnNnMWlEbVhORk9kQS0ybVF6U2Y3eEVxMElHQ3p2clp0S0pwaDhHdmhRdGtScnN0c0U2ZDV2NTlHSnYzMnBwQ1JrdnB4cmJIUFBCQlpkM0E?oc=5"
+          },
+          {
+            "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk1vZmJNNWVtYVBhc0JWTC1raENteDBKc2pvWXIzN2xreTBTMHhPOEY1TWZHNFBxZDJsZU1YVWpuckJBTV9MdnViSUVyM3d6amM3MjRBSC1SNW03amZqaDJrYTBweVRjU3JFcG5sNlk1dmdQbzNkYzRUMlZueURlVDdXWUNBN2R5NXhXby13TkRrSGdxUG1yekp2aHpGS2lSTlpn?oc=5"
+          },
+          {
+            "title": "NVDA: President Trump Calls Jensen Huang 10 Years Ahead of Rivals - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZLVzRQTkdrUHduS2FEb3FaUWpYeS1YbUtwTVFGamlGMVZvZ1pEaXc4am4xeFNIektyTk1UV1VzcjM2LVRQbWlXSzlMVXkyTjM3XzVkQnNMQlZuVFdPWF9pQTMzX05USWJVeVNHZVo4NlU1X1RjaFZCV3dqa3NMc3JqOW90bktjVVRYNFJvZnEwUmlqelBnSTRB?oc=5"
           }
         ]
       },
