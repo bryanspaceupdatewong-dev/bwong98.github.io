@@ -1,71 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T17:15:46.851979Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 434.76,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -5.19,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock of the Day: Is Microsoft About to Drop? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2cxLXhXQzV2WWFVVElabGNvVzZYQl9TU2tOYm1VTnVROGNtLURMWS1kQzBmNWpWTkVOX1loSXRqend6aktfWFYzM2c3MXRiaTRPUS1sekVJcnBLb3VNdUxYYUFJQjE2NnBkRGhPdGRXNGVmdjNWQlMxcU1SUzlyR19QYTViTF9iRE9DTkdjWnNKRWp6MUpRX0RoTG0xZzNxYUdwSkFja3hWMXNR?oc=5"
-          },
-          {
-            "title": "Stock of the Day: Is Microsoft About to Drop? - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEVOQ2R1WUw4UjJ5UGN3ckNUdWhrZ1BVOGNVaXliVHpQY1RSNWVRTE10XzRHemc4SUllMGUxYVZjZmxfQnBIajVwQllCYzFucmFlUXRBcF9VQUFfcE5iRExJT1J2dTBzaUItOWlZdVRWVmZhMW05WWR0N2ZwYXJFVTFNUG92eFZZdTRkU2ZtaHVCXy1yelM0ZkJPNTI4ajl4VEQ5TA?oc=5"
-          },
-          {
-            "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGU0S1ZNbHZ3MlMwdjlnWjVRQVozRnNFX1ZDZ1R3NnFPZFNvZURjSWhROEtILTRFTnItdDMwekl0c1dvQlVBTGg2SVdpUXYwLVhYVEo2SVRPRC1fRkw5RGw0c3BmeGxTYlBZcmJsNXNTcGVjRnpXQlZ0OThoWU1mYWstcUN1c1c2RHViWXRJTzBQbVctYjNHeUpzMEc4NlpiaVFiVFdJdWlyRHlLblM3VXR3VVU2ZDZJVVRrLXBEbnJMSmZWbVVUekNCdkJUQVgwWkJBMnBOZzFuQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1295.KL",
-        "currentPrice": 4.43,
-        "weekAgoPrice": 4.690000057220459,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.53,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T18:15:38.529436Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2959,6 +2893,75 @@
           {
             "title": "Nvidia Stock Bounces Back\u2014But Huang\u2019s Battle for Survival Isn\u2019t Over - Barron's",
             "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2899999618530273,
+        "percentChange": 5.43,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T17:29:00.608906Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 423.23,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.57,
+        "flagged": true,
+        "news": [
+          {
+            "title": "If You Could Only Buy 1 Quantum Computing Stock in 2027, Make It This One - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQmZtZVpOLWM3Sk1YQTZXdHQtVUpPVWwyQU5wdTNZNXdPUk1naEhlSzl0QnY1MF9xOU1rb2FoTjhjOVdKN0FrcG5WeVJfUm8tWnVmQUN2dFFJSmNGeWtpdFViN1JXSm9VUzh4SGlYYkV5QjRnejE1Z2RUWUNTNHp1XzVXeTNFUURSdXBXaUVYZ1BYNnNDZEVaSEtBbFpxeVJRTnVmN3pmb1gxTDVUOVlSLUpZZUEzRmxnSFR6QzI3VXh2R3I4SFpoaEVrRE83Wlp2T3hnXzhRTVRnZEczWWdwc0dSNFlTOEkxQWt4TE1tcW8?oc=5"
+          },
+          {
+            "title": "Company News for Dec 16, 2026 - Zacks Investment Research",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xaDRUTUtWUUE0dnlTbHF1amUwenotUC1zUlBGcTdCNWRYeVBPY2hPVFRmLTJzWUx2QjkyNml0aHJ1aVVOa3FJbzk3cmJzRllCM0ZFR2k5R3BDVTJTcHpPdWZBRXBjYnFfTUZXVXlOcTRvdXhvS1JhVQ?oc=5"
+          },
+          {
+            "title": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN1ZEV0VEZ3EtZnBqRENwTDNrWmlXby1sWllGU25Dd0Z5VWtIQ1dhcnNsd0doSnJJTDU1UTZFYUktb19IMDRVMHlqd2NYSjJ5UGJmTE1qdUMza0szeUVFRjdNaFU1LWgyODl2Rl9fQ0NOcHIwUS1COTZfVnlacC00aUxZQ1BFMkFsTTdUYjhua0FjODBEY3lzeUFDSmNEeWw5SmFRUzd2WE5MTnBVUEtUMUFSN1pEREJNU0dRZURkZVBHNVQ0dVg1NDZEWWM2RzluR21TcHNXQmdIMElBVzNYNUdrRUtDZlVXcUMxQ3ZTcjFwYnM?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.672,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -9.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting - MarketWatch",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5"
+          },
+          {
+            "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmVhMTNCcFZLTUo0Y1NUOVdacFVUbWdFc1F2Mkw4RE5SZWltXzA5N2tKVTF6SlZJSU9xbnFtbWxxakkwV016UHRtMFNNS1BfR0k0SmhIbWIyNnMxSlh6UVNlMmVKUU13LWotRl9vU3ZVOFI2cmNROHRKVUtVd2lIRlVoVU45dU5xWjBYcDJfcUJHQQ?oc=5"
+          },
+          {
+            "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc3AwaG9jS0xaWUFqUTZnbzZ2U2hhQ1I4VlF3MG44ZjNHc3RTWlBETFRmOFhVVEtJMFRMRWpCbktHNmNKNGg3SUYzVFJZX0tvVVhtRktwamd6ZHZsUjRJcl9hYVMzUFp1dTl3MHVsVFhBNWRsMnNzWWZGeEdYb0dMTHNZQUliekp2aUlYaUg3WnpQSEZEYUd0MG1lMnJzWW42U0Zib2t4RmUwWmpaUFdvUER2ZTRvMThXT1A1ZFA0YV82SHowR1FTb2hvSElXcmxWMS1PSDhJcDBKUFdfQmR5d1NZOURORnJadzZUNTlR?oc=5"
           }
         ]
       },

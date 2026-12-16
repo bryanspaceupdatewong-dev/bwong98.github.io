@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T17:15:50.644356Z",
+  "generatedAt": "2026-12-16T17:29:00.608906Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 423.93,
+      "currentPrice": 423.23,
       "weekAgoPrice": 457.8900146484375,
-      "percentChange": -7.42,
+      "percentChange": -7.57,
       "flagged": true,
       "news": [
         {
@@ -26,11 +26,15 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 119.915,
+      "currentPrice": 119.672,
       "weekAgoPrice": 132.82000732421875,
-      "percentChange": -9.72,
+      "percentChange": -9.9,
       "flagged": true,
       "news": [
+        {
+          "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5"
+        },
         {
           "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmVhMTNCcFZLTUo0Y1NUOVdacFVUbWdFc1F2Mkw4RE5SZWltXzA5N2tKVTF6SlZJSU9xbnFtbWxxakkwV016UHRtMFNNS1BfR0k0SmhIbWIyNnMxSlh6UVNlMmVKUU13LWotRl9vU3ZVOFI2cmNROHRKVUtVd2lIRlVoVU45dU5xWjBYcDJfcUJHQQ?oc=5"
@@ -38,10 +42,6 @@
         {
           "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc3AwaG9jS0xaWUFqUTZnbzZ2U2hhQ1I4VlF3MG44ZjNHc3RTWlBETFRmOFhVVEtJMFRMRWpCbktHNmNKNGg3SUYzVFJZX0tvVVhtRktwamd6ZHZsUjRJcl9hYVMzUFp1dTl3MHVsVFhBNWRsMnNzWWZGeEdYb0dMTHNZQUliekp2aUlYaUg3WnpQSEZEYUd0MG1lMnJzWW42U0Zib2t4RmUwWmpaUFdvUER2ZTRvMThXT1A1ZFA0YV82SHowR1FTb2hvSElXcmxWMS1PSDhJcDBKUFdfQmR5d1NZOURORnJadzZUNTlR?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Bounces Back\u2014But Huang\u2019s Battle for Survival Isn\u2019t Over - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5"
         }
       ]
     },
