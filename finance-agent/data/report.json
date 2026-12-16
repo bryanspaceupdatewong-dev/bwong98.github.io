@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:15:37.274154Z",
+  "generatedAt": "2026-12-16T03:15:46.431373Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,24 +32,24 @@
       "flagged": true,
       "news": [
         {
-          "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTdNSGtDZ3diSlE0NE9HVWdJajRLZkFTR19aU085Q0FjYllxd3ZtSWgyTi1TTlVzTzBKUjVJR003QVBKSU1Ib3p3WktGb01ud3plREZYWVZFZHFkQkZlS3l1RjljcDFodnF5M3g4YmZwSC03V2U5UDc0UkJheU96eTNHVEExSmM3TlNIQ0pHenQyZ2dfMWV2REU2dXlZcVJHc082UDk4WUtNaUhvT2FVRE1wMlFPdkk?oc=5"
+          "title": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFWWDI1QVR6ejZCVHlkNlBvaVZZNHJORHpsZ3JTYkx2dHlnaXJnTXFienliUFJFS3lwcElpbTRlcncwQ1dkRUxjLU5qVTNxOGxFYnM3eWx3dVZLaEhCT3ZyZTlCanh1RDNpSTJybTBaSlNpUVdBZFZDajB1M190WkJCMUFfeGRsakd3dDFCTzNJSjJaT3puZlR2aFIwbWx6eklFV2M4M3lqR3R3WGpOWnFQcWIwMVd0MGxGODQ4WQ?oc=5"
         },
         {
-          "title": "NVIDIA (NVDA) Stock Drops 50% From Record High as Volatility Surges - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGloMDJpbTdNdGhiT1FEdXluWmhqVTcwbWR4Y0FhUjFNRHVfSkUxNFhUazBBcm5MRExYWFJ2NGtkenNNTVpDSkE2UmpLQzlGNlNJVjQtNlRmNkdKdFMzN3NhMzFLNnhLaDlsWUdPQmM3aEFkT3ZCLXo1RU5ZTHdIbmsxc3lyQ0hENDlSME9PVThCUUtpYXktcUVuN0pfX1p4eTFlcVNB?oc=5"
+          "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTEktaW1TV1c1UnBPdnpyRGdrZU1qMWEzZVBRaVZhMXZ5OEZYX2phbXZ3TVBYMU8zOVJXX2NaVGlYUUlhZkFoYkNmZ05ZZlZmeXJaS3F0WTVLWGdqM0hwVnN4ODB6N01BeVZFYzNBSkFYRlRKN0lscDB6ZWFIZGdBdVJvdEtIMHlNYjNjVUNiNEs4b1ZGeFVYenh0ekNJbGgxOGFIVm1EYm5tOGtpWTJhSlFoSmd0cHNDZmZBNks1WUdEMFNzR0QtdU9oWkV3aE1lUEJkWENsN0JESzk0b0Rmck1uaDRGNU51TzBCLS11OFNUQQ?oc=5"
         },
         {
-          "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
+          "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk9CSmJzVWM2X0ZSRHR0b3dPYVUzNV96VXJxWnpFUTNqVnZZdEhWWU93ZXpScko4am8xNlBYOWJ1aDk1T1QwQjN5UVEzVUQ0dnF1aFpIbFcteTltVFRicXFPVlJVaC04QkxQVktTZHdVMHNKVndNY3ZYNVVxOFFrWmtMMlFFZVQzdndleVZaY0xHWXMz?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.42,
+      "currentPrice": 4.37,
       "weekAgoPrice": 4.53000020980835,
-      "percentChange": -2.43,
+      "percentChange": -3.53,
       "flagged": false,
       "news": []
     },
@@ -63,17 +63,17 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.090000033378601,
-      "percentChange": -0.0,
+      "percentChange": -0.92,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.29,
       "weekAgoPrice": 1.2699999809265137,
-      "percentChange": 3.15,
+      "percentChange": 1.57,
       "flagged": false,
       "news": []
     },
@@ -108,9 +108,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.21,
+      "currentPrice": 1.2,
       "weekAgoPrice": 1.25,
-      "percentChange": -3.2,
+      "percentChange": -4.0,
       "flagged": false,
       "news": []
     },
