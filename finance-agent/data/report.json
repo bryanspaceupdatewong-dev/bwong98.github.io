@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:15:48.396587Z",
+  "generatedAt": "2026-12-16T00:15:53.012901Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
+        },
+        {
           "title": "Microsoft\u2019s Coleman Uses 36 Shares for Exercise or Tax - StockTitan",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2xRSzdpeTVJRjNXY1J3QjBfN2VYNnZTSVN1MkszclNIOXVFSVRneXkxbXlvT2RMbTZhRFZFc01sY1hQdGg1dzlmQnZFVWdHbkhvZWhHRFdCejN3QlFsVDNObkNFNlU1SDJTWTNKaXFucFJoQlNld1V3Y29TRnNLQkwxWTYxV0RfUFVlZmRhTkdLaTNfZkd2U0t0V0lJYzFDNHotTkVhZEZUTXVx?oc=5"
         },
         {
           "title": "Microsoft Director Collison Reports 0 Direct Common Shares - StockTitan",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjktZFVEbS1KdmlFZkw1NG9IZGVlN0c0RGFNQmFhRW15ODlJSnBIYWtHdk4wYlhBVGU0alVCQ05ISE9keGtUWTc4ekozOU9LVmViSkVJWDc5MUF5em94ZHY4ajByY2JZd2VHX0FxbUNCWk5haFo5N2VPanJJNUdpN1ZVTW9BZTdBUU5ZU01MYUJwcTRXRHRkbWkyVmNIeVdBbHVlWkVtenZMSjIyT2s2NTg0UTNVRlhsMmpxMGxfM0VEMGc?oc=5"
-        },
-        {
-          "title": "JPMorgan Sets Microsoft Stock Price Target for 12 Months - Coinpedia",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmdmZUphUFBWNDR0QWdmbTRhT3pzYndSbzBRb21wV3hhdC1ieS1pVjBTNjlTRXZuZC1SakdHTEswVlp3TzBKTnpNSlN3QUo5a2ItTzhJaVZBZG9iQlVKMXhlVzNaVHJaYVRNU2dLQ2xSMWVrWUNOMERENkJqZW43a09hclAzUDQzd2NJUtIBkgFBVV95cUxOMzJTR0dISEhSWlFlRnFjRWNVLWJKNWg1MnhVRmswZl9JaEQxVmFSR0RxY0pmSm1sU3dSbnNEaFY0a3hWV2tndUlwV2hxc0VtYlNtQU1vV2hiUTJJV2VjUWZmcVM1ZC11T3BEQjNaZHZXZ1lHY05mZ2xNcW4tSWNKeHhLRllhekRnNWJZb2NvaWlvZw?oc=5"
         }
       ]
     },
@@ -36,12 +36,12 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5"
         },
         {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5"
+          "title": "NVDA Stock Slides 50% From October Peak, Erasing $2.9 Trillion in Value - GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNE0tbWRkY0JiUF9OYVRTMHlGZTJ6Zm5HNzRJZ0xyYXlTV3JGY1h0TE5icFJ3UmdEZVRRX01DNzQxY1IyaVpCbUJEc2dZcDh0Y3BuNWFOZ3luMDR4Y01oOURGZWVMalNKR0Y3MDRTLWhfY0lLV3dzajQwcEUtc2lYdjBnTXVmZVpqdXJZNkVWNmp3Q3lSYjRfOVZqa0d6QWpTWlU5aXpFWmxHUQ?oc=5"
         },
         {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5"
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5"
         }
       ]
     },
