@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:24:23.896373Z",
+  "generatedAt": "2026-12-16T07:15:47.823881Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,20 +9,7 @@
       "weekAgoPrice": 458.57000732421875,
       "percentChange": -7.91,
       "flagged": true,
-      "news": [
-        {
-          "title": "MSFT Stock: JPMorgan Adds Microsoft to Analyst Focus List With $625 Price Target - Coinpedia",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV21STnh6dV9NOFZfYUp6bE5Lc2o3aDlOZ0dzX292VzVDNjkyMzYzYlNKRURsYUVhVzJjaWNBTEY5S2pKNHN0TlRZTXIyQTNLUVNHY19zTm9rRE9VdTRZU3JISE9GS2FmYkxjSWxQOHN2VUdZdDdwSmFIUFQzMmc3cGdCcDgxS0FSUzcxdm5NZFlaMHk3T3A5bXU5cjR2Ny1BR05PdjFLdG1CUEY4NFBhQ21ZWVQ2R19hR2ZDS1hna9IBvwFBVV95cUxPV21STnh6dV9NOFZfYUp6bE5Lc2o3aDlOZ0dzX292VzVDNjkyMzYzYlNKRURsYUVhVzJjaWNBTEY5S2pKNHN0TlRZTXIyQTNLUVNHY19zTm9rRE9VdTRZU3JISE9GS2FmYkxjSWxQOHN2VUdZdDdwSmFIUFQzMmc3cGdCcDgxS0FSUzcxdm5NZFlaMHk3T3A5bXU5cjR2Ny1BR05PdjFLdG1CUEY4NFBhQ21ZWVQ2R19hR2ZDS1hnaw?oc=5"
-        },
-        {
-          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUHM0NnJmdGZIZlpiREtVeWlBSkoxQWd1eDBsdUI2RkxOQmlMRTVpcndVRjdEZ2wxNGdkX2lfYTVteGRkOVMwaHhRR2lDa21aZUhYemQxOEVrczdkWmhTcFB6eVJKZmlGMGpEOTZoSjJMaGw0Sk9Mdk1WaExNU3VaSFk5RzhTV0IwOVlrTUx0a2djMkZ0MERUTDVtZGhTcGhvX3dlVE1wNHhCTTNZclpTcHQ2MEVRdk5GOTd1bmR2LU45S0lPSmJmS0ZPNW1uRTVuSmFYbmRSbkJVQy0tOXk5TXk0cUVPMU9lbVZrM2lTNEtsT09uSHZwQVdURFl2OEJYM2tUTA?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Suffers Second Deep Correction of the Year as AI Competition Adds New Variables - NAI500",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWRrc09kQlVKVnhMMUY5c0o1ZjdzOXRUWXlTSUJwTnFCdU9xYnJQbHh4aS1OQTY1X0gtNEdhNkRqeUxoSXp1eUZaNWNDcTcxQlF5SmZXMlB6N1pnQzl2Yk5lbTVfN2ZLYlh1bU1WNTREc3dTcE5aX1prbkJxNXZsaDRUVHdycjZsOUFzZnhoa19zSi1KbERGdEtrdXM0ZXpSS1Q0MExQYTZ4NFBMVldlRC1yYWJfMkVWSmd6VmxGeEphRU1QQlgw?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
@@ -30,20 +17,7 @@
       "weekAgoPrice": 130.8699951171875,
       "percentChange": -8.9,
       "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUJidEI1YXhmMVlrWXNTRWZqRjZOczhHVW5QX0luaU1hNGRMWkcxWmQwai1xc1NRODJuSVNzbUFvRVJSMmRUb0FNX05ZNE81bFU0RzdMakRGQ3BOV1ZTYktoVzhCMUFDNVp4cnc4ZkJzT01MaHl1ZjdDdklqOUJrU2pRdE94T1VWNV9uRnk1eGdtbktVekZwZ1QzYTVrZzdaX083MWhwUlFtbG9hcW12X1RaWGVfZw?oc=5"
-        },
-        {
-          "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXNxRnpZQWtIUWRMb1RYamJyNTJzSDRwcE16S3dYMUpVZGQ2MTRIMjZyU19FUE9XT1dVcThKYS0yV1hYNHdHVzZtcjhTYzZ0X1dSVzFWSUJnRlZ0VGFUQzlMQnNGZ09Eb0JLVzZCSDE4SUJmMzUxZzVtaXhsWTJvNVBELVRPR3R5ZUEyYkloaXVjN3Q2WkJBajJ2X1dDT1BYOUdjc1BxWUE?oc=5"
-        },
-        {
-          "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUJ6RGs1THN6c1FPV0tueDZOcmNHZ3FHSFV1dXExWFd1aWNpZmJsVEdwQkpUNEJMVEFWZGIzb2cxLTFyQ29zZ2RiYjZ6WmFJY0dQTkJ6eWpLSWtVckdIVVpVTF9FdnZiNG4zVE1ySHBaa2tOakZnZldzVmQ0WGRfQm5ZaXZidjhLZXQwYkJNV004eEU1R25wNWZWQTJUMDFlOHU5b3pYQ3dJVTJDaTF3UGRqWWd1QWJfcVRaM3NhODJ3X3Vl?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -55,26 +29,26 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.18,
       "weekAgoPrice": 7.159999847412109,
-      "percentChange": 0.14,
+      "percentChange": 0.28,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.090000033378601,
-      "percentChange": -0.0,
+      "percentChange": 2.75,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.37,
       "weekAgoPrice": 1.2699999809265137,
-      "percentChange": 3.15,
-      "flagged": false,
+      "percentChange": 7.87,
+      "flagged": true,
       "news": []
     },
     {
@@ -87,41 +61,36 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.02,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": -0.97,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.23000000417232513,
-      "percentChange": -8.7,
-      "flagged": true,
-      "news": [
-        {
-          "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-        }
-      ]
+      "weekAgoPrice": 0.2199999988079071,
+      "percentChange": -4.55,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.2,
+      "currentPrice": 1.21,
       "weekAgoPrice": 1.25,
-      "percentChange": -4.0,
+      "percentChange": -3.2,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.695,
+      "currentPrice": 0.73,
       "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 2.21,
-      "flagged": false,
+      "percentChange": 7.35,
+      "flagged": true,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
