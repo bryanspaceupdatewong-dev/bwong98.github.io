@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T00:15:53.012901Z",
+  "generatedAt": "2026-12-16T01:15:50.238449Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 422.28,
-      "weekAgoPrice": 476.8800048828125,
-      "percentChange": -11.45,
+      "weekAgoPrice": 458.57000732421875,
+      "percentChange": -7.91,
       "flagged": true,
       "news": [
         {
@@ -27,37 +27,37 @@
     {
       "ticker": "NVDA",
       "currentPrice": 119.22,
-      "weekAgoPrice": 129.86000061035156,
-      "percentChange": -8.19,
+      "weekAgoPrice": 130.8699951171875,
+      "percentChange": -8.9,
       "flagged": true,
       "news": [
+        {
+          "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1EzbTcycXdjdkEtcXE4N1ZDeVdCT19vcXdQY0lNcHhyZFFzaUVfRW5oajN3VGNEQm9lWG94NzRCa05lZ05IRkN0YVl6OHpVYU1yYUlWeDgtMlZ1Vml2cFdXM1k3XzRFSXd4VDhPQ3dNVF9JSUR0QW5lcXFxc0Fnb2g0ZnBGYUZ6Z3NiMFljSmg3bEZ1TlFpOXlfMHRDbW9Jb1E1Zk01aC13RW9E?oc=5"
+        },
         {
           "title": "Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5"
         },
         {
-          "title": "NVDA Stock Slides 50% From October Peak, Erasing $2.9 Trillion in Value - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNE0tbWRkY0JiUF9OYVRTMHlGZTJ6Zm5HNzRJZ0xyYXlTV3JGY1h0TE5icFJ3UmdEZVRRX01DNzQxY1IyaVpCbUJEc2dZcDh0Y3BuNWFOZ3luMDR4Y01oOURGZWVMalNKR0Y3MDRTLWhfY0lLV3dzajQwcEUtc2lYdjBnTXVmZVpqdXJZNkVWNmp3Q3lSYjRfOVZqa0d6QWpTWlU5aXpFWmxHUQ?oc=5"
-        },
-        {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5"
+          "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.42,
-      "weekAgoPrice": 4.559999942779541,
-      "percentChange": -3.07,
+      "currentPrice": 4.4,
+      "weekAgoPrice": 4.53000020980835,
+      "percentChange": -2.87,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.17,
-      "weekAgoPrice": 7.230000019073486,
-      "percentChange": -0.83,
+      "weekAgoPrice": 7.159999847412109,
+      "percentChange": 0.14,
       "flagged": false,
       "news": []
     },
@@ -72,8 +72,8 @@
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 0.0,
+      "weekAgoPrice": 1.2699999809265137,
+      "percentChange": 1.57,
       "flagged": false,
       "news": []
     },
@@ -87,9 +87,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
-      "weekAgoPrice": 1.0399999618530273,
-      "percentChange": -0.96,
+      "currentPrice": 1.04,
+      "weekAgoPrice": 1.0299999713897705,
+      "percentChange": 0.97,
       "flagged": false,
       "news": []
     },
