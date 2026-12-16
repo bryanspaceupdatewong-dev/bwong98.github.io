@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T11:15:56.941679Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkxjVVh1UkdtdnlLY2otOF9xMmlnT3ZqS2YyWmdvc3loYnlyMmZ4ek1zVTZ1WThtWG5ZMTdyUkZXeTk2Um9yVG1FeE5yOGM2WHZ4SEhZRHRCZEhmNEV4OHlUNkMzYmJid3A0WU5SMU1RdlNQU0xBa3haaGM5WGJTaEdOMHZkSUdJNjRvcl9aSGZGUQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock\u2019s Next Big Catalyst Is in Washington, Not Wall Street - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5"
-          },
-          {
-            "title": "Global stocks rise, euro stays near 21-month low ahead of central bank meetings - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T12:15:52.697456Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2740,6 +2705,57 @@
           {
             "title": "Where Will Nvidia Stock Be in 3 Years? - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndpeURHU3FoMm9ZUmN2ZkN4OWtESDJjczRBYXdnVUFGOE9rRmRWZ1hPblRaVHhlMkdPcWhtb0JWSmFXdkhQUVhmN1c5dUd3ZDdGUkpwS0lqQjNLbk8xWG1tSmtRVUNybEV0NzM2cFVRdFdRdnhPbWYxQzRhWnQ3TFBYTi1RNkE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 7.09,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5341.KL",
+        "currentPrice": 0.73,
+        "weekAgoPrice": 0.6800000071525574,
+        "percentChange": 7.35,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T11:15:49.382859Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -7.91,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -8.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? - Coinpedia",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJKbTM5RGRXemxjRHdxUzFMbm55WVh1M3daSFZSZWxVREsyQThiVDZsbG82Y3J6RDZfOFFjV3lwczRzeUlJRnZkQlF6bUQtMklwVEZoSUVTdmdlWkl1V1IxU0F1QVNlWFNhSmJLOW5FaTFjVVl0RTZydHliZU5lN1ZJcHpYcjFjLXpj0gGLAUFVX3lxTFBYUkptMzlEZFd6bGNEd3FTMUxubnlZWHUzd1pIVlJlbFVESzJBOGJUNmxsbzZjcnpENl84UWNXeXBzNHN5SUlGdmRCUXptRC0ySXBURmhJRVN2Z2VaSXVXUjFTQXVBU2VYU2FKYks5bkVpMWNVWXRFNnJ0eWJlTmU3VklwelhyMWMtemM?oc=5"
+          },
+          {
+            "title": "What's Going On With NVIDIA Stock Wednesday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUNUNEpIeUlrY3ZtR1ZVZ1JYOVUwMF90YlFjT1Fab0hWT004OVhLYnZfQTdmYWphSTlXdXlhQ2JmUWc5YzY2TFNFV05vWFpfSjVucFlxM3lCOUU2UXlQRXhMXy1Wb1lwUjB3WmxnWHFsSFBOTzNyLU1ZTlRyREVMaU5rTXV0MUMyUGhBR1V3Z0pJU1RqMGVLYkFoS2oxdw?oc=5"
+          },
+          {
+            "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5"
           }
         ]
       },
