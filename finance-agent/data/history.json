@@ -1,71 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T20:15:47.208402Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.885,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.47,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Billionaire Bill Ackman Says His Stocks Are the Cheapest Since March 2020. Here Are 3 He's Making the Case For - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbmRJNVVIQzl3Qk95TFVpMl84RUpacUxWMU83X3U3YngzT01qSmFJWmctY3Y0cFJ0LU1fS3VqVk1PTHlJSzFONFg4bWtfd1Z6d2Z5RWxqRm0yZ1dFTFFXM2V6RzVZdXFqY2xLSTlOaHY4OWhMemU3NUFZMk45Uk5odnRNdkR1RHM3OVFUYlhHLVFXMl9NV24tN1VWaHpNUnJ5b0lwdk52MkRLQ3JoRW90ZzItdXBFbHkxTFhkWmlmMmQxOVU0MURGVlhnM1FONkFLM05hQ3RvTmRYRFFPXzV2RXVjUzJ1RExfNEo0WUFnS1ZNZVZJY1VlYUtqMzVTNUhqZE9nek5OMU9ldElBRVgwaU9hQmFNNFIySXZON2VDSXBoQQ?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Energy Authority - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWhqeFNJalhDc1hvSVotZWkxRzJ5bGVqY3NnbDRHanZKOHZ4T1lvOUY2bzdKb1NWc0xmeG9rUG8wVFpzUTZjLVdySjctaExVelZBVUpyZUVBa1Rya01vY211cDNhem9BMkh4WXAwaks2ZWFETmpZTVdVRlFCeExOa29Kd2tnSjBVbDBaa3Z3RFozYVVCN2RYd1NFLWNPekxMa3dTS2ZIWTdJdHVla0E?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1295.KL",
-        "currentPrice": 4.43,
-        "weekAgoPrice": 4.690000057220459,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1066.KL",
-        "currentPrice": 7.16,
-        "weekAgoPrice": 7.659999847412109,
-        "percentChange": -6.53,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Alliance Bank Malaysia Berhad (2488.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OUEx2V19nUkhLaGhZU3R0MGMtOGl6Z1VkdWdnNWJfS2hrNU9IYXNYZWd5LVBEZzFyY2ExdGJrN0RNalJNM2lWek5iZldJOEhkNHJ2SDdR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T21:15:40.291135Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2968,6 +2902,75 @@
           {
             "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
             "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2899999618530273,
+        "percentChange": 5.43,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T20:15:56.226994Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 424.845,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Adobe Stock a Buy Under $200? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdBUERCZVlkWHZYSThnOG9nV244NEtVYkE4cmlwSC1MdDBpbVZtSDV4aVowOC02WVpsZTRFdDQxbEtWNnNkYktOMUlfbVlwRmduOTdfTXR5WGpsd0ltZThXczB3NExpZVBHbGI3dVRkMHNXMUgxZHhUVzZDdzg3Qld6X012M2RjSUhRLTB3VmVITVFIeVdXYWpCX2c2YmFiby1jN0hqbUtDXzdTQkcxZkxlaGVhQQ?oc=5"
+          },
+          {
+            "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjd5c3F4TEFFMHZMVXhrendxUTNjSXNxUmJKNjZMak1xX0I1ajRFY0Vha09DMjR0ZmotdDBuMmQwQmt3dTVwRkN6alExX0RHMi1jdGdKSjV3M2J5TDJJU29Gelp1UUtxbWtBdmpKLU82Q1RvdHRJQ1NSeHpqaUwxZGpNeG9MNzVLekFFRTg1WHRNcVpsNzhJamd1ZzBfQU5kMWpteW81ME1rN0ZXVmc1ZHVfNEdwOHZ2NW1LUW1fQ19LSldKNWhkVldWbExFX1o1NEdEMUk4dFRkZVMxXzhOTk96ZEx5T2xl?oc=5"
+          },
+          {
+            "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 122.968,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock - TheStreet",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFwcXFIdlBTZTVUQXNUbExZalREX3Y5bmtlTURUTDhxZ0ZXWGxnMS1vN21Wc20ydURSQzEtdTFlUmVYTE1sd19FQzRiRVVsLXF2ZURQZWpYN2JvRjctM01Pa2otMlpJbmRCN0ZqYVlzMUhBZ0NyVTc3TnlETUFTZEdvblN0QmdRanhvOTAwWDVJYmt6RllmcVkwOTVxU2VTS3dmTkpxRW1LLXZ6YXF5NmlmUTEtQXhP?oc=5"
+          },
+          {
+            "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5"
+          },
+          {
+            "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDFiYlpBdkFjYTJ5UVkzMVhTN2xqZU45MWhzU25vZkM2Zk9CNTh5SXNYdDF1SmpyWVJOUkJIUEIzdWRMekd1Z0lSSms1SWYwY1pTWTg4NGJnY0xPbWN3VWhKZzFMQjd0WHpZTUxlTHRkeDItRlV3SXp3bTUtdDZER1o5aFhXbFM2b25QbFNSOXVxbjZLLTVySg?oc=5"
           }
         ]
       },
