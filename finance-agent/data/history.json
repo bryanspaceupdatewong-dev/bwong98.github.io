@@ -1,32 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-14T01:15:50.274075Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 127.53,
-        "weekAgoPrice": 138.80999755859375,
-        "percentChange": -8.13,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXBWQjFYbVhRb19kTnF3bml2N2pRa0loQmVfNjFZOWxZZy0taGVuUF9KalBjUm1yTjFvb1VndE5DTUkwR0pKLVJDNldXRk0tUUxCV2pnbjZYQVpIYkxCbjYzN3JfYnUzWmdRVnotUWQ5Wk1QUDZvSlF1Zll2UWlUbmhMbnVkaS1QRlVIbjV0X2ViNGhS?oc=5"
-          },
-          {
-            "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem - TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRHB6cGhEb3didUJSYnBpYUN1c09kaEJCR3A3NUhZbXBGYUJMRUxySlJzYnNDTjI5UnVXUFFVcXVfcjFHVUVneFBMSDgwaHV1Q3NzVjBTV3dNNzhMNjRGTUsyZ0VxYkNjbEszeVlodlZKTnZCU2M5TUJQOURrMUN6MnZ5TV9ITGlVOGFWaGEybnk0eC1IR2p2WnNFaTVNSE9CaUpRYUNrSTNlQ3J6MnlZdm1OTmstWjJqUkphVWNFbU45U2JQQXcyT1cwNk8xQWVNcFRSb0txaEJ4WDNBbGdKTjloczE1Wk1jR2NBU053bzlfWV85Q0JObXZWaWdkenlNMWRGU0Y0MA?oc=5"
-          },
-          {
-            "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44bjVnZWtWYWhINmN5TjVET3RWMXppN1gybjdsbERTU0tMN0tWMllURzYtTDV2bUNzTVVhcEtwR2lyVUtIekZ4V2dMdVhDMDFZWGt6WE5VZWxwOGh5ZkVnR19XSkVPYlhsdWI1MWQyOA?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-14T02:15:44.624242Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2490,6 +2463,67 @@
           {
             "title": "Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5"
+          },
+          {
+            "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.21,
+        "weekAgoPrice": 0.23000000417232513,
+        "percentChange": -8.7,
+        "flagged": true,
+        "news": [
+          {
+            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-16T02:15:37.274154Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.28,
+        "weekAgoPrice": 458.57000732421875,
+        "percentChange": -7.91,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
+          },
+          {
+            "title": "Microsoft\u2019s Jolla Uses 123 Shares for Exercise or Tax - StockTitan",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXdKblE3bi1FdFZROVdjWU42alctNXFLWFJncVRiQ0FfM29tRDU3amF4Q3EyNDBnZS13REszekNkM2NuTFhEdGE3dHd6Y2dJSVVDWkFSLWkxSWlPVDh0NlgyY2VLakhXUDlqRHQ0bjA0QUVRUU5HWVB0bGNWUkxNcE1xMDVqZ25OLVEtUXN4cXNXQUo0cEhXWVVxeUpiTG1kbFJHdkRJRno0bnhH?oc=5"
+          },
+          {
+            "title": "Microsoft Director Collison Reports 0 Direct Common Shares - StockTitan",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjktZFVEbS1KdmlFZkw1NG9IZGVlN0c0RGFNQmFhRW15ODlJSnBIYWtHdk4wYlhBVGU0alVCQ05ISE9keGtUWTc4ekozOU9LVmViSkVJWDc5MUF5em94ZHY4ajByY2JZd2VHX0FxbUNCWk5haFo5N2VPanJJNUdpN1ZVTW9BZTdBUU5ZU01MYUJwcTRXRHRkbWkyVmNIeVdBbHVlWkVtenZMSjIyT2s2NTg0UTNVRlhsMmpxMGxfM0VEMGc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 119.22,
+        "weekAgoPrice": 130.8699951171875,
+        "percentChange": -8.9,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTdNSGtDZ3diSlE0NE9HVWdJajRLZkFTR19aU085Q0FjYllxd3ZtSWgyTi1TTlVzTzBKUjVJR003QVBKSU1Ib3p3WktGb01ud3plREZYWVZFZHFkQkZlS3l1RjljcDFodnF5M3g4YmZwSC03V2U5UDc0UkJheU96eTNHVEExSmM3TlNIQ0pHenQyZ2dfMWV2REU2dXlZcVJHc082UDk4WUtNaUhvT2FVRE1wMlFPdkk?oc=5"
+          },
+          {
+            "title": "NVIDIA (NVDA) Stock Drops 50% From Record High as Volatility Surges - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGloMDJpbTdNdGhiT1FEdXluWmhqVTcwbWR4Y0FhUjFNRHVfSkUxNFhUazBBcm5MRExYWFJ2NGtkenNNTVpDSkE2UmpLQzlGNlNJVjQtNlRmNkdKdFMzN3NhMzFLNnhLaDlsWUdPQmM3aEFkT3ZCLXo1RU5ZTHdIbmsxc3lyQ0hENDlSME9PVThCUUtpYXktcUVuN0pfX1p4eTFlcVNB?oc=5"
           },
           {
             "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
