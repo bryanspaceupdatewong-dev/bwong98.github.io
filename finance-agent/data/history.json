@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T22:15:50.810996Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.45,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock Called Oversold After Service Outages - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODdRWi1nd3VHMV9WM1JsckFuWVRjNkFnMjQ1N2ZVVE5nUXFpb2RqM05hWDU4TjdzT3VZaF9Hb3RLeFp3ekJITlR5MTBnQ1VSWDFHZ3lfUk5aQ25vVHdnYkJfM1gxNjl2RGFPMTQzS01iZmUtak43cENFTnQ1amlvcWo2THJObGd5NlBDdl90NkJPcmI3ZWdtcXVpSWQ?oc=5"
-          },
-          {
-            "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakdKUUhyMUVoLUMwWm1EaWVSSkozNGNXX0tEV1pKd1ZnZUVtRHNOOXMyc0tRQ0otTlRTQko2Z2tZSm5oNHN4VXQ2MTJmNTV1T3BWMlhiTUJUdXNucWdUbXdrcDZ4TUNQUERtWUZjb2ZuWVR6QzdGOUdteW5raXVadTFoblVuaHVnTFloMGxrNWdJNEVpTWR3TEROTXJvSHdlM2IxaXVyMXBzc25rSC1CLXRlOUZfLVVIQk9GSEc5Nkp6VHJvUjVqRzdOOVp4dlRBRkpGSXlQNFlkTXVMMnN3NlhWck03VVJGbDI4?oc=5"
-          },
-          {
-            "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcEhwZXJpNV9DalNGWjBfN1hwTU5fQjlPN2xZb3VBS3lqRzVaMklNUTlyY1VwQUVmUVZ5N19jVFhKRTg5VjgydWg1c2xnWHpEa3kyNFdzODF2ZXZqN2lVWF9EZXJIaVBvRFl5djk2OXVhdkV2LVlVbjVoS3VtTWVobTJrUjRiMXQ1XzdZT3VURjdfVUFxaFhiVnYwZktZbW5aSnVJUjZmLThNdGtLWGdKbGlwTmExT3ZuU1U0d0pfWEtLc3NJaHRVX2lKOF9hV1BhRmR2cHJaZmZWdTVmaGtCa1c0M3o5QnlwS3kwNjNJcw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -8.19,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Faces A New Risk As Customers Take Longer To Pay - Forbes",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTm9FSk9SbGIyQXZOLUU2ZVVkMzhHbW9IVzJhQjNwQWM0UEdMdzl1OFZRMjFVMlgwbEE0ZllwZ3BpakxNOEpaYkFNd2h0a0o4VHJYTVRYSXFCcTIyTTRuQkNXaHBqa2Y0dExBWGZjWEFNd2hnWHJqdV9WU2FuSTRHRlN3c0VIS1ZtdlNQNFRwNTBPc2U3VEgwd3hXZVczdlZMaGRJVmdPbUhleVhCLVYxbg?oc=5"
-          },
-          {
-            "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T23:15:48.396587Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2881,6 +2820,49 @@
         "currentPrice": 1.41,
         "weekAgoPrice": 1.2699999809265137,
         "percentChange": 11.02,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T22:15:48.327215Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
+          },
+          {
+            "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
+          },
+          {
+            "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3ZuWkdqbWdDZkdoVUNYNE1xYmpEbml4TjNqU0RnTmpFOVZCTzFtNEFiWDlzSGVnbmhtN19OSWNVZm11RlZSOFJlZkxyWENpSm5aVzBLSU9HMVlacy12czVvUURlX01zcFQ2S0N0cG5oUEFJeGVMNUEzTnBGNHRmWnFXczQxY2JRRDN3TTFzZ2x5ZU9hdVBuaTA5YW90LWQyNlZLVFZZUkZkRHhs?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
         "flagged": true,
         "news": []
       }
