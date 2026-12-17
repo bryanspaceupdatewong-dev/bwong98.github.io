@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-17T19:15:58.495023Z",
+  "generatedAt": "2026-12-17T20:15:43.698949Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 439.846,
+      "currentPrice": 440.735,
       "weekAgoPrice": 441.6000061035156,
-      "percentChange": -0.4,
+      "percentChange": -0.2,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.073,
+      "currentPrice": 138.245,
       "weekAgoPrice": 125.56999969482422,
-      "percentChange": 9.96,
+      "percentChange": 10.09,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdjhjTmRlTXU1QWRxVWxKblJFZ3JfVFZWQ25ZZVYwd29lMFFsTXNOREtGcTJ5NmhmYks3NDRtUy1jSFIwcWpHaEZ0WVNVTHZ6T1Jwc2w4UmhLdDZCZ2ZVTGpFVjZORUZxU3dnZHROY2xlSG1mNGZZSHJMOTBtNnItY00zRjJveHh0WUFWbnRKY0ZDc0M5SWJWM0J3OWxUVFF6NmFMWFBLVk1DYkxzYmhtWWhDeGllUVc0OHdUWFhoZXV6SlJUcDZ5LXRXUy13WmpXM1hfeVhsMmt1SEJyR3RvZktrcG5KUGF1V2xpbkhMX3E2THVFREdpd1doaw?oc=5"
-        },
-        {
-          "title": "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019 - CNN",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5"
+          "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMXJVRXVSYkNweXRDbVBkcGp2NjBlZjZNbEhDelBYcVdJODRiR1YwZHBWTWI1Q2Jpc1p0bVRwT3RZdFBFZjVZWmxJUWQyV3Exc2t6eXhfOFVtaXdaeUFEWHNITnFra2phT203Y1FMZnU0V1U?oc=5"
         },
         {
           "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxORlFhTU10czNpMXVLOTdLRXdBdFBGVTF6aGZ4M0t5TmZXcGtOWEN5S2lWUzRwV25CdG9QRlItMzJYaGxqX0xsR1ZjcHdHdUM2UUFVQk8tTWVzRTJoODgyZUt6ZUhnbVAtQ0pDVFlkUGZaN1NGNzk3cHR1UnNuOWUyMjVmMHUzQlY4bl9XOFhkZjF3aXo2TFZwQW5XMDVNLUljZkF5d29wYklBQkRIaWUyQlJkS2lpb05ueVNNZzNqdUJlVTdrd05tVVRmTXNJeVh6cDNHeWtTeTBLNTNBS05fYndhUHBIR1lLd2piem1SWjZBc0pJb0xSWnA4SHIyajVibmtaMkkyNlU1YlBaRVlObmU5eHFab3llcHJfMDVKeXJkQXZVUVRVWERiOVRqaEE?oc=5"
         }
       ]
     },
