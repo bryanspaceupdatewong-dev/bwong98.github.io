@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T21:15:51.678040Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.45,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Releases Update to Address Its Second Security Flaw in a Week. What All the Issues Mean for MSFT Stock. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPakdKUUhyMUVoLUMwWm1EaWVSSkozNGNXX0tEV1pKd1ZnZUVtRHNOOXMyc0tRQ0otTlRTQko2Z2tZSm5oNHN4VXQ2MTJmNTV1T3BWMlhiTUJUdXNucWdUbXdrcDZ4TUNQUERtWUZjb2ZuWVR6QzdGOUdteW5raXVadTFoblVuaHVnTFloMGxrNWdJNEVpTWR3TEROTXJvSHdlM2IxaXVyMXBzc25rSC1CLXRlOUZfLVVIQk9GSEc5Nkp6VHJvUjVqRzdOOVp4dlRBRkpGSXlQNFlkTXVMMnN3NlhWck03VVJGbDI4?oc=5"
-          },
-          {
-            "title": "Oracle Jumps 11% as Cloud Infrastructure Revenue Surges 146%, Even as the Market Falls. The Stock Is Still Down 43% This Year - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOY3FBSVZ0dUxhT1MzSlpPODlnNjd1V1UtbGZHNkpWR1c4Z2lMcXBDdDFnMS1ZUGwxdHE0ZFBvd1BzMkNBQzBMZ0ZhS3lNQmhsb3JwRUVRUnVqcEpjdmk4YjBMelpOVy1aUXFoR3dmeGZ2LUVvQ0NhbjJFZGNoanpkZ0YxYmRyV0wyWnBsQWkzTEk5VWlBNXBzckpHTWZCbmkzTm1jUFRNZXNXSHBYNU1ZVW5oM2ViNkNaT3JXY0x1aU9mOG1uSE5UTnkzdXFTLTNKa0FZZTFUVS1IU1RPci1QWGc3N1EwY1JWTG9ja25aaWd2OHRxSUJPMEhsRmQ2SGZjZjhRMzFFVHRoTWxqQ0UwXzNuck93MVRkc3JaVUU2aUkxbEFKOTd2eFN5cThDdw?oc=5"
-          },
-          {
-            "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcEhwZXJpNV9DalNGWjBfN1hwTU5fQjlPN2xZb3VBS3lqRzVaMklNUTlyY1VwQUVmUVZ5N19jVFhKRTg5VjgydWg1c2xnWHpEa3kyNFdzODF2ZXZqN2lVWF9EZXJIaVBvRFl5djk2OXVhdkV2LVlVbjVoS3VtTWVobTJrUjRiMXQ1XzdZT3VURjdfVUFxaFhiVnYwZktZbW5aSnVJUjZmLThNdGtLWGdKbGlwTmExT3ZuU1U0d0pfWEtLc3NJaHRVX2lKOF9hV1BhRmR2cHJaZmZWdTVmaGtCa1c0M3o5QnlwS3kwNjNJcw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -8.19,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
-          },
-          {
-            "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmdmdFQxV1JHeFBwV0lvOXBxMUVIVHpQTzZTSW80eTFEMFppM1ZaYm1Nd2QyR011dW4wbzl2MVZlUmFabE5ycXdLUnp5ajJLQUhnaE5VdTdzQkZfNjk0eUVGOXhYTGZLMHZHamxjTTBIMHR3VDlSUkUxNnZRTnhKMEtBMDBKUjZGNlNjUzRVTW13VnNZOHFBclM4MThwOFppNUVnR0ZCTXlrQ0I1TXdIS2pWTWRqamxSSUNjQV9yV3pBSUNxT2FzMzh2amhJWUNJS3AxajRpYlpTTWVVSEZVX0pyQ2ZDSzNtUDEzclM4OA?oc=5"
-          },
-          {
-            "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T22:15:50.810996Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2883,6 +2822,49 @@
           {
             "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Globe and Mail",
             "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxORlFhTU10czNpMXVLOTdLRXdBdFBGVTF6aGZ4M0t5TmZXcGtOWEN5S2lWUzRwV25CdG9QRlItMzJYaGxqX0xsR1ZjcHdHdUM2UUFVQk8tTWVzRTJoODgyZUt6ZUhnbVAtQ0pDVFlkUGZaN1NGNzk3cHR1UnNuOWUyMjVmMHUzQlY4bl9XOFhkZjF3aXo2TFZwQW5XMDVNLUljZkF5d29wYklBQkRIaWUyQlJkS2lpb05ueVNNZzNqdUJlVTdrd05tVVRmTXNJeVh6cDNHeWtTeTBLNTNBS05fYndhUHBIR1lLd2piem1SWjZBc0pJb0xSWnA4SHIyajVibmtaMkkyNlU1YlBaRVlObmU5eHFab3llcHJfMDVKeXJkQXZVUVRVWERiOVRqaEE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.090000033378601,
+        "percentChange": 5.5,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 11.02,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T21:15:40.982175Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
+          },
+          {
+            "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzFIbThrQ0pKMUxac0YyVFhYMW95U1BfMHhJWW1tTVpJNGlYTVFGYllDN2tTd2ZjREo3ek9Bdndody1NeEt0UzU5aEE4cG1ON0EzMkZ1eU1DMGYtR3V5ZWh1UklIYUQ4aVpYektjRDNvcmZVOG5iVndLX1pwSVQwWkdfc2hYQ2JNamhIS0loSWtKanowNWx1T1hpRWhFbFh4UnZ1R3RaU2NfZjEzcnNkc1lCN3pORVV0eHhqSWRmX21sM1djRk1lRFlEZUZrMVk?oc=5"
+          },
+          {
+            "title": "Nvidia Is in Talks to Help Nscale Secure Financing. What\u2019s Really at Stake for NVDA Stock? - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFhhUkE1bms0Z24wc2c5M1VzNkVOWi16Y3ljSFBteGlPMU9mMGFXb1FwYTE1elZDZWJrQzA3VEI0UzNnTDF1MmtyZ2Rvd2QxeGZGS3VuZllCYnZPMkVSYjNrVnEweGF5b1hrNTFURVVKYzJZRFZYLTdoLUNfQVRUdEE2cEhINndDUW41VGVRUzBOV19kX2Nvend2Y2YyblF4SGc4TmJFdzdBRVBiWnAxb21lVFNTSE9NcUN0VzFaQ01rZE9OYUpRWUd5bw?oc=5"
           }
         ]
       },

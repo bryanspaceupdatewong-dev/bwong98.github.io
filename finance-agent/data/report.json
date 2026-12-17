@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-17T20:15:43.698949Z",
+  "generatedAt": "2026-12-17T21:15:40.982175Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 440.735,
+      "currentPrice": 439.2,
       "weekAgoPrice": 441.6000061035156,
-      "percentChange": -0.2,
+      "percentChange": -0.54,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.245,
+      "currentPrice": 137.77,
       "weekAgoPrice": 125.56999969482422,
-      "percentChange": 10.09,
+      "percentChange": 9.72,
       "flagged": true,
       "news": [
         {
-          "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMXJVRXVSYkNweXRDbVBkcGp2NjBlZjZNbEhDelBYcVdJODRiR1YwZHBWTWI1Q2Jpc1p0bVRwT3RZdFBFZjVZWmxJUWQyV3Exc2t6eXhfOFVtaXdaeUFEWHNITnFra2phT203Y1FMZnU0V1U?oc=5"
+          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
         },
         {
-          "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
+          "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzFIbThrQ0pKMUxac0YyVFhYMW95U1BfMHhJWW1tTVpJNGlYTVFGYllDN2tTd2ZjREo3ek9Bdndody1NeEt0UzU5aEE4cG1ON0EzMkZ1eU1DMGYtR3V5ZWh1UklIYUQ4aVpYektjRDNvcmZVOG5iVndLX1pwSVQwWkdfc2hYQ2JNamhIS0loSWtKanowNWx1T1hpRWhFbFh4UnZ1R3RaU2NfZjEzcnNkc1lCN3pORVV0eHhqSWRmX21sM1djRk1lRFlEZUZrMVk?oc=5"
         },
         {
-          "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxORlFhTU10czNpMXVLOTdLRXdBdFBGVTF6aGZ4M0t5TmZXcGtOWEN5S2lWUzRwV25CdG9QRlItMzJYaGxqX0xsR1ZjcHdHdUM2UUFVQk8tTWVzRTJoODgyZUt6ZUhnbVAtQ0pDVFlkUGZaN1NGNzk3cHR1UnNuOWUyMjVmMHUzQlY4bl9XOFhkZjF3aXo2TFZwQW5XMDVNLUljZkF5d29wYklBQkRIaWUyQlJkS2lpb05ueVNNZzNqdUJlVTdrd05tVVRmTXNJeVh6cDNHeWtTeTBLNTNBS05fYndhUHBIR1lLd2piem1SWjZBc0pJb0xSWnA4SHIyajVibmtaMkkyNlU1YlBaRVlObmU5eHFab3llcHJfMDVKeXJkQXZVUVRVWERiOVRqaEE?oc=5"
+          "title": "Nvidia Is in Talks to Help Nscale Secure Financing. What\u2019s Really at Stake for NVDA Stock? - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFhhUkE1bms0Z24wc2c5M1VzNkVOWi16Y3ljSFBteGlPMU9mMGFXb1FwYTE1elZDZWJrQzA3VEI0UzNnTDF1MmtyZ2Rvd2QxeGZGS3VuZllCYnZPMkVSYjNrVnEweGF5b1hrNTFURVVKYzJZRFZYLTdoLUNfQVRUdEE2cEhINndDUW41VGVRUzBOV19kX2Nvend2Y2YyblF4SGc4TmJFdzdBRVBiWnAxb21lVFNTSE9NcUN0VzFaQ01rZE9OYUpRWUd5bw?oc=5"
         }
       ]
     },
