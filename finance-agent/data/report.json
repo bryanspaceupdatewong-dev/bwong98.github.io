@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T02:15:54.243414Z",
+  "generatedAt": "2026-12-17T03:15:38.255868Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 422.29,
-      "weekAgoPrice": 476.8800048828125,
-      "percentChange": -11.45,
+      "weekAgoPrice": 457.8900146484375,
+      "percentChange": -7.77,
       "flagged": true,
       "news": [
         {
@@ -27,21 +27,21 @@
     {
       "ticker": "NVDA",
       "currentPrice": 123.28,
-      "weekAgoPrice": 129.86000061035156,
-      "percentChange": -5.07,
+      "weekAgoPrice": 132.82000732421875,
+      "percentChange": -7.18,
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpjQ25IQUdsNkNMLU83YVhhMjZfZEthRlJsMmZwTWRQNV9IYW01Ql9lcHI2MDFOV2d3c0FZOUpNWERJQkhnZmtVYXc3bWI2XzFtTzViR0hkLWhDYkhNWE5UVG5nbE1kWjRtYkRjczhYVDBnTGxkdHRiSXIzRzhOVlh3c1Q4OG5YdVl5ZmpqN0g1cFNO?oc=5"
+        },
+        {
+          "title": "Jim Cramer Says \u2018Get Out Of Nvidia, Get Out Of Micron\u2019 \u2014 Picks Elon Musk\u2019s SpaceX As Stock To Own For The Next 10 Years - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGNKVHNsSlBhWDBGUXlkU3FjQV94ajFrbV9ucExDSkFDYWIxN3NYb2Nkc0pnRUNNeXh3a203Z2kzeVJhckdzZE9fN2NOdXc1T0hrQzBBNmpuRmNNMFlqSTY0X0hsNlhZb0lKQjdJem0tSm9lYjUxT1RtRk15YXlqOU1FaThySEl6Q2FNNWNsWElnX0N0UWJmRlRR?oc=5"
+        },
+        {
           "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWtRWjZSOTdTbUJKWG01eFh3LWl4RXVjU25WVkt0VkFXMFA1b3NzWlNxalVISF9HN1pXMVpnM2o0Mjk2R1pKemR2U2N4SzR2a0tHMldfTTBCeGIxQnEtR1oxOXJhMlEyVnlkcEpMNWU4V1RRT1YycUJEU3RjWGdqSkZTcHZ6bmF4empueXFxV3VhS0U5U2FreUx3MkNkNnZMQlN3WHZfMFFoTW1vcEFEQjZMQXZiZEpn?oc=5"
-        },
-        {
-          "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc201ajJHRjNXaHUzS2Q4LTJDUG5rRnhDc1IyNURReEFhbm8tTEQ2MW94OUZsT2xnbW1Ya0FtbmR3djZ5UjZpSG9idjBkRWJySFAybVpNWk9ra2JUdlVUMDRmWC1hRjA2bWlkekpZdS1MQ1o3MGlvbWhJVUxEbE0zSkdsU3BDQndGWk44ald5ZWJNWEhl?oc=5"
-        },
-        {
-          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk1FZm5WbmdkWGRaUnk0Y2dzSFpUMVBrOWZ4d0c5S3dNdUZ5X3Z3enFHRkZJek5xSno3WUhkaEFYVTVoazhveVRLbGVkdmFNSUtCRjE3STdmUjZ1VDNQZWJhcXpVTkVPcjRKcF9FeHphZUlKMXpxUGZaZG50M3pCdUo4bEpSZlFmSWFqR1lQcm1wRWFKaC1nNFFhODhxdkNKeU1LY0Z5OU9pRlRDbi1tYjhvbjZtaGhHVlNOdjFERV9ZU19KN3MxMDg2dkltSXRFN1RpUQ?oc=5"
         }
       ]
     },
@@ -55,25 +55,25 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.2,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": -0.28,
+      "percentChange": 0.14,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.11,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.0700000524520874,
-      "percentChange": 3.74,
+      "percentChange": 4.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.2799999713897705,
-      "percentChange": 2.34,
+      "percentChange": 3.13,
       "flagged": false,
       "news": []
     },
@@ -87,36 +87,36 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 1.98,
+      "percentChange": 2.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.205,
+      "currentPrice": 0.21,
       "weekAgoPrice": 0.20999999344348907,
-      "percentChange": -2.38,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.21,
+      "currentPrice": 1.22,
       "weekAgoPrice": 1.25,
-      "percentChange": -3.2,
+      "percentChange": -2.4,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.73,
-      "weekAgoPrice": 0.6800000071525574,
-      "percentChange": 7.35,
-      "flagged": true,
+      "currentPrice": 0.705,
+      "weekAgoPrice": 0.7099999785423279,
+      "percentChange": -0.7,
+      "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 2
 }
