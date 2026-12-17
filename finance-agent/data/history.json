@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T11:15:46.253582Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5 Things Oracle Revealed on Its Q2 Earnings Call - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWx6aDdLM25JQklqNm04WEs0NGt0ZGw0My15SldyQUNKaUtPazRsVWRMSlpmX1JSQ0pFS1hpTVgzSDZZUTZYdjAzTGNBVGZtZTJ0bzZwSC1KMnBycnRrcjJ0TjZHbVE0VFlvZXViX0lWNmtFZTJQWXZUX1F3YmQ3ZHQ1NklsNUM3eTdUQnZDdXJDVFp1Qlg2ODNYdzhkZ2dxRlR4R2dwcWNDdzB4eGVHb3F1TVZEYjZzb29oQ1BhdXBCdXdNdkFMVzQ2N3hJWXc2?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Lands Key Role in $42.5 Million Quantum Computing Project - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3M3dHlxMGYzMjJSOUlFS3NNNTNHSTNCajQ4OE9NRW03YnBIb2xjUlBrTnk5S29weVBHTnE3NkZFV0ZFMXI1bjJqNW5JVmhpZWEyVEtPU2JJMVhVc0FfQV9QcFRVaWVheC1rdWJlLTVuT2JQZjhOd0ZpZWZPMmw2eFdpQlIwUzNCdFk2TTY2UEFJWTliTldBMU1adlpEYnloTmY4?oc=5"
-          },
-          {
-            "title": "Bill Gates\u2019 Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft\u2019s $150 Million Would Be Worth About $340 Billion. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQVjg5aGlGQU9zeEJHRGZVa09iRWZLbzg5aVE2VFAzWjgzWmlhWG5lcTQxSUlfa3ZMUnQweDNPYUhrQ1VaRGotTW1JaHRya0szSGlNOHA3Vkl0WWRzOER0RUdhclkyaXo1MGNzS2pYbHBCZWtQWEVxdVM0R0c1TWo1Y3F1bWtfeERRX3pjWlpPSGpJODRQQm16Y0dIcGM0R2NjSjFnXzFXdG1vTE5JclIzWFhxNEQ2dFk1TkF5dnFqZEd5QzhLU003WHRCdHpVZ05oVzdSQXRJcjhYd1lsM2N5Zk1Id08wd21XVWIzQ2NNVkFTV25FNXgyOGV5ckFyOFMyUlQ1M09RbnptNUxhSWFJd0JtUVBYXzJlZUhlV2hRa2NEWHA3Z0ltZWtYUHEwZWZUdnZ3OFBDRERxbUNtbnp6SjUxRUhCRWJweW5YUnpINzFIQTIxbUZjWkd4WjNwZ1g0X3ZrRlFlUXN0YUlqekU5c0pKT1VFU0wxTHhyMi1qMkNVREt0aUVwSFVIMDFxeXdBWEhJdXluRWFXYWpEZFI2a3JhSDZLQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Chinese executive accused in Nvidia chip smuggling case resigns (NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW9BYktHTFdWMFZ4bGIxRlAwT1pBMDl5YTdfcGotSUFTaU5JWWN2SlNySmFyZjl2ZzNVQzJPSXQxNjRWZHdWR20tWTdFMVJNX05FVE9CWmUtNjdsbnMxTHVZVEl3X1hnajhWemdXT0F0ZWptalpmbFItbXNYS2xZbllpbWh4V01XSDE4dExWV0ZaMVBnT1M1dUxDRXFYb0twM1Rn?oc=5"
-          },
-          {
-            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVHpvUGNNdEw4dHZ5YnBpZ0JqY0dIeUNwd0xDMW1LQUtnWHN2RDQ0M1R0VjJQZWZQVnBwLVBrSl9BX3hJUGZtNGNQRlZHejJuSDhyYlcyVXZjRHJNSkdjaHJLT2JCdFFlNmU0aGVrcmM0MUVFU042ZmF3akNSMU1XcjhlTzFneHowbWRKbEYtc1B6b3MwZENQUVVmWVVyX2pWRjFiTlExSlJRT09WUmNRZlh1UU1PSzk0TldMS1pTV2Y3Z2lRSkcxc3JCSTQxS2dCM0g3TTZLMmJhbWl5RnlPWjNCc1lXUlVlNTc3SlcxWWVER1lnZGlF?oc=5"
-          },
-          {
-            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTVVcWRYa1gxLW9pbkxxVWNWUEpPY1NIbVZtbUVWckcxamd3VjZ6N2l4b25PcmlSeGc2UjhjLXRjWWpKSThCMld1aW53ckI3dlNDNWVJeFRzSmFvSHlmUEh0ekVkdXJ6aWdfZzBYOWJGSzREQ0RTMnRnMEJYbjl0ZmoxTFRxWkdvQXpIeGNCekYyTUtOVnBWd2lfNV9IYVE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T12:15:49.529594Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2966,6 +2905,70 @@
           {
             "title": "Nvidia\u2019s stock plunge: How the Jensen Huang scandal unfolded - CNN",
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T11:15:55.330429Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHQ3ZXNWTXE0Rm1nOWRSb3FPN201R1k0c1VvTUNQa242TWFBT2RTNXBSbW5WQWRoNHVUVXpsYzE5SkxpZFlHYmcwZVJ4cU5wRUtab2F5WjF3cW5SR1FwTDlUSnpzLTUyX0drUnh0elpnOHZ5a2UyU1QwMGdORTBjSHVfYUMwY2RXM1M2dlpKQ1M3MTFfNnNESTZuM24zaTV3SVNkSTlPOXh4NXNDLVlWaXVPWTczNE1hcTNxdw?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
+          },
+          {
+            "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125? - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQzBCOW5hOS1OdHdKaVhhRHlYY1lQUGlHREN4MjQzODhYV1d1U29sUHh0RFpKUUNic21rUE0xRC1uUDVCN1owWmtUR0hKRUVQUDl5NWpmd2xmdXhtYnJVd1doODJDdFpiMVk2b24zczNsbHdGVVZQQ0RXVGgzd1BEajBmZWotN3NRSlRPS09vbjFISDVEWU56aW55NU1ZbG9sTV9fZVhYejdsZjktTlkyNUxubWpTSVllWno3SF9iVGtXblM1RUlWMVhBcHZTdnVTbExUZXNFTkE0UEQ3TGxfOHNjX0pScktOV2NScktEeS1YQQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5"
+          },
+          {
+            "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock Is Rising Ahead of Lutnick\u2019s Senate Grilling - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5"
           }
         ]
       },
