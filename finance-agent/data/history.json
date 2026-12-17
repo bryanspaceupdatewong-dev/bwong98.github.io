@@ -1,61 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T08:16:01.383064Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow - FXLeaders",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3U2RXlFOFVLOGcwS1pjTFBkdDlpU0Mwcmo5MHFXdGxoNENnLVRLOUJ5Y3FNY2sydXVZSHRzQ3JmTTM1cFlIYnBzMjcydHRKYnlNWW5KcHZZWWtnYWQ5Y0pDR09NR3NsUkt2V05mMC1Yb3pleGE1VlF6RHBFSnNLWndyNW1UZEFJV0g3Y2dWZW5telA2bDN2TGx3SHVLMDFXdEE?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOXBGeDZYRV9obmQ1dy1vZ094ajczMkEyLU41MmtYRzBZRFAtMXdwR3czNUtTU0JZZm44YlZRdk1QbFFiZkxiM2ZZb2Y3azFCYTF6TTVPYnNqMzY2NHZNNDJ6NEY0TExPb3I4bzhvZ21QTVBVeFF4ZTZSeTYtbm9NWDV4V2VVRGgwN1JYbV9xU1R0NERTaDBSNTh6OGUwZnJHTTl3WGpVY1JwYlBKU0lXT1lpaG8tTkZLZVJoX3gtc1JxZlFBbjN4REVKQVpLa0lRdDg1SW9Pa0hjeEN3QVlXUlRpTQ?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (MSFT) Falls 2.7% After Azure Outages (Dec 14) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUE5QjFKOThSWnhnRnByX1pxdllXOFExaG15eE14QVdoQzdqTnNWYUNIWU5aT1gtcXNldTFTa2JLOW9fMGg2c2wzYWVlbVlJcDhPQVNoM3B5UjJIYVhrT3Zua3pzN1lVVWUtd084N0VGTVVEMUQwelVqRlVQWGRsTVZ3V0Q?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers \u2013 Stops Sale Of Approved Chips To Chinese Customers - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmJOOXk0elM5eUpCVE1RbWlLcVlGYjhLMEs1Y1YtaE5qVlZ2aXZ4a2tNSTI5TWJGTVgteF9rdGxfMXJvbE1VZFA3Y3BvUmFEeFo0aUF2T3Y2YVNXSUxBZW1seTY0ZHdZc2Rzb0RWcGpmcm4tZ1U4LUhxSlNtbldpVERRQ2RQWnFNSE1pc3lKMHRVaFhiWEdVbGs2SUZuUQ?oc=5"
-          },
-          {
-            "title": "NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTN2M3BWbUNKU3JWQkZHRzFzNUpNRDAtYlFuSTA2U2FmbGIzU3hHdzhOVm1feTB0cExESkw1Tm9LMXM1RFNrSG9QT20xUF9vX1lwLTdRZy00d1NpRGRNSnY0Z04tRkY5UDlrOXlPM2s5VE9vTzcxNE1wUms2MVExd3h2UFhsMURUVFN0ZFJjYVRmSTRoTllfVEg3djkweHdZNEQzeUVhQmRUUGthb2xFSTZ0MURSdVNLSDk0UUlFZkFQeWxWdEMtTXNmX1BCVmxFZ0E2VTdpU1hxWHFKWTB4eWpNaTZ4dw?oc=5"
-          },
-          {
-            "title": "Cathie Wood Keeps Trimming Nvidia Stock (NVDA). What\u2019s Driving the Selling Spree? - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUtTMnBCbF9CakZpWDdPeTBLN2VaXzVtTlFVLXlKbkpXYUItOFFIYjRKbU1TQ3Z4cVdQS1JyTGlOLURwYkZUQUppSldHdTRlazZUMXVYV3ItbTNfUGhPR2p5cHVkZS1hRkRXclFQUVh3VzM1Z1cyRTJ3cFAwNTBLM0N4SHZOTm44SlhNcjR2dDRlLXFQNG8wTDBxaGp5VnFTdmJBdjRLNVcxUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.215,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -6.52,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T09:15:38.741708Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2983,6 +2927,57 @@
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T08:16:04.909813Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock $123: New York Probe, Lutnick Hearing Today - FinanceFeeds",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaElQRkRkcVlUVWRZTjA4aTlyU1pnbDlpeDM2Wk9PVEN3MkhGVUltXzVoWXlSTy1WbzZmbUF2Y0Z0VXYzbWI4d0txdDdkU3B2bkJtMmdOMjdRRzlDU0FWUlhtQWgzUjBPb19aX1JhRG5PUlNlQjZ0S0Q2X3VDdkExdEg0dFlsUlQwb3FmRC1XbWJiaGJJTUVJdjRKSlIwZHZGRmVfdlg1aVhnTVI2b2E5TA?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNc1l3ZTh2SWhiQmswaDhhTDQtcUF3dmgwMmg4ZW05dDRyc0lBT3NLYlNNTEZPSVlkcEZjV1h2eFNtSzhEcWZOaHFSUXRDWjBoYTdvdnpyYTEwRUppbmdqRDJzRjVwN0UyRUVNZjhLMVRZamVCbVNGUmRUb0xTMkF1a3lYUVZieTdPRGlQYml0ak5ObEJxTjV5WWtqM09NVkFyN244bHVHUk9tYTB1dlVHZFJwazd5SEdwb01OTzEwT3hEZ3pfbG1rMHpOTXlLczh2d0NIMkVRWmpLSU1MSEhFR2FPSGI5cUdWVE1lSktVYnNfaGdad24tVVRjSmhwZ1MxOUM5cVV5UlA1RkdXOEN5X0xOMlBBazQxZ2gxdjNNTU1MRU5mUllDN09LcjdPMEtNVk9JSUNKUm4?oc=5"
+          },
+          {
+            "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2V0SW1odXVseWpIY2N5Ukl4S19ySXFMNW1FdXg1M0lBYm9XeGFpNV9lM2M3STFLRm15U1U2MV9PQi1hSjJxYTkyYjB4c2ZtR2RHWWRuOTVud2VtdVUwSmpzSGNucW84SHFTWVc4T3Y3UnVBQ2dwa3V3eFNhZ2JyLTVTV1dQSFNmcUZXcGFFeXZIOTlzc21kejNRbll3VzRkeUpsc3M1VU1pZmJieFVSS3Z5T1FQejg1ajNJN21aQ2l3UXBt?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.14,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 6.54,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.36,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": []
       }
     ]
   }
