@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T19:15:34.820905Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 423.49,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.2,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock Trades at 21x Forward Earnings: Why JPMorgan Thinks MSFT Is Cheap - Coinpaper",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWtyUDRYaXZzU2ZyaG9aNlN5emMzWUZPVjBaQW1ZWjFINnNRZ1ptQnZ0VHFwV25EbDM2OW5PSlJRVFVSNENmXzJScXU1U1BkamVBRm5EVC1Hem1Rbmh1MHlMQzVtSkdpZmFFM0VKb19CODY0UzBwMWNnZzVDM2swUUdfaEdlYXZYREtYeUxFTGJpeTVCWTdKNXlCSU1RQnpsampXa1dFU0RHRVhuOUE?oc=5"
-          },
-          {
-            "title": "Microsoft Stock: JPMorgan Sees 46% Upside - Microsoft (NASDAQ:MSFT) - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTV6VEhoY1dDV1BwWEhnRzNGWDZQUUpDTmNwbDUtZkNnSkYxMEktazladjNaSGF5RGpaNmd1TEpKc2p4QjlsTXBybWFnQlZlRl9HZjF1ZFN2TlRZQUVzOERsV0V0Y016NHNHd1QycDZIYTJFZlAzdTM5UVc5NjNOeHRIYVpSajR4LWxGWVg5blJ1XzdfNGNCS1hzUEZFOHdVN1Mzd1Uybl9Mdw?oc=5"
-          },
-          {
-            "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWdpcXVtMTNhRGxTTTlZak5lWDRhZW93LTVXNHdHWm9tNEtKOThRc3o5N01ZQ1NKZk9ZUFhtaTlEaHVDNm9xY3NRQjM0ZWVuMWRLT2dxenctWm1rV0RUSTRydDg1SnNoUm52WG94ek5mM3Zzb0NhR25pd29hd19KQThSZ2hsQUJkTjBrcTctZDdEREZsallVb3daTWlBUWdFUzRGcy1HeFhxV1F6ajZZT2RpeGNWYk1zNEFQTVBzQ2ZIMHlmRVNVVE0wZVVzY3hVaWFqektPSnRvS0MxU2Fybkk3eWtIQWVNYmNUT0s1QldGNDBvNlE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 120.67,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -7.08,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pY3NiZFNBSTJ4X1FaRmNIX0RWakxwck1vdER5akZOMnJaVGdwNTlOQVFfVnJVM0V4QjFwUVU0ZnZsUmtUMm1NY1l3TFRpM3hzWHdqTmhVT0VnYjVBR0ZVOVRhejJsNENNeGlPeURPVDBtbHlzV1dJOXNpak8?oc=5"
-          },
-          {
-            "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T20:15:47.919471Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2919,6 +2858,49 @@
           {
             "title": "What Barchart Options Data Says Could Come Next for NVDA Stock After Howard Lutnick\u2019s Testimony - Barchart.com",
             "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNclhMVUZ1SFQ1cWZsTXpRdFdWX2c0WUI1RjM5a2FsSU1ZakN0eXJjWEt4b0JHa1dpcnBaZU0yb0k3QVdBN3d0X2tUbFMydUtfUUJwaERWcDVSSnNndmdCU3ZNOE9VSzcxZlVKTGNWdEhySXhUbGNEcnh0b0F4dkx3cmg5NjFuQjNsQkZHcWoxY19aYVJxV0VQSUIxQXZDZERpZGo1MGVpZzk3eldYRmgtRnVlZ3AtcXlQeXlFZXZCUmZjMmJzRG1mbnlwSy02WGVvQmxmSA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.090000033378601,
+        "percentChange": 5.5,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 11.02,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T19:15:58.495023Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.073,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdjhjTmRlTXU1QWRxVWxKblJFZ3JfVFZWQ25ZZVYwd29lMFFsTXNOREtGcTJ5NmhmYks3NDRtUy1jSFIwcWpHaEZ0WVNVTHZ6T1Jwc2w4UmhLdDZCZ2ZVTGpFVjZORUZxU3dnZHROY2xlSG1mNGZZSHJMOTBtNnItY00zRjJveHh0WUFWbnRKY0ZDc0M5SWJWM0J3OWxUVFF6NmFMWFBLVk1DYkxzYmhtWWhDeGllUVc0OHdUWFhoZXV6SlJUcDZ5LXRXUy13WmpXM1hfeVhsMmt1SEJyR3RvZktrcG5KUGF1V2xpbkhMX3E2THVFREdpd1doaw?oc=5"
+          },
+          {
+            "title": "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019 - CNN",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5"
+          },
+          {
+            "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
           }
         ]
       },
