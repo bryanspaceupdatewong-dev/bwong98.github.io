@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T17:15:57.798209Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 424.14,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.06,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 121.17,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -6.69,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5"
-          },
-          {
-            "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025 - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
-          },
-          {
-            "title": "VTI is down 0.5% today, on NVDA stock price movement - Quiver Quantitative",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGxVb3pVbThtcVZFQXAyNVFVYkpsZnZFbTlXV01SNmFTSTFNb0poRkYwQVczaENVRXd0dG92ZGxvZGplQmdaV1VIVTU3VEJJenI5eFFNRXJqMERDaEtYQTVkQW9lMzZpRzY1VEVQaUxZREh2UERWMTNZejh1UW9pekhDMUxiMXdxeHRrZUFUbk5sc1k?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T18:15:38.560006Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2942,6 +2894,49 @@
           {
             "title": "Why Nvidia Stock Just Popped - The Globe and Mail",
             "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3pQVHAtQ2dvMzJCYVZrd01BdWkwV1g4VDY2YV8yTWljaUhkRjlVRWdoUUo0ZjVKRnM2RGRhbW40ZkwzMmhXdGF1QWU3SWpFcndLeUVBREg5dmszSkhHZVd6d01GVFlFR01hNjQ4WDBxWFVUV2l6a2lObWxDalBlOXM4TmFITnJvaVVZV1pOMUVFSGoySUtXdXNVZlhuRDhKVDNEdXpKdGNBU1dCVFFsNktWQ1llUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.090000033378601,
+        "percentChange": 5.5,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 11.02,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T17:15:42.345473Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 135.57,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 7.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5"
+          },
+          {
+            "title": "Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce Cleared Its China Chip Sales - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTZZTllidE93QlhnMnZzajBKRWhuRk1PRGhMdERlX1phOTMwQkRhVGtqNThmSktzRnF6by0yTVZOMWYxWE8zMWFsWjktdWZFZkVzQlN6UVU0amIxV0NvcXNWYUY1X2RXOU5rUld4VVk3OUJwZVJXTFFJYlpkWVMwUXN4N1lkVnlpbllrV0VyOElfZ2g3aVR5M0FrSQ?oc=5"
+          },
+          {
+            "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
           }
         ]
       },
