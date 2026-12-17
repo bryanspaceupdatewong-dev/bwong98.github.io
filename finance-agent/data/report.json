@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T00:15:45.862068Z",
+  "generatedAt": "2026-12-17T01:15:50.161041Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 422.29,
-      "weekAgoPrice": 457.8900146484375,
-      "percentChange": -7.77,
+      "weekAgoPrice": 476.8800048828125,
+      "percentChange": -11.45,
       "flagged": true,
       "news": [
         {
@@ -27,8 +27,8 @@
     {
       "ticker": "NVDA",
       "currentPrice": 123.28,
-      "weekAgoPrice": 132.82000732421875,
-      "percentChange": -7.18,
+      "weekAgoPrice": 129.86000061035156,
+      "percentChange": -5.07,
       "flagged": true,
       "news": [
         {
@@ -48,33 +48,33 @@
     {
       "ticker": "1295.KL",
       "currentPrice": 4.36,
-      "weekAgoPrice": 4.53000020980835,
-      "percentChange": -3.75,
+      "weekAgoPrice": 4.5,
+      "percentChange": -3.11,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.15,
-      "weekAgoPrice": 7.159999847412109,
-      "percentChange": -0.14,
+      "currentPrice": 7.16,
+      "weekAgoPrice": 7.190000057220459,
+      "percentChange": -0.42,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.12,
-      "weekAgoPrice": 1.090000033378601,
-      "percentChange": 2.75,
+      "currentPrice": 1.11,
+      "weekAgoPrice": 1.0700000524520874,
+      "percentChange": 3.74,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.36,
-      "weekAgoPrice": 1.2699999809265137,
-      "percentChange": 7.09,
-      "flagged": true,
+      "currentPrice": 1.34,
+      "weekAgoPrice": 1.2799999713897705,
+      "percentChange": 4.69,
+      "flagged": false,
       "news": []
     },
     {
@@ -87,9 +87,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.03,
+      "currentPrice": 1.04,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 0.0,
+      "percentChange": 0.97,
       "flagged": false,
       "news": []
     },
@@ -118,5 +118,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }
