@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T15:15:40.123546Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 430.23,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -9.78,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Why is Microsoft stock rising in premarket trading on Tuesday? - Invezz",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRG1zdE9XUThGVDJmbTZiVy1ISlQyWFNfTXFuLTlvUjhXbjVsXzIyMzRPdmptczJBRGQ3dko0b283a2xhLThIbGdfV1RVa2lCSml1Q25JVThuTnYydUxrekIzeVBCM2pWeG9rdDhuekJMb3Z2RDZZRVVaT1o3UThNbmhweWZUejZFRDRQWHp6UFpjX3h4M3kwQUhEZmoyWFptTy1FZjhn?oc=5"
-          },
-          {
-            "title": "MSFT climbs as sellers lose momentum with oversold technical conditions - Traders Union",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenVORWRUTWk5SHdZdGNRbTNsNFlWa3hacmtuQklNcGR0YTR3SXZEQzMxMUpybTVteHprN2lxenZYaXhTMXpyRUpFSDI1S252Nms3ai1BeVdOQVI3RHd1cENUUVc0LUNNQVBTSlZRSmc1amxELUNPYnJHRm5Za3FlTVVFU09Cc05oQXlLR2RSekQ?oc=5"
-          },
-          {
-            "title": "Today\u2019s 63-Year-Olds Hold More Stock Than Pre-Retirees Did Before the 2008 Crash - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWE1uel9IMV9PZ2hYdWZUVU54QXJHWEhNR2pqdFBMeFg5c1RXVW12RFQwLXpTeFU0YjBrUWZBOERnYlo3UXpnbUwtQTg1SFZPU1podFJtY3RSRzNjZWhENnoxb0t6ekQ3amV3UjhwYjBFYldaRXlXR3J6MG9mZVpSSWh3dmFVVmdGdTg4eXI4LS1GUkU3ekRVeDMzSk9KTXV4LTREV25LV3hNN3NfcmFfSWZoTVpxTHpCd1RFeDloSzJZcGRiWnRHU21pc2VmRWtRRV9PZzY1alZrUXpUTUg4b3kwNDVYUy14bzV0Vk41NkpiRUhiYlFF?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.93,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -7.65,
-        "flagged": true,
-        "news": [
-          {
-            "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxONmNYTEZwNTlaVWc2YU4wd3MzeG82aDkzRV9tY2gyWXZaTE5pdHBhc3A3ZVNZMnNfTGprVnNQanR5bTlZWFkyWTFXRnVzSU1laXBwUVpncXB2NlZIZmc0alE0ZU5UOGdqdkpMYWR4ZlRRM2o5Q3NLNFhNd0hpQUVIM3BZcWd0ZllyaWgzUVQzeHQwaEhHUVdwME80ZXlwc3ZNbVRBbmo2bk80Rkt0UF96QUUzX1NsQXNteGtqOGRPbEhFcklJUEwxaTJzZjdWQlQtVm1rVng1NTNCWC1ibmVhV2dYRGVEV3BneUZMQi1zUDIxM1lZclYxLU1NRDZMX2p4eEh3QTJJLXJGMHU2S2VoZTBsNlVNQTZTczJfUVU5MEZNa2VLTU5ZWjJfclp1djdzZEJvVEZJbUo3UWRxc0phVjhkYVBLX3Z4RURibzNoWTdwYjg4VUtpa25rQUgtdTRwZF9OZmRCZWNaYmJuLUxqQmxBdVM?oc=5"
-          },
-          {
-            "title": "Oracle Just Delivered Great News for Nvidia - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazRxM190ZnFmbU9WYXRrVTdHbVJvWGNMc3lIYWw4RmI1UnZxZTlRZ1RQLXIwU1JXNG40eUlXcWdHazQ5d3ZmSHBVcUc0c0s3eThEWFc5MG9nQU1rZ18zWnV5TU0xWC1MZzVTbU9FMUxPa2VmRjFWc25Kel84MG8yUHUzUDl1aktDcjZNLTlPNA?oc=5"
-          },
-          {
-            "title": "\u2018I Think This Stock Would Soar\u2019 if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVIDIA - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWhRV3hMSGIzS29tTDQ5UHNiRnhtM1RQU0ZtY3d1WXVSdzQ0WkYyclZoUERjNVVBenQ4UG42Tkw0emFHQkQtZTBncG9QVENwWGppTmRmdkFmUV9pWkJyRmhubkRacXVnNVJpNGt2RnREZHpkdzV4bHVOUi04YTFhV1hfZmMwWWtyNWhIb3ppaEZDb1dvNjhVcmtR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T16:15:55.338877Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2978,6 +2917,49 @@
           {
             "title": "NVDA Rallies Ahead Of Lutnick Testimony \u2014 Yardeni Research Flags Unresolved Risks Around China, Chip Rentals - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGlEeHc1YkVZaTJaeWFwdjRSX0ZWdUduT0NpaHpRZ1BkS3JhTjNuMUgtZ3RjaldMSWhBVk85TUZ2aGk5dW1tRDlBNWZjSVhqejgwX3YyZVFMcmRrR24xUm5ld3B4cC1JZWpJVzBsbzZCVnh4TXJrMWNpbEh1UjdxSlJGLUE3RDdKbWNidFVJd0lRNHROY3dlWDJ3dWNRSlUxY2Ew?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T15:15:51.546349Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 133.18,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 6.06,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
+          },
+          {
+            "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts - Investor's Business Daily",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5"
+          },
+          {
+            "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmNlbzd5bmZyRGFKNXZQeENDOWwzY2FQNFBBbzdMR1pkaVJ6LTJEbzBzOVFNNHBwSmR0dFFlRWt5bm5PTTZTWkluZFdvQXJmaGxNTnZWTDFBWG9wYnV6UThxYlBOVVNZdTd3Z1BBdkhkaXh2Y29EbjZldl94TDNtbXpRVUhQN1RUTldFX0NZS2xEdFU?oc=5"
           }
         ]
       },

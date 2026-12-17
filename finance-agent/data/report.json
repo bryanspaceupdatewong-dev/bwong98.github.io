@@ -1,47 +1,34 @@
 {
-  "generatedAt": "2026-12-17T14:16:11.780891Z",
+  "generatedAt": "2026-12-17T15:15:51.546349Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 422.29,
-      "weekAgoPrice": 457.8900146484375,
-      "percentChange": -7.77,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Thursday\u2019s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUXhtMjNNUFphU05TckJkeUNyQkZvYkZ1VU5mQl8wU1NnQjFNUHJpNERLYTZkQWE4S01JUVV5WkxBbC1aSHlCU3pIUmlfekxYOGo2dWxaY05fVm1pMEtuRkRncXpTVkRDOFVLLXk4MjNuMUJxUzVXdU5QM3JhSDFBaDNFZE0xRGN5SWtOU3lFRVVIak1kVnJIVHU3RTRjQ2xKTDJIRE0tOHVjSjFaWklORGdyQVBzWVp6Q3JBRWk1WUNMZDJUSVV2d00zbEpXYVI3WTNxMkVCRmxnWFRsVGJoeVJCRnpZRG1Vd1pXeWEzanJCWUMzVkVtcnpDR19MemZVZmZqZ3BUYnhPY2I2S0NvOThR?oc=5"
-        },
-        {
-          "title": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXppMUZaakU3U2FvNkJtaURINGNsMVFIU0dwM2FrZUlPbU1ZQWpyeEM1Z1FjMEt4Z1B2YjhqaElUOTJZT0tmYlZwaVBnVWQ3dWFuTmZKOWFFaDc1ZzVZajRQNHpRaGdDcHFjY3pVdFNCTlVKWlF1QzFOQjEzWUp0dzRXclVSMGhyT29kdUhLOXd4SmhnRHVJQ1J6X3BPUVRnYXBhSmJUQTM1OF96UndKWnhR?oc=5"
-        },
-        {
-          "title": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUXZoZGJaazVhMGs4MW8yU3hPUG1lVEhzR1QzTGdrbzlmS05oZ05fQU00YnUwT2pRdThRN0VvYmJiVENZeHdMUV9lVjJibVpPREIycGFGcDVYT3JXSjgzZzNLVS0tdU05TWp3V1F6X0N0LXkwRmE5dWVvTG9mcG5RMnZ6RV9PUGgzMzM5LUZUR0JvcW1udGo3Q0tJZWtuWU9DRm0xZ1FXWG96S0E4TG5wTW4zYTBjUkpyYnNxLWhnalJoRXVNenlRbmcyeEtSc05aUVFTYmNXUzdxOTYtNm12UUZDWVdudjg?oc=5"
-        }
-      ]
+      "currentPrice": 435.865,
+      "weekAgoPrice": 441.6000061035156,
+      "percentChange": -1.3,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 123.28,
-      "weekAgoPrice": 132.82000732421875,
-      "percentChange": -7.18,
+      "currentPrice": 133.18,
+      "weekAgoPrice": 125.56999969482422,
+      "percentChange": 6.06,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWJEejlWTmFyZkJLcDFzTFhOMG93ZU5wZ1c2NmMxdGUtZXFSS09Vc09xQk54WWk2eEZObmo0cDdYLUxvSWtKWHVCQVZhNXN6cFAtc05JZDktRFNiVExnWFROOTQyZGVzckxTS3RXMmFtWlpLNjVzWEdpMldaTjkyWWlQdzJhRjFFMHBmWmZXcw?oc=5"
+          "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
         },
         {
-          "title": "Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick\u2019s Senate Grilling - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5"
+          "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5"
         },
         {
-          "title": "NVDA Rallies Ahead Of Lutnick Testimony \u2014 Yardeni Research Flags Unresolved Risks Around China, Chip Rentals - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGlEeHc1YkVZaTJaeWFwdjRSX0ZWdUduT0NpaHpRZ1BkS3JhTjNuMUgtZ3RjaldMSWhBVk85TUZ2aGk5dW1tRDlBNWZjSVhqejgwX3YyZVFMcmRrR24xUm5ld3B4cC1JZWpJVzBsbzZCVnh4TXJrMWNpbEh1UjdxSlJGLUE3RDdKbWNidFVJd0lRNHROY3dlWDJ3dWNRSlUxY2Ew?oc=5"
+          "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmNlbzd5bmZyRGFKNXZQeENDOWwzY2FQNFBBbzdMR1pkaVJ6LTJEbzBzOVFNNHBwSmR0dFFlRWt5bm5PTTZTWkluZFdvQXJmaGxNTnZWTDFBWG9wYnV6UThxYlBOVVNZdTd3Z1BBdkhkaXh2Y29EbjZldl94TDNtbXpRVUhQN1RUTldFX0NZS2xEdFU?oc=5"
         }
       ]
     },
@@ -118,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }
