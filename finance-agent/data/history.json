@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T05:15:57.194560Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5"
-          },
-          {
-            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSk1UQ3pTZVdadFl4WjRZUXd6NENfXzZqZGZUMGpBV3N4UkNMc3FRa0h2am5zWTBscGg3VEZHMXRHdUd6Y1h6OUpiSHh5ZS1xNmtvTmR5Rjl6b215RDc5czYzTmJqSVEyZjNDd2JNaERyLVZKS19GcTluXzVVNWFxVW1aTDFRYWtMWWtVcUdWN1FtVFBLeG95WGNCQWhfcm41eEdTcFB2YmxaTjM4Zk9FdGZ0eFZXbGo2TnM4ZjNB?oc=5"
-          },
-          {
-            "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkhocVZSaHpkbU80ZEFDTk43YjU0dng1NV8wSXNQTWM3cmZYam5iYVIzMmtHWmkwb1FFdVhZajJuYkhFZ3Q4eTVPSDVEX3h2bDh3WV9pQXowVUpSU0lkemcwUjB6bmxtZWI1YUxEUHpKOXBBTzNHZVVJVm9tUlFFcWxmWC1WWDNzNUpQTHAtTkhSbm81WlVGUjVfVnp6TzFRUXVhUEJSUWFhMHJHb3ZkSmZGV3d2RXVGZ1JkMTdzV2g2dkR6b2NXZTd5ejMtRW5GZ0NjR2xWYnJPVGRsUXRjUEZrdnA2YUpnU1FYZUNLN09LQ2VIUjhndGZVbmFVMEdKbVFaUWVOMFZwWE1pdmhEVFY1SXdvZw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T06:16:03.279107Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3002,6 +2954,54 @@
           {
             "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpjQ25IQUdsNkNMLU83YVhhMjZfZEthRlJsMmZwTWRQNV9IYW01Ql9lcHI2MDFOV2d3c0FZOUpNWERJQkhnZmtVYXc3bWI2XzFtTzViR0hkLWhDYkhNWE5UVG5nbE1kWjRtYkRjczhYVDBnTGxkdHRiSXIzRzhOVlh3c1Q4OG5YdVl5ZmpqN0g1cFNO?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T05:15:49.530982Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
+          },
+          {
+            "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW04dWQ2dF8wRXNIa3RQekcwU04yZlQ4eWdIVmFyTkdSdlBQSzdPdl9VRzNlQkpJbHJJWVVNelRTYmR0cE94MzNTanF1a1JCdEtBNzF2VG5SMmR0MzF6UC1jVnd0dXlCbG5vT0pDOWhNenZPcmQxT3NfblJkZ1NlaHBBOHF2MzRiMV9iNHJSQ1UtNUJ5VHFmd29EZEpUbVpMV0NLSzlUZ2tOUTQ2RzRTRDIyLWMySlNEd3NSRkpiWE5UbE1ZQVhCZTJ1QkdfaWJkQVUxVnJheHNzeVg4RDhQbTRlU3FFeWZPSXN3cTVjZS1vTFQ4ZzNpdWlUNlFqT00?oc=5"
+          },
+          {
+            "title": "Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock and Cutting Its Price Target to $110 From $200 Over 2027 Funding Worries - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcHJOQlhTYzlyb2N6UWhWTE0tSjRPS1JaWndSWVlHUjlnNDhHQnhJRzlmUm4xZ2h2NGpUWnFLU2dLYkwtbVJBWk4tYlVIN0dwanFMYTdQZ1JadWpWeVFJOFZLSHBkeHlQanRQMEFkT1B1MHJiUzZ1Uk5pSVRtdEdGN2pxV1BWVGhxLUtnTm9uVUFxdTl0b1gtXzV2WUdZbm5WR2NQLUt5bEptVWJzeE1ORnBRbm1PdjF2a19PNkdHbWdaMEVEUUlvYkdadHdpek5ZNEVxSVZYMmNZS0hvTzRKNlY1UVZRSWV0VVVRNTZzYy1pZHJ6TVk3ZW1aTTZldkJ4Y3FKZEp3N1liZ0lFdXZXUEx4ZlJGLTl1X3NVcHREbnNudEtpTUdpMUtqaEhEOVduOC00RkFEUG9CUTQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VVS1g4ek0zTllkbk05a0ZWUktZdldzazdmTFJ0Z1pFUHZJOEJfY3B1UnQ0bDZmOG5EajhEQ0lvRVRBUXJkMTdTQzIzcDZQQlRjSkhfS1V6QWtodzlCMkR3TmtLRTNGMVVxaFNFTjVkclZkN1U4S3lLU2Ixa3ozb0VOLWtvRVJ2TnluM3lST3B2U0tObzZzdUFyUnloUQ?oc=5"
+          },
+          {
+            "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdnZvQjVEQjA3cGtSM0NSVUJBZE43LVFBVGdKTUgzdlZBdFFZdW5FNU45OVF1cGJTLTZWZ1ZqbWx5ejl3Vzc4aGFzWmRiTTRFT1RSdlFVRkFMWlhKN1lLNjZWWmo5c1FvcmEtWVZZMFNyamY3RHRWX01uY09SNmVXTmx5SjR6ZDRFYlJCLWJOdVVfTVJzVkRZYTh4TFFpeGdsdlR3Z2xtbFpXSU0yVVpoZTQwWFg2RmhCaFh3LUVvSW1yRldkMDhZZXRqRFRURWt3MVZSUFh4Z0RVRzJzZmtKN2pFbEYxUlktUkRHMDVQTkRkUHVvOFlnZTZqZmpvUG52cTh0dWxR?oc=5"
+          },
+          {
+            "title": "Michael Burry Calls PLTR A \u2018Bubble Stock With A Cult Following\u2019 \u2014 Eyes The \u2018Other Side\u2019 Of Cathie Wood\u2019s NVDA Sale - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmJmdExveDM0bDlxeU9nRFNMVVphNVNXOEZSTGpSdzBJM3J4VndaN1d4czdIRERzM2x3OE5scE5UOUgwNnBkZk81aElXbWdvRGpXVUJVSzBLaDBQRVNKS1NSR0MtLW1JTHlid0lQY0FfWi13SkZPa1NtLWNGRkVoZ0F5TGFSWDUwdWp0RkJ0ZERTWGE1dFg4RVozVTg?oc=5"
           }
         ]
       }
