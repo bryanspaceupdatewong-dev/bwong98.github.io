@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T13:15:58.787543Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS25oeU5NcHNmODdSMHdyelZxWmoyaDV2Rm03RWp5U19zTU1UM1hFOVdURnMtbzBaTkhET0ZDMXBSdUNkMjVwM19tMk56cG1UOGNPeE81OHBxaXBuTUN4UThZTVhaM19UcWZKcm50MDdjVERad2xqZENQb2syeWNCU0FWSkdiQ3Y1RHF1RFpTVldESlNjUWc0?oc=5"
-          },
-          {
-            "title": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThTTkJkSGtSVWtSc1N2R09CTzA4RWdNQkxNTllWMEdIejF1dG1QY3BQRGNzOGtYbnRSSlVSNS1WYWZxX2JyVzNPMGN6ZEV2VEFBdlcydmdzWEJRZUhySlk5Nm8xSnlBZElZVG9UQmFFZGc3QzhWYjJnLU5fdGdmNU9HOWVnUDJnT3luWDRnUl9yUlktTkJJa2xMRHVKYm53QXY0?oc=5"
-          },
-          {
-            "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ1JOUGJEeWhtNml5aHd6RWFwRlFnTlE1TC1HWkNQLUhQanVVU0VfdG5LVVNmOFJXN1BGWWoxLUYyMm1QYjVZMTdCX1FSTGFxdVlZOUdkZzZSUE0yUGREeWRfNE1jenJ5MzVBTVdEQ21HVEJHMjl4QXo2Y0plQnlFVEpYS0NlT1BRSG93bm4wRUR3R011YnpCczlVRmlCUXl3c0I4NjlVaFBJdTBueWY0R2VlMkRvWWNObWFzenhvTEp2WEQ5X21TdnBQcHhQMWhLTVBUSlItUTc3NTJ4TjNJNHY1V0ZEUFE2WjFEOEpmQU5HS2cw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDQ3FWTlcwMnRVNWg5dmthTGVBMWR1Q1dHaFlsTXJfT1JCVEUzMWl6LUYxX184Q2VOZ3NOd2c5X2N1ZHItekZmZ0FVLW5qb3ZHY0E4VmhDQXNkZ2huSjluVDRUejRza3ZXYnhlYVpiOEh3TnZ5QUZYVU00aGlVZU1hWWJjSFUzeDdSRzV2Ml9tcXdCeExDNVIzZnpZRV96Q0JNeFFKLXE?oc=5"
-          },
-          {
-            "title": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM05obm0wYTc1dTgwdkxBZ2pTNExmSGkxNjk1THVqZ041akJsd2JqVk9NaUozQ1VvQ2pzelNydm1zdlRRSGZQRzJFSy01RGlsWVF1Rm5CNzF4bmU0bml4SjhwYTVaS0hGSEMtZ1RTOEVGbjlGNUl6MHJGNV92SGg3VEtXM0g4d19KcmJHdlVfRlZQV25ncGVEZTNnUThHdw?oc=5"
-          },
-          {
-            "title": "Nvidia\u2019s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFRmcXB6TWdpVG84Z1dZcXBCdUo3MXo2WnJZNGtNMzd0TTRHaUlFTEwyanl1dEprYjJvdjdUVVAzUGFzMnVURF9rS3RJeDVSUWZiM1VpUTI5TGhHVGF3VUluZ0hneGVrWWNXLWI5TjNxOEJkSnIwRjBlYy15OWhtMDRGYjlqRXVUMkZfYVIwSWJycjdXWjZlN0J5SG1WUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T14:15:45.804259Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2972,6 +2911,70 @@
           {
             "title": "All Of Nvidia Stock\u2019s 2026 Loss Came By Day - Trefis",
             "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWFTaTBya1E0SlJmNXZ2MXk1NFM1YUR6TFBLdEVkMXB3Mzlxcjg0bkRELXJIenBwZTg4U25udFhhQmdLZkFEdk9UX01OT1p0a2g4RmNMeE4ycUFXTHI2WnI3M05ubWQtdFNyOVZRcGpQTEkyc3B2TUhLWUxGMlhOZnBIeXdLRnpuclpzQ3diMVFiZ2xia05kMEhBejc4LXhLVzV1U3Vn?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T13:15:45.217442Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Your Dividend Fund Isn\u2019t the Hiding Place You Think: Two of Its Top Four Stocks Are in Bear Markets - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORkNkTld2RkhDdjlJVWdQb0pITDc2NnJmTjdsZEM3Y25LT1VXeDJ2aGVITFlld092cFIxNGwtUjIxWkkteENJdUFFMmx0bkJBSjNTWGtVUFVHVGVvZTk2MHFVUVVGRC1lNllZdVZYWHFfQ29HQnVUUFY3My1ZbHhiWWxtRUFKWHh6VDFXMGZIRGJCaWl6R1IzVHV5WTMxRHMtZGpEWGRVSzc5WUk1M2FoQ3BnQlROWTBWSnBvUUZuVGZLMjB3UWg5R2VQR01VU0dNZWR3emFJNzVOdGkyVTV5d0xvQl9SYWFlb1JlOTNFR3JHQlNuZ1dVS0FjT0kwVlM3RUx1TnVPZHVDaVZRVG5F?oc=5"
+          },
+          {
+            "title": "OpenAI Could Make Its IPO Filing Public as Soon as February - AOL.com",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNWdELVdGVlFvX1VrWFUtSkpWTmE3aWI2ZXk5c2lCZmlsSGdPd0E4b1BmQWF3eERSTWZlbmlVMV9VNDRvLU9QQWd6UkpUa01yOU83eURyRW5zU1BBcE5ua3d0am0xa0RNaHQ0eEtObHlZem9mR3poNjJ1QTJNYU0?oc=5"
+          },
+          {
+            "title": "Morgan Stanley Picks Microsoft (MSFT) as Top Large-Cap Software Stock for 2027 - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbWNEU3A0cER6TnRQSER2R2xRaW5fcmpwZFVuNUNmcTY2WVpGOGU5ZGRhNHFNc1hycFFxb2ZVaHZiTVNoRTlFVjBZMHpmYjJaTExRa3JjczlrdE9rWkZYdXlld0xXR2pmUmZ4VERzbXdELU9ZRFBMZTE5YnN2VWZ1LUhPNURtRjJXS3dIUUozeGFJeHF0VXh0bnlaY182N2lTQUFHYXpVNk9rQ1RKVlR2LUhfZm8?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5"
+          },
+          {
+            "title": "Jensen Huang Predicted a $1 Trillion Order Backlog for Nvidia. 9 Months Later, Here's the Scorecard. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM1Q2dHhRclgxNHpXTlA1ZUJiOU5Ed29ZN25Kd3dBUDBnbV9mdHhsRGlyd0ZtUDhqRFZfTUpBTmJWMEpmbGxuNXFLM1RGWUxqdV9lek1faVROSXR4c1M3QVo4ZFlsX2h0N2JXZ05LZzlOSnJfVkFZdXU2d0E4a1RieVBRNWpYX2ZES0h2a2ZOT25KY2FXRVhLQjFSdEVlTzZvSWZQSFFBYXpQSzFSRWU0Zmo4WG1haUpxREEtVE5VVG1scVV2T2xtTVhUaWRxRUlPblZ0V2dTNnlGUQ?oc=5"
+          },
+          {
+            "title": "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHM1YU85TjJVdk02cnZyQllLbjZuV2g2R05kaE56YjVVaXRwVGhtZVEwc0dDblYzQnpraTgyWEVkczBWazdQVEZ0ZTRTc2RhMzRkS0xESDhRcVc0d3FQdlZYcWUtNWpDTEhod2RvNUFEbjFfWGNvd3haa3JpQ1RfVUVoVFljcWhWZjNKTlc1M3VIN3JTbnFYS0x5TmstOXVYYzhRN3p6NUhpMUluZXI2bzhpbw?oc=5"
           }
         ]
       },
