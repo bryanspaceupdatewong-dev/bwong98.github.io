@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T14:15:45.804259Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown \u2014 Here\u2019s Why The Analyst Is Bullish - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONFhLNDNTLUg0ZnNvM1Vyb1J5VzJfcFlkUmJ3QzF4NVh2b2VxRFF1eHlITTJ5bXVtT2Q1MjBjMWtQNWFGQ2xWUkNvRUdMUlFoUUwzVXNMNmNid1FLbno5Z3hKdUxaMG1jcHVGR2g1TnAzbmZBZ21DQjBVWEFhcFlWeEhXMmxlOGJzbjBxRDNTc1ZzS3lPOThkLWFZU25lQjMyOVRlSGRNeFF1V0lJUkd4RDNwT1JZUVVpWXoxUV9VMXRTcXREdjZ5NDViSm1JZUhEd3JJaDRiT0YxOXVFNUM2NDdHY2N6UzRiNU5SeW9IcUZMV3JCYXVHZkxIM1RfcXhZam02YjdtNmNnVDl5eWoteGFkZ1h6dXp3?oc=5"
-          },
-          {
-            "title": "Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS25oeU5NcHNmODdSMHdyelZxWmoyaDV2Rm03RWp5U19zTU1UM1hFOVdURnMtbzBaTkhET0ZDMXBSdUNkMjVwM19tMk56cG1UOGNPeE81OHBxaXBuTUN4UThZTVhaM19UcWZKcm50MDdjVERad2xqZENQb2syeWNCU0FWSkdiQ3Y1RHF1RFpTVldESlNjUWc0?oc=5"
-          },
-          {
-            "title": "Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32% - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2F5TW51U0ZnMk02RnRUV3hYQ0htWFN1dkdhV3NDMERHNFpwSEpZT2VIeEpWYklJenNVZ2k4al81SVpabDhwNzhrZ3d0bFM2TlYxY3pvZGZKM2lHTWxGcGNfQW9EVzR4MEpod0FvZ2poejZIM1JxTmlQdUNINlNzRkhHY29MdFF6a3N1OUIwZjlGSUFacmFfTFZ4TG9MRFUyanNZdEQyQlRzSE5nWjN6cEhlNGdrLXIwVGxSTm0tZmQ1VHdqOXRZLXJoN3lIbFJhWGIxblFlckhQV29pRnFoUHV0VkJrQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "What Is Going On With NVIDIA Stock on Tuesday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenJkdzNLOHNKQUtDRFZDWU8yUVdJbFZZX2xmMFNHV3ZpamNmNVRETFQxRWlSVlI2ejNrUFI2S1VYNlVaZk9rcWQwVWlvcWU2MEgwRjVXbkJmNWw3YTEyTGJXVUx4d1JWWE1XRkFkMi0xaWZhMEdhdWJIODZvdms3bHVJZnZoRzJ1RHdNZHFiTVBiU2JONms2dHFRRHh2NkJZZUE?oc=5"
-          },
-          {
-            "title": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzJQWG9VUzZKMmN5SmpsZV9OOWpQZElIdGphQ1RmWHA2cmNCbkxNOWJCTXVJYWV2QThRcXliWWdZTXJabHVud2pkZkJSbENjUUFFR1oyT3hTTDkyY01JYnd1NzY5b18xRXRuWU1SVk9PTEZYTVdKLWdOLS1KSzJmSXhxeDlTLWlsV1hnWkd3aHNoZDduX2JFRDRaZU1XdUtRR080?oc=5"
-          },
-          {
-            "title": "Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXRDQ3FWTlcwMnRVNWg5dmthTGVBMWR1Q1dHaFlsTXJfT1JCVEUzMWl6LUYxX184Q2VOZ3NOd2c5X2N1ZHItekZmZ0FVLW5qb3ZHY0E4VmhDQXNkZ2huSjluVDRUejRza3ZXYnhlYVpiOEh3TnZ5QUZYVU00aGlVZU1hWWJjSFUzeDdSRzV2Ml9tcXdCeExDNVIzZnpZRV96Q0JNeFFKLXE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T15:15:40.123546Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2975,6 +2914,70 @@
           {
             "title": "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHM1YU85TjJVdk02cnZyQllLbjZuV2g2R05kaE56YjVVaXRwVGhtZVEwc0dDblYzQnpraTgyWEVkczBWazdQVEZ0ZTRTc2RhMzRkS0xESDhRcVc0d3FQdlZYcWUtNWpDTEhod2RvNUFEbjFfWGNvd3haa3JpQ1RfVUVoVFljcWhWZjNKTlc1M3VIN3JTbnFYS0x5TmstOXVYYzhRN3p6NUhpMUluZXI2bzhpbw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T14:16:11.780891Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Thursday\u2019s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUXhtMjNNUFphU05TckJkeUNyQkZvYkZ1VU5mQl8wU1NnQjFNUHJpNERLYTZkQWE4S01JUVV5WkxBbC1aSHlCU3pIUmlfekxYOGo2dWxaY05fVm1pMEtuRkRncXpTVkRDOFVLLXk4MjNuMUJxUzVXdU5QM3JhSDFBaDNFZE0xRGN5SWtOU3lFRVVIak1kVnJIVHU3RTRjQ2xKTDJIRE0tOHVjSjFaWklORGdyQVBzWVp6Q3JBRWk1WUNMZDJUSVV2d00zbEpXYVI3WTNxMkVCRmxnWFRsVGJoeVJCRnpZRG1Vd1pXeWEzanJCWUMzVkVtcnpDR19MemZVZmZqZ3BUYnhPY2I2S0NvOThR?oc=5"
+          },
+          {
+            "title": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - MarketBeat",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXppMUZaakU3U2FvNkJtaURINGNsMVFIU0dwM2FrZUlPbU1ZQWpyeEM1Z1FjMEt4Z1B2YjhqaElUOTJZT0tmYlZwaVBnVWQ3dWFuTmZKOWFFaDc1ZzVZajRQNHpRaGdDcHFjY3pVdFNCTlVKWlF1QzFOQjEzWUp0dzRXclVSMGhyT29kdUhLOXd4SmhnRHVJQ1J6X3BPUVRnYXBhSmJUQTM1OF96UndKWnhR?oc=5"
+          },
+          {
+            "title": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUXZoZGJaazVhMGs4MW8yU3hPUG1lVEhzR1QzTGdrbzlmS05oZ05fQU00YnUwT2pRdThRN0VvYmJiVENZeHdMUV9lVjJibVpPREIycGFGcDVYT3JXSjgzZzNLVS0tdU05TWp3V1F6X0N0LXkwRmE5dWVvTG9mcG5RMnZ6RV9PUGgzMzM5LUZUR0JvcW1udGo3Q0tJZWtuWU9DRm0xZ1FXWG96S0E4TG5wTW4zYTBjUkpyYnNxLWhnalJoRXVNenlRbmcyeEtSc05aUVFTYmNXUzdxOTYtNm12UUZDWVdudjg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWJEejlWTmFyZkJLcDFzTFhOMG93ZU5wZ1c2NmMxdGUtZXFSS09Vc09xQk54WWk2eEZObmo0cDdYLUxvSWtKWHVCQVZhNXN6cFAtc05JZDktRFNiVExnWFROOTQyZGVzckxTS3RXMmFtWlpLNjVzWEdpMldaTjkyWWlQdzJhRjFFMHBmWmZXcw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick\u2019s Senate Grilling - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5"
+          },
+          {
+            "title": "NVDA Rallies Ahead Of Lutnick Testimony \u2014 Yardeni Research Flags Unresolved Risks Around China, Chip Rentals - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGlEeHc1YkVZaTJaeWFwdjRSX0ZWdUduT0NpaHpRZ1BkS3JhTjNuMUgtZ3RjaldMSWhBVk85TUZ2aGk5dW1tRDlBNWZjSVhqejgwX3YyZVFMcmRrR24xUm5ld3B4cC1JZWpJVzBsbzZCVnh4TXJrMWNpbEh1UjdxSlJGLUE3RDdKbWNidFVJd0lRNHROY3dlWDJ3dWNRSlUxY2Ew?oc=5"
           }
         ]
       },
