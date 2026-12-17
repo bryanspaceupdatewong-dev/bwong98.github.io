@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T10:15:41.529981Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 428.19,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -6.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOG4yV3NDeE84UzBWS3JDOW9uRTFpdkpkVVk0RmZNaTVPWmlsQmlMRkVwRnkyeWxtbmt1LWVDbkRFbWticmNVWGN1STM0cGRrS00weTBSc2kyOFRSVk1ycmlGRVhSTzkxakM5c2MxRTVfWnoweExRY2xrR19iQmRTODlLamNMQTc0eGdMSm12X0NxaWotU1l6bURKdjg0Rk56WnZNZ1Y3VWpjNWhYdkJPcXpZRmU2Rk9sUlBRS3FYdnVjRGN6QTVjc29oNm9EMFdwSlNZdHZ3NTNlTGlJM3VPdlh3YnY3RW9XTUkxMkltUl9tODFvbWQtT0o2RjB1VWczWVl3?oc=5"
-          },
-          {
-            "title": "MSFT Stock Slides to $428 as AI Spending and OpenAI Concerns Grow - FXLeaders",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3U2RXlFOFVLOGcwS1pjTFBkdDlpU0Mwcmo5MHFXdGxoNENnLVRLOUJ5Y3FNY2sydXVZSHRzQ3JmTTM1cFlIYnBzMjcydHRKYnlNWW5KcHZZWWtnYWQ5Y0pDR09NR3NsUkt2V05mMC1Yb3pleGE1VlF6RHBFSnNLWndyNW1UZEFJV0g3Y2dWZW5telA2bDN2TGx3SHVLMDFXdEE?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOXBGeDZYRV9obmQ1dy1vZ094ajczMkEyLU41MmtYRzBZRFAtMXdwR3czNUtTU0JZZm44YlZRdk1QbFFiZkxiM2ZZb2Y3azFCYTF6TTVPYnNqMzY2NHZNNDJ6NEY0TExPb3I4bzhvZ21QTVBVeFF4ZTZSeTYtbm9NWDV4V2VVRGgwN1JYbV9xU1R0NERTaDBSNTh6OGUwZnJHTTl3WGpVY1JwYlBKU0lXT1lpaG8tTkZLZVJoX3gtc1JxZlFBbjN4REVKQVpLa0lRdDg1SW9Pa0hjeEN3QVlXUlRpTQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.62,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -5.54,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVHpvUGNNdEw4dHZ5YnBpZ0JqY0dIeUNwd0xDMW1LQUtnWHN2RDQ0M1R0VjJQZWZQVnBwLVBrSl9BX3hJUGZtNGNQRlZHejJuSDhyYlcyVXZjRHJNSkdjaHJLT2JCdFFlNmU0aGVrcmM0MUVFU042ZmF3akNSMU1XcjhlTzFneHowbWRKbEYtc1B6b3MwZENQUVVmWVVyX2pWRjFiTlExSlJRT09WUmNRZlh1UU1PSzk0TldMS1pTV2Y3Z2lRSkcxc3JCSTQxS2dCM0g3TTZLMmJhbWl5RnlPWjNCc1lXUlVlNTc3SlcxWWVER1lnZGlF?oc=5"
-          },
-          {
-            "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here\u2019s What History Says. - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTVVcWRYa1gxLW9pbkxxVWNWUEpPY1NIbVZtbUVWckcxamd3VjZ6N2l4b25PcmlSeGc2UjhjLXRjWWpKSThCMld1aW53ckI3dlNDNWVJeFRzSmFvSHlmUEh0ekVkdXJ6aWdfZzBYOWJGSzREQ0RTMnRnMEJYbjl0ZmoxTFRxWkdvQXpIeGNCekYyTUtOVnBWd2lfNV9IYVE?oc=5"
-          },
-          {
-            "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T11:15:46.253582Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2963,6 +2902,70 @@
           {
             "title": "Michael Burry buys long-dated Nvidia calls to hedge against rebound (NVDA) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaENvWXlqNU9jMWxVM0JMd29IMllvX1E2c2dfdUYzVTBfZzJzcjFKZms3ZnhsNFZ5SG9qRGsyUGM2VHI0WjJ1aUpFZFRSbFlxVU84dU5pOV9vMHJoTmtqMFJJa1dub2VXcFQtNkl6RDM2ZDh5SXNoWWxHc0tfMzdDblFTdGYyeWpDcFByM0lrMmZHakJJU2JQTlFfdjA1V0gxODliZ0EtTGc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 7.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T10:15:38.241320Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 422.29,
+        "weekAgoPrice": 457.8900146484375,
+        "percentChange": -7.77,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
+          },
+          {
+            "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125? - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQzBCOW5hOS1OdHdKaVhhRHlYY1lQUGlHREN4MjQzODhYV1d1U29sUHh0RFpKUUNic21rUE0xRC1uUDVCN1owWmtUR0hKRUVQUDl5NWpmd2xmdXhtYnJVd1doODJDdFpiMVk2b24zczNsbHdGVVZQQ0RXVGgzd1BEajBmZWotN3NRSlRPS09vbjFISDVEWU56aW55NU1ZbG9sTV9fZVhYejdsZjktTlkyNUxubWpTSVllWno3SF9iVGtXblM1RUlWMVhBcHZTdnVTbExUZXNFTkE0UEQ3TGxfOHNjX0pScktOV2NScktEeS1YQQ?oc=5"
+          },
+          {
+            "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 123.28,
+        "weekAgoPrice": 132.82000732421875,
+        "percentChange": -7.18,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Why Nvidia Stock Is Rising Ahead of Lutnick\u2019s Senate Grilling - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5"
+          },
+          {
+            "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdW44WjBQbGNKd20zcnN2Nm9vamI4YzFZeHF4OHdOa3I5b2lqRVllSDViTjhqWEU0bDI5TEpwSzlvOGEzVElwMnQwazBGU05KTF9fZ0UtNlJSOHNUeVJVT2lMVm93R0t4d1lSekYzWHNkSGlUb0VhMGh4Y29raV9lMUNzZHg5YWhTWDd4RGpRWGxYUTRJYnc?oc=5"
+          },
+          {
+            "title": "Nvidia\u2019s stock plunge: How the Jensen Huang scandal unfolded - CNN",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5"
           }
         ]
       },
