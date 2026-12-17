@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-15T18:15:38.560006Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 423.67,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.16,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Microsoft 365 Flaw Discovery - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemxmWEVNVlpEaVo1eTNSQlFiVzhuVXdFR2w4X1NLNWJQU001STVhM3NDeEM3bTJJME9FeWZQcDJFLTU5T1hQS1BNbHlTcG1KY0FUMEVaeVdDWVhBZlg1Y3FSR0Z5YUdUUHlWYnlSS2ROVC1TZHdSOGNucDc3MUlkYUprcTA0NU5wTmM3Z3FLekdraGx4TGxUS0xvbXA?oc=5"
-          },
-          {
-            "title": "Is Microsoft Stock a Buy Before OpenAI's IPO? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdjVzdEdKUTdlQmlfVHhFOVBfcElXT2Z6eDVYY0U5SW9vZWhhUUVmRlNpaVZLam16RDVzaElEMVRLdjNrMGJqYnFQU010Vy1XcnY5TzkzVXdvVUZ5NzZKM3pFdjF6YnRqaEgtdXF2NVNvamZDVnhHdTh6RlJTcnotaThlekFUR29jLVZIU3d1N0YtcWI0NHdDbHVQTWUtT3RiblVwTmU5UTlnNlJQY0RtS1RyQXZDUF85Z01YOU10aGxZakNtZzlzd0NqSQ?oc=5"
-          },
-          {
-            "title": "SA analyst upgrades/downgrades: MSFT, QCOM, TTD, AVGO - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWtoYVhoOG5JLXVzME5MUk5ESFpORE1XVWs5RzU1SG1ZVXJmX2FpMm5OR0NHTi1OOUdQS3FMS0h4NG1FVjZtMXhENHBkM0huVXRkMG1EQnBYVUJVRERDR0J5c0xPMFpKSTllVUhPQ3FLeU54Q3NPenFiRThtSHNYb2R4a1l5dlNLVkJRTkRJdw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 121.27,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -6.61,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside. - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFE2WVh1MVBBNFJnTW9UcDcxZnVHa2FDTFNKTmpha1BoZEUtSVJtOGhRLUZwWkFOVkxvU3hUbWh5ckF3a3ZRY3NCWm1DWHUwOGdvazdEOTFuMGJ2eXVFcGFNSTVDRmUtTFB3NjhFVHZ2Zm5PNVMya3N0OW9sbmcwOTZqTVB3clBDcTdTc1psd3lyM3VpQ21sdnhxelFFb0Jz?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM1BxSmc3NUFXS1R2eXEybG9TUVl5MjlRNkdVZXBDdUpObGRyUWRNMmlzRUVtTGRISlJCNEozM1VmNlZab3BoUTh3cUxBQVF3ZXlScFJfUlhXZmFkVV90THdna2ZYY3FxLUpYVE5uR0hMY3lPd3BXcVVCTE9LMHlNY3dVQ3Ntb0hIbmlabHhmbw?oc=5"
-          },
-          {
-            "title": "BofA Sees a Durable Edge at Nvidia (NVDA). What Is It? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2NLdEcyU1dZd3pYYTZsVWRMSTY3bGZ0WGY5bm1IY2VVaVdxX1FxeUx6T1dYaXN2Z2NzY3lUQnBZVlFTNjBsRnJHWlZMTU8tRnZOdjZSMjFOYklwSjRxQWFNX3BYTW1NVUN4S2NRenVRU3REYUFUQzhCVXU1aGNraGNQR1Q1ZmJualVQc1kwQW5oZ3B1dF8tSndB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.22499999403953552,
-        "percentChange": -6.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-15T19:15:34.820905Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2937,6 +2876,49 @@
           {
             "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.090000033378601,
+        "percentChange": 5.5,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.41,
+        "weekAgoPrice": 1.2699999809265137,
+        "percentChange": 11.02,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-17T18:16:03.457392Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.39,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.41,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock market today: Nasdaq surges over 3%, Dow and S&P 500 rally as tech stocks gallop higher - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5"
+          },
+          {
+            "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5"
+          },
+          {
+            "title": "What Barchart Options Data Says Could Come Next for NVDA Stock After Howard Lutnick\u2019s Testimony - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNclhMVUZ1SFQ1cWZsTXpRdFdWX2c0WUI1RjM5a2FsSU1ZakN0eXJjWEt4b0JHa1dpcnBaZU0yb0k3QVdBN3d0X2tUbFMydUtfUUJwaERWcDVSSnNndmdCU3ZNOE9VSzcxZlVKTGNWdEhySXhUbGNEcnh0b0F4dkx3cmg5NjFuQjNsQkZHcWoxY19aYVJxV0VQSUIxQXZDZERpZGo1MGVpZzk3eldYRmgtRnVlZ3AtcXlQeXlFZXZCUmZjMmJzRG1mbnlwSy02WGVvQmxmSA?oc=5"
           }
         ]
       },
