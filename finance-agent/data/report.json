@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:16:04.909813Z",
+  "generatedAt": "2026-12-17T09:15:45.786593Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,7 +9,20 @@
       "weekAgoPrice": 457.8900146484375,
       "percentChange": -7.77,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
+        },
+        {
+          "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQzBCOW5hOS1OdHdKaVhhRHlYY1lQUGlHREN4MjQzODhYV1d1U29sUHh0RFpKUUNic21rUE0xRC1uUDVCN1owWmtUR0hKRUVQUDl5NWpmd2xmdXhtYnJVd1doODJDdFpiMVk2b24zczNsbHdGVVZQQ0RXVGgzd1BEajBmZWotN3NRSlRPS09vbjFISDVEWU56aW55NU1ZbG9sTV9fZVhYejdsZjktTlkyNUxubWpTSVllWno3SF9iVGtXblM1RUlWMVhBcHZTdnVTbExUZXNFTkE0UEQ3TGxfOHNjX0pScktOV2NScktEeS1YQQ?oc=5"
+        },
+        {
+          "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
@@ -19,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Stock $123: New York Probe, Lutnick Hearing Today - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaElQRkRkcVlUVWRZTjA4aTlyU1pnbDlpeDM2Wk9PVEN3MkhGVUltXzVoWXlSTy1WbzZmbUF2Y0Z0VXYzbWI4d0txdDdkU3B2bkJtMmdOMjdRRzlDU0FWUlhtQWgzUjBPb19aX1JhRG5PUlNlQjZ0S0Q2X3VDdkExdEg0dFlsUlQwb3FmRC1XbWJiaGJJTUVJdjRKSlIwZHZGRmVfdlg1aVhnTVI2b2E5TA?oc=5"
+          "title": "NVDA, Memory Stocks Face Risk As Banks Grow Cautious of AI Financing \u2014 NAND Prices \u2018Cracking Extremely Quickly,\u2019 Says SemiAnalysis - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjdmZFZoNW43ZXdGSXpqYzZrd2w2MTlnRWtHMFJWNzlqU1lVeDd1bk5BNl9WTy1DeDZMaldFSEZhRnRNa0tZM2FjV29xd0ttdUhxeDhFRDdkNkVMYm5UZ19tY05leFhBcDVNeGFGcHkyOEUxS2dSTi1CdEVDelZ4N2pJQjk2OG5JRDdlWGU1SVBpRDhyWHVB?oc=5"
         },
         {
           "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNc1l3ZTh2SWhiQmswaDhhTDQtcUF3dmgwMmg4ZW05dDRyc0lBT3NLYlNNTEZPSVlkcEZjV1h2eFNtSzhEcWZOaHFSUXRDWjBoYTdvdnpyYTEwRUppbmdqRDJzRjVwN0UyRUVNZjhLMVRZamVCbVNGUmRUb0xTMkF1a3lYUVZieTdPRGlQYml0ak5ObEJxTjV5WWtqM09NVkFyN244bHVHUk9tYTB1dlVHZFJwazd5SEdwb01OTzEwT3hEZ3pfbG1rMHpOTXlLczh2d0NIMkVRWmpLSU1MSEhFR2FPSGI5cUdWVE1lSktVYnNfaGdad24tVVRjSmhwZ1MxOUM5cVV5UlA1RkdXOEN5X0xOMlBBazQxZ2gxdjNNTU1MRU5mUllDN09LcjdPMEtNVk9JSUNKUm4?oc=5"
         },
         {
-          "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2V0SW1odXVseWpIY2N5Ukl4S19ySXFMNW1FdXg1M0lBYm9XeGFpNV9lM2M3STFLRm15U1U2MV9PQi1hSjJxYTkyYjB4c2ZtR2RHWWRuOTVud2VtdVUwSmpzSGNucW84SHFTWVc4T3Y3UnVBQ2dwa3V3eFNhZ2JyLTVTV1dQSFNmcUZXcGFFeXZIOTlzc21kejNRbll3VzRkeUpsc3M1VU1pZmJieFVSS3Z5T1FQejg1ajNJN21aQ2l3UXBt?oc=5"
+          "title": "Michael Burry buys long-dated Nvidia calls to hedge against rebound (NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaENvWXlqNU9jMWxVM0JMd29IMllvX1E2c2dfdUYzVTBfZzJzcjFKZms3ZnhsNFZ5SG9qRGsyUGM2VHI0WjJ1aUpFZFRSbFlxVU84dU5pOV9vMHJoTmtqMFJJa1dub2VXcFQtNkl6RDM2ZDh5SXNoWWxHc0tfMzdDblFTdGYyeWpDcFByM0lrMmZHakJJU2JQTlFfdjA1V0gxODliZ0EtTGc?oc=5"
         }
       ]
     },
@@ -42,41 +55,41 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.2,
+      "currentPrice": 7.19,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": 0.14,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.14,
+      "currentPrice": 1.15,
       "weekAgoPrice": 1.0700000524520874,
-      "percentChange": 6.54,
+      "percentChange": 7.48,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.36,
+      "currentPrice": 1.41,
       "weekAgoPrice": 1.2799999713897705,
-      "percentChange": 6.25,
+      "percentChange": 10.16,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.44,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 1.41,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 2.97,
+      "percentChange": 1.98,
       "flagged": false,
       "news": []
     },
@@ -90,17 +103,17 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
+      "currentPrice": 1.21,
       "weekAgoPrice": 1.25,
-      "percentChange": -2.4,
+      "percentChange": -3.2,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.705,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.7099999785423279,
-      "percentChange": -0.7,
+      "percentChange": -1.41,
       "flagged": false,
       "news": []
     }
