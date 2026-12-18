@@ -1,74 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T19:15:41.017555Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 424.864,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Adobe Stock a Buy Under $200? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdBUERCZVlkWHZYSThnOG9nV244NEtVYkE4cmlwSC1MdDBpbVZtSDV4aVowOC02WVpsZTRFdDQxbEtWNnNkYktOMUlfbVlwRmduOTdfTXR5WGpsd0ltZThXczB3NExpZVBHbGI3dVRkMHNXMUgxZHhUVzZDdzg3Qld6X012M2RjSUhRLTB3VmVITVFIeVdXYWpCX2c2YmFiby1jN0hqbUtDXzdTQkcxZkxlaGVhQQ?oc=5"
-          },
-          {
-            "title": "Oracle's Q2 Revenues Top Estimates on Cloud Demand: Hold the Stock Now? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSjd5c3F4TEFFMHZMVXhrendxUTNjSXNxUmJKNjZMak1xX0I1ajRFY0Vha09DMjR0ZmotdDBuMmQwQmt3dTVwRkN6alExX0RHMi1jdGdKSjV3M2J5TDJJU29Gelp1UUtxbWtBdmpKLU82Q1RvdHRJQ1NSeHpqaUwxZGpNeG9MNzVLekFFRTg1WHRNcVpsNzhJamd1ZzBfQU5kMWpteW81ME1rN0ZXVmc1ZHVfNEdwOHZ2NW1LUW1fQ19LSldKNWhkVldWbExFX1o1NEdEMUk4dFRkZVMxXzhOTk96ZEx5T2xl?oc=5"
-          },
-          {
-            "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 121.96,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -8.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDFiYlpBdkFjYTJ5UVkzMVhTN2xqZU45MWhzU25vZkM2Zk9CNTh5SXNYdDF1SmpyWVJOUkJIUEIzdWRMekd1Z0lSSms1SWYwY1pTWTg4NGJnY0xPbWN3VWhKZzFMQjd0WHpZTUxlTHRkeDItRlV3SXp3bTUtdDZER1o5aFhXbFM2b25QbFNSOXVxbjZLLTVySg?oc=5"
-          },
-          {
-            "title": "Nvidia: Nearly $3 Trillion Eviscerated And Counting (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa29tMUZaMW1jRVp3c2RETmJFYUNpSFhpZXFKMlRzQmN3ZVF6dko1Sk1IMGxtU3N3S2t1bVBhaHd1a0pFeV8wVWJUdFFLZkY4RkJYZDkxOGlkeUlYUFJWNUxtSFU3QWRXVUhhVlE2cjRrOWdEUmtNUk5qbV9fa1BoMENMWldhWHZqSjEzWnpNN0stV0w3?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Faces Latest Ugly CEO Revelations - Investor's Business Daily",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.36,
-        "weekAgoPrice": 1.2899999618530273,
-        "percentChange": 5.43,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T20:15:56.226994Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2360,6 +2291,49 @@
           {
             "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders (NVDA) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYk1pLUo2Zi1mdmVKcjNKVlk3YXdYUl8xcVpDTGVGRUhXQU9wdEEzYWhzUUk1SEpjLWNhUFZTSDVVZ1VBR2MxdUdOZzlWMzdHeXAtRXBfTGlXdkZmYTdGYXRXVG1PdmJmc1FwOXhCbjR4Zkx2Q0NMeVZoSWE3c3pqWDV2MWd2bXJoTnIzby1IRlROUjJBdG1JbEpkczI4cFk?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 8.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.56,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 21.88,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T20:16:05.927055Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.149,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 9.89,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
+          },
+          {
+            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
+          },
+          {
+            "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
           }
         ]
       },

@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T19:15:43.743906Z",
+  "generatedAt": "2026-12-18T20:16:05.927055Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 450.64,
+      "currentPrice": 453.08,
       "weekAgoPrice": 439.9100036621094,
-      "percentChange": 2.44,
+      "percentChange": 2.99,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.83,
+      "currentPrice": 140.149,
       "weekAgoPrice": 127.52999877929688,
-      "percentChange": 8.86,
+      "percentChange": 9.89,
       "flagged": true,
       "news": [
         {
@@ -23,12 +23,12 @@
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
         },
         {
-          "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
+          "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
         },
         {
-          "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYk1pLUo2Zi1mdmVKcjNKVlk3YXdYUl8xcVpDTGVGRUhXQU9wdEEzYWhzUUk1SEpjLWNhUFZTSDVVZ1VBR2MxdUdOZzlWMzdHeXAtRXBfTGlXdkZmYTdGYXRXVG1PdmJmc1FwOXhCbjR4Zkx2Q0NMeVZoSWE3c3pqWDV2MWd2bXJoTnIzby1IRlROUjJBdG1JbEpkczI4cFk?oc=5"
+          "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
         }
       ]
     },
