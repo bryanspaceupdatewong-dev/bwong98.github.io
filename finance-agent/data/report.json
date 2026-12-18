@@ -1,53 +1,66 @@
 {
-  "generatedAt": "2026-12-18T02:15:45.521812Z",
+  "generatedAt": "2026-12-18T03:15:49.378896Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 439.2,
-      "weekAgoPrice": 457.8900146484375,
-      "percentChange": -4.08,
+      "weekAgoPrice": 441.6000061035156,
+      "percentChange": -0.54,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 137.77,
-      "weekAgoPrice": 132.82000732421875,
-      "percentChange": 3.73,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 125.56999969482422,
+      "percentChange": 9.72,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2V3ZlpaSlc4ZWVDNzY0TkVWOHEwTGlxSnJfNTBhQ1BhX0NIN2s4VVdqczljV1U1MThLck1WY0tCOGtuUy0zdmREdGpzTlBRVGtjWVp3Q2FqR1RlZmR0anhPc1Y3REtIeU1mdWY4MTlHV2tQMW1NSHlWN1BNUjVveUcwYjNla044ZjJZRWNKTmpJbXc?oc=5"
+        },
+        {
+          "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRTRXeGlzc2k4OTdBVGRkUTA0Q3ZNZnhCbEdWSjV5eGZlRkU1T21YcmdkQ1RVczhpZGZ3SjYzQjhlTG1mZEFYMlVVUWFxcXpDRHFQcnBNelpWakU1aWg4U2hsODdrbE51ekVlSDJUZDBybkRGVm5UbjFHOFhxdExvcnRYYVk0bURLRDlNT050bW9JMkRMamVKSlczN2Q0N0tXeU84WVA4OEFyNGl4OWt4R1VmVURndkQ2dzVR?oc=5"
+        },
+        {
+          "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.38,
+      "currentPrice": 4.37,
       "weekAgoPrice": 4.480000019073486,
-      "percentChange": -2.23,
+      "percentChange": -2.46,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.2,
+      "currentPrice": 7.21,
       "weekAgoPrice": 7.130000114440918,
-      "percentChange": 0.98,
+      "percentChange": 1.12,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.19,
+      "currentPrice": 1.18,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 10.19,
+      "percentChange": 9.26,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.47,
+      "currentPrice": 1.5,
       "weekAgoPrice": 1.2799999713897705,
-      "percentChange": 14.84,
+      "percentChange": 17.19,
       "flagged": true,
       "news": []
     },
@@ -61,9 +74,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.05,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -0.95,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -77,9 +90,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
+      "currentPrice": 1.23,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": -0.0,
+      "percentChange": 0.82,
       "flagged": false,
       "news": []
     },
@@ -92,5 +105,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }

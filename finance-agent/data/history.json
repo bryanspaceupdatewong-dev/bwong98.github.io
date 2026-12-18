@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T04:15:31.906402Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -7.91,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock Suffers Second Deep Correction of the Year as AI Competition Adds New Variables - NAI500",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWRrc09kQlVKVnhMMUY5c0o1ZjdzOXRUWXlTSUJwTnFCdU9xYnJQbHh4aS1OQTY1X0gtNEdhNkRqeUxoSXp1eUZaNWNDcTcxQlF5SmZXMlB6N1pnQzl2Yk5lbTVfN2ZLYlh1bU1WNTREc3dTcE5aX1prbkJxNXZsaDRUVHdycjZsOUFzZnhoa19zSi1KbERGdEtrdXM0ZXpSS1Q0MExQYTZ4NFBMVldlRC1yYWJfMkVWSmd6VmxGeEphRU1QQlgw?oc=5"
-          },
-          {
-            "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
-          },
-          {
-            "title": "Microsoft\u2019s Jolla Uses 123 Shares for Exercise or Tax - StockTitan",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXdKblE3bi1FdFZROVdjWU42alctNXFLWFJncVRiQ0FfM29tRDU3amF4Q3EyNDBnZS13REszekNkM2NuTFhEdGE3dHd6Y2dJSVVDWkFSLWkxSWlPVDh0NlgyY2VLakhXUDlqRHQ0bjA0QUVRUU5HWVB0bGNWUkxNcE1xMDVqZ25OLVEtUXN4cXNXQUo0cEhXWVVxeUpiTG1kbFJHdkRJRno0bnhH?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -8.9,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock (NVDA) Falls 3.6% on Reports of China Chip Halt (Dec 15) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc2o5bWtqR3pWeFNiRGI4c240dXpaeUdYZl80YlNXVS13ZmUwTFl1MUozeld4UFZQamxjOU5CVzVlTl8tSkhLOHhYbDdrYXJUY0lpcXRxNTdyOHI3cUxYQXRmX1kyTHBTZjAyZlZhNWFvNURpT1pYY0YzcG43LTVaQQ?oc=5"
-          },
-          {
-            "title": "\u2018Good Buy Signal\u2019: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFWWDI1QVR6ejZCVHlkNlBvaVZZNHJORHpsZ3JTYkx2dHlnaXJnTXFienliUFJFS3lwcElpbTRlcncwQ1dkRUxjLU5qVTNxOGxFYnM3eWx3dVZLaEhCT3ZyZTlCanh1RDNpSTJybTBaSlNpUVdBZFZDajB1M190WkJCMUFfeGRsakd3dDFCTzNJSjJaT3puZlR2aFIwbWx6eklFV2M4M3lqR3R3WGpOWnFQcWIwMVd0MGxGODQ4WQ?oc=5"
-          },
-          {
-            "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYWxCSUlVajZESXFwQklxVXg3ODJINzNiNU5uT1RuQ3NId094T2YzOHE0WXpLTERtdjFjenpWQlBDUGlYa1dKYWtONTd4RURaeW5ua21MMmY4S013bnM5UEZCQkhDSGpWUDlBZjlZejQ4ZnZTNVJ3VVBPd3IwamktWGdrTlZFSlZWRjFXTEtxV3dWV0RjQnBqSnZHMWpLdTBILXFqT3pNTDZWdERqM1NRbEl4ZGFPZEVGX09halRwVTV4SXpCT3JEajR6bDgyQ3cwSDV5emxqZExnMlNnWWFXbGZCWENDNTVVN1FZb19QSQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T05:15:57.317618Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2697,6 +2636,49 @@
         "currentPrice": 1.47,
         "weekAgoPrice": 1.2799999713897705,
         "percentChange": 14.84,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T03:15:49.378896Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2V3ZlpaSlc4ZWVDNzY0TkVWOHEwTGlxSnJfNTBhQ1BhX0NIN2s4VVdqczljV1U1MThLck1WY0tCOGtuUy0zdmREdGpzTlBRVGtjWVp3Q2FqR1RlZmR0anhPc1Y3REtIeU1mdWY4MTlHV2tQMW1NSHlWN1BNUjVveUcwYjNla044ZjJZRWNKTmpJbXc?oc=5"
+          },
+          {
+            "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRTRXeGlzc2k4OTdBVGRkUTA0Q3ZNZnhCbEdWSjV5eGZlRkU1T21YcmdkQ1RVczhpZGZ3SjYzQjhlTG1mZEFYMlVVUWFxcXpDRHFQcnBNelpWakU1aWg4U2hsODdrbE51ekVlSDJUZDBybkRGVm5UbjFHOFhxdExvcnRYYVk0bURLRDlNT050bW9JMkRMamVKSlczN2Q0N0tXeU84WVA4OEFyNGl4OWt4R1VmVURndkQ2dzVR?oc=5"
+          },
+          {
+            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.18,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 9.26,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.5,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 17.19,
         "flagged": true,
         "news": []
       }
