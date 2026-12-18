@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:15:51.939649Z",
+  "generatedAt": "2026-12-18T22:15:45.809721Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,40 +19,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJJMWFuVDgzdHBSMTN2Z1Bxb2FsTHF6WmVTc0hYbkV6ekcyTXl4MEVsQVAzQU0xclR5S3JYRlJfeHNEQWFROFNoWmFaeElyRHptUEdFV3BPUVZuRi1XNU0tLVNVdFhHZHBlS0JGdkJRc25FQ1Z3R1AxeU5NWmpOVHlkVWhPSFdWc3pPdzBTbmxLYzJJMUd4eDk1ZDY1MlY0MkVOM0JkX3lOTGxhRUdxdmFGbTRlMHg1WnpCTTFybTZJd3ZKc0NlUV8tZk0?oc=5"
+        },
+        {
+          "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWnVhRmJoR0Y0bW5oT3FMaElHbXAtVk56SEFHODlfMWFSMlRyYWJSaUtLRmhOVGFIZjRjcE9QNnFuUng1aFpJVzMySklfLURvVkJpWG1ad0N2VjN6SEdpWFJTMlMxeVZCU3pqVEdzd0ItcDZUUFE4Z0l4bDlPUEcwS3VTb1pQRmtaaGMtMGctcnAyUGIzR1RVT29OWk95REtDSjQwVDd3dmJrRk9lRnhvem0xenBxTUVHNlR1cG5YLTA2YVVZVFhlelJuUXZ1b3hIZ0p1NTdWQkZYUkdVTkw2LVhWWGJ0NVRZWlViXzBTZXFWVUNiSlBORG5ULS1HYzVBNHM0Q01HSkVjZmVycHE4Rw?oc=5"
+        },
+        {
           "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
-        },
-        {
-          "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
-        },
-        {
-          "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.4,
-      "weekAgoPrice": 4.5,
-      "percentChange": -2.22,
+      "weekAgoPrice": 4.480000019073486,
+      "percentChange": -1.79,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.21,
-      "weekAgoPrice": 7.190000057220459,
-      "percentChange": 0.28,
+      "weekAgoPrice": 7.130000114440918,
+      "percentChange": 1.12,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.16,
-      "weekAgoPrice": 1.0700000524520874,
-      "percentChange": 8.41,
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": 7.41,
       "flagged": true,
       "news": []
     },
@@ -75,24 +75,24 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.04,
-      "weekAgoPrice": 1.0099999904632568,
-      "percentChange": 2.97,
+      "weekAgoPrice": 1.0499999523162842,
+      "percentChange": -0.95,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.215,
-      "weekAgoPrice": 0.20999999344348907,
-      "percentChange": 2.38,
+      "weekAgoPrice": 0.2199999988079071,
+      "percentChange": -2.27,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.22,
-      "weekAgoPrice": 1.25,
-      "percentChange": -2.4,
+      "weekAgoPrice": 1.2200000286102295,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
