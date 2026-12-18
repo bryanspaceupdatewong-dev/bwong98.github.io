@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T06:15:59.906356Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -7.91,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbEoyYkJIbGwxWkFwUl9HamFSSGZ5amFSUFhiOEg3LWtITFozOXFLNi1VempvM3BwQ1ZVdmVETVJxbTRSaldmR0dqQlZpM096M1l0bUZDeVphaXR1QTBCZDcwMnpSdFJsYjVsdmNKYjFyYzZkc2dQYk90cGRhLXQ3elVtQllXblJYTzNDek9WTTVpSE9QYUE0QkdhMVJzT1REcTdtblRtOEdKLXctcUR5MEJ2TlZEY3VOZXJ1bDlzVGd6QkVMdGUzRXI3dw?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Suffers Second Deep Correction of the Year as AI Competition Adds New Variables - NAI500",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWRrc09kQlVKVnhMMUY5c0o1ZjdzOXRUWXlTSUJwTnFCdU9xYnJQbHh4aS1OQTY1X0gtNEdhNkRqeUxoSXp1eUZaNWNDcTcxQlF5SmZXMlB6N1pnQzl2Yk5lbTVfN2ZLYlh1bU1WNTREc3dTcE5aX1prbkJxNXZsaDRUVHdycjZsOUFzZnhoa19zSi1KbERGdEtrdXM0ZXpSS1Q0MExQYTZ4NFBMVldlRC1yYWJfMkVWSmd6VmxGeEphRU1QQlgw?oc=5"
-          },
-          {
-            "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -8.9,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T06:24:23.896373Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2661,6 +2618,49 @@
         "currentPrice": 1.51,
         "weekAgoPrice": 1.2799999713897705,
         "percentChange": 17.97,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T05:15:50.397358Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHJ0YXNjMy0yaW5FdFM4aVVYX0JMTDFMLXIxclVPaW1XY1I4Q21wLUdLc2xVZ0MwRnUwTlkwU2N5ZkxMYzBKMWdhbkVhLWp4WVMzbV9TbGZJZ25CaTV4N3pCM3I0alpEaXpHT1BpVjBFR1Bwc0dpc1VIQWMtc3hWWlJtRHp2RTFrdkcybi1fVTZkMzRrNFNfMUNSQms0Z3VtRE9IWWdpSTF5dDJF?oc=5"
+          },
+          {
+            "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan \u2014 NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVRqaDJ5YVFpalFrTUhtT2NXcWVJS3psa2pwelFYYnhvN1d5eDkzYThib25zVE1MdUtKd0p4T0haYUlCa044OF81ZGxuU2pWdXlsMHRxWjB6cWd3S0pYeGM2cEQ4WDdscFBpTkpQUHZoM3ZSaFNzdVdVYjZ0NEV0aURyaWp5MkdfMUMxT0oyd1ZoUThHUWNtbVJDdnQ2UngyNFhCMTBuTQ?oc=5"
+          },
+          {
+            "title": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027. - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2V3ZlpaSlc4ZWVDNzY0TkVWOHEwTGlxSnJfNTBhQ1BhX0NIN2s4VVdqczljV1U1MThLck1WY0tCOGtuUy0zdmREdGpzTlBRVGtjWVp3Q2FqR1RlZmR0anhPc1Y3REtIeU1mdWY4MTlHV2tQMW1NSHlWN1BNUjVveUcwYjNla044ZjJZRWNKTmpJbXc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.2,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 11.11,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.5,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 17.19,
         "flagged": true,
         "news": []
       }
