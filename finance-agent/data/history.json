@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T14:15:55.964804Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 476.8800048828125,
-        "percentChange": -11.45,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here\u2019s Why Some Analysts Are Wary - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQlBURl9La3kyTW4yWFYxZ3pvM1pwcnlTcDhsNEVzaDVUVXVrWWJQMUxja0pFMGpMTHpzdWJ4WFJHOURVOHRhdUl3dWpZQkRHMnZycnZNWWRYcld1NUVaeXpSZU8wQWpoZl9DbWhNUUY5R0w4RnZfY1NzdWs0VDNxcDJBNTBEcm40eFpTc0NFMTB6ek1KVGI3WWMxaXJsVEpOOFQzVzRzZVlsYmJQdzQ4Q1ZEY0gybTVkcmg2WU1hVzl0eDI1MGdFNXdLdWtOOFkzRHNFNlY1Rm9UbHZHNF9IcTNWZzFyMzVmRExZQU5jM3FZUnBNVUlzZjBscjNqdTBSM0QzeGpLU2RJWDVKUklsTXRSQ3Rubjk3?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Stock May Be 44% Undervalued On Cyberattack Fallout - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0pzVFFkU1JjdFNOZVZHb1E2MHBySjdNZ2w0ZnhFUnVkcVVoSlppcmJZczhDeHJZRmVSaXdMdEU4NG0tS3JPNk5pd0V0bGFVZlRyS0c3RzV4Y1ByX2cyallzS0N3RjZCVnR3emlHMFJHVXNpeGpyVm5jcUQ1MkhLaWc3ellFYVVMUW83Y0N1Q2x6VHFsZi1KRVlNcTJvcmtFVFZQV0xReTVzYlprTzhVOWF0Rzh4TUlucEI4NnlCVEZGY3ZQelJF0gHMAUFVX3lxTE9fc1ZtR0pyRlBzXzEwQk83RFlVUDZCbzNFLUhuRXNaNWxxYjdVU0NvSngtT1R4YkxpTWdKUW9OeUFJRnBMXzhpMkQ1bi1USzNFenhGc19xQjFxN3N1S2lTTEpQWDhRdklDeWJZdE52eEJueW4yb21hdjVwZWNrN2t3TVEwZ09uUEM2X0xITGVncExqMGtrb0Y1MDJUREJlTnJFdlFwc09zQlRfTzV0ZXplVVRUd0RjdjFJeDVhRjcyRDFnSWN4amtnWTJrXw?oc=5"
-          },
-          {
-            "title": "AI Stocks Have Plunged. Did the AI Bubble Already Pop? Here's What It Means for Investors. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONXVOQmFBY28xMXJ6UVRqMHFCYnhZNUNxNVE2dGxHWkplNWVFNzZoMU1KUWlDdkJ4MHVvNVpkcjlRMmZWaldBYldidjFmVXhqeVdGTkVlS0l6Rm95YVNjd2x1ZUVVRFhHOWl6Zk9ESzJpc0JyY2ZSZVJuYVN5UWZTNG9KSHBBNVF5LU1pamYyS1h1WHZaQUxMb0UtZElrUUFVM253eExKcU91bF9RWmc1RTlSUmRHckU2ak9PUTlycEtsS01fVXRHa3ZKV0JUQTVCdFFIT3hGNUU4Y1I2RWFBMExOOHFZZlozN2dvZS1IU0pUbU1Sam9zNURwbEQ1R3N2?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 129.86000061035156,
-        "percentChange": -8.19,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzdfNTZDUzFaZkQ4aGhhZEpSaFRBcHBxRmNQWTF6c2JoVUx2eXAxQ3QwejZIdlUtSVpGc000b2V2VUc4TW1sOTJwa0pYVjJsQUFELW90RDVoSnhURjBHazBlTWVPNWw1Rkg5bTliYldNWTVZWWdVUDVESUdwdmE2UHJEbVlEc09pWnJNR1doRzZ6anpxUlVfeWwtN0pVcFRzQ1p2a21fQUNGZw?oc=5"
-          },
-          {
-            "title": "Nvidia stock (NVDA) falls more than 50% from October peak, hits lowest close since May 2025. What to watch - The Economic Times",
-            "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN3pXUEtMSjBYMFRWQ0tnY0ViN1dfekJfYk9mdnRWdUZPeGZ3Q2dNall2M0VnUW14YWlFUW5RbWhCZDJ6UTJ5a1YxNlhXa2xzLXRoMTE1dVBPX2M3RWViUXRUSmtGN1VvYnJxRzF3U0FCTHJBWUN1dTlWbkREV2ZtZ0lHR2o1dVJySnJ2dklpOVprRmFsemRGSEQyZDlRTzFySHg2N2Mxa2JQSkZ5QkRmN2Y3elZQR2dhUzVIWVREN0t6djRJei1yMnUyUWRReUVsZGloZkMwdVgzWHdOX0s3Z1pnc3UxeWs1cVk5cldKdjM1NGQwZGJRMkFrZGRadVZPTldNMjJtaUt5ZGk5ZlFGZWRJUlFCdUlSQVBFVzVFR0J1R3hYNWM4RXBDQWhqNjFhWmfSAbcCQVVfeXFMUDlaM0JiQnJqUlVxWXR5UnNJVVBrTGFQbl8wcGZKOFBRN0lJS1R6MDBlRFJXUjdiaGdoSGthMGpTLXRzblR3SVZONXpYd0NwNmJBUWlhTjJUZWpPS3JOU2tEU0NTZmdJWkEzUncwU052NXJ0aEZYV0xPQS1iQzVCTGFiWkhfZndZbDdaNldHSVlDYXhIMjZwdFdld2MxX1h4ODhnam81b09PUnU2ajFjNTNkSUE2aFJmNjAxMWpucFJHNVRadU1nbGNvOWtzcGF3S3hYYkNwOEJqckk4WXRBNlBNODVFcVVuRjA3aW5yWEdOalcyUkQ4c0R0OFlnOXlLTE4yRHZpd2F4bV9fSWpmZUEwanNNa2JOZFBCX3B5S0dzeElxc0NGbU1wdFYzVUZZYnJ5Sk5xNlU?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.36,
-        "weekAgoPrice": 1.2699999809265137,
-        "percentChange": 7.09,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.73,
-        "weekAgoPrice": 0.6800000071525574,
-        "percentChange": 7.35,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T15:15:34.511388Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2506,6 +2442,49 @@
           {
             "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 7.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.56,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 21.88,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T14:16:01.763345Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Micron Spoils the Stock Market Fun\u2014For Now - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5"
+          },
+          {
+            "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5"
+          },
+          {
+            "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5"
           }
         ]
       },
