@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:15:57.267648Z",
+  "generatedAt": "2026-12-18T00:15:46.113779Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,7 +17,20 @@
       "weekAgoPrice": 125.56999969482422,
       "percentChange": 9.72,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
+        },
+        {
+          "title": "Is Nvidia Stock a Bargain or a Falling Knife? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HWUlEdzdGMTB4V1BnTDY2cmcxc2Zyc3FoT2hNeFFpM1hzNHpkWjIyUjhhUXlyaFh5Tk12X1BtZnctLTJzWExoLU80b0c1NC1FYmFMbkMxNEdIMFNHanh5WDhSUHRFR2NkdmJiN1NuSjFnQlNIamgtOQ?oc=5"
+        },
+        {
+          "title": "Is Nvidia Stock a Bargain or a Falling Knife? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMExhMmVDdjZqTzI5RzVGT3JkWmY2cktHOTlBNEs2b09wUlQyRVJ6a3F4VzIyOUZZSkJjQXZQZDR0S0Mtc3VmYnNjWXduLUhIWC1tNE9zNWd2NzVSdUlTclZkdndMVHFySGliNVRZOE82b1Nuc2M1WXhWSzNEVmlvTkNNdmlhQWtFYU1YNlZPbnM?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
