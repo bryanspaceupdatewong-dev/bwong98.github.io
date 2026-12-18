@@ -1,66 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T01:15:50.238449Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -7.91,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft\u2019s Copilot AI Reportedly Hits 80M Weekly Users - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEY2TzRxLWExTUNaalJaUnV2bFc2U3Zheng4SzZGU1kxRFhTbVZLdzlKU1ZNbkVVR2N4dF9uajVwSmwwVlJ5NGJoQUNkX1ZYX0x3RmlKaUxGWnhHWmNRbHp3dDlkWEttSTVNVWEwLVViRDVlYXFseF81UFFsTmhtdnJMYTd3d3V5RkFaYmRQdHZJYkZmRVBmUTJlZG5FN0pOQWIwcm5CNHAtQlc3bEFXTnlrcTJhMzA?oc=5"
-          },
-          {
-            "title": "Microsoft\u2019s Coleman Uses 36 Shares for Exercise or Tax - StockTitan",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2xRSzdpeTVJRjNXY1J3QjBfN2VYNnZTSVN1MkszclNIOXVFSVRneXkxbXlvT2RMbTZhRFZFc01sY1hQdGg1dzlmQnZFVWdHbkhvZWhHRFdCejN3QlFsVDNObkNFNlU1SDJTWTNKaXFucFJoQlNld1V3Y29TRnNLQkwxWTYxV0RfUFVlZmRhTkdLaTNfZkd2U0t0V0lJYzFDNHotTkVhZEZUTXVx?oc=5"
-          },
-          {
-            "title": "Microsoft Director Collison Reports 0 Direct Common Shares - StockTitan",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjktZFVEbS1KdmlFZkw1NG9IZGVlN0c0RGFNQmFhRW15ODlJSnBIYWtHdk4wYlhBVGU0alVCQ05ISE9keGtUWTc4ekozOU9LVmViSkVJWDc5MUF5em94ZHY4ajByY2JZd2VHX0FxbUNCWk5haFo5N2VPanJJNUdpN1ZVTW9BZTdBUU5ZU01MYUJwcTRXRHRkbWkyVmNIeVdBbHVlWkVtenZMSjIyT2s2NTg0UTNVRlhsMmpxMGxfM0VEMGc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -8.9,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1EzbTcycXdjdkEtcXE4N1ZDeVdCT19vcXdQY0lNcHhyZFFzaUVfRW5oajN3VGNEQm9lWG94NzRCa05lZ05IRkN0YVl6OHpVYU1yYUlWeDgtMlZ1Vml2cFdXM1k3XzRFSXd4VDhPQ3dNVF9JSUR0QW5lcXFxc0Fnb2g0ZnBGYUZ6Z3NiMFljSmg3bEZ1TlFpOXlfMHRDbW9Jb1E1Zk01aC13RW9E?oc=5"
-          },
-          {
-            "title": "Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5"
-          },
-          {
-            "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T02:15:37.274154Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2814,6 +2753,28 @@
         "currentPrice": 1.41,
         "weekAgoPrice": 1.2799999713897705,
         "percentChange": 10.16,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T01:15:40.506692Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 6.48,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.42,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 10.94,
         "flagged": true,
         "news": []
       }
