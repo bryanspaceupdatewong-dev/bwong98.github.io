@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-18T15:15:49.528268Z",
+  "generatedAt": "2026-12-18T16:15:46.399896Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 447.258,
+      "currentPrice": 450.47,
       "weekAgoPrice": 439.9100036621094,
-      "percentChange": 1.67,
+      "percentChange": 2.4,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.301,
+      "currentPrice": 137.41,
       "weekAgoPrice": 127.52999877929688,
-      "percentChange": 6.09,
+      "percentChange": 7.75,
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia cools off after Lutnick's congressional testimony fuels rally (NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFZHVlRQZ1lvM2s0YUYyOHBIbVZhV2lTNTRzYTQtWkM3cFdPNHR4ZmNSeHVqZW1HNVAxQmlzT2hYLUNoS0J0VENUcXdKbmVoWW5rcUJoaklHWE1UZlh5M2E5eTdZazZFNEVZWTRpOHpJbVNWbEt0M3VWMDlPOXcxWFJTRkVIQlVlajJSMXR2dnV4aW1SZWg4SmpRaTVzRzVqbmJaOFVpOA?oc=5"
+        },
+        {
+          "title": "TSMC\u2019s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5"
+        },
+        {
           "title": "Nvidia Is Not A Safe Haven, Yet (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemlpUmhuc2QtXzFHdnlHSV9KRGRYUm4xb0VsWUY1d0N0Sm5nSTh1d0J3M050QXBmMXdNU0VwRmQ5d2VweWtnX0c2LWpsbS00dWo2UTRKeFRYdmRnUU5NNEpHQVBGbmxOa3hRQWNrTDFQQnE3UW1Lc3NBOGIxV0hvLU9ULUZIWmdWX1NoTFhBYw?oc=5"
-        },
-        {
-          "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm40ZlI5M0xmZmJHQXM3YmtYWVBkRm5MejdMaXQzSWgxTk5iRkJpMEhITm93dW1aNjdsU1B0ZkQxSFF6aW8zWS1kT0tnWDZ6ZWNMcWQ2TWFTaVVaRmJkMVBwQUR4TnpRN1Fmak80TndEWDhkQm5XamZfbFpzQllRYWFybjBBTzNMY1I5TQ?oc=5"
-        },
-        {
-          "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.4,
-      "weekAgoPrice": 4.480000019073486,
-      "percentChange": -1.79,
+      "weekAgoPrice": 4.5,
+      "percentChange": -2.22,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.21,
-      "weekAgoPrice": 7.130000114440918,
-      "percentChange": 1.12,
+      "weekAgoPrice": 7.190000057220459,
+      "percentChange": 0.28,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.16,
-      "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 7.41,
+      "weekAgoPrice": 1.0700000524520874,
+      "percentChange": 8.41,
       "flagged": true,
       "news": []
     },
@@ -75,24 +75,24 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.04,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": -0.95,
+      "weekAgoPrice": 1.0099999904632568,
+      "percentChange": 2.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.215,
-      "weekAgoPrice": 0.2199999988079071,
-      "percentChange": -2.27,
+      "weekAgoPrice": 0.20999999344348907,
+      "percentChange": 2.38,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
       "currentPrice": 1.22,
-      "weekAgoPrice": 1.2200000286102295,
-      "percentChange": -0.0,
+      "weekAgoPrice": 1.25,
+      "percentChange": -2.4,
       "flagged": false,
       "news": []
     },
