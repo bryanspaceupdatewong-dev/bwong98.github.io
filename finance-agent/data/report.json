@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-18T14:16:01.763345Z",
+  "generatedAt": "2026-12-18T15:15:49.528268Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 439.2,
-      "weekAgoPrice": 441.6000061035156,
-      "percentChange": -0.54,
+      "currentPrice": 447.258,
+      "weekAgoPrice": 439.9100036621094,
+      "percentChange": 1.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 137.77,
-      "weekAgoPrice": 125.56999969482422,
-      "percentChange": 9.72,
+      "currentPrice": 135.301,
+      "weekAgoPrice": 127.52999877929688,
+      "percentChange": 6.09,
       "flagged": true,
       "news": [
         {
-          "title": "Micron Spoils the Stock Market Fun\u2014For Now - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5"
+          "title": "Nvidia Is Not A Safe Haven, Yet (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemlpUmhuc2QtXzFHdnlHSV9KRGRYUm4xb0VsWUY1d0N0Sm5nSTh1d0J3M050QXBmMXdNU0VwRmQ5d2VweWtnX0c2LWpsbS00dWo2UTRKeFRYdmRnUU5NNEpHQVBGbmxOa3hRQWNrTDFQQnE3UW1Lc3NBOGIxV0hvLU9ULUZIWmdWX1NoTFhBYw?oc=5"
         },
         {
-          "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5"
+          "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm40ZlI5M0xmZmJHQXM3YmtYWVBkRm5MejdMaXQzSWgxTk5iRkJpMEhITm93dW1aNjdsU1B0ZkQxSFF6aW8zWS1kT0tnWDZ6ZWNMcWQ2TWFTaVVaRmJkMVBwQUR4TnpRN1Fmak80TndEWDhkQm5XamZfbFpzQllRYWFybjBBTzNMY1I5TQ?oc=5"
         },
         {
-          "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5"
+          "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5"
         }
       ]
     },
