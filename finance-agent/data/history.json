@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T13:15:41.309969Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.28,
-        "weekAgoPrice": 458.57000732421875,
-        "percentChange": -7.91,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Strategy\u2019s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ2ptcVJXNjZlZjkwWHY3Q3p3OGQzSWl2TmFpUFlNYnNrWm80Y3l3aWVvekdlLTB1dzZmUWt4UUtWTVFEVlpQdnJ5UzNNZkhCME14Vmt3UE9KQm5DMF9Gb2NjbVA5SFpfUE1Rc1dlOXVsVHRaY05kWGs3MnVOT0ozRTVmVlZkQ21oQ2xhWkhiTl9QczV3MHVkTjBvLU5lQVNFa1ByZ21xNzJhaGN4WWh5MWh0VHlxTktoN0lhVzhRMlZTUktQeTU0alNVSnlwZmFSVjBpdTEya3lXWHd0M05wdm0yZWpLSzFoMm1LVzExdkk?oc=5"
-          },
-          {
-            "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjZacnFIVFh0MzB1dUg0SW4zSWhuZk9JWjVBZGQ3bU1qUTVGbkluWnp1NGkyc2EzTWliU01abmVEQ3NGUUlhYTJ0Q1NoRXFrUVBzNVNkX3pKLWprdndXRjlsaFRrZEsyY3d6Y1JMam90SHVDZEtJZXZPOXcxZWRtNkF2UlYwOWxMa0JNc2s2b0huMGYyVDA4a2ZYcWo3dl9qNDk3N2V0ZXVmWC1nX2xReWRteWdnU19PaTA4ZVpfUURneTduVFNwMGRxdDRyYWpIRmhkWVd4T19YeDJmT0QtTHE0OE85UmM3UkRSSFhB?oc=5"
-          },
-          {
-            "title": "Microsoft Stock At $422: Can Your Money Wait Years? - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEg0NHlhSERTYVJSLVE5V19BZnFmR0RTaXZXRGFoTHB3aHQ4azNtVHkyQnZUVXZlTVZ5VzBILUJIWlhPX2l4cXlPWGE1cGE0RFVyZnVRSFVnRnR3QTB4dDNxRmpUbHZtNDdHUEtpWEtXYWhfalZVV1ppUVVMM1hsbzdtSXlwRkRIeFR4cWsxcEk4czdheXJGOF9jbm1jU0g5MzZwUHRuY1JOS3Y3d3c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 119.22,
-        "weekAgoPrice": 130.8699951171875,
-        "percentChange": -8.9,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk1vZmJNNWVtYVBhc0JWTC1raENteDBKc2pvWXIzN2xreTBTMHhPOEY1TWZHNFBxZDJsZU1YVWpuckJBTV9MdnViSUVyM3d6amM3MjRBSC1SNW03amZqaDJrYTBweVRjU3JFcG5sNlk1dmdQbzNkYzRUMlZueURlVDdXWUNBN2R5NXhXby13TkRrSGdxUG1yekp2aHpGS2lSTlpn?oc=5"
-          },
-          {
-            "title": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? - Coinpedia",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1VTd3dxd3ZWMUNjZFNuT1I5N0NZY3NTZW0xVlRMa25wS1BGb29ydW9vWUloT0RYT2JRd2I0eDNjdVItVm9Pajg2b1dqWmstRzBZdGd0RzM5YTk3Zm9XSWE5RDRrUW8wOXZhb2FINVBVNnBRcnk0QkN2MzhtZWxYZkZsOU45d9IBiwFBVV95cUxQWFJKbTM5RGRXemxjRHdxUzFMbm55WVh1M3daSFZSZWxVREsyQThiVDZsbG82Y3J6RDZfOFFjV3lwczRzeUlJRnZkQlF6bUQtMklwVEZoSUVTdmdlWkl1V1IxU0F1QVNlWFNhSmJLOW5FaTFjVVl0RTZydHliZU5lN1ZJcHpYcjFjLXpj?oc=5"
-          },
-          {
-            "title": "NVDA: President Trump Calls Jensen Huang 10 Years Ahead of Rivals - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZLVzRQTkdrUHduS2FEb3FaUWpYeS1YbUtwTVFGamlGMVZvZ1pEaXc4am4xeFNIektyTk1UV1VzcjM2LVRQbWlXSzlMVXkyTjM3XzVkQnNMQlZuVFdPWF9pQTMzX05USWJVeVNHZVo4NlU1X1RjaFZCV3dqa3NMc3JqOW90bktjVVRYNFJvZnEwUmlqelBnSTRB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.36,
-        "weekAgoPrice": 1.2699999809265137,
-        "percentChange": 7.09,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.73,
-        "weekAgoPrice": 0.6800000071525574,
-        "percentChange": 7.35,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T14:15:55.964804Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2527,6 +2463,49 @@
           {
             "title": "Nvidia cools off after Lutnick's congressional testimony fuels rally (NVDA) - Seeking Alpha",
             "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFZHVlRQZ1lvM2s0YUYyOHBIbVZhV2lTNTRzYTQtWkM3cFdPNHR4ZmNSeHVqZW1HNVAxQmlzT2hYLUNoS0J0VENUcXdKbmVoWW5rcUJoaklHWE1UZlh5M2E5eTdZazZFNEVZWTRpOHpJbVNWbEt0M3VWMDlPOXcxWFJTRkVIQlVlajJSMXR2dnV4aW1SZWg4SmpRaTVzRzVqbmJaOFVpOA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 7.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.56,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 21.88,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T13:15:40.763740Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 137.77,
+        "weekAgoPrice": 125.56999969482422,
+        "percentChange": 9.72,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Micron Spoils the Stock Market Fun\u2014For Now - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5"
+          },
+          {
+            "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMHhnSnZudkdyM0ZGOVhkYUNWa2M3WXZac0RPMWdyOVdYQlpqam1qbGZmbW9zQk41UVVBYnY0TnpnbXhKcEt1SVgzMVNVbkJENnZ5VlJ6cHpqQnNFYlBPalktUmZ1anBPMFFNU2VnSGJnMFRIUnFua1RUQWY3bDE3WVJWQ2JnU0xxYWZCVFpvLWhKNGZCNXo2d1Y2UUtFNHZ2bDJlT1dGM2F3U0NiVzZLUDBDWHV4YlhnSVVXRFItUkx1VWVkaWQ5NVVqVFpFdWxJYUhDdUE4MTJ2cl8yUVM0RFFXTVlnTVlUaFZKR0JobGc5T0J2QkE?oc=5"
+          },
+          {
+            "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5"
           }
         ]
       },
