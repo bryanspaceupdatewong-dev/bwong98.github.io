@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-18T18:15:40.628016Z",
+  "generatedAt": "2026-12-18T19:15:43.743906Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 447.76,
+      "currentPrice": 450.64,
       "weekAgoPrice": 439.9100036621094,
-      "percentChange": 1.78,
+      "percentChange": 2.44,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 139.065,
+      "currentPrice": 138.83,
       "weekAgoPrice": 127.52999877929688,
-      "percentChange": 9.04,
+      "percentChange": 8.86,
       "flagged": true,
       "news": [
         {
-          "title": "What's Going On With Nvidia Stock Friday - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU204aVN2MndXMFA2WkFPeXctZkZjdDFNT0RxMXZ4S3duTFlIZTNLdGFfMjlReUV6M0dZQi1vYzZtUmduZEJ1VG1BVmpaekE0aVhtQWlweHdGMFBBc3NwRk13cWZGVGctVGhCRDM5QVFTUy01bUZFQ21xLTNwbEdrd0FONTlxbGhscGRobjJocVdfek1tY19zZVZFOXI?oc=5"
+          "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
         },
         {
-          "title": "Nvidia Stock\u2019s 12% Lutnick Rally Looks Like Desperation - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQYW55cDU3Q0N6N0VoOEUyXy1wTTRHWEl0dXExemp1RHNNNXdqbnlLeFFyQlhKVUNFek9UMnBfd1J1WTd2ZzJNS1Y1bFhlMmRKV051eTRXX3laSGFqWnQxOGprNlJRUmVNajZWY09WSW9icmRuVXJOMXhWRQ?oc=5"
+          "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
         },
         {
-          "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan \u2014 NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results - Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRxY25wRk9OQ2RsMjgydTlvXzRNMFItVWs3dUhUd0VzdGtQa2hvM1hYcWFoWUhkaHc4ZFB6Znh4dXE0a2hwdXM1blRpa2RldHBkRzVrR0NpT1hhRENXV2s1SFlmUnNMS1dITmx0STlPbUVEV1BjM2ctV0tlZjAyNE10U2lNSHo2YXlrZmtDNkE3RXcxZXFvNUsyTVlrT19GOE9UMHczUWZDZkQ2OEVWMVpENA?oc=5"
+          "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders (NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYk1pLUo2Zi1mdmVKcjNKVlk3YXdYUl8xcVpDTGVGRUhXQU9wdEEzYWhzUUk1SEpjLWNhUFZTSDVVZ1VBR2MxdUdOZzlWMzdHeXAtRXBfTGlXdkZmYTdGYXRXVG1PdmJmc1FwOXhCbjR4Zkx2Q0NMeVZoSWE3c3pqWDV2MWd2bXJoTnIzby1IRlROUjJBdG1JbEpkczI4cFk?oc=5"
         }
       ]
     },

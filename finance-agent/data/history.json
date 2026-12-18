@@ -1,74 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T18:15:45.959825Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 424.14,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.37,
-        "flagged": true,
-        "news": [
-          {
-            "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5"
-          },
-          {
-            "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027 - Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbEoyYkJIbGwxWkFwUl9HamFSSGZ5amFSUFhiOEg3LWtITFozOXFLNi1VempvM3BwQ1ZVdmVETVJxbTRSaldmR0dqQlZpM096M1l0bUZDeVphaXR1QTBCZDcwMnpSdFJsYjVsdmNKYjFyYzZkc2dQYk90cGRhLXQ3elVtQllXblJYTzNDek9WTTVpSE9QYUE0QkdhMVJzT1REcTdtblRtOEdKLXctcUR5MEJ2TlZEY3VOZXJ1bDlzVGd6QkVMdGUzRXI3dw?oc=5"
-          },
-          {
-            "title": "If You Could Only Buy 1 Quantum Computing Stock in 2027, Make It This One - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQmZtZVpOLWM3Sk1YQTZXdHQtVUpPVWwyQU5wdTNZNXdPUk1naEhlSzl0QnY1MF9xOU1rb2FoTjhjOVdKN0FrcG5WeVJfUm8tWnVmQUN2dFFJSmNGeWtpdFViN1JXSm9VUzh4SGlYYkV5QjRnejE1Z2RUWUNTNHp1XzVXeTNFUURSdXBXaUVYZ1BYNnNDZEVaSEtBbFpxeVJRTnVmN3pmb1gxTDVUOVlSLUpZZUEzRmxnSFR6QzI3VXh2R3I4SFpoaEVrRE83Wlp2T3hnXzhRTVRnZEczWWdwc0dSNFlTOEkxQWt4TE1tcW8?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 120.23,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -9.48,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTRwWTNaVFBvVGMxZG9kWDhtTXR2bUVQaEZkczZubVJFa1JRVVpjaWdic1doejNBZWhObEE2ZnJ3RHlKV2xsY2NITUxRMklGc2hIdDFBeTdKMGhhTF9sQzJldnQ2T0FpV0tZQV9fXzg3c0FEaXhCVjJHdnpXU0VmVVN0SnBlX043STJnTzY4aEI2WTRmV1YwNk11aw?oc=5"
-          },
-          {
-            "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmVhMTNCcFZLTUo0Y1NUOVdacFVUbWdFc1F2Mkw4RE5SZWltXzA5N2tKVTF6SlZJSU9xbnFtbWxxakkwV016UHRtMFNNS1BfR0k0SmhIbWIyNnMxSlh6UVNlMmVKUU13LWotRl9vU3ZVOFI2cmNROHRKVUtVd2lIRlVoVU45dU5xWjBYcDJfcUJHQQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Bounces Back\u2014But Huang\u2019s Battle for Survival Isn\u2019t Over - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.36,
-        "weekAgoPrice": 1.2899999618530273,
-        "percentChange": 5.43,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "0397.KL",
-        "currentPrice": 0.21,
-        "weekAgoPrice": 0.23000000417232513,
-        "percentChange": -8.7,
-        "flagged": true,
-        "news": [
-          {
-            "title": "5E Resources Holdings Berhad (0397.KL) cash flow - Yahoo Finance UK",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tSkFtQTlESUdZYUdxNDV1MF9xeXFvZzE1MUtUYnhRQkRtR0h5MlFPY2t5UnhDU3NmaDlxbTE3NEZsU0UxbEtzUC1ucE5BTUc4QTFyWVItTFBXeFJJU1hsQVJxVQ?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-16T19:15:41.017555Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2386,6 +2317,49 @@
           {
             "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan \u2014 NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results - Stocktwits",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRxY25wRk9OQ2RsMjgydTlvXzRNMFItVWs3dUhUd0VzdGtQa2hvM1hYcWFoWUhkaHc4ZFB6Znh4dXE0a2hwdXM1blRpa2RldHBkRzVrR0NpT1hhRENXV2s1SFlmUnNMS1dITmx0STlPbUVEV1BjM2ctV0tlZjAyNE10U2lNSHo2YXlrZmtDNkE3RXcxZXFvNUsyTVlrT19GOE9UMHczUWZDZkQ2OEVWMVpENA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.0700000524520874,
+        "percentChange": 8.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.56,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 21.88,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-18T19:15:43.743906Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 138.83,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 8.86,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
+          },
+          {
+            "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
+          },
+          {
+            "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYk1pLUo2Zi1mdmVKcjNKVlk3YXdYUl8xcVpDTGVGRUhXQU9wdEEzYWhzUUk1SEpjLWNhUFZTSDVVZ1VBR2MxdUdOZzlWMzdHeXAtRXBfTGlXdkZmYTdGYXRXVG1PdmJmc1FwOXhCbjR4Zkx2Q0NMeVZoSWE3c3pqWDV2MWd2bXJoTnIzby1IRlROUjJBdG1JbEpkczI4cFk?oc=5"
           }
         ]
       },
