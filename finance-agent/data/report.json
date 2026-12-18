@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:15:45.809721Z",
+  "generatedAt": "2026-12-18T23:16:13.166065Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,20 +17,7 @@
       "weekAgoPrice": 127.52999877929688,
       "percentChange": 10.73,
       "flagged": true,
-      "news": [
-        {
-          "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJJMWFuVDgzdHBSMTN2Z1Bxb2FsTHF6WmVTc0hYbkV6ekcyTXl4MEVsQVAzQU0xclR5S3JYRlJfeHNEQWFROFNoWmFaeElyRHptUEdFV3BPUVZuRi1XNU0tLVNVdFhHZHBlS0JGdkJRc25FQ1Z3R1AxeU5NWmpOVHlkVWhPSFdWc3pPdzBTbmxLYzJJMUd4eDk1ZDY1MlY0MkVOM0JkX3lOTGxhRUdxdmFGbTRlMHg1WnpCTTFybTZJd3ZKc0NlUV8tZk0?oc=5"
-        },
-        {
-          "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWnVhRmJoR0Y0bW5oT3FMaElHbXAtVk56SEFHODlfMWFSMlRyYWJSaUtLRmhOVGFIZjRjcE9QNnFuUng1aFpJVzMySklfLURvVkJpWG1ad0N2VjN6SEdpWFJTMlMxeVZCU3pqVEdzd0ItcDZUUFE4Z0l4bDlPUEcwS3VTb1pQRmtaaGMtMGctcnAyUGIzR1RVT29OWk95REtDSjQwVDd3dmJrRk9lRnhvem0xenBxTUVHNlR1cG5YLTA2YVVZVFhlelJuUXZ1b3hIZ0p1NTdWQkZYUkdVTkw2LVhWWGJ0NVRZWlViXzBTZXFWVUNiSlBORG5ULS1HYzVBNHM0Q01HSkVjZmVycHE4Rw?oc=5"
-        },
-        {
-          "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
