@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:15:58.768943Z",
+  "generatedAt": "2026-12-21T09:15:35.885942Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0ZBaGdPbGRvTFMyZFpDeEhWSjNnOXh2TXdYLWlWRm5ieU9IY3hYeTBJRzNxV2t0V1dJU0w0YTkyaWY5VzNPUUFmNkctak1QS0MwOXNXU2pSOGthNHA5NUtzdG9hZXMyc0ZxYjJadUlrZzQwOWJZUm5sS3FjMU9OdzQ3bnUtdUJOZm4zWTR6MTIzQlN4ZTdEeTVPNjZVcWhMaTI3bjFVNGVOOUtGRmc?oc=5"
+        },
+        {
           "title": "Chip Stocks NVDA, LRCX, and AMAT Are Trending Lower in Overnight Trading on Dec. 20. Here\u2019s Why - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzM0UjViSURvN09KMkVyVlB3NTJJbWpUQ2tTckRRZ2tZTmtHWXlzR253cFpzVDVzMHFZeERWRXVPeDJyNm9Gbnd0anpHRWxURThDOWN0X1hZUHNwVl9Cc1ViaUNOWUx6TUVFMncyNzBoRjQ0dVl6eWdsV3o5bWdSTWNSLVhoVWNyWnJVcjRXUDBqc1dnUGtXSjBXRzI0NkMtbi1ISElESUN2empFVWh5RnJ6cWJTblhiTXJMbQ?oc=5"
         },
         {
           "title": "Own Nvidia? Watch The Investigations, Not China - Trefis",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBJQjZuRTBRQ0xtWmllZTlCc1dzOWxCRmZPZFNlSG5FWUxsMkNTSTVMamhKOEJPLTZtVm80QWpJZW9FM3VYemdvWkszVUtUZ1FoaVFPemdZM2NJcV94eHF5RWxFY2I2TnFqa2JvSVlMMFczM0szQ1daLWctdXNVeTlGejJ6VDR3YUMwbW5jcHR4Z0tQU0lpYkxod0R1UzJhZHF0VEtaMWRvQQ?oc=5"
-        },
-        {
-          "title": "Nvidia Stock $141: Senate Passes Chip Bills, House Next - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3pyZFhibjJZc0h4YVFuRUZUUGtTT3JxcVJWa0w1bThUTjhQU2NuVmZaNlNYNWlhdFRrdG9QQ2VveVlKMEkzVW5HR0s2XzVyX1V3VmxPbnZGNGkxQmdWQ1kyNVhsOUZ3MDFJV3d5MUZiYTBNS3RMdUN0SjYwdnJpRi10Uk5EMzRCR3BqMHZ6U1R3SFNMby1sUFZkUG40dW9KR1BqZWJFMFVWYjdDUEJvS3FkdzF0VVdtM05CSQ?oc=5"
         }
       ]
     },
@@ -50,16 +50,11 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.16,
+      "currentPrice": 1.15,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": 5.45,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-        }
-      ]
+      "percentChange": 4.55,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "3182.KL",
@@ -96,17 +91,17 @@
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.205,
+      "currentPrice": 0.215,
       "weekAgoPrice": 0.20999999344348907,
-      "percentChange": -2.38,
+      "percentChange": 2.38,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.23,
+      "currentPrice": 1.22,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 0.82,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
@@ -119,5 +114,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 2
 }
