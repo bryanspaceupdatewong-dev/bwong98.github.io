@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-16T23:15:58.961760Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.29,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.77,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
-          },
-          {
-            "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW04dWQ2dF8wRXNIa3RQekcwU04yZlQ4eWdIVmFyTkdSdlBQSzdPdl9VRzNlQkpJbHJJWVVNelRTYmR0cE94MzNTanF1a1JCdEtBNzF2VG5SMmR0MzF6UC1jVnd0dXlCbG5vT0pDOWhNenZPcmQxT3NfblJkZ1NlaHBBOHF2MzRiMV9iNHJSQ1UtNUJ5VHFmd29EZEpUbVpMV0NLSzlUZ2tOUTQ2RzRTRDIyLWMySlNEd3NSRkpiWE5UbE1ZQVhCZTJ1QkdfaWJkQVUxVnJheHNzeVg4RDhQbTRlU3FFeWZPSXN3cTVjZS1vTFQ4ZzNpdWlUNlFqT00?oc=5"
-          },
-          {
-            "title": "Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock and Cutting Its Price Target to $110 From $200 Over 2027 Funding Worries - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcHJOQlhTYzlyb2N6UWhWTE0tSjRPS1JaWndSWVlHUjlnNDhHQnhJRzlmUm4xZ2h2NGpUWnFLU2dLYkwtbVJBWk4tYlVIN0dwanFMYTdQZ1JadWpWeVFJOFZLSHBkeHlQanRQMEFkT1B1MHJiUzZ1Uk5pSVRtdEdGN2pxV1BWVGhxLUtnTm9uVUFxdTl0b1gtXzV2WUdZbm5WR2NQLUt5bEptVWJzeE1ORnBRbm1PdjF2a19PNkdHbWdaMEVEUUlvYkdadHdpek5ZNEVxSVZYMmNZS0hvTzRKNlY1UVZRSWV0VVVRNTZzYy1pZHJ6TVk3ZW1aTTZldkJ4Y3FKZEp3N1liZ0lFdXZXUEx4ZlJGLTl1X3NVcHREbnNudEtpTUdpMUtqaEhEOVduOC00RkFEUG9CUTQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.28,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -7.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting - MarketWatch",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSnZzVkNSbDJzdFdYM3FtbDV2QzBwTXRjTWE3Mm5reHVCMkdmUlVKQ1ZVQVJlT0MxcDFTUmhNSG5QQ3hGS1pZOE55bmh3Slp3OXozOG1BMlFqQ3IwQ1RaOEgwU3ljV0RTOUhTSEY5S0FXQ0hPcFBHaGxxSVc1YzRKc3J3c3dZQnFfbmRLTWxBX25NcXdDLW9ORVFwNlBtUXcwUGhpYUdEdTNhZE0zTlhJZzJQdFNYbXZiVUNCem9ac3pUbkdxWWxOQzFTQUh3ck8tX1U4RzFpcFNEVW5xNmxFSG1NR2licXBRQmVHa1hwZzZZSFpRbUd6SEZ5RjdOekJoaTBDVzhuLUFIRWc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.36,
-        "weekAgoPrice": 1.2699999809265137,
-        "percentChange": 7.09,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "5341.KL",
-        "currentPrice": 0.73,
-        "weekAgoPrice": 0.6800000071525574,
-        "percentChange": 7.35,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T00:15:45.862068Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2271,6 +2207,62 @@
         "percentChange": 21.88,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T00:14:55.681152Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.22,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 10.73,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5"
+          },
+          {
+            "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUFNMGo0WGtJeEVLQmNCOXVmaG5yNEhkZ3N0YVJldkxIQUpMM184b2Vlc1luNTVfbFFfc1g1WEZSQzFPYWFwOTNQeEs3QnBVVW1yRU00ZVVCUEllcDVNb2xSOWpPVTJzbHp6UXZaNEkyR09aRjFXM3FGTHpKWldWdzlTVU5WS0JqR1ZOcnpoZzZQdDR1SEFnUjZB?oc=5"
+          },
+          {
+            "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWRiRlk0NEdWM0lGWmNXZWpJOGdtZ1poMTBvLXY1UE45YTlpZUJ4UHZsNXlIQWVaU2FWNzRaYk5wdlNjZ3IyQVFQcnZwWDZXV1E3Tk9Za24zenZzSlFLNjV2MXZXb3Y1eDZaN1had0E1THZTOFFjeEdBRE91Z1E0TEdBX0xXczRETlJyWVZUYw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 7.41,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.56,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 21.88,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          },
+          {
+            "title": "Top Glove Corporation Bhd. (7113.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYzYxbjA2S05VOTBPT0U3U0pDNnFZOXh4OGI5SUI1dHVCelByVERIT3pYQlFZQXNtZ0drNXlWd1d2bjlxVnlyd25kY3RFa0RNZlgzbFRn?oc=5"
+          }
+        ]
       }
     ]
   }
