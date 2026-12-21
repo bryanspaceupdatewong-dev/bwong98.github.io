@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-17T06:15:46.434691Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.29,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.77,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
-          },
-          {
-            "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW04dWQ2dF8wRXNIa3RQekcwU04yZlQ4eWdIVmFyTkdSdlBQSzdPdl9VRzNlQkpJbHJJWVVNelRTYmR0cE94MzNTanF1a1JCdEtBNzF2VG5SMmR0MzF6UC1jVnd0dXlCbG5vT0pDOWhNenZPcmQxT3NfblJkZ1NlaHBBOHF2MzRiMV9iNHJSQ1UtNUJ5VHFmd29EZEpUbVpMV0NLSzlUZ2tOUTQ2RzRTRDIyLWMySlNEd3NSRkpiWE5UbE1ZQVhCZTJ1QkdfaWJkQVUxVnJheHNzeVg4RDhQbTRlU3FFeWZPSXN3cTVjZS1vTFQ4ZzNpdWlUNlFqT00?oc=5"
-          },
-          {
-            "title": "Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock and Cutting Its Price Target to $110 From $200 Over 2027 Funding Worries - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcHJOQlhTYzlyb2N6UWhWTE0tSjRPS1JaWndSWVlHUjlnNDhHQnhJRzlmUm4xZ2h2NGpUWnFLU2dLYkwtbVJBWk4tYlVIN0dwanFMYTdQZ1JadWpWeVFJOFZLSHBkeHlQanRQMEFkT1B1MHJiUzZ1Uk5pSVRtdEdGN2pxV1BWVGhxLUtnTm9uVUFxdTl0b1gtXzV2WUdZbm5WR2NQLUt5bEptVWJzeE1ORnBRbm1PdjF2a19PNkdHbWdaMEVEUUlvYkdadHdpek5ZNEVxSVZYMmNZS0hvTzRKNlY1UVZRSWV0VVVRNTZzYy1pZHJ6TVk3ZW1aTTZldkJ4Y3FKZEp3N1liZ0lFdXZXUEx4ZlJGLTl1X3NVcHREbnNudEtpTUdpMUtqaEhEOVduOC00RkFEUG9CUTQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.28,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -7.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "The Big Short's Michael Burry Just Went Long Nvidia. Should You Buy the AI Stock Now? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2V0SW1odXVseWpIY2N5Ukl4S19ySXFMNW1FdXg1M0lBYm9XeGFpNV9lM2M3STFLRm15U1U2MV9PQi1hSjJxYTkyYjB4c2ZtR2RHWWRuOTVud2VtdVUwSmpzSGNucW84SHFTWVc4T3Y3UnVBQ2dwa3V3eFNhZ2JyLTVTV1dQSFNmcUZXcGFFeXZIOTlzc21kejNRbll3VzRkeUpsc3M1VU1pZmJieFVSS3Z5T1FQejg1ajNJN21aQ2l3UXBt?oc=5"
-          },
-          {
-            "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VVS1g4ek0zTllkbk05a0ZWUktZdldzazdmTFJ0Z1pFUHZJOEJfY3B1UnQ0bDZmOG5EajhEQ0lvRVRBUXJkMTdTQzIzcDZQQlRjSkhfS1V6QWtodzlCMkR3TmtLRTNGMVVxaFNFTjVkclZkN1U4S3lLU2Ixa3ozb0VOLWtvRVJ2TnluM3lST3B2U0tObzZzdUFyUnloUQ?oc=5"
-          },
-          {
-            "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdnZvQjVEQjA3cGtSM0NSVUJBZE43LVFBVGdKTUgzdlZBdFFZdW5FNU45OVF1cGJTLTZWZ1ZqbWx5ejl3Vzc4aGFzWmRiTTRFT1RSdlFVRkFMWlhKN1lLNjZWWmo5c1FvcmEtWVZZMFNyamY3RHRWX01uY09SNmVXTmx5SjR6ZDRFYlJCLWJOdVVfTVJzVkRZYTh4TFFpeGdsdlR3Z2xtbFpXSU0yVVpoZTQwWFg2RmhCaFh3LUVvSW1yRldkMDhZZXRqRFRURWt3MVZSUFh4Z0RVRzJzZmtKN2pFbEYxUlktUkRHMDVQTkRkUHVvOFlnZTZqZmpvUG52cTh0dWxR?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T07:15:47.851410Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2266,6 +2218,63 @@
           {
             "title": "Top Glove Corporation Bhd. (7113.KL) stock price, news, quote and history - Yahoo Finance Singapore",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYzYxbjA2S05VOTBPT0U3U0pDNnFZOXh4OGI5SUI1dHVCelByVERIT3pYQlFZQXNtZ0drNXlWd1d2bjlxVnlyd25kY3RFa0RNZlgzbFRn?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T06:03:04.166031Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.22,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 10.73,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVBxVW5GUEdFQnBkTnZldjVHVjRrZUVKRmJZOU1EOF85ZE1kZW81T2xna3ducTRObXdiMm5zLWJiU3pPNkFPckJuY1M1NjdXOXJZZTBsV2JBT0ttTkF3OXNjZklPVDNVaDFibUJscFcxQlROWjFBLTRRM1M5dWl3NnZRb3V1UHdTVjgzNE41T2ZFUjc2SzVmNzJ3NA?oc=5"
+          },
+          {
+            "title": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE9XY1AxblNsNXpDWEd2X0duaHpWOVQzcVJGS1Baek56YThzMnpsOFg1cG1iZHhpeE1iMTN0ODBOZnMzWHBQeWRnT0w1aF91eG9tWndCcnd4ZVd4REdidVQ1Zm9DRjlIMmlMb25wenNFQnFQUHRpSGdod3RiaTByNA?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUpZdTVpQURMbk44eDlEODBjc2lOUURtQkxzbzV5MXh0ZlZobnVaQzd4ZUx5c1VPNXFESDZlWGx6RGczS2hwLWFJSzFYeWNOa2hyU2hGRHJjMVE1SVF0Uk1SbWk2U1NPNS01QV9CcHBwSnR5dlRKelJkczIxblprbVQ4RF9hbDB5VWg2aV9oa0lGd3JEVmhMN2dBSGpKRExaeU45WURzM0ZZOVJpYmVLYzRKQzdVWTJiUGoweFZveGVaS0FtSEpSQVh6TktZbXh1Zld6WVNwRjltSy1mME1QYjJn?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.16,
+        "weekAgoPrice": 1.100000023841858,
+        "percentChange": 5.45,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.55,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": 17.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
           }
         ]
       }

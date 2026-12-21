@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:15:44.321356Z",
+  "generatedAt": "2026-12-21T06:03:04.166031Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,16 +19,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVBxVW5GUEdFQnBkTnZldjVHVjRrZUVKRmJZOU1EOF85ZE1kZW81T2xna3ducTRObXdiMm5zLWJiU3pPNkFPckJuY1M1NjdXOXJZZTBsV2JBT0ttTkF3OXNjZklPVDNVaDFibUJscFcxQlROWjFBLTRRM1M5dWl3NnZRb3V1UHdTVjgzNE41T2ZFUjc2SzVmNzJ3NA?oc=5"
+        },
+        {
           "title": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18) - Gotrade",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE9XY1AxblNsNXpDWEd2X0duaHpWOVQzcVJGS1Baek56YThzMnpsOFg1cG1iZHhpeE1iMTN0ODBOZnMzWHBQeWRnT0w1aF91eG9tWndCcnd4ZVd4REdidVQ1Zm9DRjlIMmlMb25wenNFQnFQUHRpSGdod3RiaTByNA?oc=5"
         },
         {
           "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUpZdTVpQURMbk44eDlEODBjc2lOUURtQkxzbzV5MXh0ZlZobnVaQzd4ZUx5c1VPNXFESDZlWGx6RGczS2hwLWFJSzFYeWNOa2hyU2hGRHJjMVE1SVF0Uk1SbWk2U1NPNS01QV9CcHBwSnR5dlRKelJkczIxblprbVQ4RF9hbDB5VWg2aV9oa0lGd3JEVmhMN2dBSGpKRExaeU45WURzM0ZZOVJpYmVLYzRKQzdVWTJiUGoweFZveGVaS0FtSEpSQVh6TktZbXh1Zld6WVNwRjltSy1mME1QYjJn?oc=5"
-        },
-        {
-          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEpCQnV2RVVyV3RrYWFNY2RLVFdMYlJJSkVMRVlvYWhDd29BLVFrUkJRY0ZzMEp0cXNTa2pjQ1FDLUswajRyMjBQbXFZX3ZLMnRhaTdNdWk3eDNGT0tKMVB0b29lalY2R0ZjXzQtSmlWR0ZNenBBV3pBOHVCVHN6WmhnYkdYNXMxVkdBa3pNb2o?oc=5"
         }
       ]
     },
@@ -69,16 +69,12 @@
       "flagged": true,
       "news": [
         {
-          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
         },
         {
           "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-        },
-        {
-          "title": "Top Glove Corporation Bhd. (7113.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYzYxbjA2S05VOTBPT0U3U0pDNnFZOXh4OGI5SUI1dHVCelByVERIT3pYQlFZQXNtZ0drNXlWd1d2bjlxVnlyd25kY3RFa0RNZlgzbFRn?oc=5"
         }
       ]
     },
