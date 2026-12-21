@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-21T20:15:42.569851Z",
+  "generatedAt": "2026-12-21T21:15:37.912783Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 460.18,
+      "currentPrice": 458.76,
       "weekAgoPrice": 428.19000244140625,
-      "percentChange": 7.47,
+      "percentChange": 7.14,
       "flagged": true,
       "news": [
+        {
+          "title": "OpenAI Shut Down an AI After Its Agents Got \u201cMarried\u201d and Trained a \u201cDaughter\u201d - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMUhvcWhOZmlyNHRvTUJyZzdNbkpsRXZ3NS1yZFo2RTdjTnhYTkY3dnBWd3U4WXlmaEtJdW5WT0x4Y1E0bE4xRmpXU09yOGNYSjdJblNvenBUOXFMQmdpeFR1SkpJSGZkS0hYdHRMU19lci1iM2t5d2F6YnJ1cU9rbzJGNG8zdU5KNGN0eUZScVc0UVVsajk2eUxJZm84bFp6M2twaGVLZk00ZGhRMHlsVUFBOFJEcGNZUi02WUFaVzJDS0dfRmg0MVN5RUsxS1VadzhHU21TUjI4VHJmamFkREJJdXBSZ3JhUjNjbFBlNWY?oc=5"
+        },
         {
           "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
@@ -17,31 +21,27 @@
         {
           "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
-        },
-        {
-          "title": "Dan Ives Says Investors Are \u2018Mispricing the Growth Trajectory\u2019 of Tech Stocks: Here Are His 5 Picks for 2027 - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeW41bThZV296N29Yd0xXV2MxU0VzR2lzekFEdHZCQWFuQnVDNVVLeFp5c3VRLWtJRG1RRUI3N3h4RmpDX09ZUUFXbC03X0xKSFJkdmxjdko2ZU9jSGctNFUwRFZtc3BfRE9wVk5sOWZiWHVvOGx3aVFTN0ZfeXRVRUlaOWJaYXhST2d6YS12T3ViZlJhMDZ6OFVtZThwQXlFN3RXdzB2MU03TFFjSEJxRFNHbHNIcFNYdktWMGRaYV9TTXZuVUhxbVFaZHN5Mlo3Q0pzTWZtS2JXdmsxc0xqZUJpY05nVlBVVDlRTHVFQ2lMVExnU0FSREZZUmx5YzNaZVp2QVJEc2NiTlh3U0E?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 141.105,
+      "currentPrice": 141.44,
       "weekAgoPrice": 123.62000274658203,
-      "percentChange": 14.14,
+      "percentChange": 14.42,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR085QVZ0NTB5OGR1NmdYbEJXaFpuOHNjVF9CVXpTUEJQeEpIN3cyZUFlS2wxSmZRQVM1b2xyRjZoSEtsOVZ5eG12VFdPdHZScnJnLUhnM1lCTjB4ZFZ6YWVocl9qSFFyeXg2OXkxMmFEd18zenQxOGpfLVJScS1RaFN1VzZ5RElaNlQ0UmJkTGRwcGZzemoyVmp5Yng5N1llcnV2Y0c3QjBFN2c?oc=5"
+          "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5"
+        },
+        {
+          "title": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV04yakdsMmpTLWpFVnhQNWZ4RXpZdlc0c0RYS1c4ZlFsZHlYRG83RkREU21hX25oVVJLam9HWTREWkZsWVlURUY4M2dqNFkwWEFoNGR0M2RmUXY2ejhrSi1ra1V2eG5VSVVWTENsWGpZXzJhblNsMXZSeXA1OUhqbnlJSHRrdHNzWGl3NHQ2ZDVaTTZCQVBjMGhVX212Z3BEVEpTY0F0X2NKNzVndndwM1A0WnU5QVdr?oc=5"
         },
         {
           "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
         }
       ]
     },
@@ -68,6 +68,10 @@
       "percentChange": 6.48,
       "flagged": true,
       "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        },
         {
           "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
