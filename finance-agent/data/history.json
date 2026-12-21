@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-17T21:15:40.982175Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
-          },
-          {
-            "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzFIbThrQ0pKMUxac0YyVFhYMW95U1BfMHhJWW1tTVpJNGlYTVFGYllDN2tTd2ZjREo3ek9Bdndody1NeEt0UzU5aEE4cG1ON0EzMkZ1eU1DMGYtR3V5ZWh1UklIYUQ4aVpYektjRDNvcmZVOG5iVndLX1pwSVQwWkdfc2hYQ2JNamhIS0loSWtKanowNWx1T1hpRWhFbFh4UnZ1R3RaU2NfZjEzcnNkc1lCN3pORVV0eHhqSWRmX21sM1djRk1lRFlEZUZrMVk?oc=5"
-          },
-          {
-            "title": "Nvidia Is in Talks to Help Nscale Secure Financing. What\u2019s Really at Stake for NVDA Stock? - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFhhUkE1bms0Z24wc2c5M1VzNkVOWi16Y3ljSFBteGlPMU9mMGFXb1FwYTE1elZDZWJrQzA3VEI0UzNnTDF1MmtyZ2Rvd2QxeGZGS3VuZllCYnZPMkVSYjNrVnEweGF5b1hrNTFURVVKYzJZRFZYLTdoLUNfQVRUdEE2cEhINndDUW41VGVRUzBOV19kX2Nvend2Y2YyblF4SGc4TmJFdzdBRVBiWnAxb21lVFNTSE9NcUN0VzFaQ01rZE9OYUpRWUd5bw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.15,
-        "weekAgoPrice": 1.090000033378601,
-        "percentChange": 5.5,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.41,
-        "weekAgoPrice": 1.2699999809265137,
-        "percentChange": 11.02,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T22:15:48.327215Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2301,6 +2258,84 @@
           {
             "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 6.48,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.54,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 20.31,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T20:15:42.569851Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.18,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.47,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
+          },
+          {
+            "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
+          },
+          {
+            "title": "Dan Ives Says Investors Are \u2018Mispricing the Growth Trajectory\u2019 of Tech Stocks: Here Are His 5 Picks for 2027 - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeW41bThZV296N29Yd0xXV2MxU0VzR2lzekFEdHZCQWFuQnVDNVVLeFp5c3VRLWtJRG1RRUI3N3h4RmpDX09ZUUFXbC03X0xKSFJkdmxjdko2ZU9jSGctNFUwRFZtc3BfRE9wVk5sOWZiWHVvOGx3aVFTN0ZfeXRVRUlaOWJaYXhST2d6YS12T3ViZlJhMDZ6OFVtZThwQXlFN3RXdzB2MU03TFFjSEJxRFNHbHNIcFNYdktWMGRaYV9TTXZuVUhxbVFaZHN5Mlo3Q0pzTWZtS2JXdmsxc0xqZUJpY05nVlBVVDlRTHVFQ2lMVExnU0FSREZZUmx5YzNaZVp2QVJEc2NiTlh3U0E?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.105,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR085QVZ0NTB5OGR1NmdYbEJXaFpuOHNjVF9CVXpTUEJQeEpIN3cyZUFlS2wxSmZRQVM1b2xyRjZoSEtsOVZ5eG12VFdPdHZScnJnLUhnM1lCTjB4ZFZ6YWVocl9qSFFyeXg2OXkxMmFEd18zenQxOGpfLVJScS1RaFN1VzZ5RElaNlQ0UmJkTGRwcGZzemoyVmp5Yng5N1llcnV2Y0c3QjBFN2c?oc=5"
+          },
+          {
+            "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
           }
         ]
       },

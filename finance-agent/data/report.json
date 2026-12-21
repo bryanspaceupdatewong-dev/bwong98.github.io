@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-21T19:15:52.763273Z",
+  "generatedAt": "2026-12-21T20:15:42.569851Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 459.89,
+      "currentPrice": 460.18,
       "weekAgoPrice": 428.19000244140625,
-      "percentChange": 7.4,
+      "percentChange": 7.47,
       "flagged": true,
       "news": [
+        {
+          "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
+        },
         {
           "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
@@ -17,31 +21,27 @@
         {
           "title": "Dan Ives Says Investors Are \u2018Mispricing the Growth Trajectory\u2019 of Tech Stocks: Here Are His 5 Picks for 2027 - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeW41bThZV296N29Yd0xXV2MxU0VzR2lzekFEdHZCQWFuQnVDNVVLeFp5c3VRLWtJRG1RRUI3N3h4RmpDX09ZUUFXbC03X0xKSFJkdmxjdko2ZU9jSGctNFUwRFZtc3BfRE9wVk5sOWZiWHVvOGx3aVFTN0ZfeXRVRUlaOWJaYXhST2d6YS12T3ViZlJhMDZ6OFVtZThwQXlFN3RXdzB2MU03TFFjSEJxRFNHbHNIcFNYdktWMGRaYV9TTXZuVUhxbVFaZHN5Mlo3Q0pzTWZtS2JXdmsxc0xqZUJpY05nVlBVVDlRTHVFQ2lMVExnU0FSREZZUmx5YzNaZVp2QVJEc2NiTlh3U0E?oc=5"
-        },
-        {
-          "title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSC1WNXlhTXE4NjFJVWFNY1FianVEb25wcFhpTHR1bGRmVUZrRmdEYU5KVWNNMk83UDBuclRkSFgtbndPX2p3WjJueVAxY1M4SmNZOGV1dTNMOUlLSmgzaTV3R3o2MjFpc29tb0FMVFFKQWg0a0NOYThmOVFXYzN0SElmcHd1dXE2WDQtT2IzRVNkUHN1TTdBUFBSaS1Qc1pSLURXR29jZTAxdkRaWTQ3R2dJeUlvRVRTM3J1bHIwV1hiSVMxY2R2UDRBai1iZEczczVNM2Y5bTEycWlHU1owTEd3UWZhX1J3el9rbWROTzRGdEZsMDFmSmJkaTNOV0dGdVNkZ003V1loQVpZdHlIZmRtLXA0cUZhVG43TldWbUI3LTdfQUJhR1hzUmJXN19FMHd1S3ZTNmhfZjg?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 141.01,
+      "currentPrice": 141.105,
       "weekAgoPrice": 123.62000274658203,
-      "percentChange": 14.07,
+      "percentChange": 14.14,
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report (NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR085QVZ0NTB5OGR1NmdYbEJXaFpuOHNjVF9CVXpTUEJQeEpIN3cyZUFlS2wxSmZRQVM1b2xyRjZoSEtsOVZ5eG12VFdPdHZScnJnLUhnM1lCTjB4ZFZ6YWVocl9qSFFyeXg2OXkxMmFEd18zenQxOGpfLVJScS1RaFN1VzZ5RElaNlQ0UmJkTGRwcGZzemoyVmp5Yng5N1llcnV2Y0c3QjBFN2c?oc=5"
+        },
+        {
+          "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+        },
+        {
           "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
-        },
-        {
-          "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEhUV1hPYTZPR3F5OGwtcW1fWUpXanFkQlQwV2NnVjVuUXE2SU1XZlZPZkJlZVhoVkJYd3JESUhITWs3a1RZZWJvYnRLeXpMeS0xRU5VZnVvcmVnUVdSek9vR2VkeEtlc0tHdkxJem5lX29wcGdoWllzeTdOUXoxazBrdnB3WWplc1RMTzBMTnYzb0psMXA4bGU1NFVHd2JRVlVoRDdrdw?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5"
         }
       ]
     },
