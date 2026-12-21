@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:15:51.770754Z",
+  "generatedAt": "2026-12-21T04:15:55.570399Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -17,26 +17,13 @@
       "weekAgoPrice": 127.52999877929688,
       "percentChange": 10.73,
       "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUpZdTVpQURMbk44eDlEODBjc2lOUURtQkxzbzV5MXh0ZlZobnVaQzd4ZUx5c1VPNXFESDZlWGx6RGczS2hwLWFJSzFYeWNOa2hyU2hGRHJjMVE1SVF0Uk1SbWk2U1NPNS01QV9CcHBwSnR5dlRKelJkczIxblprbVQ4RF9hbDB5VWg2aV9oa0lGd3JEVmhMN2dBSGpKRExaeU45WURzM0ZZOVJpYmVLYzRKQzdVWTJiUGoweFZveGVaS0FtSEpSQVh6TktZbXh1Zld6WVNwRjltSy1mME1QYjJn?oc=5"
-        },
-        {
-          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEpCQnV2RVVyV3RrYWFNY2RLVFdMYlJJSkVMRVlvYWhDd29BLVFrUkJRY0ZzMEp0cXNTa2pjQ1FDLUswajRyMjBQbXFZX3ZLMnRhaTdNdWk3eDNGT0tKMVB0b29lalY2R0ZjXzQtSmlWR0ZNenBBV3pBOHVCVHN6WmhnYkdYNXMxVkdBa3pNb2o?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW5hb1M3aUswbXBSSUtaamxoTXdHYnJwbHFtTHNUTzVGMzdoTzlEMkRwa2JIeTdLUldmRENaY0ZmWFl2a2hmWE9hVG9VQWN6bjJ4enlDanJNMnBJbm5BWHpKM2F6ZzZ0X2dMeXhpZ0daNXB2NjlCWGtRRFRPQUMzalRIMWN1Z0hNNmw3SG0yTE5XaHN1S2hkOHBMNkxZX0hVZ2hRRVJUV3RBVXp5VWFVUDdWdzd4dw?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.36,
+      "currentPrice": 4.35,
       "weekAgoPrice": 4.429999828338623,
-      "percentChange": -1.58,
+      "percentChange": -1.81,
       "flagged": false,
       "news": []
     },
@@ -50,37 +37,19 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.16,
+      "currentPrice": 1.17,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": 5.45,
+      "percentChange": 6.36,
       "flagged": true,
-      "news": [
-        {
-          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.57,
+      "currentPrice": 1.55,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": 18.94,
+      "percentChange": 17.42,
       "flagged": true,
-      "news": [
-        {
-          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-        },
-        {
-          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-        },
-        {
-          "title": "Top Glove Corporation Bhd. (7113.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYzYxbjA2S05VOTBPT0U3U0pDNnFZOXh4OGI5SUI1dHVCelByVERIT3pYQlFZQXNtZ0drNXlWd1d2bjlxVnlyd25kY3RFa0RNZlgzbFRn?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5271.KL",
@@ -108,9 +77,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.23,
+      "currentPrice": 1.22,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 0.82,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },

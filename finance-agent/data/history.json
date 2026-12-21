@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-17T04:15:39.562592Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.29,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.77,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft (MSFT): New Buy Recommendation for This Technology Giant - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlhOQ3liZ0h2MlNCMUxIOFFSNUw0NUNqNnFFclhiV3hyWVcwZjVUUWk4b3BSdTd2R1lNcWJrVThDRHlVa2szTVdKOUItZ2FWS3FkZW5fdzJySERCOFNiTmhqT3BULXRjVl95ME1YNC1qd1lmU0dpUFBFbnVUVWkzYXVZT1JkZ2lvbjZFQ2h0SkZsS3lPOTF0OUJfbWdreDE2NmV0RGNQZkhPbmtKZl9qNHF4eUFXZnN1UGVJSzRncHBVNWd3TVpaYVJqanMxWm8wWUFUUkxJYkRQNXZWbHRWQkd3?oc=5"
-          },
-          {
-            "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW04dWQ2dF8wRXNIa3RQekcwU04yZlQ4eWdIVmFyTkdSdlBQSzdPdl9VRzNlQkpJbHJJWVVNelRTYmR0cE94MzNTanF1a1JCdEtBNzF2VG5SMmR0MzF6UC1jVnd0dXlCbG5vT0pDOWhNenZPcmQxT3NfblJkZ1NlaHBBOHF2MzRiMV9iNHJSQ1UtNUJ5VHFmd29EZEpUbVpMV0NLSzlUZ2tOUTQ2RzRTRDIyLWMySlNEd3NSRkpiWE5UbE1ZQVhCZTJ1QkdfaWJkQVUxVnJheHNzeVg4RDhQbTRlU3FFeWZPSXN3cTVjZS1vTFQ4ZzNpdWlUNlFqT00?oc=5"
-          },
-          {
-            "title": "Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock and Cutting Its Price Target to $110 From $200 Over 2027 Funding Worries - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPcHJOQlhTYzlyb2N6UWhWTE0tSjRPS1JaWndSWVlHUjlnNDhHQnhJRzlmUm4xZ2h2NGpUWnFLU2dLYkwtbVJBWk4tYlVIN0dwanFMYTdQZ1JadWpWeVFJOFZLSHBkeHlQanRQMEFkT1B1MHJiUzZ1Uk5pSVRtdEdGN2pxV1BWVGhxLUtnTm9uVUFxdTl0b1gtXzV2WUdZbm5WR2NQLUt5bEptVWJzeE1ORnBRbm1PdjF2a19PNkdHbWdaMEVEUUlvYkdadHdpek5ZNEVxSVZYMmNZS0hvTzRKNlY1UVZRSWV0VVVRNTZzYy1pZHJ6TVk3ZW1aTTZldkJ4Y3FKZEp3N1liZ0lFdXZXUEx4ZlJGLTl1X3NVcHREbnNudEtpTUdpMUtqaEhEOVduOC00RkFEUG9CUTQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.28,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -7.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Michael Burry Calls PLTR A \u2018Bubble Stock With A Cult Following\u2019 \u2014 Eyes The \u2018Other Side\u2019 Of Cathie Wood\u2019s NVDA Sale - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmJmdExveDM0bDlxeU9nRFNMVVphNVNXOEZSTGpSdzBJM3J4VndaN1d4czdIRERzM2x3OE5scE5UOUgwNnBkZk81aElXbWdvRGpXVUJVSzBLaDBQRVNKS1NSR0MtLW1JTHlid0lQY0FfWi13SkZPa1NtLWNGRkVoZ0F5TGFSWDUwdWp0RkJ0ZERTWGE1dFg4RVozVTg?oc=5"
-          },
-          {
-            "title": "Cathie Wood\u2019s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ203ZWhxRUlER0k1MTlpR0RhU3JWbFprQlM4cW9pVTQzWm1Vc1BMQ0hKQ1g5LW1WY1g4ckV3UFdWLVZUR2hERjgxS0RGQ0ZGV1lHbVlrTmZjS2M3aC13X21RbmpPM0RXUXpsMVNXY2VRSkkwTTljUTZyeDJLUDhIeTA4UlNELU5tZFZfZFNKaFFpcVY5OENXOA?oc=5"
-          },
-          {
-            "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpjQ25IQUdsNkNMLU83YVhhMjZfZEthRlJsMmZwTWRQNV9IYW01Ql9lcHI2MDFOV2d3c0FZOUpNWERJQkhnZmtVYXc3bWI2XzFtTzViR0hkLWhDYkhNWE5UVG5nbE1kWjRtYkRjczhYVDBnTGxkdHRiSXIzRzhOVlh3c1Q4OG5YdVl5ZmpqN0g1cFNO?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T05:15:49.530982Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2273,6 +2225,36 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYzYxbjA2S05VOTBPT0U3U0pDNnFZOXh4OGI5SUI1dHVCelByVERIT3pYQlFZQXNtZ0drNXlWd1d2bjlxVnlyd25kY3RFa0RNZlgzbFRn?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T04:15:55.570399Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.22,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 10.73,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.17,
+        "weekAgoPrice": 1.100000023841858,
+        "percentChange": 6.36,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.55,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": 17.42,
+        "flagged": true,
+        "news": []
       }
     ]
   }
