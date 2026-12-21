@@ -1,69 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-17T13:15:45.217442Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 422.29,
-        "weekAgoPrice": 457.8900146484375,
-        "percentChange": -7.77,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Your Dividend Fund Isn\u2019t the Hiding Place You Think: Two of Its Top Four Stocks Are in Bear Markets - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORkNkTld2RkhDdjlJVWdQb0pITDc2NnJmTjdsZEM3Y25LT1VXeDJ2aGVITFlld092cFIxNGwtUjIxWkkteENJdUFFMmx0bkJBSjNTWGtVUFVHVGVvZTk2MHFVUVVGRC1lNllZdVZYWHFfQ29HQnVUUFY3My1ZbHhiWWxtRUFKWHh6VDFXMGZIRGJCaWl6R1IzVHV5WTMxRHMtZGpEWGRVSzc5WUk1M2FoQ3BnQlROWTBWSnBvUUZuVGZLMjB3UWg5R2VQR01VU0dNZWR3emFJNzVOdGkyVTV5d0xvQl9SYWFlb1JlOTNFR3JHQlNuZ1dVS0FjT0kwVlM3RUx1TnVPZHVDaVZRVG5F?oc=5"
-          },
-          {
-            "title": "OpenAI Could Make Its IPO Filing Public as Soon as February - AOL.com",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNWdELVdGVlFvX1VrWFUtSkpWTmE3aWI2ZXk5c2lCZmlsSGdPd0E4b1BmQWF3eERSTWZlbmlVMV9VNDRvLU9QQWd6UkpUa01yOU83eURyRW5zU1BBcE5ua3d0am0xa0RNaHQ0eEtObHlZem9mR3poNjJ1QTJNYU0?oc=5"
-          },
-          {
-            "title": "Morgan Stanley Picks Microsoft (MSFT) as Top Large-Cap Software Stock for 2027 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbWNEU3A0cER6TnRQSER2R2xRaW5fcmpwZFVuNUNmcTY2WVpGOGU5ZGRhNHFNc1hycFFxb2ZVaHZiTVNoRTlFVjBZMHpmYjJaTExRa3JjczlrdE9rWkZYdXlld0xXR2pmUmZ4VERzbXdELU9ZRFBMZTE5YnN2VWZ1LUhPNURtRjJXS3dIUUozeGFJeHF0VXh0bnlaY182N2lTQUFHYXpVNk9rQ1RKVlR2LUhfZm8?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 123.28,
-        "weekAgoPrice": 132.82000732421875,
-        "percentChange": -7.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5"
-          },
-          {
-            "title": "Jensen Huang Predicted a $1 Trillion Order Backlog for Nvidia. 9 Months Later, Here's the Scorecard. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM1Q2dHhRclgxNHpXTlA1ZUJiOU5Ed29ZN25Kd3dBUDBnbV9mdHhsRGlyd0ZtUDhqRFZfTUpBTmJWMEpmbGxuNXFLM1RGWUxqdV9lek1faVROSXR4c1M3QVo4ZFlsX2h0N2JXZ05LZzlOSnJfVkFZdXU2d0E4a1RieVBRNWpYX2ZES0h2a2ZOT25KY2FXRVhLQjFSdEVlTzZvSWZQSFFBYXpQSzFSRWU0Zmo4WG1haUpxREEtVE5VVG1scVV2T2xtTVhUaWRxRUlPblZ0V2dTNnlGUQ?oc=5"
-          },
-          {
-            "title": "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHM1YU85TjJVdk02cnZyQllLbjZuV2g2R05kaE56YjVVaXRwVGhtZVEwc0dDblYzQnpraTgyWEVkczBWazdQVEZ0ZTRTc2RhMzRkS0xESDhRcVc0d3FQdlZYcWUtNWpDTEhod2RvNUFEbjFfWGNvd3haa3JpQ1RfVUVoVFljcWhWZjNKTlc1M3VIN3JTbnFYS0x5TmstOXVYYzhRN3p6NUhpMUluZXI2bzhpbw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.15,
-        "weekAgoPrice": 1.0700000524520874,
-        "percentChange": 7.48,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.41,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 10.16,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T14:16:11.780891Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2211,6 +2147,50 @@
             "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
           },
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T12:15:59.581720Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.22,
+        "weekAgoPrice": 127.52999877929688,
+        "percentChange": 10.73,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia activist investors file proposals targeting board accountability: report (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbG1PSFNDTGFGOXliaWxpWGtQdGRfVXdpeGx3R0RqVWZwbkl5bEtIeVpVeFllWjFvYXhqb2E1NWxoUzduSXYyVTZYTVkzdS1ZZXpUWVVNVl9PcjFoOURpaklSbHp2SDFHdEROLXZiUGhzS2NfdWZrdjhIdEgzaE5lX1gwUklWQUE0ajBsYkYzYTg1S3V0dFJIZnpFV3c2LUhnZUhDX3duTkhFWVRhM0xBRmkxNVNRdUE?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock Is Rising After Senate Passes Chip Export Curbs - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Reclaims $145 After 25% Rebound: Can NVDA Extend Its Rally? - Coinpedia",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJb9IBswFBVV95cUxOaHpzQkpQN084Zml2c3g2REptVUMtYVBJejNUbTRrSEZlVmt0ZkQ1WWp1Z0piWnZTZVlKYUlILUVyb1hzSjB1S3p4aDRwaXBvaldhZnlORVVJU3RobVFWLVJRdlQtcWFZRTViYjY4cjZDMlprcTFHOVJ5TUJWWThJY21RRDA5SW9rOTMzcTdmc1UwXzBWUEhUMGFyMFRkNDJ0bWhJc2VjRzRsSW4zVTFkbWJJbw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.54,
+        "weekAgoPrice": 1.3200000524520874,
+        "percentChange": 16.67,
+        "flagged": true,
+        "news": [
           {
             "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
