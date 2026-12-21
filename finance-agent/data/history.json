@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-17T19:15:58.495023Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.073,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.96,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdjhjTmRlTXU1QWRxVWxKblJFZ3JfVFZWQ25ZZVYwd29lMFFsTXNOREtGcTJ5NmhmYks3NDRtUy1jSFIwcWpHaEZ0WVNVTHZ6T1Jwc2w4UmhLdDZCZ2ZVTGpFVjZORUZxU3dnZHROY2xlSG1mNGZZSHJMOTBtNnItY00zRjJveHh0WUFWbnRKY0ZDc0M5SWJWM0J3OWxUVFF6NmFMWFBLVk1DYkxzYmhtWWhDeGllUVc0OHdUWFhoZXV6SlJUcDZ5LXRXUy13WmpXM1hfeVhsMmt1SEJyR3RvZktrcG5KUGF1V2xpbkhMX3E2THVFREdpd1doaw?oc=5"
-          },
-          {
-            "title": "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019 - CNN",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5"
-          },
-          {
-            "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.15,
-        "weekAgoPrice": 1.090000033378601,
-        "percentChange": 5.5,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.41,
-        "weekAgoPrice": 1.2699999809265137,
-        "percentChange": 11.02,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-17T20:15:43.698949Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2285,6 +2242,62 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-21T18:15:51.723133Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.5,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.55,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.805,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.71,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEhUV1hPYTZPR3F5OGwtcW1fWUpXanFkQlQwV2NnVjVuUXE2SU1XZlZPZkJlZVhoVkJYd3JESUhITWs3a1RZZWJvYnRLeXpMeS0xRU5VZnVvcmVnUVdSek9vR2VkeEtlc0tHdkxJem5lX29wcGdoWllzeTdOUXoxazBrdnB3WWplc1RMTzBMTnYzb0psMXA4bGU1NFVHd2JRVlVoRDdrdw?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5"
+          },
+          {
+            "title": "'The Knives Are Going to Be Sharper,' Says Dan Ives of NVIDIA's Washington Fight. The Stock Is Up 11% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPcG0yb0hBX3pkTXkwVm43MEllMVVNTl9KRWRnV04yenM4S2N5T3RCR2QxNzhJV0g4cjYxelZkX1VMZWVTdWVPLXFMTWl4SGE4bXZ6U3pfaTVRYzdhNFRBOTdac0d6MVc0QjVPcU1mT2djQkR5bS1Bb2NUV3k4SjVHYXdlZmwyWWZPU3JNd21idU1RZ01lRkZKaU5MM1lHNzlYQkJsY0xiOS13YXk5WjFKTmZlQjF2a3dXeVZIWWYzZTRYSi16NXVtWG1XTmpOVEZIOFpCaGZqMVBWQnRrdWpIRlRtV3pMaGxuQXJiRF9qNGNpM2VMUl9wbldYYVFZbHdjU2FUeDQzVGt4alRrWlk3dnF6bms3YWZMdTVQZi1tSkNndzFKZVhwZDREY3ZKV3pu?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.15,
+        "weekAgoPrice": 1.0800000429153442,
+        "percentChange": 6.48,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.54,
+        "weekAgoPrice": 1.2799999713897705,
+        "percentChange": 20.31,
+        "flagged": true,
+        "news": []
       }
     ]
   }
