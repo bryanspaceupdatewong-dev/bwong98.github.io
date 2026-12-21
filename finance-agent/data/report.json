@@ -1,34 +1,47 @@
 {
-  "generatedAt": "2026-12-21T14:15:46.520443Z",
+  "generatedAt": "2026-12-21T15:15:45.775431Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 452.15,
-      "weekAgoPrice": 439.9100036621094,
-      "percentChange": 2.78,
-      "flagged": false,
-      "news": []
-    },
-    {
-      "ticker": "NVDA",
-      "currentPrice": 141.22,
-      "weekAgoPrice": 127.52999877929688,
-      "percentChange": 10.73,
+      "currentPrice": 464.225,
+      "weekAgoPrice": 428.19000244140625,
+      "percentChange": 8.42,
       "flagged": true,
       "news": [
         {
-          "title": "4 stocks to watch on Monday: ANT, MO, NVDA, and DD - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWJMWFpJb1pMQV9sVXR4emNpWURKcExzVU5pckhxbWFFZVZiV2xPWmxtTHAwbHZoa09TQzA3YTBuUmtZVWFHWkVKVmZtWDhfbTFDRk8tV0hNQkZ0LW1lOVpoMWZIcnN2RGxJVldaQm9MR3p0N1FHMlBENjBKQkpZVC1CS05YUm5wbjVOZQ?oc=5"
+          "title": "Rep. Josh Gottheimer Adds To Microsoft Position Again, Buying Up To $100,000 - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXZhVW9wd3J3NnBmYm9GdGhFNnBPaTdseno5SUp4ZDhrUEEtNkI2dVUtOHpCcXRtTnI0WTNfRVNPRnZwX1ZzMjlJMDY2Y0tpVTJvZEJOMng4cmR3cjFkanRPV1FMZzFhRVk5eHhQQkkyRHpET25ycFVXaFY0cGpja01UUF8yb0JoZGFOS09YSzdrY3hNUFVMTGxVSGNmZk1peEJnMFpHQ3M3UDBwRm5LX1V1cko0bVJ3VktKZG5MTF9sYnJQ?oc=5"
         },
         {
-          "title": "AI giants recruit energy specialists as data centers strain power supply (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdURwZDJ5UEdMU3NkNHVfZzFMamJDLUlEMFhSS3dSYjdyYmdNNlk5QnhuWTl2Y05IbmZFSVVlREhaUHo3NElDcXBUOFdvTDhIMEt0TU1ZSmFkdnE3VWFDOEZwWXNXRDBFU2lVY0FnbFp4NVNJbWZ4RHU0SDJVNE5RZ3hPek1yU1VZOVFoOGRSTXNLQzJvdVFfVldvZ3NDdkV2SXdHdEp3Smd2amwxNWRJ?oc=5"
+          "title": "MSFT rallies as intraday buyers dominate - Traders Union",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmExaktiVDM0ZWNsYXZuWmxYemRFWWlqM1BUY2NTVnVTTVAwcUxBdEdWSTlwbUtYcllGZG8tOGlDNkRKMmYwZjNYRm9fT3M5YmlwcXZsaTZsaHE1UWNONWMzQnhhUzJSdHd3SjNEcmVCd0xadFY0dVE2MmNKVTdfbXIzTzdVT3I5Z1l3U1lTLVM?oc=5"
         },
         {
-          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5"
+          "title": "Yorkville Ives Names \u20185 Tech Stocks\u2019 to Buy for 2027, Sees \u2018$3 Trillion+\u2019 AI Wave Ahead - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnZrNUM4T1JRUjlPSTV0TDZOeGtpdF8yUjhkdFZCV01BOHg2Mm9IcjBNU3pGbms3eGI5cVM2RW9hSEQ1bHAyQU1CUnIyaTUtM1dkY3g4Nmw1QW9jSWxvUzB4eDY2Umw0SFFka3kzY0wyZGVCLVVJSzVCZDlxeGM3Q1ZYZkxOV3dBdnh1NXlkRmVlWnhBT1JmeEEyQWxxekFha1p4SHo5dnVCa0I3V1FB?oc=5"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "currentPrice": 142.29,
+      "weekAgoPrice": 123.62000274658203,
+      "percentChange": 15.1,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmJWRVBxSEZvMC12LXJHUkhjVmk4VTVQWEkxVnFELWRSN1ltNV9xS3ZBWTMyRjN4Vm1ickdJU2p4SGxzRGJabTVlSWdIRHQ1dzlGMFJGci10ekl1aDRtLW5TM2JObVYzdEwtTFNBQ3JuRHhEZWFGblVDTkRhY1VRSjFkakgzbDlad3lHWjdJR1R0UzFheHkyT0VkRHlpNUJUbDJCYnh3?oc=5"
+        },
+        {
+          "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzMxdHE3bjRCcUphd3BzSTJnNnhJRlNXeHRHaVBVN2hMNmVadlFKUGkwaUxLMm9vU004aUVrYjlINWVTWThWU1JTamxHc0NjUFF3MHNDYnBCUXZpcTlGUDNJc2NTb0w1bkV3T0hyRWowOC03aDFISFNjOG15ckF2UUNjM05ZWGlpNVJjQ0Fpbm15NDkyT1E0R25LNjNKV200T0FYYlRydFNZZjItV0wybnVjYw?oc=5"
+        },
+        {
+          "title": "\u2018As NVIDIA Goes, Goes the Market,\u2019 Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOemo3UklmT1R1WUo1Nk9WVFQzbVg2b2c5OUluek9IRU1ENUU2RWlfSlVTWEs5ajNxNmEySXlPZnBudmxaNnh5dTM1VFJaTllPUEw3TlBaeHNGR2J0bWNQZTYzd3RUTDVuMUF6OWh3MzZVRXNiRDc5STRkWGJRTFlIRDc4YTBUNW9BV0c2cmxjWS1QSl9vMFBHeEtJOFZyLXNVS2ViMjRUWEZrd1RWdkZQMTY4UEQ2QlBHak9xY1phelloUFV5WFFlUEstQUxoaUxxN0NWWXBkX0w3ekx5VzN1aDBTWEY5alFjN1k1ci1PRHJjaEFaREZGMHhOMUR3LWxTSmk4akFFaFg1aEd6MUlTdTZXd2lMZ3JaRDRQRS1yNC1mQnM1NUFHRkxn?oc=5"
         }
       ]
     },
@@ -114,5 +127,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
