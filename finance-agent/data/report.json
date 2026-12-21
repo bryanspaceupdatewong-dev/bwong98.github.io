@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:16:05.588792Z",
+  "generatedAt": "2026-12-21T02:15:41.955423Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,48 +19,53 @@
       "flagged": true,
       "news": [
         {
+          "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW5hb1M3aUswbXBSSUtaamxoTXdHYnJwbHFtTHNUTzVGMzdoTzlEMkRwa2JIeTdLUldmRENaY0ZmWFl2a2hmWE9hVG9VQWN6bjJ4enlDanJNMnBJbm5BWHpKM2F6ZzZ0X2dMeXhpZ0daNXB2NjlCWGtRRFRPQUMzalRIMWN1Z0hNNmw3SG0yTE5XaHN1S2hkOHBMNkxZX0hVZ2hRRVJUV3RBVXp5VWFVUDdWdzd4dw?oc=5"
+        },
+        {
+          "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1I0MmNqa0lZeEpLN1F2aHQ1aWw3dnBIQW05YXpqdmMxTmh5UkREc1hvc0hxWjR1cEhmdjk4RXZjUU9aWlJHdy01RlZEVWZGbmpBUzJ0Z1JpT0dFSnlRUmFPOGdlcTlaTk0zTDVuc0lGcG1MOUdXUWlwSEswWi1pOURMUXVwR3BpTmVfaFl5ZVRqVzFFUlFnenBnWFY4N2FfZ0R3?oc=5"
+        },
+        {
           "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY09nT2JwU3B5QU1iU0FyOVlJdExzUkNMM1hUZ09ibnNsZGtNbkpDbnFodTRZaVNWWXQ3VjUtSkFHNnVBZUpObE9EMmtnYkFpLWZwbl82LS0tYm1ZTlcxWHJ3N2pOQkRRcmlXeXBBZUhkM0RIMVJXSWVfWERyMW9fZFR3NVJDeXZTS2xaTnotZWFrQVhaUG5pcjk3NmNSMFR2WF9hVnpsdGhBeWZuOWhaOFVtYVZXOVFsMWdfaFVreGZYUQ?oc=5"
-        },
-        {
-          "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5"
-        },
-        {
-          "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027 - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUFNMGo0WGtJeEVLQmNCOXVmaG5yNEhkZ3N0YVJldkxIQUpMM184b2Vlc1luNTVfbFFfc1g1WEZSQzFPYWFwOTNQeEs3QnBVVW1yRU00ZVVCUEllcDVNb2xSOWpPVTJzbHp6UXZaNEkyR09aRjFXM3FGTHpKWldWdzlTVU5WS0JqR1ZOcnpoZzZQdDR1SEFnUjZB?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.36,
+      "currentPrice": 4.37,
       "weekAgoPrice": 4.429999828338623,
-      "percentChange": -1.58,
+      "percentChange": -1.35,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.17,
+      "currentPrice": 7.22,
       "weekAgoPrice": 7.159999847412109,
-      "percentChange": 0.14,
+      "percentChange": 0.84,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.17,
+      "currentPrice": 1.19,
       "weekAgoPrice": 1.100000023841858,
-      "percentChange": 6.36,
+      "percentChange": 8.18,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.56,
+      "currentPrice": 1.59,
       "weekAgoPrice": 1.3200000524520874,
-      "percentChange": 18.18,
+      "percentChange": 20.45,
       "flagged": true,
       "news": [
         {
@@ -87,9 +92,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.03,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 0.97,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -103,16 +108,16 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.22,
+      "currentPrice": 1.23,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": -0.0,
+      "percentChange": 0.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.71,
-      "weekAgoPrice": 0.7099999785423279,
+      "currentPrice": 0.7,
+      "weekAgoPrice": 0.699999988079071,
       "percentChange": 0.0,
       "flagged": false,
       "news": []
