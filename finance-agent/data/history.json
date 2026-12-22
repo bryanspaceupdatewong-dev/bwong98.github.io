@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T06:16:03.123900Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWFrVkZkanBiSnJQTDNwc1dieHBTdjB6Z1FqNFd4cGJzYU5JRThDaUdJdldMdzlHRDBHUm9YQk83UjlSZUpfZkFWZF9kcjRxa3lKNndOc3pENjc0TlotZEFQc1BwYkI3NjJJN0lQMzdrS0FOYUhuOUtvbTV3VHNlNmVoeW54UE5JZGZNbm10dm90MzNyeDBMMEh2SQ?oc=5"
-          },
-          {
-            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.2,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 11.11,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.5,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 17.19,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T07:16:03.063949Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2597,6 +2554,75 @@
         "percentChange": 11.63,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T06:15:36.025857Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Tokenized Stock (Backpack Securities) Exchanges MSFT Markets | Buy & Sell & Trade - CryptoRank",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZOVml0cGpNU18tN1d6Um9qLS1heWhUNFR0Mnh4dzc0LXYyWW4xRk15V2RKUFlGR3V4SHJDZzUxdDZnMmlmRlNGdnpkRWZaWHN0N0IyUXE5TXlPaHY4X3VIUzZKT0RGdGgxZkFYSExQaldDbElCY2VRYVdWc1I1M1hFOUk1S09lcENJ?oc=5"
+          },
+          {
+            "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
+          },
+          {
+            "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDByWTlSdm9RZFFWSWY2VVdfbFo3NEhKaEEtLUN4dm1RclRwWWRYU3YxVzZwZWI0ZVluTlptQ0U3VGpSMFI2NHJfY1ZoQ09XeWNRYUVzUlJfbjJvZGFqRHgwd1hDZG5hNHZwbkUxYW5VZlRQTHN3TnEyRTlka3ByYTlQQzYyVFNvc0E?oc=5"
+          },
+          {
+            "title": "Nvidia And Palantir Face Selling From ARK \u2013 But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5"
+          },
+          {
+            "title": "Nvidia Stock (NVDA) Rises 0.2% for 4th Straight Session (Dec 21) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZy0wbHpOLXFubjE5azVjLU9pN1Q0Y1hqTVdwTjdkbk04cFBqOHlFTkc1RUp4dG4yTGNxamZqbnVEV2kybzN0YURLSVhqZmlDeW5OZi02bXlsTWt6TkxyTXNGRF9yblI3cEFXbEE4aDFpT0NvV09WaHlieHRPTUppMQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.44,
+        "weekAgoPrice": 1.2899999618530273,
+        "percentChange": 11.63,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
       }
     ]
   }
