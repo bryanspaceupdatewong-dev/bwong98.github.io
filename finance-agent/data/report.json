@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:15:43.275317Z",
+  "generatedAt": "2026-12-22T10:16:03.633266Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,20 +9,7 @@
       "weekAgoPrice": 428.19000244140625,
       "percentChange": 7.14,
       "flagged": true,
-      "news": [
-        {
-          "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2NxY3hkQjB6Z2phSmRUQTZ0Rm1tVlRFY0tGM2U2S3dMS21LX0pXRk5fX05xUDhQUDNOdXZUXzdHanVvNmtCX3o0NVYzTk5oMDBSMk5tWG1BQ0hnc2Y0Y1JzVVMyR1ZKRGxEXy1ycnF6bDA4bHdfc3k3ZUUzNzZDZ3l3MmlORVJCc2FITWlSS3J2d19wRXVOY01XTUNaZ2tzbWpTLWJSeDU5LXpHajhUUFlranhpT0QwVnkxcUhlQTE2UWZxSXNCRjR3Q3dnVmwzZ1hDb193a3NvQ1Y4VlNFUjB2Yw?oc=5"
-        },
-        {
-          "title": "MSFT: Nadella Urges AI Labs to Curb Rising Cyber Risks - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkIxVDZ2Q2EzYWlBclhPN0lxdTVnVW9MZnFkNl9VcUpmWVdRX0lfa1NDdUJfbGVJRHVEejlDSW4xamV3TnUtbzVmNUh3aVFfcFp6VkVFLUprX0Iwdi13NzFSNnJvREY3TXFZNEtEWFBiSWhzTlFWZUJtY3hBV2QtVEZ0Rk84LVBlVDhFNFBMMExtdkZjeGpj?oc=5"
-        },
-        {
-          "title": "Microsoft Tokenized Stock (Backpack Securities) Exchanges MSFT Markets | Buy & Sell & Trade - CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZOVml0cGpNU18tN1d6Um9qLS1heWhUNFR0Mnh4dzc0LXYyWW4xRk15V2RKUFlGR3V4SHJDZzUxdDZnMmlmRlNGdnpkRWZaWHN0N0IyUXE5TXlPaHY4X3VIUzZKT0RGdGgxZkFYSExQaldDbElCY2VRYVdWc1I1M1hFOUk1S09lcENJ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
@@ -30,20 +17,7 @@
       "weekAgoPrice": 123.62000274658203,
       "percentChange": 14.42,
       "flagged": true,
-      "news": [
-        {
-          "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5"
-        },
-        {
-          "title": "NVDA Stock: U.S. Congress Passes New Bill to Tighten AI Chip Exports to China - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTl2T3FnbXh5LVBReHJBaWc1Zjh5bkV1Wk8zMW5mNGVSS2JROUV5eGR5VkU5WlZRbzd6M0NOT2x6UWtGOHFQYWVYNUpWZ3FTSlZhYnVMRXhaY2FEMi1hRFNKZmdMWkJYTnJadmFCZFkyZkF6dlBaOGNWNmlvVmJ5YXlEMWlwVXY4dkpCLVdMNUhYREQ0MTdMZll1eEV5Sld4czFLd1B3UVA?oc=5"
-        },
-        {
-          "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
