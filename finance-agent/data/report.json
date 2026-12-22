@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-22T14:15:38.664771Z",
+  "generatedAt": "2026-12-22T15:15:45.741844Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 458.76,
-      "weekAgoPrice": 428.19000244140625,
-      "percentChange": 7.14,
+      "currentPrice": 461.39,
+      "weekAgoPrice": 422.2799987792969,
+      "percentChange": 9.26,
       "flagged": true,
       "news": [
         {
-          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORUlncGY1RjJ4QWFhS0hvUTdOUnJCNUtrMXBZa2pONFNXUE1qc0VjRVpqYmE4dXhnQmpNRk5wZ19nNHg1MURVb0xMU0QxUGM5RS1pZGRJQkRLS2pNSVJqdUZkSGJNTkdCblBlV2FoOEJYYS1ZMkZEZWVXUE4yMnMxLXBsRmxVbVBvVE16Q05tUXhsd2tya1NKMGNRRWZxcnZlTWxNOElVdDM1alItMUMxRGVwWV9XcEVYQnRVMWpaMVBPSWdKOHZVaFo0dVF6NG5acDRZc2VnZkxmcFgtaUd5WWt3ZFZqcU0wcUpzdU54Vko?oc=5"
+          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVdKZWpadmdRMWVfRmxSelpPZXNuYVhFN0t1UzFRNE5ZZDdsNWJUWHMwbXRPcmFnb2RPLTV1SmpBa0l1UUwxNzQ1bWFtc0FQTmhlVU9xNlNNOUNGQnlyTGR4QWNhLWNOWjJZS0xOSjVkUDNSZ2FuN01rSmNoYWdoM0xvOV9SMVJvOW43c3FFSk40aGE2VG9TZ3h3QmE0eEZjeExKWDhfa0k0UFpIdDZhenZQMEJqMHBxWF82VHM0UUE0YzFwcHZGRHJncUQzTk0yVklSRnJWbEQ1NDlIWFdFNmxQaVVOQ0V6dE5uVA?oc=5"
         },
         {
-          "title": "Could Nvidia (NASDAQ:NVDA), Anthropic (NASDAQ:ANT) or Microsoft (NASDAQ:MSFT) face the heaviest governance headline risk among AI leaders? - Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOazEwUWszR3o2OExCVWJjVThRVXVmdzR6bjB3R3RXbEJadTZlMUJHWGNzRHVUY0JueGdRUzBPZGFUN1FKT3FzSmphOGpiaHJwNjVvaDd5cDhQMS02eTZMVGpuVVc5dE1TWUxmWkZKMmZzWUhfX0VBS3lSZTBielVrWTlwMzhnUW4ya3NtY3ZBell1MEtwR0ZFejZvNjctM1JHN01XVXo4T1plZlVHMVJfV196OHdKVTJiRDBUcGQ4b0dZTVIzWFNDdlV4Ym9aOFJUMHlHVDdrWXQ4M0VFWUlpbFU1ZkdqWFJnMHpnV3NEbmJnS1RIc2RpQmQ0eDJUQng0R05HVnFnSFJFc3M?oc=5"
+          "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTlFkMTBFTGNVN2lGQkZZOFBHeFQzRHVDNjFtTVhlM2dwTW5WU3k2c29Pb0NjQ0NFNTc5Y19hRzVDMy1BOFVXTS1IZUM1Y2FsVTktY05SSTFxdUJlekxqeXhPUDhuX3NlaTd2a3lCcDczRlhmMHJYazdyMktOU2JJdzZja0w5Ulhfb3pRMjJEa2tIblRYcGUtT3JkdkFYX21DTVRES2xwX3BaWHVsZGJEeTNOazd2cWxPV2NXZ0dzd0ZaMXVjVjVmWg?oc=5"
         },
         {
-          "title": "Why I\u2019m Bearish on Anthropic (ANT) Despite Claude\u2019s Growth - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLTdZWGxMVURxV21hVG54c2VobzB0MHdGaVBReFlEeWZ1Ty1XRHhGUFNTYko2dDRlWG5UNG9uZlkxbjg2RjMyYUJWWEVsc014ZFdDMjBhU0ZHMjVNUGVfbUdDMGZBWjJ2UG0zelBGUHRYSXZuREIxeHZOWXU5bWdtcHVQcFJSSWNOWkZLYVQ4VEZldS1ySE1PUHlIeEpydEhtb2JPNUpBbVpMUVdZN2cyak5WR2tjSDlHQ0VicnYxRkU1bHR5NlJETmF2Vmczci1PRjBTazh3?oc=5"
+          "title": "What's Going on With Microsoft Stock on Tuesday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjBJS2s0TjFUZGhMZkZWNnFVT1JMVEhrLTR1SUtER3JyNU1Tb1BQVU0welE1VE5rRWlpNTNGOGMtbXFQV21jMzJNbDRyc0tSRkh1Y2hHX00wWUtqSTJzY2FvaUVOd3pCZXR4Vnd5bENFMnpyU01JVVQ2Q1k2ZDlXVkx1VkVfY285LVNqWW5CVWp3emtoWV8wRmo3d3lGYjN4dzlmRFJWSWd4cFh3Smc?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 141.44,
-      "weekAgoPrice": 123.62000274658203,
-      "percentChange": 14.42,
+      "currentPrice": 135.348,
+      "weekAgoPrice": 119.22000122070312,
+      "percentChange": 13.53,
       "flagged": true,
       "news": [
+        {
+          "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMk1xeGJmRTlxeWc4MTRIZEs4YTFyS3ZJcWlwbUZyYUtuTWhVcm9FNnZyNWhLbHRtYkRfOGNlbXoyc2lDd0p0SVkzOEp3NWFNaHU3aHNVamwxdnFiT1hZODE2RVBXOUxyODJ0SkRJZkVCU1piWXVBLWtQMlNjVTNfNEtTVndOaHdLYThyWlUtcmxlQVFjbEhkNGJ5WkdXRTB4MFZiWDdkbzZGT2hNeE83a1RfMllZWVJoT3lzcXoyVi1CdHhJX1lkUlgxa0FraG5idUVwQ1dubEJva2Z3UHdTTA?oc=5"
+        },
         {
           "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
         },
         {
-          "title": "Nvidia: The Bottom Is Likely In (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01aHFZbWZIQnpFa3dJOUx6VUFFNWZ5aUxUVG9kd2MwN2ZsNk5nTjkwUFZNakJYQU1LTUpXRXBxNDFvU3VWS1lQRW9vX3NHcTA5bXZSODRxNEtFd3JNcm5KWHNxaFk2dFNpOUdjTG5BQVFiOVdocXpDTm1oQQ?oc=5"
-        },
-        {
-          "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5"
+          "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXBCcmw0MU5lZWFRdl92VmFXUkE2eG5Gd2w5bUNaZUV6WkpreHRJeW9UYjlNUnc5N2Z1UmNkQl9laWRReTVaNXUtR2NsbHgtemFzQVh0YkJKMzVBcTd4eUg0cmc3cnVTSjU1TTVXbWZDd0pReEhFRHpwcHJNcldZZE91TWlEbjVDQlJyVkNVcVVoMVhjRDYzcTE0NlNOQ25aZkVuRlQ4RkQ?oc=5"
         }
       ]
     },
