@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T09:15:50.003865Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": [
-          {
-            "title": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0hEbmg3WDJtUVhIYjJTSjlxWG9BNENmZzA0dUdHZ3Y4dm0yM3Y4elJyenQzM0lLWV9oYUJPclZnTkN5dFl3dkJGVGJWNldyQ2JUTXBiZE1aZGVvaXRqZ0s3YklBaGE3TjdiRXpSSkVEVWV5T0FpU3V0Rm9tQm4yNHNaRkQtWVM1cWsxbFhncXNIaFl3RlllazNVTzc?oc=5"
-          },
-          {
-            "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFJ4c2ViZ2RqWlZsZEZJMnNLNVI4eVdfeW93blNYN2d1X2NoWlpua2t0Z2xXeVNiUWR0N1JDT0s0X3E1ZlBjcElGTXNNQ3NMcVVIcGxQNXRnYnNwVll0V0JTQU9ob2VSX0dib2tJZXVVOWdrOVcxbWw2c2NyVGhqcGZPYlF5MEUyT1VtMV9OdXNnS3BjRUtCVHpFaks1NERsa1BkN05qaHF6MHZtMEhzWldGSTlmU2NuUkNpVQ?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 7.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T10:15:58.430495Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2661,6 +2618,54 @@
           {
             "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T09:15:43.275317Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Microsoft Stock a Buy After Its Best 4-Day Run Since August? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2NxY3hkQjB6Z2phSmRUQTZ0Rm1tVlRFY0tGM2U2S3dMS21LX0pXRk5fX05xUDhQUDNOdXZUXzdHanVvNmtCX3o0NVYzTk5oMDBSMk5tWG1BQ0hnc2Y0Y1JzVVMyR1ZKRGxEXy1ycnF6bDA4bHdfc3k3ZUUzNzZDZ3l3MmlORVJCc2FITWlSS3J2d19wRXVOY01XTUNaZ2tzbWpTLWJSeDU5LXpHajhUUFlranhpT0QwVnkxcUhlQTE2UWZxSXNCRjR3Q3dnVmwzZ1hDb193a3NvQ1Y4VlNFUjB2Yw?oc=5"
+          },
+          {
+            "title": "MSFT: Nadella Urges AI Labs to Curb Rising Cyber Risks - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkIxVDZ2Q2EzYWlBclhPN0lxdTVnVW9MZnFkNl9VcUpmWVdRX0lfa1NDdUJfbGVJRHVEejlDSW4xamV3TnUtbzVmNUh3aVFfcFp6VkVFLUprX0Iwdi13NzFSNnJvREY3TXFZNEtEWFBiSWhzTlFWZUJtY3hBV2QtVEZ0Rk84LVBlVDhFNFBMMExtdkZjeGpj?oc=5"
+          },
+          {
+            "title": "Microsoft Tokenized Stock (Backpack Securities) Exchanges MSFT Markets | Buy & Sell & Trade - CryptoRank",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZOVml0cGpNU18tN1d6Um9qLS1heWhUNFR0Mnh4dzc0LXYyWW4xRk15V2RKUFlGR3V4SHJDZzUxdDZnMmlmRlNGdnpkRWZaWHN0N0IyUXE5TXlPaHY4X3VIUzZKT0RGdGgxZkFYSExQaldDbElCY2VRYVdWc1I1M1hFOUk1S09lcENJ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Michael Burry exits Nvidia position, reopens Palantir short (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNV93R2FyYWpaTWRnTU14YUhkcEhQcXFtdUtUdWRtMzlkM0ctcFEyX2Exb2RwbnM2eUoyTUtFVG5QNl8tSmk5RjhPM0tCd0o0QTEzbWI2alJ2dnZ6OUJFWHJ6cVZvd1k2bnNHSWUtUDh0cU8xM29tR01CUl9TYV85akt1OUFHR0oyS3BLeDhTdzJfLVZLd2Y3TzVib3M?oc=5"
+          },
+          {
+            "title": "NVDA Stock: U.S. Congress Passes New Bill to Tighten AI Chip Exports to China - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTl2T3FnbXh5LVBReHJBaWc1Zjh5bkV1Wk8zMW5mNGVSS2JROUV5eGR5VkU5WlZRbzd6M0NOT2x6UWtGOHFQYWVYNUpWZ3FTSlZhYnVMRXhaY2FEMi1hRFNKZmdMWkJYTnJadmFCZFkyZkF6dlBaOGNWNmlvVmJ5YXlEMWlwVXY4dkpCLVdMNUhYREQ0MTdMZll1eEV5Sld4czFLd1B3UVA?oc=5"
+          },
+          {
+            "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5"
           }
         ]
       }
