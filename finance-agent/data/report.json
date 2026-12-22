@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:15:42.256043Z",
+  "generatedAt": "2026-12-22T08:15:41.981558Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlQWFZxRWh6TGJmdGZqU3ZmczJTOGoyRS1HNnlzMDRPVUloaHFwLTlkanZ6dGVYWTQ5WWc0RGN6MGlNY1pRbG1aYXNISW5NekVOTDFGZ3FhbnlwOVFrN2hLTWljY2FRMlA1eV8xZEdqN0JtbUdpazNaY1VrN0g2aDJZTGl0aGw1bXFYdlZtSVZlbFVneG41VkdR?oc=5"
+          "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5"
         },
         {
-          "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDByWTlSdm9RZFFWSWY2VVdfbFo3NEhKaEEtLUN4dm1RclRwWWRYU3YxVzZwZWI0ZVluTlptQ0U3VGpSMFI2NHJfY1ZoQ09XeWNRYUVzUlJfbjJvZGFqRHgwd1hDZG5hNHZwbkUxYW5VZlRQTHN3TnEyRTlka3ByYTlQQzYyVFNvc0E?oc=5"
+          "title": "\u2018Don\u2019t Come Back Tonight\u2019: Jim Cramer Takes Aim at Nvidia\u2019s \u2018Pajama Traders\u2019 as NVDA Stock Slides - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2lfNlJuS1lSbUxBSDNsc1MxQ0R0WFVHX0ZDM25MLUNWV0dBUGF6XzVTaTRlVmlscUllcU45NVREUGRfejl4MWF0WHZaXzdKeGc5aThXWHNzZGJCRHdVVnpKRUJYYkVfclZ5bkJrTlc4S3lfR19CdTdXX0xGNEJma19aemZpZXZva0ExdnVhRU5UZkU1dEgwaHhHZ1IzS0tPZnhzSTdmZmxPbjlpVklVNjNfZ2t2bG5O?oc=5"
         },
         {
-          "title": "Nvidia And Palantir Face Selling From ARK \u2013 But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5"
+          "title": "NVDA, MU, SNDK, APLD Slide Overnight \u2014 China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHNJa1Rka2oyNUoxQnlaR3ZjRlM1aW1BSWNFSjdKNFBEYTkxUTNwZjF2UElkaVFqLXZaQ0g3SllOT3RtOW1aZ1ZZakN5emltRVNVbXJRbVFzODhHMTFfUnVWY0pvU0NSaUc0TGpTN01ENXNPV3A0bEtsenE1bkgzaW1kVzNDV1MweGphaQ?oc=5"
         }
       ]
     },
@@ -55,68 +55,77 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.27,
+      "currentPrice": 7.28,
       "weekAgoPrice": 7.170000076293945,
-      "percentChange": 1.39,
+      "percentChange": 1.53,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.13,
+      "currentPrice": 1.12,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 4.63,
+      "percentChange": 3.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.35,
+      "currentPrice": 1.36,
       "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 4.65,
-      "flagged": false,
-      "news": []
+      "percentChange": 5.43,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        },
+        {
+          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.42,
+      "currentPrice": 1.43,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.0,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.05,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 2.91,
+      "percentChange": 1.94,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.215,
+      "currentPrice": 0.205,
       "weekAgoPrice": 0.20999999344348907,
-      "percentChange": 2.38,
+      "percentChange": -2.38,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.25,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 3.31,
+      "percentChange": 2.48,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.7,
+      "currentPrice": 0.69,
       "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "percentChange": -1.43,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
