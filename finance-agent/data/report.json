@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T19:15:45.442254Z",
+  "generatedAt": "2026-12-22T20:15:47.863525Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 457.62,
+      "currentPrice": 456.77,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.37,
+      "percentChange": 8.17,
       "flagged": true,
       "news": [
         {
@@ -26,22 +26,22 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.395,
+      "currentPrice": 134.89,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 13.57,
+      "percentChange": 13.14,
       "flagged": true,
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, and Nasdaq slip on Nvidia downgrade, chip restrictions - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5"
+          "title": "Nvidia: Forget About The P/E (NASDAQ:NVDA) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyNWNnb3F3T25GWHZfcjFjTjEzd1B5Uk9MMnNYZGRIcngwWWNkWjhnd2djTzluR3Y1UDlwZTNLTzFYSEE5TEVkb0t1RG12djBqQXdZb2NJdGZrbEpVd1YxWFlqMGNROEFsVUFsa2ZsWEhicFJkOVE?oc=5"
         },
         {
-          "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today\u2019s Market - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
+          "title": "Is Nvidia Stock A Buy Right Now? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmlETkdRWnJWUVRSRlNCNmEyLUxITmtTYl9GVDZMQi1NNGw2SmNVc1k4bDJBUFRqTExZUXotUlNHblFZTVg0T3N3TXRuRmNybUhMS2tUdDBYZi1ZU0N4RmtsV3VacjhYZjhlZU4xTS1hcDJLQS1DMC1FaV94WUFTcnk5QnlHVVdISW5NY3JxeVBob2FKYjlxNnJR?oc=5"
         },
         {
-          "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5"
+          "title": "Michael Burry Says He Used No Indicators To Exit Nvidia, \u2018Though Sometimes I Cannot Help But Read The Room\u2019 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVVfSE1iSHo3N1B0dFZDVG4yeFFOMmt6bWdjaktiOHg1NFNQbHhwbmpWLWxDSjZjODFwNEZ4RUxrTHNzTmlfdTk0ZVNvbnpXM0hSTHhVQXVCRFh4OTAtV0xEWmNUU3FheUJmTkxaazkzelprVjJWbHhQdWZlT0dkRHNabmtiZkNlTHBPc0hqSjJ6LWstSVE?oc=5"
         }
       ]
     },
