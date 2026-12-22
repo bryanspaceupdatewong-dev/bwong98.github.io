@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:15:38.037693Z",
+  "generatedAt": "2026-12-22T22:15:38.981163Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -36,44 +36,44 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5"
         },
         {
-          "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5"
+          "title": "What To Watch Before Buying Nvidia Stock In 2027 - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5"
         },
         {
-          "title": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDhTOUFYNHlnS3NrR01YNlN1dTlPZjB1WlZjekhuYnFncDhBcFVfTnZuRGRLSUFwbUZuQ0l4TVJEQlNvMElveXhqMlkyNGFualJ4MTZNTE1Jdm5PRmxobVd3T2lRVTVzVkp4UnJEbWlXQ3lSc2xTQ0FFN3A0SDJNYTJmNk1sdnVXTzhoMFE0SV82YjRjV2Fr?oc=5"
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.42,
-      "weekAgoPrice": 4.429999828338623,
-      "percentChange": -0.23,
+      "weekAgoPrice": 4.420000076293945,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.27,
-      "weekAgoPrice": 7.159999847412109,
-      "percentChange": 1.54,
+      "weekAgoPrice": 7.170000076293945,
+      "percentChange": 1.39,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.13,
-      "weekAgoPrice": 1.100000023841858,
-      "percentChange": 2.73,
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": 4.63,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.34,
-      "weekAgoPrice": 1.3200000524520874,
-      "percentChange": 1.52,
+      "weekAgoPrice": 1.2899999618530273,
+      "percentChange": 3.88,
       "flagged": false,
       "news": []
     },
@@ -104,8 +104,8 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.24,
-      "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 1.64,
+      "weekAgoPrice": 1.2100000381469727,
+      "percentChange": 2.48,
       "flagged": false,
       "news": []
     },
