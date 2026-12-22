@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T20:16:05.927055Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 140.149,
-        "weekAgoPrice": 127.52999877929688,
-        "percentChange": 9.89,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
-          },
-          {
-            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
-          },
-          {
-            "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0700000524520874,
-        "percentChange": 8.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T21:15:51.939649Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2692,6 +2649,41 @@
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T18:16:04.065125Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 457.6,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.36,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
+          },
+          {
+            "title": "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5"
+          },
+          {
+            "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 134.67,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 12.96,
+        "flagged": true,
+        "news": []
       }
     ]
   }

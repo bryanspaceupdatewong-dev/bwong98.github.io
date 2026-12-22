@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-22T18:08:05.137140Z",
+  "generatedAt": "2026-12-22T18:16:04.065125Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 457.085,
+      "currentPrice": 457.6,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.24,
+      "percentChange": 8.36,
       "flagged": true,
       "news": [
+        {
+          "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
+        },
         {
           "title": "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5"
@@ -17,33 +21,16 @@
         {
           "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
-        },
-        {
-          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVdKZWpadmdRMWVfRmxSelpPZXNuYVhFN0t1UzFRNE5ZZDdsNWJUWHMwbXRPcmFnb2RPLTV1SmpBa0l1UUwxNzQ1bWFtc0FQTmhlVU9xNlNNOUNGQnlyTGR4QWNhLWNOWjJZS0xOSjVkUDNSZ2FuN01rSmNoYWdoM0xvOV9SMVJvOW43c3FFSk40aGE2VG9TZ3h3QmE0eEZjeExKWDhfa0k0UFpIdDZhenZQMEJqMHBxWF82VHM0UUE0YzFwcHZGRHJncUQzTk0yVklSRnJWbEQ1NDlIWFdFNmxQaVVOQ0V6dE5uVA?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 134.555,
+      "currentPrice": 134.67,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 12.86,
+      "percentChange": 12.96,
       "flagged": true,
-      "news": [
-        {
-          "title": "Stock market today: Dow, S&P 500, and Nasdaq slip on Nvidia downgrade, chip restrictions - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5"
-        },
-        {
-          "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
-        },
-        {
-          "title": "Nvidia credit rating cut by S&P because of \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019 - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
