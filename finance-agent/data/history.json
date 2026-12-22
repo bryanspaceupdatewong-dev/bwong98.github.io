@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T11:16:07.848080Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFJ4c2ViZ2RqWlZsZEZJMnNLNVI4eVdfeW93blNYN2d1X2NoWlpua2t0Z2xXeVNiUWR0N1JDT0s0X3E1ZlBjcElGTXNNQ3NMcVVIcGxQNXRnYnNwVll0V0JTQU9ob2VSX0dib2tJZXVVOWdrOVcxbWw2c2NyVGhqcGZPYlF5MEUyT1VtMV9OdXNnS3BjRUtCVHpFaks1NERsa1BkN05qaHF6MHZtMEhzWldGSTlmU2NuUkNpVQ?oc=5"
-          },
-          {
-            "title": "See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5"
-          },
-          {
-            "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 7.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T12:15:43.561519Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2647,6 +2604,54 @@
         "percentChange": 14.42,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T11:04:41.366337Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft: Buy, sell, or hold post Q3 earnings? - StockStory",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnpWZG1td1ZZNnlEekpRSEJHX29WaE5sRVhHSlBrdlh3SDEwZEtzZ0ZRSkNINVQ5bEo1QmdCUnpjdFpuREFKcE1xOWpIM3I5WF9QOXhuT0RNQnM2LUpTTndyU3BFOGVOMG43ZWliZXViNVYyeURObVFKMlBCRGQ4Mlc3cEZyd0Z6ME1Dc1p4NWFXaExWcW5WbUc1eFVRYW96RXVfa1phQ0E?oc=5"
+          },
+          {
+            "title": "Objective long/short (MSFT) Report (MSFT:CA) - Stock Traders Daily",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFlsQ01JVUZQRjJRQ08yNFhQVFUzaUFKZ2lGczlyS1lQbS01MC0xcGk4dE1LaFZOUUJYRDZKQ1FXYkZNXzhIakx2dG42ZmxFRHU4czkzOEdhRmdRNV81dXUwTnZQSjlKUjBaZG5QSGNRS1FtYWVQVVhzVmZVX2tseA?oc=5"
+          },
+          {
+            "title": "After the storm, Dan Ives' five tech bets for 2027 - marketscreener.com",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXE1LUhXbFpIQUdFVURzYXE5YUdfMjZ2a2M0cFpEajJ4SDBmbExtUGMwcUNsOGpLOVZwTTNoSm5Tc0d5STI1RDJJUlFLUDhiTDhGMkVLUVEyR3JmcnExb0dab0VlRFE1NWZ5dGpwaVl4R3hnbjN6MUk5enYtaklITGM1Y3JHM1dlLTNOOVA5Rm9pSzlRUEphNDdETXRMLTNocUtv?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazQwRzRmR2NuOUpCYlhHTkJTQkR4U0dwN0l0azFuRm5YcXNSeVBORmZYaUh6WC1aZXhWLXBqc3pUZW5VamN5U2pyRm5TQVRfVnlnQjVxMHBRU0tWc0MtSkQ1ajJSSW1sbWc1VE05bW9vOUFpTWdHZDBtRDU4dW1tMzM4V04tQ0ZQTWlUMWVqaHpuczR4YWVVOUdheUpsVTdxVldnUjQ0TWt3RENONlhKaTNzQ0FvbDg5akU2d1dGaG9zNmc3Vkt4bnpaNndJVTRPWnVCeA?oc=5"
+          },
+          {
+            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaUY5Z2ZuVGptbFc4R21wcnJqcEw0UVR3R2JxV1VxeVdlTjZTck8xeElJcGR3c3lrZnB0bEI0ek1ReklpNzd3V3I1b0FwSG43S19OYkdpbU1MUktZTFRWZGJMMC1ZTTh1NXZPRUdFWkJFV1VhTVo0My16MXpnbjNaNWV6LU10MUxFTTl0SGZqbzBtdF93RDg4NA?oc=5"
+          },
+          {
+            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjJPdkl4YzlPNWpsNFNqejR2SnpjWV9BYzNkSElEVnRUd3Y5SjVudVhvNmU2a3YzcnZuMFZBUnpfZ3ZFWWZmMVBPR2Q2V0phdnVjRndrVE1lNFRZUklKeXZvdjIzM1pzSmhHaVdRRXRyYnFDNFprVlhkY0dKeDYxcHNkZFB3WTh4UkF0ZUk5Q2N4TlF6R3cwWXNB?oc=5"
+          }
+        ]
       }
     ]
   }
