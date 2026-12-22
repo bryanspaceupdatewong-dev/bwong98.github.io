@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T19:15:43.743906Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.83,
-        "weekAgoPrice": 127.52999877929688,
-        "percentChange": 8.86,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
-          },
-          {
-            "title": "What Is Going on With NVIDIA Stock on Friday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5"
-          },
-          {
-            "title": "Nvidia joins an unwelcome club of fallen S&P 500 leaders (NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYk1pLUo2Zi1mdmVKcjNKVlk3YXdYUl8xcVpDTGVGRUhXQU9wdEEzYWhzUUk1SEpjLWNhUFZTSDVVZ1VBR2MxdUdOZzlWMzdHeXAtRXBfTGlXdkZmYTdGYXRXVG1PdmJmc1FwOXhCbjR4Zkx2Q0NMeVZoSWE3c3pqWDV2MWd2bXJoTnIzby1IRlROUjJBdG1JbEpkczI4cFk?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0700000524520874,
-        "percentChange": 8.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T20:16:05.927055Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2685,6 +2642,54 @@
           {
             "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There\u2019s 1 Caveat). - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbi04QjZJZXF1anBkdEpQYkUyMXV3SXhoTnNJWWlnNWoyVFZ1ckNmdmRFYUhjUC1qbWtaYkhacUVPUTNfRmo5ZFdkbWZUZDFxNS00dHlDbTBEYU5hMkxoVUZiRDRnYXhuTnRFenAzdHNQS2J6b3VJOVZIZUgyek1MeVVlNUdsbjVURjh1dUJyT2YwZTluZnpVak1HM25aeW40?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T18:08:05.137140Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 457.085,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.24,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5"
+          },
+          {
+            "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
+          },
+          {
+            "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVdKZWpadmdRMWVfRmxSelpPZXNuYVhFN0t1UzFRNE5ZZDdsNWJUWHMwbXRPcmFnb2RPLTV1SmpBa0l1UUwxNzQ1bWFtc0FQTmhlVU9xNlNNOUNGQnlyTGR4QWNhLWNOWjJZS0xOSjVkUDNSZ2FuN01rSmNoYWdoM0xvOV9SMVJvOW43c3FFSk40aGE2VG9TZ3h3QmE0eEZjeExKWDhfa0k0UFpIdDZhenZQMEJqMHBxWF82VHM0UUE0YzFwcHZGRHJncUQzTk0yVklSRnJWbEQ1NDlIWFdFNmxQaVVOQ0V6dE5uVA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 134.555,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 12.86,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock market today: Dow, S&P 500, and Nasdaq slip on Nvidia downgrade, chip restrictions - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5"
+          },
+          {
+            "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
+          },
+          {
+            "title": "Nvidia credit rating cut by S&P because of \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019 - CNBC",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5"
           }
         ]
       }
