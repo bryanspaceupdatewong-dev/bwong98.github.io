@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-22T15:15:45.741844Z",
+  "generatedAt": "2026-12-22T16:15:53.909256Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 461.39,
+      "currentPrice": 457.21,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 9.26,
+      "percentChange": 8.27,
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
+        },
+        {
+          "title": "MSFT Xbox Live Outage: Microsoft Restoring Online Service - GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazVpYnh0WTZfSE9aUFVaV3ZIT3VYVXAzRDd0ckZMTkVaeW9CTGFlbHhpQndPemFzWVlJNnlLREJIUno3MUl6dFdEUGw1UDdBM1ZmMVpRenlQSGFkMTNHTDNBM0NuUEJuUFVaZFRzV2VpTk5zRm85X19kdngwS1VvUm55SlkwcUdtd2VHeTJYZUNVRzdqaVNZeUNFVQ?oc=5"
+        },
+        {
           "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVdKZWpadmdRMWVfRmxSelpPZXNuYVhFN0t1UzFRNE5ZZDdsNWJUWHMwbXRPcmFnb2RPLTV1SmpBa0l1UUwxNzQ1bWFtc0FQTmhlVU9xNlNNOUNGQnlyTGR4QWNhLWNOWjJZS0xOSjVkUDNSZ2FuN01rSmNoYWdoM0xvOV9SMVJvOW43c3FFSk40aGE2VG9TZ3h3QmE0eEZjeExKWDhfa0k0UFpIdDZhenZQMEJqMHBxWF82VHM0UUE0YzFwcHZGRHJncUQzTk0yVklSRnJWbEQ1NDlIWFdFNmxQaVVOQ0V6dE5uVA?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTlFkMTBFTGNVN2lGQkZZOFBHeFQzRHVDNjFtTVhlM2dwTW5WU3k2c29Pb0NjQ0NFNTc5Y19hRzVDMy1BOFVXTS1IZUM1Y2FsVTktY05SSTFxdUJlekxqeXhPUDhuX3NlaTd2a3lCcDczRlhmMHJYazdyMktOU2JJdzZja0w5Ulhfb3pRMjJEa2tIblRYcGUtT3JkdkFYX21DTVRES2xwX3BaWHVsZGJEeTNOazd2cWxPV2NXZ0dzd0ZaMXVjVjVmWg?oc=5"
-        },
-        {
-          "title": "What's Going on With Microsoft Stock on Tuesday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjBJS2s0TjFUZGhMZkZWNnFVT1JMVEhrLTR1SUtER3JyNU1Tb1BQVU0welE1VE5rRWlpNTNGOGMtbXFQV21jMzJNbDRyc0tSRkh1Y2hHX00wWUtqSTJzY2FvaUVOd3pCZXR4Vnd5bENFMnpyU01JVVQ2Q1k2ZDlXVkx1VkVfY285LVNqWW5CVWp3emtoWV8wRmo3d3lGYjN4dzlmRFJWSWd4cFh3Smc?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.348,
+      "currentPrice": 135.17,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 13.53,
+      "percentChange": 13.38,
       "flagged": true,
       "news": [
         {
-          "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMk1xeGJmRTlxeWc4MTRIZEs4YTFyS3ZJcWlwbUZyYUtuTWhVcm9FNnZyNWhLbHRtYkRfOGNlbXoyc2lDd0p0SVkzOEp3NWFNaHU3aHNVamwxdnFiT1hZODE2RVBXOUxyODJ0SkRJZkVCU1piWXVBLWtQMlNjVTNfNEtTVndOaHdLYThyWlUtcmxlQVFjbEhkNGJ5WkdXRTB4MFZiWDdkbzZGT2hNeE83a1RfMllZWVJoT3lzcXoyVi1CdHhJX1lkUlgxa0FraG5idUVwQ1dubEJva2Z3UHdTTA?oc=5"
+          "title": "Nvidia Stock Just Did Something It\u2019s Done Only Twice Since April 2025. Here\u2019s What History Says Is Coming Next. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUm1wODhURWlaRkZjMEpVcFh3ZEVaZVBXd1Q3djE4NnRSOGtVQWZ6ZWtOYUlCMHJPYlNhcXdPemhJOUp5cVZLdlpON2lmcl9XaE0tUGstNTlDeW9Qem9aUGFuYUUtMS1GOEtaeFZNTXN5LXgzTFpEbEJvTFpJX3p4ZUJFZHMzcGlTcnZFOVRZRTcyTzFIV1FMNzVUUFBtS3ZXS2tmdFB2MUtOZjh3VWlEQzgtbmZ5OWFGWElnX1JPaGtWNDFFdy01TTRiTDhzb2VPZjdZdXNPZV9uS0VaSXc0OQ?oc=5"
         },
         {
-          "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
+          "title": "Nvidia Is Falling Today. Is the Stock a Buy for 2027? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOak96bGRoN2ExX3BfS2FBZEZMVG5VNEQyd25mYjJhcGZ1dldLdThpQ2FqQVlUX3pQc0I2OU5JdkxzSWFZRUk3TDRCTXl0N0l0SnNpVE1rNVJLVUVwN1RLbmU5SVZFZWc1R2tDMG1ud2pCQkZiTVl2QW9fNUgzZFh4T0F3M0h4ZlNFdjVKUHdJR004SndRMjhHUVhvdnJmOU9DUnQtTEZRNDE4cVlrTjBDbUpONzVzdzhfWTZpalVNa1VreGs4TlA0WkxKejMxa0gzTVZ3WQ?oc=5"
         },
         {
-          "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXBCcmw0MU5lZWFRdl92VmFXUkE2eG5Gd2w5bUNaZUV6WkpreHRJeW9UYjlNUnc5N2Z1UmNkQl9laWRReTVaNXUtR2NsbHgtemFzQVh0YkJKMzVBcTd4eUg0cmc3cnVTSjU1TTVXbWZDd0pReEhFRHpwcHJNcldZZE91TWlEbjVDQlJyVkNVcVVoMVhjRDYzcTE0NlNOQ25aZkVuRlQ4RkQ?oc=5"
+          "title": "Why Nvidia Stock Dropped on Tuesday - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFVGOGVDYXZhRzlrdjFETHJabGF6SVRrLVFTNjBIWE1jUkotLXo5eXRHQWtvbndteFlSci1oRkNScWlrQkh4cjNJZ2xGVTFDWUJwTHJaeWNJYTdsNGdrRDJnTWJGNDU1RHBWTmlSNXVPNU1HVUtqbFUxOWZha3JkZHBkblNtZ25EazgyS3lRN3NrUjZqVW1OUE5jYW1pQQ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.42,
-      "weekAgoPrice": 4.420000076293945,
-      "percentChange": -0.0,
+      "weekAgoPrice": 4.429999828338623,
+      "percentChange": -0.23,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.27,
-      "weekAgoPrice": 7.170000076293945,
-      "percentChange": 1.39,
+      "weekAgoPrice": 7.159999847412109,
+      "percentChange": 1.54,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.13,
-      "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 4.63,
+      "weekAgoPrice": 1.100000023841858,
+      "percentChange": 2.73,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.34,
-      "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 3.88,
+      "weekAgoPrice": 1.3200000524520874,
+      "percentChange": 1.52,
       "flagged": false,
       "news": []
     },
@@ -104,8 +104,8 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.24,
-      "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 2.48,
+      "weekAgoPrice": 1.2200000286102295,
+      "percentChange": 1.64,
       "flagged": false,
       "news": []
     },

@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T17:16:00.776188Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 138.99,
-        "weekAgoPrice": 127.52999877929688,
-        "percentChange": 8.99,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNelZrYVFMVFVOaXdrZEFDYnVDRHdiMWZtd3Z4X09vXzVJZzdhV3hPVXlEUDU4Q0RDQzhrSy1SZ3hFVWpLUW5SVkpDNUFBbkdGQ0RQREFTZHBEeWk3dlY3TUpFM01lUEwyMmtfVHY4UGNJd2wycFpEaXZ4TTg4UWZCekRfTmRuOVRfdkZ5NU9ZdXVKbUJQZlIxT1VES0hDWUg2VkE?oc=5"
-          },
-          {
-            "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan \u2014 NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results - Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRxY25wRk9OQ2RsMjgydTlvXzRNMFItVWs3dUhUd0VzdGtQa2hvM1hYcWFoWUhkaHc4ZFB6Znh4dXE0a2hwdXM1blRpa2RldHBkRzVrR0NpT1hhRENXV2s1SFlmUnNMS1dITmx0STlPbUVEV1BjM2ctV0tlZjAyNE10U2lNSHo2YXlrZmtDNkE3RXcxZXFvNUsyTVlrT19GOE9UMHczUWZDZkQ2OEVWMVpENA?oc=5"
-          },
-          {
-            "title": "TSMC\u2019s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0700000524520874,
-        "percentChange": 8.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T18:15:40.628016Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2675,6 +2632,54 @@
           {
             "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
             "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXBCcmw0MU5lZWFRdl92VmFXUkE2eG5Gd2w5bUNaZUV6WkpreHRJeW9UYjlNUnc5N2Z1UmNkQl9laWRReTVaNXUtR2NsbHgtemFzQVh0YkJKMzVBcTd4eUg0cmc3cnVTSjU1TTVXbWZDd0pReEhFRHpwcHJNcldZZE91TWlEbjVDQlJyVkNVcVVoMVhjRDYzcTE0NlNOQ25aZkVuRlQ4RkQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T16:15:53.909256Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 457.21,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.27,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
+          },
+          {
+            "title": "MSFT Xbox Live Outage: Microsoft Restoring Online Service - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazVpYnh0WTZfSE9aUFVaV3ZIT3VYVXAzRDd0ckZMTkVaeW9CTGFlbHhpQndPemFzWVlJNnlLREJIUno3MUl6dFdEUGw1UDdBM1ZmMVpRenlQSGFkMTNHTDNBM0NuUEJuUFVaZFRzV2VpTk5zRm85X19kdngwS1VvUm55SlkwcUdtd2VHeTJYZUNVRzdqaVNZeUNFVQ?oc=5"
+          },
+          {
+            "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVdKZWpadmdRMWVfRmxSelpPZXNuYVhFN0t1UzFRNE5ZZDdsNWJUWHMwbXRPcmFnb2RPLTV1SmpBa0l1UUwxNzQ1bWFtc0FQTmhlVU9xNlNNOUNGQnlyTGR4QWNhLWNOWjJZS0xOSjVkUDNSZ2FuN01rSmNoYWdoM0xvOV9SMVJvOW43c3FFSk40aGE2VG9TZ3h3QmE0eEZjeExKWDhfa0k0UFpIdDZhenZQMEJqMHBxWF82VHM0UUE0YzFwcHZGRHJncUQzTk0yVklSRnJWbEQ1NDlIWFdFNmxQaVVOQ0V6dE5uVA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 135.17,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 13.38,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Stock Just Did Something It\u2019s Done Only Twice Since April 2025. Here\u2019s What History Says Is Coming Next. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUm1wODhURWlaRkZjMEpVcFh3ZEVaZVBXd1Q3djE4NnRSOGtVQWZ6ZWtOYUlCMHJPYlNhcXdPemhJOUp5cVZLdlpON2lmcl9XaE0tUGstNTlDeW9Qem9aUGFuYUUtMS1GOEtaeFZNTXN5LXgzTFpEbEJvTFpJX3p4ZUJFZHMzcGlTcnZFOVRZRTcyTzFIV1FMNzVUUFBtS3ZXS2tmdFB2MUtOZjh3VWlEQzgtbmZ5OWFGWElnX1JPaGtWNDFFdy01TTRiTDhzb2VPZjdZdXNPZV9uS0VaSXc0OQ?oc=5"
+          },
+          {
+            "title": "Nvidia Is Falling Today. Is the Stock a Buy for 2027? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOak96bGRoN2ExX3BfS2FBZEZMVG5VNEQyd25mYjJhcGZ1dldLdThpQ2FqQVlUX3pQc0I2OU5JdkxzSWFZRUk3TDRCTXl0N0l0SnNpVE1rNVJLVUVwN1RLbmU5SVZFZWc1R2tDMG1ud2pCQkZiTVl2QW9fNUgzZFh4T0F3M0h4ZlNFdjVKUHdJR004SndRMjhHUVhvdnJmOU9DUnQtTEZRNDE4cVlrTjBDbUpONzVzdzhfWTZpalVNa1VreGs4TlA0WkxKejMxa0gzTVZ3WQ?oc=5"
+          },
+          {
+            "title": "Why Nvidia Stock Dropped on Tuesday - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFVGOGVDYXZhRzlrdjFETHJabGF6SVRrLVFTNjBIWE1jUkotLXo5eXRHQWtvbndteFlSci1oRkNScWlrQkh4cjNJZ2xGVTFDWUJwTHJaeWNJYTdsNGdrRDJnTWJGNDU1RHBWTmlSNXVPNU1HVUtqbFUxOWZha3JkZHBkblNtZ25EazgyS3lRN3NrUjZqVW1OUE5jYW1pQQ?oc=5"
           }
         ]
       }
