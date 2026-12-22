@@ -1,21 +1,34 @@
 {
-  "generatedAt": "2026-12-22T02:15:58.707356Z",
+  "generatedAt": "2026-12-22T03:15:43.815107Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 458.76,
-      "weekAgoPrice": 439.9100036621094,
-      "percentChange": 4.28,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 428.19000244140625,
+      "percentChange": 7.14,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Microsoft Tokenized Stock (Backpack Securities) Exchanges MSFT Markets | Buy & Sell & Trade - CryptoRank",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZOVml0cGpNU18tN1d6Um9qLS1heWhUNFR0Mnh4dzc0LXYyWW4xRk15V2RKUFlGR3V4SHJDZzUxdDZnMmlmRlNGdnpkRWZaWHN0N0IyUXE5TXlPaHY4X3VIUzZKT0RGdGgxZkFYSExQaldDbElCY2VRYVdWc1I1M1hFOUk1S09lcENJ?oc=5"
+        },
+        {
+          "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
+        },
+        {
+          "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
       "currentPrice": 141.44,
-      "weekAgoPrice": 127.52999877929688,
-      "percentChange": 10.91,
+      "weekAgoPrice": 123.62000274658203,
+      "percentChange": 14.42,
       "flagged": true,
       "news": [
         {
@@ -34,9 +47,9 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.38,
+      "currentPrice": 4.4,
       "weekAgoPrice": 4.420000076293945,
-      "percentChange": -0.9,
+      "percentChange": -0.45,
       "flagged": false,
       "news": []
     },
@@ -58,11 +71,24 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.47,
+      "currentPrice": 1.44,
       "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 13.95,
+      "percentChange": 11.63,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        },
+        {
+          "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
+        },
+        {
+          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5271.KL",
@@ -74,9 +100,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.04,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 0.97,
+      "percentChange": 2.91,
       "flagged": false,
       "news": []
     },
@@ -90,9 +116,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.24,
+      "currentPrice": 1.25,
       "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 2.48,
+      "percentChange": 3.31,
       "flagged": false,
       "news": []
     },
@@ -105,5 +131,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
