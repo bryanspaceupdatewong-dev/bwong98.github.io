@@ -1,35 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T07:16:03.063949Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.2,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 11.11,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.53,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 19.53,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T08:15:59.821936Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2621,6 +2591,54 @@
           {
             "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T07:15:42.256043Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MSFT: Nadella Urges AI Labs to Curb Rising Cyber Risks - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWkIxVDZ2Q2EzYWlBclhPN0lxdTVnVW9MZnFkNl9VcUpmWVdRX0lfa1NDdUJfbGVJRHVEejlDSW4xamV3TnUtbzVmNUh3aVFfcFp6VkVFLUprX0Iwdi13NzFSNnJvREY3TXFZNEtEWFBiSWhzTlFWZUJtY3hBV2QtVEZ0Rk84LVBlVDhFNFBMMExtdkZjeGpj?oc=5"
+          },
+          {
+            "title": "Microsoft Tokenized Stock (Backpack Securities) Exchanges MSFT Markets | Buy & Sell & Trade - CryptoRank",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZOVml0cGpNU18tN1d6Um9qLS1heWhUNFR0Mnh4dzc0LXYyWW4xRk15V2RKUFlGR3V4SHJDZzUxdDZnMmlmRlNGdnpkRWZaWHN0N0IyUXE5TXlPaHY4X3VIUzZKT0RGdGgxZkFYSExQaldDbElCY2VRYVdWc1I1M1hFOUk1S09lcENJ?oc=5"
+          },
+          {
+            "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlQWFZxRWh6TGJmdGZqU3ZmczJTOGoyRS1HNnlzMDRPVUloaHFwLTlkanZ6dGVYWTQ5WWc0RGN6MGlNY1pRbG1aYXNISW5NekVOTDFGZ3FhbnlwOVFrN2hLTWljY2FRMlA1eV8xZEdqN0JtbUdpazNaY1VrN0g2aDJZTGl0aGw1bXFYdlZtSVZlbFVneG41VkdR?oc=5"
+          },
+          {
+            "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDByWTlSdm9RZFFWSWY2VVdfbFo3NEhKaEEtLUN4dm1RclRwWWRYU3YxVzZwZWI0ZVluTlptQ0U3VGpSMFI2NHJfY1ZoQ09XeWNRYUVzUlJfbjJvZGFqRHgwd1hDZG5hNHZwbkUxYW5VZlRQTHN3TnEyRTlka3ByYTlQQzYyVFNvc0E?oc=5"
+          },
+          {
+            "title": "Nvidia And Palantir Face Selling From ARK \u2013 But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5"
           }
         ]
       }
