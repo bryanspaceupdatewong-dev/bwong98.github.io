@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T15:15:49.528268Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 135.301,
-        "weekAgoPrice": 127.52999877929688,
-        "percentChange": 6.09,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Is Not A Safe Haven, Yet (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemlpUmhuc2QtXzFHdnlHSV9KRGRYUm4xb0VsWUY1d0N0Sm5nSTh1d0J3M050QXBmMXdNU0VwRmQ5d2VweWtnX0c2LWpsbS00dWo2UTRKeFRYdmRnUU5NNEpHQVBGbmxOa3hRQWNrTDFQQnE3UW1Lc3NBOGIxV0hvLU9ULUZIWmdWX1NoTFhBYw?oc=5"
-          },
-          {
-            "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm40ZlI5M0xmZmJHQXM3YmtYWVBkRm5MejdMaXQzSWgxTk5iRkJpMEhITm93dW1aNjdsU1B0ZkQxSFF6aW8zWS1kT0tnWDZ6ZWNMcWQ2TWFTaVVaRmJkMVBwQUR4TnpRN1Fmak80TndEWDhkQm5XamZfbFpzQllRYWFybjBBTzNMY1I5TQ?oc=5"
-          },
-          {
-            "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 7.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T16:15:46.399896Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2665,6 +2622,54 @@
           {
             "title": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T14:15:38.664771Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORUlncGY1RjJ4QWFhS0hvUTdOUnJCNUtrMXBZa2pONFNXUE1qc0VjRVpqYmE4dXhnQmpNRk5wZ19nNHg1MURVb0xMU0QxUGM5RS1pZGRJQkRLS2pNSVJqdUZkSGJNTkdCblBlV2FoOEJYYS1ZMkZEZWVXUE4yMnMxLXBsRmxVbVBvVE16Q05tUXhsd2tya1NKMGNRRWZxcnZlTWxNOElVdDM1alItMUMxRGVwWV9XcEVYQnRVMWpaMVBPSWdKOHZVaFo0dVF6NG5acDRZc2VnZkxmcFgtaUd5WWt3ZFZqcU0wcUpzdU54Vko?oc=5"
+          },
+          {
+            "title": "Could Nvidia (NASDAQ:NVDA), Anthropic (NASDAQ:ANT) or Microsoft (NASDAQ:MSFT) face the heaviest governance headline risk among AI leaders? - Kalkine",
+            "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOazEwUWszR3o2OExCVWJjVThRVXVmdzR6bjB3R3RXbEJadTZlMUJHWGNzRHVUY0JueGdRUzBPZGFUN1FKT3FzSmphOGpiaHJwNjVvaDd5cDhQMS02eTZMVGpuVVc5dE1TWUxmWkZKMmZzWUhfX0VBS3lSZTBielVrWTlwMzhnUW4ya3NtY3ZBell1MEtwR0ZFejZvNjctM1JHN01XVXo4T1plZlVHMVJfV196OHdKVTJiRDBUcGQ4b0dZTVIzWFNDdlV4Ym9aOFJUMHlHVDdrWXQ4M0VFWUlpbFU1ZkdqWFJnMHpnV3NEbmJnS1RIc2RpQmQ0eDJUQng0R05HVnFnSFJFc3M?oc=5"
+          },
+          {
+            "title": "Why I\u2019m Bearish on Anthropic (ANT) Despite Claude\u2019s Growth - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLTdZWGxMVURxV21hVG54c2VobzB0MHdGaVBReFlEeWZ1Ty1XRHhGUFNTYko2dDRlWG5UNG9uZlkxbjg2RjMyYUJWWEVsc014ZFdDMjBhU0ZHMjVNUGVfbUdDMGZBWjJ2UG0zelBGUHRYSXZuREIxeHZOWXU5bWdtcHVQcFJSSWNOWkZLYVQ4VEZldS1ySE1PUHlIeEpydEhtb2JPNUpBbVpMUVdZN2cyak5WR2tjSDlHQ0VicnYxRkU1bHR5NlJETmF2Vmczci1PRjBTazh3?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5"
+          },
+          {
+            "title": "Nvidia: The Bottom Is Likely In (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01aHFZbWZIQnpFa3dJOUx6VUFFNWZ5aUxUVG9kd2MwN2ZsNk5nTjkwUFZNakJYQU1LTUpXRXBxNDFvU3VWS1lQRW9vX3NHcTA5bXZSODRxNEtFd3JNcm5KWHNxaFk2dFNpOUdjTG5BQVFiOVdocXpDTm1oQQ?oc=5"
+          },
+          {
+            "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5"
           }
         ]
       }
