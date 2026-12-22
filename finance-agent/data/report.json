@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:15:53.897663Z",
+  "generatedAt": "2026-12-22T13:15:50.127438Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnZRamZHckR1QW1qTERhVlVzcFZUVkZvbDB5OHJ3TzRTYThobWVLX3BfOWZFLV9jbWRyblRqODBUT0RadnJjTXNKb1o5OHcxdHpqWjBYNWFSSnpfcDk2S2xUUDN0X3Z3dUowNnJkbDZPUG1ISTZMWlllTExiNng1T3ZZVURxT3BkYzd5aEgtcFhkRDlmZk1DaXhXcHNlYUhsUmR3bkdOUjJnLWo5T2IzNkhWbEtsOEJudGY0QW1lamVSeHYwRHNMMVhoTENia3JhNUZpMzBB?oc=5"
+        },
+        {
+          "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVRUMm9xc0N2Unh0c0VidnpuYkI5dl9qYV9xUGpSX2xGUUhOd0wwLUZ0dGFidU5iZDZ4aEV6Y2o4ZGZEcWxIWS1UQ0c0UDZxcjY3R2pfUnNGYWx1VnZ5ZlhTNlJtT0R3YVlMcVBjYXBISWM2UU9FS2VkbU9rSlpEajBYRXcxMGFPbXA5SDhvX3NVM0pNdzRxXzBTQW1SbHhHemxOa0FHWXJWOHhvVEw3SHhxTVNyOUo1TmVrV0hvX0hjZw?oc=5"
+        },
+        {
           "title": "Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR0VBbHFzNU5nUUdfaFd2a3VsN0diS1h1M0JtRFE4bGR5eVlzVmxZOVJRV1Z0QUdUS2hsN0FaMzdxRmN5YWM4VkZNV2tYeFU2OVBMTkE4ZHhJZEhESUtLcm83cWdTUGJoSjcwWGw4TS1EUW9OZUY0cDBjc2hvVy1IS1RCVl9RVW92NFN4Vkp6bWVmNE42NGZLWTcwei1TanJCR1pweGhJUXUxNEJzYWN6TDJqWXZmeGp2Mkl3Tmw0Q0Vnelc1dGdnaXJvN21NcFI0Z21rWGdzZ1JlSzVhMDJnVU9HNHR2bjI4TTVFdlBkVkVGSGpiMUQ5RUJkZFdkTVBpdFp6VC1vZHBNd3lQQWRmX1o1Q3ZsUQ?oc=5"
-        },
-        {
-          "title": "Microsoft: Buy, sell, or hold post Q3 earnings? - StockStory",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnpWZG1td1ZZNnlEekpRSEJHX29WaE5sRVhHSlBrdlh3SDEwZEtzZ0ZRSkNINVQ5bEo1QmdCUnpjdFpuREFKcE1xOWpIM3I5WF9QOXhuT0RNQnM2LUpTTndyU3BFOGVOMG43ZWliZXViNVYyeURObVFKMlBCRGQ4Mlc3cEZyd0Z6ME1Dc1p4NWFXaExWcW5WbUc1eFVRYW96RXVfa1phQ0E?oc=5"
-        },
-        {
-          "title": "Objective long/short (MSFT) Report (MSFT:CA) - Stock Traders Daily",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFlsQ01JVUZQRjJRQ08yNFhQVFUzaUFKZ2lGczlyS1lQbS01MC0xcGk4dE1LaFZOUUJYRDZKQ1FXYkZNXzhIakx2dG42ZmxFRHU4czkzOEdhRmdRNV81dXUwTnZQSjlKUjBaZG5QSGNRS1FtYWVQVVhzVmZVX2tseA?oc=5"
         }
       ]
     },
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
-          "title": "2 Threats Facing Nvidia Stock Beyond Chip Controls - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5"
+          "title": "Why Is NVIDIA Stock Falling Tuesday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEwzeGNQcWxkOGdwQVVkVzNqYmxfVGdJWmhleXlGdkVZOWpKNlJvT09zZllSQ0Izay1DTmhaY216VTVxRW9pdVlaRXYyVk5QVXoyNE9xTzhOaUJSblpZNm9RN0Zqbm1TeHpCVmdOWHpZSnc3SE1FTkotRXRwQWI2OHBLY2NJYUpQZjJ4b3ZfUjN2eHhfN3BvSU9LQ2c?oc=5"
         },
         {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5"
+          "title": "Nvidia Stock: Bargain or Governance Trap? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0dRbTJ4eDk5eTR1TWVvdE8xVVc2ZE9xVXZsTVhLX0xxTDNWNWp4VG9LQVlGTmRScm9LYlhLcHBOenF4WURQS3RSeDJ3QjlvYTU4c2F5TGVVUzlhVEJIN0RQMVNRb2p4X21JRjBsVDU2a0VGbHhmb0lXekYtMHpYOHVNTkpOUVptSVFiaU1KNXphcjNYeVgxZjFWZVo1aFFNSUE?oc=5"
         },
         {
-          "title": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5"
+          "title": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
         }
       ]
     },

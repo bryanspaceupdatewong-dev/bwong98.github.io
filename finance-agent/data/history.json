@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-18T14:16:01.763345Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 137.77,
-        "weekAgoPrice": 125.56999969482422,
-        "percentChange": 9.72,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Micron Spoils the Stock Market Fun\u2014For Now - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5"
-          },
-          {
-            "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5"
-          },
-          {
-            "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027 - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdFZFbjRhLVBwaXJON282VXJPeG5vRlY0OWlqQTY1T0k3c0JCVEYyVlh2Q3lYNTZOT0t2OUY4VjYzb3FsbXZPMWQ2RWg5NEVDZGdzYUNta041b2tTaUJjWXhIVm1hajAyQUVXMEI5RXZHRC13ZEtaYndwUTUzbjdseHBIZkwyeXZ5R21ZaGJOcklwZkx1YTg3WUI5TUpQb2dISmx2MTBCUkNxbXVoVFNlZV8yZ2hBb1JJajVaWGNR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.16,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 7.41,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.56,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 21.88,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-18T15:15:49.528268Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2660,6 +2617,54 @@
           {
             "title": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-22T13:15:50.127438Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.76,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.14,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Oracle Is Up 28% in About a Week. Can It Get Back to $170? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnZRamZHckR1QW1qTERhVlVzcFZUVkZvbDB5OHJ3TzRTYThobWVLX3BfOWZFLV9jbWRyblRqODBUT0RadnJjTXNKb1o5OHcxdHpqWjBYNWFSSnpfcDk2S2xUUDN0X3Z3dUowNnJkbDZPUG1ISTZMWlllTExiNng1T3ZZVURxT3BkYzd5aEgtcFhkRDlmZk1DaXhXcHNlYUhsUmR3bkdOUjJnLWo5T2IzNkhWbEtsOEJudGY0QW1lamVSeHYwRHNMMVhoTENia3JhNUZpMzBB?oc=5"
+          },
+          {
+            "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVRUMm9xc0N2Unh0c0VidnpuYkI5dl9qYV9xUGpSX2xGUUhOd0wwLUZ0dGFidU5iZDZ4aEV6Y2o4ZGZEcWxIWS1UQ0c0UDZxcjY3R2pfUnNGYWx1VnZ5ZlhTNlJtT0R3YVlMcVBjYXBISWM2UU9FS2VkbU9rSlpEajBYRXcxMGFPbXA5SDhvX3NVM0pNdzRxXzBTQW1SbHhHemxOa0FHWXJWOHhvVEw3SHhxTVNyOUo1TmVrV0hvX0hjZw?oc=5"
+          },
+          {
+            "title": "Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR0VBbHFzNU5nUUdfaFd2a3VsN0diS1h1M0JtRFE4bGR5eVlzVmxZOVJRV1Z0QUdUS2hsN0FaMzdxRmN5YWM4VkZNV2tYeFU2OVBMTkE4ZHhJZEhESUtLcm83cWdTUGJoSjcwWGw4TS1EUW9OZUY0cDBjc2hvVy1IS1RCVl9RVW92NFN4Vkp6bWVmNE42NGZLWTcwei1TanJCR1pweGhJUXUxNEJzYWN6TDJqWXZmeGp2Mkl3Tmw0Q0Vnelc1dGdnaXJvN21NcFI0Z21rWGdzZ1JlSzVhMDJnVU9HNHR2bjI4TTVFdlBkVkVGSGpiMUQ5RUJkZFdkTVBpdFp6VC1vZHBNd3lQQWRmX1o1Q3ZsUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.44,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 14.42,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Why Is NVIDIA Stock Falling Tuesday? - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEwzeGNQcWxkOGdwQVVkVzNqYmxfVGdJWmhleXlGdkVZOWpKNlJvT09zZllSQ0Izay1DTmhaY216VTVxRW9pdVlaRXYyVk5QVXoyNE9xTzhOaUJSblpZNm9RN0Zqbm1TeHpCVmdOWHpZSnc3SE1FTkotRXRwQWI2OHBLY2NJYUpQZjJ4b3ZfUjN2eHhfN3BvSU9LQ2c?oc=5"
+          },
+          {
+            "title": "Nvidia Stock: Bargain or Governance Trap? - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0dRbTJ4eDk5eTR1TWVvdE8xVVc2ZE9xVXZsTVhLX0xxTDNWNWp4VG9LQVlGTmRScm9LYlhLcHBOenF4WURQS3RSeDJ3QjlvYTU4c2F5TGVVUzlhVEJIN0RQMVNRb2p4X21JRjBsVDU2a0VGbHhmb0lXekYtMHpYOHVNTkpOUVptSVFiaU1KNXphcjNYeVgxZjFWZVo1aFFNSUE?oc=5"
+          },
+          {
+            "title": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today\u2019s Market - Barron's",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5"
           }
         ]
       }
