@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:14:21.715657Z",
+  "generatedAt": "2026-12-23T11:16:04.017362Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,20 +9,7 @@
       "weekAgoPrice": 428.19000244140625,
       "percentChange": 7.17,
       "flagged": true,
-      "news": [
-        {
-          "title": "$Microsoft (MSFT.US)$ - Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTHVsMlQ0SHo2WjhsVzB5SnRWMVBpOElFaXF6UjdDdm5DeUZieUV2bkdfWWpLZjRLSjk5T05SOWJ1ZmIwb1k5OHRoRXFtakwwVmV3bXBCUGVTeFQ4dFNzMnBLY21tMTRLM2dDLTFQVjFvcUU4THRPU3ItVQ?oc=5"
-        },
-        {
-          "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027? - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENuYVdIWDZuV05PRGlZYjRxX1VOdnF4c29laWdIOUFGdGI5NVNJdTcyd1dfQjc5Szl6Q2NBTDFubHpkTnJVdU9obHEwcXlTcXp3V0N5a3gtRFpRM3podXphVUhJbmdwa0k3Y0NNMUp4T3pJQm9mampNVGF6eTlyLUFPN1FyUno3dnFPY2Q0WXFBMVBFdVB0LXVQYmpRNWN5YXpFMzRvQXNZdk9JMEI5YnI3UHYwWmxjS2pIai1uMzJFbGFVWjVjUUdRQTU5eWdmaktsT1dsMnU?oc=5"
-        },
-        {
-          "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
