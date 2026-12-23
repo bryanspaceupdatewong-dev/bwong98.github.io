@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-23T19:15:57.306062Z",
+  "generatedAt": "2026-12-23T20:16:05.073468Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 458.601,
+      "currentPrice": 459.285,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.6,
+      "percentChange": 8.76,
       "flagged": true,
       "news": [
-        {
-          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWhKeGpFdHFXb3RGTUlqN2pmQXlSUmg1OXdEVDZIa2dhbDNXbVVheUlRUmpVOFRxNjBJMUJ0bDNCSTlabHQtMk9BOGxZMVZsVU1tekxWRTZkXzJIRTFCRG1BTFpDVUt4SloyTkJSM3ZHTUF3STB5UFpGWXhVRkx5STJmR3BJWmExY3V1cFdGd2tZcmdWbFE?oc=5"
-        },
         {
           "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
@@ -21,27 +17,31 @@
         {
           "title": "Microsoft Plans for Office\u2019s Future in an AI World, Microsoft Stock (NASDAQ:MSFT) Slips - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG4tY3R6M2VVdkl6RGdmMk5yczZqRjlXcURVTEI5Q1lqYzhDLWZCSEZHeGxUS1czamo5UDh3Z2VTREt5aGZuaVFtRVRUajNTWVlxM1lNeC0wLUZTcVB5SzZuaTJhcWkycHI2dm5BMS1zZWkyRWhQWGZEZ0Q1V1lKNzVSZlFQVTljcFB0akNrVEs0T1UzdG9XRlZLMlEtam4wcGlHZWJ6QUdQTS1SYl8xNEVn?oc=5"
+        },
+        {
+          "title": "Microsoft (MSFT) and Skydance (SKYD) Slip Despite Halo and Warcraft Plans - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHB2TUZ4cndnUXhIQmpXT1BsSzlVUndyODJ6V3VDaDdNV1dRYWtNRTVUY2htMWhvMFU5dUNRQUVDZWREZmNOYU4zbnZTakdtc0JOYnlvTHZ5M0dBR1VtcnRzVlRjSEN0VVpZSXlBZUZhckpDRkpBcEw5aDRXWUxyNWFVMWdocUtFbjJ2blQ4LTh6cS1tS0JZTTlRNEI5Rkw1?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.785,
+      "currentPrice": 139.99,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 16.41,
+      "percentChange": 17.42,
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia (NASDAQ:NVDA) Stock Rises as Trump Warns New AI Chip Curbs Could Trigger Trade War - Stocks Down Under",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55WE9KaDQzUjdrN085V25JV0tHaEpvbHRwc21NWkFzM0tZY1Y0WDgxRWJYUlhUZTM3ZGVmbUhWdk9zVTZkZUlPSmhqXzFzSFJ3VnAxUWwzcXhSRjh0NGJwb3h4Um1kNldRU3U1RXRiZzRmeV9lQWp3?oc=5"
+          "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3VwZlQza0djSjJDUUFPQlJKT1BGYVEyaHUyaTZvOHNKRDRkMUJiUUNLV2NsT2U1TU13cU4tSkZpd0k0TExOR2FrNnZ6eHpKeGYyb1hsRTE5TjFIbEJmeWpNU2FUUjRtajVPMEFTX29PV2V4QXR3b1FWcDJGRXk4QlJHM2Q4Ynl5SkZBdnRrXy1KOGpqc3B1XzVjenk4dEoxUjYwbXZpeS1yaDR0ZG4tYlNTaGpKdUs5bURURXJxRQ?oc=5"
         },
         {
-          "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5"
+          "title": "Better AI Stock: Nvidia vs. Anthropic - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlJjVnBSalVsNkk3TWYzUXI1MzVtU1doejQxWENJODFUeUF3akZ0TXF2ZkZSOThVajNCdWpuVy1xX3RNaVh3cElRd0w2cWVWd2F4UXFBaUtJdWdfSnVvdmdTN1FnZ3BCTER1ZURiTzFOdUMxbmJOWXZfdGJtTjZVRGdicXVsRUJsMHBBZ2tuSkthQS00?oc=5"
         },
         {
-          "title": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkY2emxsS3k5YnZ1T2ZIbDdVUzlyTTQ2SFdaYVk2SElrakJzSF81SXdFTzBFNGJqTGRDUHZTa2dVR003dG9RZVg1RWMzUkRIc0lFcFdveHRzckNnT2YwNWJFMkhYcjB0S1pWR05DOWZpOFNVckN3LXliS1hhNmlDZEQtanpRSXU3UFNYWE9BeWRoTTZmRmZBdzhJMUgwUUZxaVN2ZGgwUy05NXA0bEtBUTJJazFaQ0ho?oc=5"
+          "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5"
         }
       ]
     },
