@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:15:55.415233Z",
+  "generatedAt": "2026-12-23T22:15:52.077630Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,50 +32,64 @@
       "flagged": true,
       "news": [
         {
-          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5"
+          "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5"
         },
         {
-          "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFhHNVJVNWJ5WGJCaURuYTdHTzg2R3V0VjNzZ2h4NmllOUFiVjk1ZE5qazQwejRTNGR6U3FZUUJLRHBpd1JSQ1h4dkRQR01rZUo1M2xaREdDNDlXZ0FrM3ZUQi01UmxkNWNjcGo3TmZWUTV5T3hCWTZNa3V1X3pXT3Nfb2laTmNRY2c5LUNDYzVpVURpbThVUTdjMVgxcWplOF9ZcHBBZkNOZ1ZiUWpVMXlTa2lqQzRneVQ3RE9iMy1sSTFfUldULXlabDIzUQ?oc=5"
+          "title": "These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkxROWZ2Mmw1TGlaOXptZEN1X243VDNsQjhFQlNTZmNubEUxeHVjaDRhUzJubjVHNTE2MzNiVHZzek9EUXlRdk1PaFdqWXJ3Y1hJVnQwdFhnaDZBaWlYc3RZdVRibEx0Y1pyZnpmOVNyZzRUWFdzX245R1lRRERLNTc1bG9pSnlpcUE?oc=5"
         },
         {
-          "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5"
+          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.45,
-      "weekAgoPrice": 4.420000076293945,
-      "percentChange": 0.68,
+      "weekAgoPrice": 4.360000133514404,
+      "percentChange": 2.06,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.24,
-      "weekAgoPrice": 7.170000076293945,
-      "percentChange": 0.98,
+      "weekAgoPrice": 7.150000095367432,
+      "percentChange": 1.26,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.05,
-      "weekAgoPrice": 1.0800000429153442,
-      "percentChange": -2.78,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 1.1200000047683716,
+      "percentChange": -6.25,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 0.0,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 1.3600000143051147,
+      "percentChange": -5.15,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        },
+        {
+          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5271.KL",
@@ -112,11 +126,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.72,
-      "weekAgoPrice": 0.699999988079071,
-      "percentChange": 2.86,
+      "weekAgoPrice": 0.7300000190734863,
+      "percentChange": -1.37,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 4
 }
