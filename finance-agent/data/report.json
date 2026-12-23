@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T20:16:05.073468Z",
+  "generatedAt": "2026-12-23T21:15:55.415233Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 459.285,
+      "currentPrice": 460.21,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.76,
+      "percentChange": 8.98,
       "flagged": true,
       "news": [
         {
@@ -26,22 +26,22 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 139.99,
+      "currentPrice": 140.81,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 17.42,
+      "percentChange": 18.11,
       "flagged": true,
       "news": [
         {
-          "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3VwZlQza0djSjJDUUFPQlJKT1BGYVEyaHUyaTZvOHNKRDRkMUJiUUNLV2NsT2U1TU13cU4tSkZpd0k0TExOR2FrNnZ6eHpKeGYyb1hsRTE5TjFIbEJmeWpNU2FUUjRtajVPMEFTX29PV2V4QXR3b1FWcDJGRXk4QlJHM2Q4Ynl5SkZBdnRrXy1KOGpqc3B1XzVjenk4dEoxUjYwbXZpeS1yaDR0ZG4tYlNTaGpKdUs5bURURXJxRQ?oc=5"
+          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5"
         },
         {
-          "title": "Better AI Stock: Nvidia vs. Anthropic - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlJjVnBSalVsNkk3TWYzUXI1MzVtU1doejQxWENJODFUeUF3akZ0TXF2ZkZSOThVajNCdWpuVy1xX3RNaVh3cElRd0w2cWVWd2F4UXFBaUtJdWdfSnVvdmdTN1FnZ3BCTER1ZURiTzFOdUMxbmJOWXZfdGJtTjZVRGdicXVsRUJsMHBBZ2tuSkthQS00?oc=5"
+          "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFhHNVJVNWJ5WGJCaURuYTdHTzg2R3V0VjNzZ2h4NmllOUFiVjk1ZE5qazQwejRTNGR6U3FZUUJLRHBpd1JSQ1h4dkRQR01rZUo1M2xaREdDNDlXZ0FrM3ZUQi01UmxkNWNjcGo3TmZWUTV5T3hCWTZNa3V1X3pXT3Nfb2laTmNRY2c5LUNDYzVpVURpbThVUTdjMVgxcWplOF9ZcHBBZkNOZ1ZiUWpVMXlTa2lqQzRneVQ3RE9iMy1sSTFfUldULXlabDIzUQ?oc=5"
         },
         {
-          "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5"
+          "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5"
         }
       ]
     },
