@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:15:42.170103Z",
+  "generatedAt": "2026-12-23T03:15:41.782400Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -36,8 +36,8 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDQ2LWNxbTVzeGNWZnFOM3RyVXNReXdMLWYxMi0zb1dfV0tQQ3FFVE01Z3NlcXNXU05NV1BYeVlNZnJteTR2T3hzZERUdHM5aHRRNkJlZVViSExpbVF6Q3JKT0Nrak5hYWFnRmpaTDZmM2xfTzNhWmFUQ1diX25mU2U3VTdsOFkzak10cXV2WnVXdw?oc=5"
         },
         {
-          "title": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40% - CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVU1rWkp0SHZmTTJSR2tpbFJrT0ozZWNKdW11QTVFUU80dVZhNk9YX1NsbmMxdFMwV09kYjNvaUp3QUNHdkpva2p6SUE3ZHRuay1sUGd1SE9RbFYyNnRmRE40MHVvUk9KUEN2bE01MUZRYTVSblFBcXdVckQ5R29oTGRScjUzd2lQcG9yM0hLQU9ndUpMMXM4cmJla2hqQ0xOOGM0?oc=5"
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
         },
         {
           "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Nasdaq",
@@ -47,9 +47,9 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.44,
+      "currentPrice": 4.43,
       "weekAgoPrice": 4.360000133514404,
-      "percentChange": 1.83,
+      "percentChange": 1.61,
       "flagged": false,
       "news": []
     },
@@ -63,17 +63,17 @@
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.1,
       "weekAgoPrice": 1.1200000047683716,
-      "percentChange": -2.68,
+      "percentChange": -1.79,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.3,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -4.41,
+      "percentChange": -3.68,
       "flagged": false,
       "news": []
     },
@@ -111,9 +111,9 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.7,
-      "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "currentPrice": 0.715,
+      "weekAgoPrice": 0.7300000190734863,
+      "percentChange": -2.05,
       "flagged": false,
       "news": []
     }
