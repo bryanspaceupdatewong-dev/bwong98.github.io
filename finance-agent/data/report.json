@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:15:40.526385Z",
+  "generatedAt": "2026-12-23T05:15:54.298191Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENuYVdIWDZuV05PRGlZYjRxX1VOdnF4c29laWdIOUFGdGI5NVNJdTcyd1dfQjc5Szl6Q2NBTDFubHpkTnJVdU9obHEwcXlTcXp3V0N5a3gtRFpRM3podXphVUhJbmdwa0k3Y0NNMUp4T3pJQm9mampNVGF6eTlyLUFPN1FyUno3dnFPY2Q0WXFBMVBFdVB0LXVQYmpRNWN5YXpFMzRvQXNZdk9JMEI5YnI3UHYwWmxjS2pIai1uMzJFbGFVWjVjUUdRQTU5eWdmaktsT1dsMnU?oc=5"
+        },
+        {
           "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVVPRzJGLXY4N1JxaTNlWkNwX3dLZWtERXZrTWVqdWlJSGoxRkRDYTZJb3NjcllidVhqQkZZdHFmNmlaR3lTYnRfbnY5VE5zMWFtNDZmUS1XcjBHeXl3Q2lYaFdrc2dKdDdYd1hocV9ldjNqa3RtVmpMRHpobm1vY1pDanZjRzItSFBfOXBpU1RqMlZmUEczNkRHamdEWU1hRWpWNFFsUGREcmNndHQ1V2VRQzZIR3dTTkYtdC1FZ3U4S1VZQlF3Y3JVenlycHNmUUpJRTVNQlpxMjdtb1hhc1FoYU80NG4x?oc=5"
         },
         {
           "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
-        },
-        {
-          "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
         }
       ]
     },
@@ -112,9 +112,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.25,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 3.31,
+      "percentChange": 2.48,
       "flagged": false,
       "news": []
     },
