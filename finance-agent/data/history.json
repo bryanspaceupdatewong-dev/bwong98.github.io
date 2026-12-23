@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-21T09:15:35.885942Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.22,
-        "weekAgoPrice": 127.52999877929688,
-        "percentChange": 10.73,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Could Nvidia Stock Double By the End of 2027? Here\u2019s My Honest Take. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0ZBaGdPbGRvTFMyZFpDeEhWSjNnOXh2TXdYLWlWRm5ieU9IY3hYeTBJRzNxV2t0V1dJU0w0YTkyaWY5VzNPUUFmNkctak1QS0MwOXNXU2pSOGthNHA5NUtzdG9hZXMyc0ZxYjJadUlrZzQwOWJZUm5sS3FjMU9OdzQ3bnUtdUJOZm4zWTR6MTIzQlN4ZTdEeTVPNjZVcWhMaTI3bjFVNGVOOUtGRmc?oc=5"
-          },
-          {
-            "title": "Chip Stocks NVDA, LRCX, and AMAT Are Trending Lower in Overnight Trading on Dec. 20. Here\u2019s Why - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzM0UjViSURvN09KMkVyVlB3NTJJbWpUQ2tTckRRZ2tZTmtHWXlzR253cFpzVDVzMHFZeERWRXVPeDJyNm9Gbnd0anpHRWxURThDOWN0X1hZUHNwVl9Cc1ViaUNOWUx6TUVFMncyNzBoRjQ0dVl6eWdsV3o5bWdSTWNSLVhoVWNyWnJVcjRXUDBqc1dnUGtXSjBXRzI0NkMtbi1ISElESUN2empFVWh5RnJ6cWJTblhiTXJMbQ?oc=5"
-          },
-          {
-            "title": "Own Nvidia? Watch The Investigations, Not China - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBJQjZuRTBRQ0xtWmllZTlCc1dzOWxCRmZPZFNlSG5FWUxsMkNTSTVMamhKOEJPLTZtVm80QWpJZW9FM3VYemdvWkszVUtUZ1FoaVFPemdZM2NJcV94eHF5RWxFY2I2TnFqa2JvSVlMMFczM0szQ1daLWctdXNVeTlGejJ6VDR3YUMwbW5jcHR4Z0tQU0lpYkxod0R1UzJhZHF0VEtaMWRvQQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.54,
-        "weekAgoPrice": 1.3200000524520874,
-        "percentChange": 16.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-21T10:15:47.247435Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2684,6 +2640,84 @@
         "currentPrice": 1.29,
         "weekAgoPrice": 1.3600000143051147,
         "percentChange": -5.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-23T08:15:57.096013Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.91,
+        "weekAgoPrice": 428.19000244140625,
+        "percentChange": 7.17,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENuYVdIWDZuV05PRGlZYjRxX1VOdnF4c29laWdIOUFGdGI5NVNJdTcyd1dfQjc5Szl6Q2NBTDFubHpkTnJVdU9obHEwcXlTcXp3V0N5a3gtRFpRM3podXphVUhJbmdwa0k3Y0NNMUp4T3pJQm9mampNVGF6eTlyLUFPN1FyUno3dnFPY2Q0WXFBMVBFdVB0LXVQYmpRNWN5YXpFMzRvQXNZdk9JMEI5YnI3UHYwWmxjS2pIai1uMzJFbGFVWjVjUUdRQTU5eWdmaktsT1dsMnU?oc=5"
+          },
+          {
+            "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVVPRzJGLXY4N1JxaTNlWkNwX3dLZWtERXZrTWVqdWlJSGoxRkRDYTZJb3NjcllidVhqQkZZdHFmNmlaR3lTYnRfbnY5VE5zMWFtNDZmUS1XcjBHeXl3Q2lYaFdrc2dKdDdYd1hocV9ldjNqa3RtVmpMRHpobm1vY1pDanZjRzItSFBfOXBpU1RqMlZmUEczNkRHamdEWU1hRWpWNFFsUGREcmNndHQ1V2VRQzZIR3dTTkYtdC1FZ3U4S1VZQlF3Y3JVenlycHNmUUpJRTVNQlpxMjdtb1hhc1FoYU80NG4x?oc=5"
+          },
+          {
+            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 134.93,
+        "weekAgoPrice": 123.62000274658203,
+        "percentChange": 9.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWdTUE4wZ0dOa1FTSUlYVmZHMGNNalE1T1VmN1ZvejM2YV94N1pDMFlmTGlQUnVVUzYtNHh1QkRnQ1FySVdzODRhNEhOc3U3QmhFQlBuQjVoekZYMkdsbEYzWWs0V3VkcEFHOGtRWEsxN1l3dVBPMWV1STlNdlozamp0RmRZODRyaW1NR1YzdGEyVy1BVEp1bVFIeWJzbXU3TVpjc1lxMWpMU0R2RE4xQ29VQ0ZieGlJdXlUamR4MFhJM0R4X0IyYkZvYzZYVUk3SnBrS3R3VkE4MV9pM29tRDZKWQ?oc=5"
+          },
+          {
+            "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 \u2014 Says Chip Rental Pivot Could Be \u2018Fantastic\u2019 For Shareholders - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHNnpnTHZFRDl6bFdOMHA5elhfZGJMdDUyU0EyRGRLOWhLMVpLbEwzN0NhRW8wTUwtT19LZ2YyYjFFNndVQ3Fwcm80MzVIM1RSdkUxN2RHdldVZ0xWa3Q5V2EyRXhtN3ZHZkNCOHlHUUdJLXZOUWhrcWR1Q3ZnX1ZoQm55RWdHODdIdkRtcTNPeWlicVNyd2FURXQ1dEU?oc=5"
+          },
+          {
+            "title": "Nvidia Stock (NVDA) Falls 4.6% After Chip Export Bill Vote (Dec 22) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXVVM3hXVDloWk9TdjBaaXowTlVxbm9VbW51eXJnZzFDWF9BcVBuUVFlVnJQVnB3OUt4YnZMeXFFOXpnV1JrZ0hCeks3Z0I0b29yYmNfM0MycnNweGRZenpKcGZxdVVkXzZiT3FYS3g4dXN6SEppekZfT05CSTdOQg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.06,
+        "weekAgoPrice": 1.1200000047683716,
+        "percentChange": -5.36,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.3600000143051147,
+        "percentChange": -5.88,
         "flagged": true,
         "news": [
           {
