@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T18:04:28.330042Z",
+  "generatedAt": "2026-12-23T18:16:13.532307Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 458.16,
+      "currentPrice": 458.66,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.5,
+      "percentChange": 8.62,
       "flagged": true,
       "news": [
         {
@@ -26,14 +26,14 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.94,
+      "currentPrice": 139.265,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 16.54,
+      "percentChange": 16.81,
       "flagged": true,
       "news": [
         {
-          "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019 - Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQamUteWVQbUZMT0cyR0pYSTNGbzFXdk4xSjZZYmdyZXpnVnR1SUd5cFY5Slpvam5vSnFXTjhUMFpLb1JGcGRBN0ZEdFdNSVc0U1ZvaTBkMWhMMlBSalo0Y0s3ZmhSVDFVc0MyRzNVS3JBMnE4OFRpX1REblFsY3NCMnBZVnptUFFZWGtIdnNkU0UzanZuYmdrZFJnR21ZSC1ISjJMMk9tQmE1cmpUTndNOEJCejhGak11cFdaeV9KakI4VlNfX2g3V0wzTnlDWXRZelhRT2twM2hoZ01jVFhOd2RaTkJ4cE9hc1lJVnVoc3duV1NMU2ZEeGlhWEtjdjhYRUVr?oc=5"
+          "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVqRXpOQ2NSeklfaGJTQ2xWVVdId2pxQjhzYVRieDBLWFRScTZqQ2RRc3llWlRRazgzRlQtRmRhMF9hN3RHU2FLNnBPQnhHbkd1WEFIMzZSLXR2UDB6OEpMd1FmUHFGaW45c3NIM3ZZT09xU0RkYlNETjAyRjNUT3RDUzAxcndyT1lIaVpQNXhTbkVCdUhXXw?oc=5"
         },
         {
           "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance",

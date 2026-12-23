@@ -1,87 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-21T21:15:37.912783Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "OpenAI Shut Down an AI After Its Agents Got \u201cMarried\u201d and Trained a \u201cDaughter\u201d - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMUhvcWhOZmlyNHRvTUJyZzdNbkpsRXZ3NS1yZFo2RTdjTnhYTkY3dnBWd3U4WXlmaEtJdW5WT0x4Y1E0bE4xRmpXU09yOGNYSjdJblNvenBUOXFMQmdpeFR1SkpJSGZkS0hYdHRMU19lci1iM2t5d2F6YnJ1cU9rbzJGNG8zdU5KNGN0eUZScVc0UVVsajk2eUxJZm84bFp6M2twaGVLZk00ZGhRMHlsVUFBOFJEcGNZUi02WUFaVzJDS0dfRmg0MVN5RUsxS1VadzhHU21TUjI4VHJmamFkREJJdXBSZ3JhUjNjbFBlNWY?oc=5"
-          },
-          {
-            "title": "Citi Trims Its Microsoft Stock Target to $650 and Stays a Buyer - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMklubXJLWVAtdTF2cGhzOHVPRHR2OHFkYTFjd0FQTFhHRkYwTXdoQlZzdkJLbi1uT19MSU9pWTFlaDNKQnJmc0ZJUi1mOVYyWXMtRThhX21vWXo5R3BXVFpONUt6b1dXSlB1bjhaYkI2VkJLanhfbzg1TnBwSnl4bDRVT2JvTWFWZTd3cHc3YUM5V2RsSDlzeEd3M2tNZ0c2VlFISHZqNDNOa1ctazkyUVVrbkRYV0dyb2g3WHZXSQ?oc=5"
-          },
-          {
-            "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5"
-          },
-          {
-            "title": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV04yakdsMmpTLWpFVnhQNWZ4RXpZdlc0c0RYS1c4ZlFsZHlYRG83RkREU21hX25oVVJLam9HWTREWkZsWVlURUY4M2dqNFkwWEFoNGR0M2RmUXY2ejhrSi1ra1V2eG5VSVVWTENsWGpZXzJhblNsMXZSeXA1OUhqbnlJSHRrdHNzWGl3NHQ2ZDVaTTZCQVBjMGhVX212Z3BEVEpTY0F0X2NKNzVndndwM1A0WnU5QVdr?oc=5"
-          },
-          {
-            "title": "Wall Street higher as investors eye AI, inflation risks - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.15,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 6.48,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.54,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 20.31,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-21T22:15:52.048645Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2783,6 +2701,54 @@
           {
             "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019 - Stocktwits",
             "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQamUteWVQbUZMT0cyR0pYSTNGbzFXdk4xSjZZYmdyZXpnVnR1SUd5cFY5Slpvam5vSnFXTjhUMFpLb1JGcGRBN0ZEdFdNSVc0U1ZvaTBkMWhMMlBSalo0Y0s3ZmhSVDFVc0MyRzNVS3JBMnE4OFRpX1REblFsY3NCMnBZVnptUFFZWGtIdnNkU0UzanZuYmdrZFJnR21ZSC1ISjJMMk9tQmE1cmpUTndNOEJCejhGak11cFdaeV9KakI4VlNfX2g3V0wzTnlDWXRZelhRT2twM2hoZ01jVFhOd2RaTkJ4cE9hc1lJVnVoc3duV1NMU2ZEeGlhWEtjdjhYRUVr?oc=5"
+          },
+          {
+            "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2NhTUZEN1ZLTGtob3gyZDNoUTZzelJ6VFJiX3BOTFpiVm4zMEVOd3BqVThoQ0V0b1VVTTBuQkFTdUpnY0I3MjBkUEhTWTdHcHFUMWNmZGFuUk1sV19fbDFMTTlkVDN5clN0UzZkTnJxLWtzRGt0SjRFLWpMV1J1ZUdkc25CdGZsdDJlclVwbVh2SEFnZW5JRVJTVXR5NnBDM3J3RjR3?oc=5"
+          },
+          {
+            "title": "Chip stocks under pressure as export curbs weigh on equipment makers (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1MzZ29KNjFxWGRpZXBzNk1OOXprRjNEQVR5M0RGSHdQcmQ1VHBfeEU1NVRQQm5OR0Z5UDVIcWtGVDMxUFVRWkNJckFfZDJKSENHMG5FR3JuVFJrTXY4cVNFV1NEUWJqNWM5aWd6SHdDUElfdWpaUERFSDdYS0g3OWNRblFIak5nZ0dPblkzbm1lSnRyRG5XNjdzSHE?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-23T18:16:13.532307Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 458.66,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT) and Skydance (SKYD) Slip Despite Halo and Warcraft Plans - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHB2TUZ4cndnUXhIQmpXT1BsSzlVUndyODJ6V3VDaDdNV1dRYWtNRTVUY2htMWhvMFU5dUNRQUVDZWREZmNOYU4zbnZTakdtc0JOYnlvTHZ5M0dBR1VtcnRzVlRjSEN0VVpZSXlBZUZhckpDRkpBcEw5aDRXWUxyNWFVMWdocUtFbjJ2blQ4LTh6cS1tS0JZTTlRNEI5Rkw1?oc=5"
+          },
+          {
+            "title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFFsZFZLUXdPRTd3aVJNai1WdnlwMG1tYU9zSWlvMUVKbDZQdWdFelhPRzRQcWRsVG0wS0hXZEJxbk91V2I3VjNyY0tmWEZZekR6U1Z2cURXc2E2cXdQajdUQVFUemtlRDBjeEVDcUNNVnVoV0FHMFJDLXZGOVhsaFFpUE5HU2hYLUVKQWk3VnRoeEhCNTBVVlUxLXNibmFqSGV3Y3RR?oc=5"
+          },
+          {
+            "title": "Are You Overpaying For Microsoft Stock Versus Its Rivals? - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUXMwWmFXVmFjTnY0UWJtck9qVXR0QWpRVnlRR3RtMmxpdDRjNlNzTVBZZ3NQY085cHpidnNDVnhxcEtFOHlMNHhObTBrWmdKSXFYZUxLYjZ6Ti0wMHZxUXZLamtYUU05Wkdtc0d3ZzBNUzhndDhHRWJSSmI0eVJvV0l3ZHRNMUZXQm5yejVrQU5saWFGVkdaNExiWkZKOEg5SW52ZU4zdnhRZzJaa2JqbGZxVy1sQ0h5Ylg4?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 139.265,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 16.81,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019 - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVqRXpOQ2NSeklfaGJTQ2xWVVdId2pxQjhzYVRieDBLWFRScTZqQ2RRc3llWlRRazgzRlQtRmRhMF9hN3RHU2FLNnBPQnhHbkd1WEFIMzZSLXR2UDB6OEpMd1FmUHFGaW45c3NIM3ZZT09xU0RkYlNETjAyRjNUT3RDUzAxcndyT1lIaVpQNXhTbkVCdUhXXw?oc=5"
           },
           {
             "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues - Yahoo Finance",
