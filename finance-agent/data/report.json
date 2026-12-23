@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-23T16:15:57.279182Z",
+  "generatedAt": "2026-12-23T17:15:47.270114Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 456.238,
+      "currentPrice": 457.65,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 8.04,
+      "percentChange": 8.38,
       "flagged": true,
       "news": [
+        {
+          "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzFQbU04SzVKOXlSNndZQVFfX3pYckw2U3dTaW5oSEc5TDNrTlo2czAzUXQ3ZDBmaC05Q0d6N0kxTFhrTHJkVjVITm13TlpBaWtYd0hFcmJ4Q25sYWw1c3ZvZTVCS3NNQ2MyM0hvTnFDWUNaRnlGNDNURnBSODg1YVBvYlN6c3htRUJTVVYxbzQxaWw4ZkFtZVViLUl4cUE2ZEVmeVFYLXhDSmxxMDc4enpkZnFlY0V4aXExT0VhM3ZDdGR5b0dkaEpibmNHal9nX18zbWJhd1NiLVk?oc=5"
+        },
         {
           "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOENILThTVjlETFVsOXhLSXpGcE9KSDJWZ2tNTU5NeVBPTTVqTkZVTmphN0FtSnpoa3hUN1BNaXZDOUVGNTI3RWxxSXpvNy1RbWlKYkZISlA0ZHNKejc5amM2b2NmaTNVNE9oV1hRQzJ5NFBneGV5V3EzTTZkODdIazBJTUIzMDZVWjdtMGlIcnRNZVR0aG15Z0wxRFRCaGRvaWFkOXNsRTdCX2lwbi1QZUlSR2VzVmhmNVI0T2NyaTJiTWZoMVpQZlJsS0REeHFJMlBDTEViRzVidE16VGZzbk1XTzd1Q0d6WkJKRnc3Y0NHSTVXb1VmSGNJSmNCTG1T?oc=5"
@@ -17,31 +21,27 @@
         {
           "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5"
-        },
-        {
-          "title": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3EyYUxtUmZJMUM3SFY1REc3SDFOUm5jLVdWZ2I0SHBHSUtaU0FONURkZ2lDSDYxQ1FVXzhEX0t6aG9jNC02eDBGRUJPTzJpejNzUEFoMzFSdzNyNjhIQUhRaDNDWEdJVGNuZFAxY0J6Z1IxYzdpWWpPQUpmREJJMzFjUlg4MFNhWWkwYjQxS1ozTWFDRUdad0xZV2NjLVVSdHN5ZFpQX212Q2RjQ3hZd01Zd3JDYmpaT0E?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.82,
+      "currentPrice": 135.93,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 13.92,
+      "percentChange": 14.02,
       "flagged": true,
       "news": [
         {
-          "title": "These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkxROWZ2Mmw1TGlaOXptZEN1X243VDNsQjhFQlNTZmNubEUxeHVjaDRhUzJubjVHNTE2MzNiVHZzek9EUXlRdk1PaFdqWXJ3Y1hJVnQwdFhnaDZBaWlYc3RZdVRibEx0Y1pyZnpmOVNyZzRUWFdzX245R1lRRERLNTc1bG9pSnlpcUE?oc=5"
+          "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVgzMnZYdTBJdzBGSHhVR1Z6dXVVckZMLUtYYmNtU2puZXpydG1pbUFxV0ZORkVDSjdDQWRwZXRlNndHUU85WlZyR3Ntd0E4V3ZnUHkzUXpjNVg5dkJ4N0lxN1B3TGRNQlkxTWFnbkQxNDRISXVUbjBZM05zM3V6bHQyM3RuYkhEM2otWmRVYkdTb3ltZ0RqMl90VGt1U1I3Uk1VMTFvOGtwdkpfYkVyeVFsZndUMEVSUWdKdGt3eHJXc3VlTHlrMTlfYXNQa0hpLVBFNmRCakplMHpkdFpaN2JLYUllRk0?oc=5"
         },
         {
-          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXUxTEEwSk9UMWF2ZUVfdXRESjg3Y0RQX2JzOVlZZ2JBSXNVVVMteWlBb3BEQVhMV0htY3JDVExTNFdmZDJIVmUyWWFVUG9VcXc0SFQycDFIM0lqVHRrTll1c3A1MVVteU8xR241VWl0VVEyc18tRmZwWnZwNUE5RXgxRHRKRy1LU1FHYk9KMFBvd3FSVGhYd3pQUlNMVlo3OXc?oc=5"
+          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk5rV2NYSVNmeW5IOG80SndBaFQtVXFUYmpaY1h1QjRud0cyYzIwcEtFOS1oUzU0OXEwQVV0RklLbVB3VjV1c2pEeHplTW9MMFljRGF2Z1JRcWFyS2pDbFZWRnpLQUhPRlZjMW5iUGZuMml5ci1ZUVl5cTRGaDZfU05adEI2Z19wMWpGTTRRMXNELXVHYVRWekpLd2diM1V1MFdNcFFPbEVRM1Z5RGZDcHFJdjJyZlQtVW5yT0hsc0FzOGFFaG1qeVF1bGhDM1ppQ01TeQ?oc=5"
         },
         {
-          "title": "Nvidia Still Has No Successor for Jensen Huang. That\u2019s a Risk for the Stock. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5"
+          "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5"
         }
       ]
     },

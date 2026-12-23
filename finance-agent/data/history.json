@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-21T19:15:52.763273Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 459.89,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.4,
-        "flagged": true,
-        "news": [
-          {
-            "title": "SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEtGZlpxeDNhTk5QNHdNc3VTOUlqV3AzTUxzaUdSOGw5ZGlvbVQ2UmREYmRvVlZ1bWJKcGVuRXhxV1R2c1E3VG5pQUJlMlhGd0ZIQlF6cy1ENU51UFV1Q2p4eDBBeWpsdXhSNzJZbERnR2VEeWEwS18tejhnQUVGUW1zN2JOZDJaalhYc3dnc0NNLUlRZXJKcFVfM2VLWW91SHlrci0zMGpvWUhtVlNqUW5MSG1Mb1NvdFVoZw?oc=5"
-          },
-          {
-            "title": "Dan Ives Says Investors Are \u2018Mispricing the Growth Trajectory\u2019 of Tech Stocks: Here Are His 5 Picks for 2027 - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeW41bThZV296N29Yd0xXV2MxU0VzR2lzekFEdHZCQWFuQnVDNVVLeFp5c3VRLWtJRG1RRUI3N3h4RmpDX09ZUUFXbC03X0xKSFJkdmxjdko2ZU9jSGctNFUwRFZtc3BfRE9wVk5sOWZiWHVvOGx3aVFTN0ZfeXRVRUlaOWJaYXhST2d6YS12T3ViZlJhMDZ6OFVtZThwQXlFN3RXdzB2MU03TFFjSEJxRFNHbHNIcFNYdktWMGRaYV9TTXZuVUhxbVFaZHN5Mlo3Q0pzTWZtS2JXdmsxc0xqZUJpY05nVlBVVDlRTHVFQ2lMVExnU0FSREZZUmx5YzNaZVp2QVJEc2NiTlh3U0E?oc=5"
-          },
-          {
-            "title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSC1WNXlhTXE4NjFJVWFNY1FianVEb25wcFhpTHR1bGRmVUZrRmdEYU5KVWNNMk83UDBuclRkSFgtbndPX2p3WjJueVAxY1M4SmNZOGV1dTNMOUlLSmgzaTV3R3o2MjFpc29tb0FMVFFKQWg0a0NOYThmOVFXYzN0SElmcHd1dXE2WDQtT2IzRVNkUHN1TTdBUFBSaS1Qc1pSLURXR29jZTAxdkRaWTQ3R2dJeUlvRVRTM3J1bHIwV1hiSVMxY2R2UDRBai1iZEczczVNM2Y5bTEycWlHU1owTEd3UWZhX1J3el9rbWROTzRGdEZsMDFmSmJkaTNOV0dGdVNkZ003V1loQVpZdHlIZmRtLXA0cUZhVG43TldWbUI3LTdfQUJhR1hzUmJXN19FMHd1S3ZTNmhfZjg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.01,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.07,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
-          },
-          {
-            "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEhUV1hPYTZPR3F5OGwtcW1fWUpXanFkQlQwV2NnVjVuUXE2SU1XZlZPZkJlZVhoVkJYd3JESUhITWs3a1RZZWJvYnRLeXpMeS0xRU5VZnVvcmVnUVdSek9vR2VkeEtlc0tHdkxJem5lX29wcGdoWllzeTdOUXoxazBrdnB3WWplc1RMTzBMTnYzb0psMXA4bGU1NFVHd2JRVlVoRDdrdw?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.15,
-        "weekAgoPrice": 1.0800000429153442,
-        "percentChange": 6.48,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.54,
-        "weekAgoPrice": 1.2799999713897705,
-        "percentChange": 20.31,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-21T20:15:42.569851Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2851,6 +2773,54 @@
           {
             "title": "Nvidia Still Has No Successor for Jensen Huang. That\u2019s a Risk for the Stock. - Barron's",
             "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-23T17:15:47.270114Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 457.65,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.38,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzFQbU04SzVKOXlSNndZQVFfX3pYckw2U3dTaW5oSEc5TDNrTlo2czAzUXQ3ZDBmaC05Q0d6N0kxTFhrTHJkVjVITm13TlpBaWtYd0hFcmJ4Q25sYWw1c3ZvZTVCS3NNQ2MyM0hvTnFDWUNaRnlGNDNURnBSODg1YVBvYlN6c3htRUJTVVYxbzQxaWw4ZkFtZVViLUl4cUE2ZEVmeVFYLXhDSmxxMDc4enpkZnFlY0V4aXExT0VhM3ZDdGR5b0dkaEpibmNHal9nX18zbWJhd1NiLVk?oc=5"
+          },
+          {
+            "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOENILThTVjlETFVsOXhLSXpGcE9KSDJWZ2tNTU5NeVBPTTVqTkZVTmphN0FtSnpoa3hUN1BNaXZDOUVGNTI3RWxxSXpvNy1RbWlKYkZISlA0ZHNKejc5amM2b2NmaTNVNE9oV1hRQzJ5NFBneGV5V3EzTTZkODdIazBJTUIzMDZVWjdtMGlIcnRNZVR0aG15Z0wxRFRCaGRvaWFkOXNsRTdCX2lwbi1QZUlSR2VzVmhmNVI0T2NyaTJiTWZoMVpQZlJsS0REeHFJMlBDTEViRzVidE16VGZzbk1XTzd1Q0d6WkJKRnc3Y0NHSTVXb1VmSGNJSmNCTG1T?oc=5"
+          },
+          {
+            "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 135.93,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 14.02,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVgzMnZYdTBJdzBGSHhVR1Z6dXVVckZMLUtYYmNtU2puZXpydG1pbUFxV0ZORkVDSjdDQWRwZXRlNndHUU85WlZyR3Ntd0E4V3ZnUHkzUXpjNVg5dkJ4N0lxN1B3TGRNQlkxTWFnbkQxNDRISXVUbjBZM05zM3V6bHQyM3RuYkhEM2otWmRVYkdTb3ltZ0RqMl90VGt1U1I3Uk1VMTFvOGtwdkpfYkVyeVFsZndUMEVSUWdKdGt3eHJXc3VlTHlrMTlfYXNQa0hpLVBFNmRCakplMHpkdFpaN2JLYUllRk0?oc=5"
+          },
+          {
+            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk5rV2NYSVNmeW5IOG80SndBaFQtVXFUYmpaY1h1QjRud0cyYzIwcEtFOS1oUzU0OXEwQVV0RklLbVB3VjV1c2pEeHplTW9MMFljRGF2Z1JRcWFyS2pDbFZWRnpLQUhPRlZjMW5iUGZuMml5ci1ZUVl5cTRGaDZfU05adEI2Z19wMWpGTTRRMXNELXVHYVRWekpLd2diM1V1MFdNcFFPbEVRM1Z5RGZDcHFJdjJyZlQtVW5yT0hsc0FzOGFFaG1qeVF1bGhDM1ppQ01TeQ?oc=5"
+          },
+          {
+            "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5"
           }
         ]
       }
