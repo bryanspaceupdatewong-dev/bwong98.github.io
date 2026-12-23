@@ -1,15 +1,19 @@
 {
-  "generatedAt": "2026-12-23T15:15:55.033194Z",
+  "generatedAt": "2026-12-23T16:15:57.279182Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 455.955,
+      "currentPrice": 456.238,
       "weekAgoPrice": 422.2799987792969,
-      "percentChange": 7.97,
+      "percentChange": 8.04,
       "flagged": true,
       "news": [
+        {
+          "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOENILThTVjlETFVsOXhLSXpGcE9KSDJWZ2tNTU5NeVBPTTVqTkZVTmphN0FtSnpoa3hUN1BNaXZDOUVGNTI3RWxxSXpvNy1RbWlKYkZISlA0ZHNKejc5amM2b2NmaTNVNE9oV1hRQzJ5NFBneGV5V3EzTTZkODdIazBJTUIzMDZVWjdtMGlIcnRNZVR0aG15Z0wxRFRCaGRvaWFkOXNsRTdCX2lwbi1QZUlSR2VzVmhmNVI0T2NyaTJiTWZoMVpQZlJsS0REeHFJMlBDTEViRzVidE16VGZzbk1XTzd1Q0d6WkJKRnc3Y0NHSTVXb1VmSGNJSmNCTG1T?oc=5"
+        },
         {
           "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5"
@@ -17,79 +21,61 @@
         {
           "title": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity - Barchart.com",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3EyYUxtUmZJMUM3SFY1REc3SDFOUm5jLVdWZ2I0SHBHSUtaU0FONURkZ2lDSDYxQ1FVXzhEX0t6aG9jNC02eDBGRUJPTzJpejNzUEFoMzFSdzNyNjhIQUhRaDNDWEdJVGNuZFAxY0J6Z1IxYzdpWWpPQUpmREJJMzFjUlg4MFNhWWkwYjQxS1ozTWFDRUdad0xZV2NjLVVSdHN5ZFpQX212Q2RjQ3hZd01Zd3JDYmpaT0E?oc=5"
-        },
-        {
-          "title": "What Split the AI Trade for Microsoft (NASDAQ:MSFT) While Chip Stocks Sold Off? - kalkine.ca",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTQ2cndKVmRHSGVVdTA1ZnhfRkFldXUwWlpyNzhmSnowMmRLSkZDLTViSk1uT1VNY0ZyXzdEblg2S3Vwb2pGZENSZ2FBYVlaQ1FnSXlSRU1lb25WUGVoTmoxT0xPY2ljUVJWTGdnVVUxZHhPSW9FRmh5d0xMMktBaVo0VFBSc3l5RmN1VGRHTW5sOU9pcEhpYXdfMWNOMWxLYWQwdGNrSWVoc0lJaTVqRjBWX2Y0MGtITTBFOG9BSVo?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.875,
+      "currentPrice": 135.82,
       "weekAgoPrice": 119.22000122070312,
-      "percentChange": 13.97,
+      "percentChange": 13.92,
       "flagged": true,
       "news": [
         {
-          "title": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMlhud0NXQnpFS2R6Wllhbmt2YU44eERlRTlLQi1tZWtVaEJrZ2tnT2pYNnBXeFEwdGhBRHZzUzdGNTNQZUN2M1Zfd1BPSVNPczFndUtXXzNwaHdOek1KaUxMcnhENmtkc1lXMXktWWtSTWVSdHdCeHFtcG5KNU9HS2s3MzcwbC1oV21VZnVlc2tpLWFtLThjc0hHQVpEbXF6dDBjZDhMd181MmdwaHBhZ0MzR2JqdkExN0pmMkplcjFuZjlaMlJsbHA0MjRGdDFPSDVmNk9ET2N1aUtPcXhJeF9jdE9HeWxGRUtrTWZ3R3N4Mks2R2FpNkJuZzNQMDNJNVR1X0dFRmRNZW5XSFpwZXJoTEw3djU1Q1ZXLTJZWDlnYXp4WWxmMkxMTGxZaVN6TGtjNWRn?oc=5"
+          "title": "These Are The Top Dow Jones Stocks For 2027, Analysts Say. Here's What They Share. - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkxROWZ2Mmw1TGlaOXptZEN1X243VDNsQjhFQlNTZmNubEUxeHVjaDRhUzJubjVHNTE2MzNiVHZzek9EUXlRdk1PaFdqWXJ3Y1hJVnQwdFhnaDZBaWlYc3RZdVRibEx0Y1pyZnpmOVNyZzRUWFdzX245R1lRRERLNTc1bG9pSnlpcUE?oc=5"
         },
         {
-          "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMnRVMkYyWks3YVdRS1U3NWY0T04xcC16MDgxelpkQmxjSUtXemQ5MUtXRUlrWXZfU08weTFiZWJ5OVBBakl6MXFmQm4weVJ5SENoZksxZmRESGJpblo1a21wQ2pZeHlyQnJjT3U0Z2RxT1lBMEpRNXgwNWZHQ0ItRU5VRGJEUlBfZ0lSN1g4eWFDVGQtT0c4aEwyem1PZi1vZXVPcnFOdUhKaDB2QUo0Zll6Qng2bVV2VnNPTF9hS3JmX1lsUjBGeXFZdlhuV1NkVVNlYVk4UXhuUQ?oc=5"
+          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXUxTEEwSk9UMWF2ZUVfdXRESjg3Y0RQX2JzOVlZZ2JBSXNVVVMteWlBb3BEQVhMV0htY3JDVExTNFdmZDJIVmUyWWFVUG9VcXc0SFQycDFIM0lqVHRrTll1c3A1MVVteU8xR241VWl0VVEyc18tRmZwWnZwNUE5RXgxRHRKRy1LU1FHYk9KMFBvd3FSVGhYd3pQUlNMVlo3OXc?oc=5"
         },
         {
-          "title": "Forget Nvidia. These 3 Stocks Offer a Different Way to Cash In on the AI Boom in 2027. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeENnbFo3SlhxYnRqRmZNZ0hqbXFnaEw1LW5VYy1XLTVCdlVsWFY0R0hqMWMzdGVhaERhXzhlOG5IWXNfSXE3dVBNZW96d254aUdKQTdxaUl2TWJTTGRXVGdxS3hONm1mSF8zVTJXMTh1czJQbG1rcUFLa3g2RUh6cGNPakgtMnFpNDFlWWNoU2w1aHp5NFQxTUVyZTVvOUQydkdLYldWczlwM3liZkQzYlVDb1ZlZ1VHMzRfekZnS0xsVWUyQVE?oc=5"
+          "title": "Nvidia Still Has No Successor for Jensen Huang. That\u2019s a Risk for the Stock. - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.45,
-      "weekAgoPrice": 4.360000133514404,
-      "percentChange": 2.06,
+      "weekAgoPrice": 4.420000076293945,
+      "percentChange": 0.68,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.24,
-      "weekAgoPrice": 7.150000095367432,
-      "percentChange": 1.26,
+      "weekAgoPrice": 7.170000076293945,
+      "percentChange": 0.98,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.05,
-      "weekAgoPrice": 1.1200000047683716,
-      "percentChange": -6.25,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 1.0800000429153442,
+      "percentChange": -2.78,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -5.15,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-        },
-        {
-          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-        }
-      ]
+      "weekAgoPrice": 1.2899999618530273,
+      "percentChange": 0.0,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5271.KL",
@@ -126,11 +112,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.72,
-      "weekAgoPrice": 0.7300000190734863,
-      "percentChange": -1.37,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": 2.86,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 2
 }
