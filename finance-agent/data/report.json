@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:15:44.485163Z",
+  "generatedAt": "2026-12-24T02:15:54.395472Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -32,40 +32,40 @@
       "flagged": true,
       "news": [
         {
+          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+        },
+        {
           "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5"
         },
         {
           "title": "NVIDIA (NVDA) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards - GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0tqVDdNUWV4MDlEem1PQkNCVWpxVkpyU0tBZUdwb0Z1OVhGX1JGY1o3MUpEb1d4c19Ed2VwMllCUThYZlNlQ2VmZHFydm5ET01abFJPR0pQN3FkLW41TjNaTHVadWNCSFpRUUg0SGgta2xZZ2l6ZnZsaDBvaWNXc0h5TTZpcUp6TWZCMnpDZ0E2UTJVRGJkTURKakVYelNPcDY0OFd3QThicmhS?oc=5"
-        },
-        {
-          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.48,
+      "currentPrice": 4.49,
       "weekAgoPrice": 4.380000114440918,
-      "percentChange": 2.28,
+      "percentChange": 2.51,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.28,
+      "currentPrice": 7.2,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": 1.25,
+      "percentChange": 0.14,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -7.83,
+      "percentChange": -6.96,
       "flagged": true,
       "news": [
         {
@@ -93,25 +93,25 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.42,
+      "currentPrice": 1.39,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.0,
+      "percentChange": -2.11,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 3.88,
-      "flagged": false,
+      "percentChange": 5.83,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.205,
+      "currentPrice": 0.215,
       "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -4.65,
+      "percentChange": -0.0,
       "flagged": false,
       "news": []
     },
@@ -125,12 +125,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.72,
-      "weekAgoPrice": 0.7300000190734863,
-      "percentChange": -1.37,
+      "currentPrice": 0.715,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": 2.14,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 5
 }
