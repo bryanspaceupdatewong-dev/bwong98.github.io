@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T02:15:54.395472Z",
+  "generatedAt": "2026-12-24T03:15:47.523797Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 460.21,
-      "weekAgoPrice": 422.2799987792969,
+      "weekAgoPrice": 422.2900085449219,
       "percentChange": 8.98,
       "flagged": true,
       "news": [
@@ -27,29 +27,29 @@
     {
       "ticker": "NVDA",
       "currentPrice": 140.81,
-      "weekAgoPrice": 119.22000122070312,
-      "percentChange": 18.11,
+      "weekAgoPrice": 123.27999877929688,
+      "percentChange": 14.22,
       "flagged": true,
       "news": [
         {
-          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+          "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
         },
         {
-          "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5"
+          "title": "Jim Cramer Questions What's Driving NVDA's 4% Rise - NVIDIA (NASDAQ:NVDA) - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUNCWXZ2S0lQNVBuRWJYdFRSZkc3WUtoMzVBUmVscnlPbDlGVU1QMGJIWlRlVVhqRHR1TUthZUlIUVhJdDFpSXNWMlhvQm1wNm1oU1ZzZ3dKaTNwYy1wdlNTR1p0ek9DZzlVX3E5VGl2SWYyTXhoQl9ib3IwSDJMeXlEUmxnamZCcVJIWmoyNmhJN2pHUjd6NGp2Y0c1cWhDU3luaU1fRFN4S2pzNjd3dmxXVTBXS25xN2d6SGZFQ0x3bERKMTVJUXV3?oc=5"
         },
         {
-          "title": "NVIDIA (NVDA) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0tqVDdNUWV4MDlEem1PQkNCVWpxVkpyU0tBZUdwb0Z1OVhGX1JGY1o3MUpEb1d4c19Ed2VwMllCUThYZlNlQ2VmZHFydm5ET01abFJPR0pQN3FkLW41TjNaTHVadWNCSFpRUUg0SGgta2xZZ2l6ZnZsaDBvaWNXc0h5TTZpcUp6TWZCMnpDZ0E2UTJVRGJkTURKakVYelNPcDY0OFd3QThicmhS?oc=5"
+          "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler\u2019s Craig Johnson \u2014 What NVDA, CSCO Reveal On Next Market Rotation - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzh4YVNqOFp1Nmhmc1haempJZ2ZsLUNWbHZhSmRwanBFaUk2ZXlidm1VZVYwbk1USXNtUERIbUwzQmJXM3BKNlQ3UHBESXFRbjFyNUZDRlVMYW9QcTYxV1QwWTM2NzFWOHZXT0lWeF9QYVhVNFNLeUdMT1o0TWZyMTFySWx0U2VIcldZ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.49,
+      "currentPrice": 4.5,
       "weekAgoPrice": 4.380000114440918,
-      "percentChange": 2.51,
+      "percentChange": 2.74,
       "flagged": false,
       "news": []
     },
@@ -93,9 +93,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.39,
+      "currentPrice": 1.4,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -2.11,
+      "percentChange": -1.41,
       "flagged": false,
       "news": []
     },
@@ -109,9 +109,9 @@
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.215,
+      "currentPrice": 0.205,
       "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -0.0,
+      "percentChange": -4.65,
       "flagged": false,
       "news": []
     },
