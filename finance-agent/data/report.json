@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:16:12.645490Z",
+  "generatedAt": "2026-12-24T23:15:40.587679Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
+        },
+        {
           "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Major Resistance - FXLeaders",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXh3WjVOS1NXMVB3LWR2VE52NDlqRjd6eGttY09YOERGcTZGYUcwRlJEZTVlLTYza2dFNVFZRHJzb1E1cHhOclNBSThrYklndW0xSzBWdDhtLTVESmVwUWxremtwdmI4b1NUQXJHWlFsc2pUZ3FBNzhTbXhmcTZ4VUFSZVF2Y0RVOWpJTnUtMFJjdjRQaDF0MmF1WnA4V29jeGZySUlWd0xweE9XYUxSLVVoQ21ZLXpyRE9mdUJXVTZmMTAzYXc?oc=5"
         },
         {
           "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenp1SEdENUpreXVLSGJSbDViYVBVbDhzY241TW1GVXFLX2tWbEFWbERNTWdJMFhrcTRORGdDR3F3X041d1Fwalhuc2Q3cmJqU2k0Q0p4V2M3ek1oZnpkNkhDUzBBWllsNHV6RDZVaHQ2cml4TzEzQVJaZGtPYzhYRlk3dmwwa1AxZFVpNmxSbEprTTBiN0h1MUdDeF9HXzlQZDU1bHJB?oc=5"
-        },
-        {
-          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5"
         }
       ]
     },
@@ -54,7 +54,12 @@
       "weekAgoPrice": 1.149999976158142,
       "percentChange": -6.96,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
@@ -66,6 +71,10 @@
         {
           "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+        },
+        {
+          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
         }
       ]
     },
