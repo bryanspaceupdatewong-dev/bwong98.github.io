@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-24T17:15:56.719131Z",
+  "generatedAt": "2026-12-24T18:15:40.790874Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 463.89,
+      "currentPrice": 466.63,
       "weekAgoPrice": 439.20001220703125,
-      "percentChange": 5.62,
+      "percentChange": 6.25,
       "flagged": true,
       "news": [
-        {
-          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUZnb1JPSHlGa0VCLTlITEpaUjRraXlMLV9mSllXM2xhaVJyZWxVOFBwWnFRZ19ZTlRRNzRGaEQwTHE3cTRwV3NRNS1WLTRGN1pWU2dQbV9MMnZwOHhhYTdUaGJfSHdsbExRZVFfeUxoYmtaQXJ1bEdCX202UEpHRUpkREVOOFY5dkJxRjlIbDFVQ19DSG1ncUZXTndLX0Q3MGpvWU8tN1I4Wk1Jd3FCVlUyQnp3WndaQk1nTldUa3NKMl9oWGYwUURMamxvRDhmZDExcnVJRXFLdk0yNkRCa01R?oc=5"
-        },
         {
           "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5"
         },
         {
-          "title": "SSNC vs. MSFT: Which Stock Should Value Investors Buy Now? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3RKelA2TGE3bXZDS1QydWxKaHhNX1FJZFQwRGl3STR1ODdfc3Fjb2w4MFpsR0diUExGVXMtVGRGeVl3aXdvc2ZGQ1VKUWtjZ08xbi1ma1VBWkVYV09SWk5OanYyem4zMmE2RGdkMVVHT2NWcVVKNDUtaTZWWnhoM2trV1FIN1l0SjBrX1BhSDZpMnM?oc=5"
+          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5"
+        },
+        {
+          "title": "Why Is IREN Stock Surging Thursday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0lvZWJaZDRWc3NBV0RoMExCcnBHMWhmcTNGM3NUOXBDcFlOUHFVMWNBY0hPMjVWNG4tR0dOdUsyMm4zbnBvVUZYalJtSW1oOEpYVFozMlJGSnEzVkVrUXFfam9SY2VsRjRsRGdNdWN3NGhWOVQ5d3RUbGtHX3NJM1JUMUdrSTdPd1k5TkV5S3J2cjR4QmtqNGdIUnV1UQ?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 142.425,
+      "currentPrice": 141.83,
       "weekAgoPrice": 137.77000427246094,
-      "percentChange": 3.38,
+      "percentChange": 2.95,
       "flagged": false,
       "news": []
     },
