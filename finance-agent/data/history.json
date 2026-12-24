@@ -1,35 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T05:16:16.808714Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.44,
-        "weekAgoPrice": 1.2899999618530273,
-        "percentChange": 11.63,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T06:15:36.025857Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2776,6 +2746,84 @@
         "currentPrice": 1.29,
         "weekAgoPrice": 1.3600000143051147,
         "percentChange": -5.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T01:15:44.485163Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.21,
+        "weekAgoPrice": 422.2799987792969,
+        "percentChange": 8.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "How Much Stock Did Nvidia, Apple and Microsoft Buy Back in 2026? - Coinpaper",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNtb3otNFR5cTF6MTVsOUJpMnRvMkE4MXF5aGx0dUNWUWZtOVItNUV4eWViUE5FUkYycHdCajFKbndkRUMtOUhLVnB6MGR1U2NxWFJlQkJhUmZiX0IzY3dqUzJJYWo1WUVIWFZpM0tINkswZWp4WnRiMlphZjBxUWF2alE5WnJ1Ujg2TFljME1pekk0?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
+          },
+          {
+            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.81,
+        "weekAgoPrice": 119.22000122070312,
+        "percentChange": 18.11,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5"
+          },
+          {
+            "title": "NVIDIA (NVDA) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0tqVDdNUWV4MDlEem1PQkNCVWpxVkpyU0tBZUdwb0Z1OVhGX1JGY1o3MUpEb1d4c19Ed2VwMllCUThYZlNlQ2VmZHFydm5ET01abFJPR0pQN3FkLW41TjNaTHVadWNCSFpRUUg0SGgta2xZZ2l6ZnZsaDBvaWNXc0h5TTZpcUp6TWZCMnpDZ0E2UTJVRGJkTURKakVYelNPcDY0OFd3QThicmhS?oc=5"
+          },
+          {
+            "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.06,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -7.83,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
         "flagged": true,
         "news": [
           {
