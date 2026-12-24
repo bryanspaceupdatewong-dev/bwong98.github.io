@@ -1,71 +1,66 @@
 {
-  "generatedAt": "2026-12-24T15:15:44.015913Z",
+  "generatedAt": "2026-12-24T16:16:07.889160Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 463.74,
+      "currentPrice": 463.58,
       "weekAgoPrice": 439.20001220703125,
-      "percentChange": 5.59,
+      "percentChange": 5.55,
       "flagged": true,
       "news": [
         {
-          "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOenhncjFTWEZaOFFsdE4zRmFxWWE1RXMzZ1I5YlNxa1laZ2IxSDRTbzVwTzdZRl9hZGF5OHJVa3pKSmNEV2VPenVvNDJmSUlDSXhkdTlfZnRsZmd5MG9tUGxrRklIMVljcmVXR1FXVGlZSERKY29KbDJEVExhNUVSRW1PYmFDNnhhVWVDb01pS0lWeFJLb3R1UHB5MzZGaGJCX1BKbHcyN0g1a1R2cldaOWN2a19mUnRXVFd3WHY4UnR4SnFTNDBCb2tDQlN3NlNES1lIYkJNanlwcFdQM2xwRkhfb2t3Wk1UQ3lvZ3lTTkNKZnM?oc=5"
+          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5"
         },
         {
-          "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVi1yZzU2X1N1SWhNX3pPcTBjVy00N3ZLc3AzRVRuVWdQS1FTQTAteWxySGtrTVVtd3gyMzBJUW9hbzhDNlRrNnU0N3pHNEM4YWsxQmh2ODYzU05yWk9Nb25VaU1hcXo4U3VwRnZfZDJwZWtsV2EyeVM4eEMtUjVzVHVoNWVRS3VkcktQdU1haWtsU0t5aG5oemZaY3lnZUY5SEkzUWNnUlktSEprY0VPNktrQ2tSdm1JMjJlT2dwU1gyTTFZZXVMZnpqY3hiZUE0STBOOXlNdDhlUnZNQnhFVlhid3RuMWNzVlRUNDFmSG9ud1E5YXFxTjNicGVPOWExZ1F0MHFzUDhqSGtRZWlmeWY5TnFiZlk?oc=5"
+          "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPejRwYXdHdnppQl82WW1KRUtvMHZSODlqdF9RQjZzcnpGQm1wTXE4V1FlU0Y0MmVKanhoVElxMzdRNXRNX2xkRE1sSmJNX1RJbDlJUWxxYmtueFJVT3dwYlBLRnZRc2ZYOEhPZndrNUJpcnRsQkNkTmY3aDliMEZ4ZkhiYXhTVGFFYzJZcG1mZXNfSkJhQXp4LUk5amw0Qk9zZWRNSjZZLTZUbEhtQVRPRHlrelJRNDRTRXRzR09tNEJHM01RVXBPcEpVNXl3U3RXS3NvUXk1dll5Njh4WXc?oc=5"
         },
         {
-          "title": "Microsoft Stock and the AI Spending Shift Driving Big Tech \u10da\u10d8\u10d3ers - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHg1UDloaWlhQlRjdjBzb1U0MFNnQWVzZWwtenY0ZjhPTnljMmsxakQyT2FyV0dsblAzNkEtemhKNXEzWXdaVXUybG9kcVpFUW1SaE9RdEFQQ3hwbkdtRlgxM0gyaDVvbnprN1F2MkVVZ25hOEw1VmY3Uk40X1ZCeXpSWmlvMk5PQk81SjNuVmJ0enk4dUROOW5Uam5DYl8tMFBOOENmVnd2NmtDZWJsY3Vfc3pyS19Ub2hCLXlPS09Ea2s2amVF0gHMAUFVX3lxTE9OdENtaXBabGpzbjhpa2s1MWZyYmRaYV9kWnl3SUMwcWFWNVUxOFU3OTczWjR4cmVCMU8tYXJDalNvOFd0cXExQ2RnSWlPMVZod0VJV2NVZlpaSm5FY29sd05VY2RpaXIyWjAtRHJsRTJYQU1kdWdaaFU0ZUs2U25IQzJzTktVOUR0QnpuZHV1QVRBTWhZRGlkQzZKWV9HTVpIM1VPMFpPZTJHLXFydDlUNWdha2pDRjVyYzNfMzFERGJIa1dhMDZORjJ0MQ?oc=5"
+          "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzFLSENnTURqV0lfdV9DazNJRXBpOW1IakU4S1h6UVljbnpvMmEwWEVKemZUdHhrZG1IR2JLbzZMY1EyQU1UTDd3Y1ZKRS1NaXlqZjFPVGxlMV9mSXRMMWxaSzhzaXU4dk5pZlM4LU9IWHU0WHNHRUFVb184bldKUlV4bGVjVHdSekZoUDVQR2h4Nm1pakRv?oc=5"
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 142.89,
+      "currentPrice": 143.015,
       "weekAgoPrice": 137.77000427246094,
-      "percentChange": 3.72,
+      "percentChange": 3.81,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.52,
-      "weekAgoPrice": 4.380000114440918,
-      "percentChange": 3.2,
+      "weekAgoPrice": 4.360000133514404,
+      "percentChange": 3.67,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.27,
-      "weekAgoPrice": 7.190000057220459,
-      "percentChange": 1.11,
+      "weekAgoPrice": 7.150000095367432,
+      "percentChange": 1.68,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.07,
-      "weekAgoPrice": 1.149999976158142,
-      "percentChange": -6.96,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 1.1200000047683716,
+      "percentChange": -4.46,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.409999966621399,
-      "percentChange": -8.51,
+      "weekAgoPrice": 1.3600000143051147,
+      "percentChange": -5.15,
       "flagged": true,
       "news": [
         {
@@ -97,8 +92,8 @@
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -2.33,
+      "weekAgoPrice": 0.20999999344348907,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -113,11 +108,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.7,
-      "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.7300000190734863,
+      "percentChange": -4.11,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 2
 }
