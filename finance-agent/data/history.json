@@ -1,40 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T18:16:04.065125Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 457.6,
-        "weekAgoPrice": 422.2799987792969,
-        "percentChange": 8.36,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
-          },
-          {
-            "title": "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDdaNGN2Qk9EX3IxSVkyWnJFUnQ5R0xCZTZFT0ZSM2hZVGc2Z0NHaU5iT1BCUnRicmVQQ2o1YnhUb3I5eFItaklIX3JJUWp5dkVHMWVueW9CbjNOalMzYUo0cWxPRHFHYkZfMENxS2ZmSW1JeVdEQm9hNzZPNWtSLXI3dllxQm94NWIxbXBkeWdTXzRNVm42Z3g5VnRabjFfWlE?oc=5"
-          },
-          {
-            "title": "Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions - kalkine.ca",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObzQ3b2xrUklGc095UENXUVRtRHAtcDlFNmNoTEVZdWRJZ0xJcjNieGRlVVNxcDlwT0hpenVwd1VZUGtiZkZPZkZ5LTBlYlNRWmZFdjJzcmxKQkZCNzJLZmxwckFLbnJLWndZYldvcmc4VUhCb3NNYndkTkNZdHg0UTZtX1lZSE9FYW9DZ0ZOcVRxVTFhQXhpXy1HSUxGeW5ZQUc3akpmVjRqclJKNVlXa1hUdmZ1TWJMZE9RazliUDdZUQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.67,
-        "weekAgoPrice": 119.22000122070312,
-        "percentChange": 12.96,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T19:15:45.442254Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3225,6 +3190,63 @@
         "percentChange": -6.96,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T15:15:44.015913Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 463.74,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 5.59,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOenhncjFTWEZaOFFsdE4zRmFxWWE1RXMzZ1I5YlNxa1laZ2IxSDRTbzVwTzdZRl9hZGF5OHJVa3pKSmNEV2VPenVvNDJmSUlDSXhkdTlfZnRsZmd5MG9tUGxrRklIMVljcmVXR1FXVGlZSERKY29KbDJEVExhNUVSRW1PYmFDNnhhVWVDb01pS0lWeFJLb3R1UHB5MzZGaGJCX1BKbHcyN0g1a1R2cldaOWN2a19mUnRXVFd3WHY4UnR4SnFTNDBCb2tDQlN3NlNES1lIYkJNanlwcFdQM2xwRkhfb2t3Wk1UQ3lvZ3lTTkNKZnM?oc=5"
+          },
+          {
+            "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVi1yZzU2X1N1SWhNX3pPcTBjVy00N3ZLc3AzRVRuVWdQS1FTQTAteWxySGtrTVVtd3gyMzBJUW9hbzhDNlRrNnU0N3pHNEM4YWsxQmh2ODYzU05yWk9Nb25VaU1hcXo4U3VwRnZfZDJwZWtsV2EyeVM4eEMtUjVzVHVoNWVRS3VkcktQdU1haWtsU0t5aG5oemZaY3lnZUY5SEkzUWNnUlktSEprY0VPNktrQ2tSdm1JMjJlT2dwU1gyTTFZZXVMZnpqY3hiZUE0STBOOXlNdDhlUnZNQnhFVlhid3RuMWNzVlRUNDFmSG9ud1E5YXFxTjNicGVPOWExZ1F0MHFzUDhqSGtRZWlmeWY5TnFiZlk?oc=5"
+          },
+          {
+            "title": "Microsoft Stock and the AI Spending Shift Driving Big Tech \u10da\u10d8\u10d3ers - Simply Wall St",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHg1UDloaWlhQlRjdjBzb1U0MFNnQWVzZWwtenY0ZjhPTnljMmsxakQyT2FyV0dsblAzNkEtemhKNXEzWXdaVXUybG9kcVpFUW1SaE9RdEFQQ3hwbkdtRlgxM0gyaDVvbnprN1F2MkVVZ25hOEw1VmY3Uk40X1ZCeXpSWmlvMk5PQk81SjNuVmJ0enk4dUROOW5Uam5DYl8tMFBOOENmVnd2NmtDZWJsY3Vfc3pyS19Ub2hCLXlPS09Ea2s2amVF0gHMAUFVX3lxTE9OdENtaXBabGpzbjhpa2s1MWZyYmRaYV9kWnl3SUMwcWFWNVUxOFU3OTczWjR4cmVCMU8tYXJDalNvOFd0cXExQ2RnSWlPMVZod0VJV2NVZlpaSm5FY29sd05VY2RpaXIyWjAtRHJsRTJYQU1kdWdaaFU0ZUs2U25IQzJzTktVOUR0QnpuZHV1QVRBTWhZRGlkQzZKWV9HTVpIM1VPMFpPZTJHLXFydDlUNWdha2pDRjVyYzNfMzFERGJIa1dhMDZORjJ0MQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
       },
       {
         "ticker": "3182.KL",
