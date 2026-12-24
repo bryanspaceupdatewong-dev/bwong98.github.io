@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T11:04:41.366337Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft: Buy, sell, or hold post Q3 earnings? - StockStory",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnpWZG1td1ZZNnlEekpRSEJHX29WaE5sRVhHSlBrdlh3SDEwZEtzZ0ZRSkNINVQ5bEo1QmdCUnpjdFpuREFKcE1xOWpIM3I5WF9QOXhuT0RNQnM2LUpTTndyU3BFOGVOMG43ZWliZXViNVYyeURObVFKMlBCRGQ4Mlc3cEZyd0Z6ME1Dc1p4NWFXaExWcW5WbUc1eFVRYW96RXVfa1phQ0E?oc=5"
-          },
-          {
-            "title": "Objective long/short (MSFT) Report (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFlsQ01JVUZQRjJRQ08yNFhQVFUzaUFKZ2lGczlyS1lQbS01MC0xcGk4dE1LaFZOUUJYRDZKQ1FXYkZNXzhIakx2dG42ZmxFRHU4czkzOEdhRmdRNV81dXUwTnZQSjlKUjBaZG5QSGNRS1FtYWVQVVhzVmZVX2tseA?oc=5"
-          },
-          {
-            "title": "After the storm, Dan Ives' five tech bets for 2027 - marketscreener.com",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXE1LUhXbFpIQUdFVURzYXE5YUdfMjZ2a2M0cFpEajJ4SDBmbExtUGMwcUNsOGpLOVZwTTNoSm5Tc0d5STI1RDJJUlFLUDhiTDhGMkVLUVEyR3JmcnExb0dab0VlRFE1NWZ5dGpwaVl4R3hnbjN6MUk5enYtaklITGM1Y3JHM1dlLTNOOVA5Rm9pSzlRUEphNDdETXRMLTNocUtv?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazQwRzRmR2NuOUpCYlhHTkJTQkR4U0dwN0l0azFuRm5YcXNSeVBORmZYaUh6WC1aZXhWLXBqc3pUZW5VamN5U2pyRm5TQVRfVnlnQjVxMHBRU0tWc0MtSkQ1ajJSSW1sbWc1VE05bW9vOUFpTWdHZDBtRDU4dW1tMzM4V04tQ0ZQTWlUMWVqaHpuczR4YWVVOUdheUpsVTdxVldnUjQ0TWt3RENONlhKaTNzQ0FvbDg5akU2d1dGaG9zNmc3Vkt4bnpaNndJVTRPWnVCeA?oc=5"
-          },
-          {
-            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaUY5Z2ZuVGptbFc4R21wcnJqcEw0UVR3R2JxV1VxeVdlTjZTck8xeElJcGR3c3lrZnB0bEI0ek1ReklpNzd3V3I1b0FwSG43S19OYkdpbU1MUktZTFRWZGJMMC1ZTTh1NXZPRUdFWkJFV1VhTVo0My16MXpnbjNaNWV6LU10MUxFTTl0SGZqbzBtdF93RDg4NA?oc=5"
-          },
-          {
-            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjJPdkl4YzlPNWpsNFNqejR2SnpjWV9BYzNkSElEVnRUd3Y5SjVudVhvNmU2a3YzcnZuMFZBUnpfZ3ZFWWZmMVBPR2Q2V0phdnVjRndrVE1lNFRZUklKeXZvdjIzM1pzSmhHaVdRRXRyYnFDNFprVlhkY0dKeDYxcHNkZFB3WTh4UkF0ZUk5Q2N4TlF6R3cwWXNB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T11:15:45.973335Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2986,6 +2938,71 @@
         "currentPrice": 1.29,
         "weekAgoPrice": 1.409999966621399,
         "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T07:16:07.051313Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.21,
+        "weekAgoPrice": 422.2900085449219,
+        "percentChange": 8.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
+          },
+          {
+            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+          },
+          {
+            "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here? - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDF2UzNjQ3hGMWZRNTVxYlc1eHdxNWlESklhWld5OGl3MUVlbEl0RDFmeDliY1FZRVpkZWZHTVY5Z2xPMVprLXJEcmwwUHE0enVRZjdjQklvbUFaczdlcm1EWC1haHh2bjZWRUpEN1lESGNLaE04RWZSSWhjeG5MN0dfbzJBQUE5d0g5TDFhMGpOMGZBZUM3SVhxX19aU3NFNTdqejFqUkUzUC1QQkZPRENHVUNUM0FpWU9EZXFEOWpfbVVxdXlXa2RZRXFObjRpQUE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.81,
+        "weekAgoPrice": 123.27999877929688,
+        "percentChange": 14.22,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.3,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -7.8,
         "flagged": true,
         "news": [
           {

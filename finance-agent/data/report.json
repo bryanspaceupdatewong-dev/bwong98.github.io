@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:16:00.171431Z",
+  "generatedAt": "2026-12-24T07:16:07.051313Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -30,34 +30,21 @@
       "weekAgoPrice": 123.27999877929688,
       "percentChange": 14.22,
       "flagged": true,
-      "news": [
-        {
-          "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75% - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYURNSmdBT2NJU2UzUW9pdEFfc2tTWkpLanJYQlZ1WTdmdXNNejJfc1RjRWRjX0ktOFpiUjYxODdHbWg1S18ydmg4c0w0cFlRenlOQnZPbG9YeG56c0JlRldieWk0WVRZRGZCZURaVTRjdUVTczB0Y0sxbnE4cDNubkRoVEtzNk1tVEFuOWpGYVJjMDA?oc=5"
-        },
-        {
-          "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlUyMDBWUXgxUkpDZ2NKN2hKZ3FzWWlBbTZOdWw0V085OU54YWFhejkxSlVtamlCQ0VuNDJhT0F1cVpJZWttUDFvXzI4bm8yalFuekJpbEg2RC1UdUVVc0d0V3d3bjR2Vll1WXNnT2E5Y3pzZXItRTFiMFdzQTZXeA?oc=5"
-        },
-        {
-          "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.5,
+      "currentPrice": 4.51,
       "weekAgoPrice": 4.380000114440918,
-      "percentChange": 2.74,
+      "percentChange": 2.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.24,
+      "currentPrice": 7.26,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": 0.7,
+      "percentChange": 0.97,
       "flagged": false,
       "news": []
     },
@@ -76,9 +63,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.409999966621399,
-      "percentChange": -8.51,
+      "percentChange": -7.8,
       "flagged": true,
       "news": [
         {
@@ -101,9 +88,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 4.85,
+      "percentChange": 3.88,
       "flagged": false,
       "news": []
     },
@@ -117,9 +104,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.25,
+      "currentPrice": 1.26,
       "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 3.31,
+      "percentChange": 4.13,
       "flagged": false,
       "news": []
     },
