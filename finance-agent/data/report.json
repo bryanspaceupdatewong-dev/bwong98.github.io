@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:15:47.523797Z",
+  "generatedAt": "2026-12-24T04:15:46.956441Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,8 +11,8 @@
       "flagged": true,
       "news": [
         {
-          "title": "How Much Stock Did Nvidia, Apple and Microsoft Buy Back in 2026? - Coinpaper",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDNtb3otNFR5cTF6MTVsOUJpMnRvMkE4MXF5aGx0dUNWUWZtOVItNUV4eWViUE5FUkYycHdCajFKbndkRUMtOUhLVnB6MGR1U2NxWFJlQkJhUmZiX0IzY3dqUzJJYWo1WUVIWFZpM0tINkswZWp4WnRiMlphZjBxUWF2alE5WnJ1Ujg2TFljME1pekk0?oc=5"
+          "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQblZTV25BTGk0bm44aW85ajA5a3h4dnM1eFhIQ20ycTA4S2lLa1NhcFNHU1ZuM1czM0EtR20wcXBDT0o2dFE2UFVWZFNvZjF5Y0t3Y3QxLW9zRVdFTXluTVpISU4zYndpd29qNUltM0VXejVDVVFnQ3FKaVZBS3VYaUw4SFJCdWFkN1ZtTXZSRkgyV2N5NkFxTk5WOE9IUlNtYUhhVG9jdkFDdVVuTmh6cXdHNE5KV3dQaUFReFBRbmdibGdENUd4LVlBbUFrV21CUXZ4MU82enlXdkpPSXN5VVFTMWFXVmIwdVJZZFJ3?oc=5"
         },
         {
           "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
@@ -32,16 +32,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Here's Where Nvidia Will Be by 2030 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUF3WHVsUi1pMUhwb0ZybEFIMUhvb0FMTXhpNUtRZFFlMHJ4VFJaTG04V21mSlpSNzlva0hETjhJVy1udVlOcU5wbEJWODMycEFJU09kbUFKR1Z4MFZlbE1NNlVXVGpMa1d0SGYzbkQwN0J3cDlMM3Z3Zy1nZ0hZdFFRSElUSG16STM3WTBHRktfUQ?oc=5"
+        },
+        {
           "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
         },
         {
           "title": "Jim Cramer Questions What's Driving NVDA's 4% Rise - NVIDIA (NASDAQ:NVDA) - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUNCWXZ2S0lQNVBuRWJYdFRSZkc3WUtoMzVBUmVscnlPbDlGVU1QMGJIWlRlVVhqRHR1TUthZUlIUVhJdDFpSXNWMlhvQm1wNm1oU1ZzZ3dKaTNwYy1wdlNTR1p0ek9DZzlVX3E5VGl2SWYyTXhoQl9ib3IwSDJMeXlEUmxnamZCcVJIWmoyNmhJN2pHUjd6NGp2Y0c1cWhDU3luaU1fRFN4S2pzNjd3dmxXVTBXS25xN2d6SGZFQ0x3bERKMTVJUXV3?oc=5"
-        },
-        {
-          "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler\u2019s Craig Johnson \u2014 What NVDA, CSCO Reveal On Next Market Rotation - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzh4YVNqOFp1Nmhmc1haempJZ2ZsLUNWbHZhSmRwanBFaUk2ZXlidm1VZVYwbk1USXNtUERIbUwzQmJXM3BKNlQ3UHBESXFRbjFyNUZDRlVMYW9QcTYxV1QwWTM2NzFWOHZXT0lWeF9QYVhVNFNLeUdMT1o0TWZyMTFySWx0U2VIcldZ?oc=5"
         }
       ]
     },
@@ -55,17 +55,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.2,
+      "currentPrice": 7.24,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": 0.14,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -6.96,
+      "percentChange": -7.83,
       "flagged": true,
       "news": [
         {
@@ -76,9 +76,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
+      "currentPrice": 1.28,
       "weekAgoPrice": 1.409999966621399,
-      "percentChange": -8.51,
+      "percentChange": -9.22,
       "flagged": true,
       "news": [
         {
@@ -93,9 +93,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.4,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -1.41,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
@@ -117,9 +117,9 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.25,
+      "currentPrice": 1.24,
       "weekAgoPrice": 1.2100000381469727,
-      "percentChange": 3.31,
+      "percentChange": 2.48,
       "flagged": false,
       "news": []
     },
