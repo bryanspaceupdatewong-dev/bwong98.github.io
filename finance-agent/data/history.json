@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T12:15:53.897663Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPR0VBbHFzNU5nUUdfaFd2a3VsN0diS1h1M0JtRFE4bGR5eVlzVmxZOVJRV1Z0QUdUS2hsN0FaMzdxRmN5YWM4VkZNV2tYeFU2OVBMTkE4ZHhJZEhESUtLcm83cWdTUGJoSjcwWGw4TS1EUW9OZUY0cDBjc2hvVy1IS1RCVl9RVW92NFN4Vkp6bWVmNE42NGZLWTcwei1TanJCR1pweGhJUXUxNEJzYWN6TDJqWXZmeGp2Mkl3Tmw0Q0Vnelc1dGdnaXJvN21NcFI0Z21rWGdzZ1JlSzVhMDJnVU9HNHR2bjI4TTVFdlBkVkVGSGpiMUQ5RUJkZFdkTVBpdFp6VC1vZHBNd3lQQWRmX1o1Q3ZsUQ?oc=5"
-          },
-          {
-            "title": "Microsoft: Buy, sell, or hold post Q3 earnings? - StockStory",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnpWZG1td1ZZNnlEekpRSEJHX29WaE5sRVhHSlBrdlh3SDEwZEtzZ0ZRSkNINVQ5bEo1QmdCUnpjdFpuREFKcE1xOWpIM3I5WF9QOXhuT0RNQnM2LUpTTndyU3BFOGVOMG43ZWliZXViNVYyeURObVFKMlBCRGQ4Mlc3cEZyd0Z6ME1Dc1p4NWFXaExWcW5WbUc1eFVRYW96RXVfa1phQ0E?oc=5"
-          },
-          {
-            "title": "Objective long/short (MSFT) Report (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFlsQ01JVUZQRjJRQ08yNFhQVFUzaUFKZ2lGczlyS1lQbS01MC0xcGk4dE1LaFZOUUJYRDZKQ1FXYkZNXzhIakx2dG42ZmxFRHU4czkzOEdhRmdRNV81dXUwTnZQSjlKUjBaZG5QSGNRS1FtYWVQVVhzVmZVX2tseA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": [
-          {
-            "title": "2 Threats Facing Nvidia Stock Beyond Chip Controls - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5"
-          },
-          {
-            "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5"
-          },
-          {
-            "title": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T13:15:50.127438Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3052,6 +3004,84 @@
         "percentChange": 5.83,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T09:15:56.645850Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.21,
+        "weekAgoPrice": 422.2900085449219,
+        "percentChange": 8.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft CEO Satya Nadella Just Issued a Bleak Warning on the State of Cybersecurity in the World of Artificial Intelligence. He's Now Calling on the Frontier Models to Do More. - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQYkp4S0hpMHg5cjVNaDhBYzlVZUlNVlllUVdtRnVrclFKVktpNk9EUl96Yi1ZeFpHR3UyRFMzcWstMDJVdzRkOFZXcHZ4WUVwNHRpaENYMk1uZEZRR2I2SXFoLVUwejNNdk5ZbWJPb3Y2RDJkd2gydndRcUVXZVlLV0FPRHNBWDJEdnNJTFZocXVpbE5tRUt1YlpsWW9PSjY2ci1vWHFvYnlrWlVRTU1ISFBjZWVUWnI0UXJwUjBSRHZadHBTVWo2d000S2hUT3RjUnpTa2ZTWGNLNjZucnpiUkxJOFpDOERtcmRNWWJIOUptUkNkbXd3QU9KRnVWeUVEMnlEelJxTkpUU3BBQzlsdVgtQ2tZYW1OVU03eFRtdnc3N1lnLVJLSjExU2pHUm5UYmtnTm5uYmVYZXo2VnQxa2JBRnVxMGpBZ3huYmhIWEdxNnhCWXA4NTZZb2dBa09DR2t2Z3FWOXBLQmY2X0pNb2d6YTV3eGpGNS0w?oc=5"
+          },
+          {
+            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
+          },
+          {
+            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.81,
+        "weekAgoPrice": 123.27999877929688,
+        "percentChange": 14.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "NVDA: Nvidia H-1B Base Salaries Top $400K Amid Stock Slump - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFBITl9PYVVQX0l0QVhhNklYOEFOOG9vNUZhRTVFMWM5MG1DT3hGby0teUlTWUVvQUx3dno3QUY5TENmeTJHdXBHYUVyRWw2ZUFBTHYyNzlMMlllYzd6ZEVIclpfM1RpZ3lzWThIYi1qQ3BGTFV2RTBBZEllXzRCRllOaEJWeXF6Wkx6SHpkbW9GTTJDQlZPbkFB?oc=5"
+          },
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHRLZ0RBMVNUcEx6cmpkc0U0S0xXb2pWZk85N0JwdF9RUTBvQW1WWnBWRFBpM21MQk1uYjBRLU5mUVQwRGFFSkdub0xDSFBOWHI1RGJWLUh1MklLZmQxcDlfYVRWbkpQS0p5OTFDN0FXMnVDUzlzcm43a1JOcmQyV1dQTEM2b2F0Wm1FZlJOMGJ1bmpqajROWWk5QmY1R2xGbFByVGJXZXJPLXBUN3ZyTFI2dlp4Y0JJRFRJZ1ZpZkpZREt5R0R4M1h3?oc=5"
+          },
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
       }
     ]
   }

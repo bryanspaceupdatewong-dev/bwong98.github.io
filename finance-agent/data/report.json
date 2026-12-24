@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:15:42.392635Z",
+  "generatedAt": "2026-12-24T09:15:56.645850Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft CEO Satya Nadella Just Issued a Bleak Warning on the State of Cybersecurity in the World of Artificial Intelligence. He's Now Calling on the Frontier Models to Do More. - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQYkp4S0hpMHg5cjVNaDhBYzlVZUlNVlllUVdtRnVrclFKVktpNk9EUl96Yi1ZeFpHR3UyRFMzcWstMDJVdzRkOFZXcHZ4WUVwNHRpaENYMk1uZEZRR2I2SXFoLVUwejNNdk5ZbWJPb3Y2RDJkd2gydndRcUVXZVlLV0FPRHNBWDJEdnNJTFZocXVpbE5tRUt1YlpsWW9PSjY2ci1vWHFvYnlrWlVRTU1ISFBjZWVUWnI0UXJwUjBSRHZadHBTVWo2d000S2hUT3RjUnpTa2ZTWGNLNjZucnpiUkxJOFpDOERtcmRNWWJIOUptUkNkbXd3QU9KRnVWeUVEMnlEelJxTkpUU3BBQzlsdVgtQ2tZYW1OVU03eFRtdnc3N1lnLVJLSjExU2pHUm5UYmtnTm5uYmVYZXo2VnQxa2JBRnVxMGpBZ3huYmhIWEdxNnhCWXA4NTZZb2dBa09DR2t2Z3FWOXBLQmY2X0pNb2d6YTV3eGpGNS0w?oc=5"
+        },
+        {
           "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
         },
         {
           "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
-        },
-        {
-          "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here? - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDF2UzNjQ3hGMWZRNTVxYlc1eHdxNWlESklhWld5OGl3MUVlbEl0RDFmeDliY1FZRVpkZWZHTVY5Z2xPMVprLXJEcmwwUHE0enVRZjdjQklvbUFaczdlcm1EWC1haHh2bjZWRUpEN1lESGNLaE04RWZSSWhjeG5MN0dfbzJBQUE5d0g5TDFhMGpOMGZBZUM3SVhxX19aU3NFNTdqejFqUkUzUC1QQkZPRENHVUNUM0FpWU9EZXFEOWpfbVVxdXlXa2RZRXFObjRpQUE?oc=5"
         }
       ]
     },
@@ -32,32 +32,32 @@
       "flagged": true,
       "news": [
         {
+          "title": "NVDA: Nvidia H-1B Base Salaries Top $400K Amid Stock Slump - GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRFBITl9PYVVQX0l0QVhhNklYOEFOOG9vNUZhRTVFMWM5MG1DT3hGby0teUlTWUVvQUx3dno3QUY5TENmeTJHdXBHYUVyRWw2ZUFBTHYyNzlMMlllYzd6ZEVIclpfM1RpZ3lzWThIYi1qQ3BGTFV2RTBBZEllXzRCRllOaEJWeXF6Wkx6SHpkbW9GTTJDQlZPbkFB?oc=5"
+        },
+        {
           "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Globe and Mail",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHRLZ0RBMVNUcEx6cmpkc0U0S0xXb2pWZk85N0JwdF9RUTBvQW1WWnBWRFBpM21MQk1uYjBRLU5mUVQwRGFFSkdub0xDSFBOWHI1RGJWLUh1MklLZmQxcDlfYVRWbkpQS0p5OTFDN0FXMnVDUzlzcm43a1JOcmQyV1dQTEM2b2F0Wm1FZlJOMGJ1bmpqajROWWk5QmY1R2xGbFByVGJXZXJPLXBUN3ZyTFI2dlp4Y0JJRFRJZ1ZpZkpZREt5R0R4M1h3?oc=5"
         },
         {
           "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5"
-        },
-        {
-          "title": "Nvidia beats investor challenge over Trump chip licensing deals (NVDA) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW9KYXZoNFNFNTUtX2s5R1l4WF9Gd1dwdkFleU96THlrWkJheWd1NWZQeVhXa2hyemlxN0xjV3BWMWlBS3FnWnp5OHgyN0pCMmE5dVRISDdhRzZWNjVQdmM5anVWLWRaUUhGbnFHLWJ0MHg0TG04UjNIaHVFdFhNSDVjMV9aX3NrcnhHMXg2U3VmZEo2NlhxTnpPTUYwTzBlSzhZ?oc=5"
         }
       ]
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.51,
+      "currentPrice": 4.52,
       "weekAgoPrice": 4.380000114440918,
-      "percentChange": 2.97,
+      "percentChange": 3.2,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.25,
+      "currentPrice": 7.27,
       "weekAgoPrice": 7.190000057220459,
-      "percentChange": 0.83,
+      "percentChange": 1.11,
       "flagged": false,
       "news": []
     },
@@ -93,18 +93,18 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.41,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -0.7,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 5.83,
-      "flagged": true,
+      "percentChange": 4.85,
+      "flagged": false,
       "news": []
     },
     {
@@ -125,12 +125,12 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.715,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.699999988079071,
-      "percentChange": 2.14,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 5
+  "flaggedCount": 4
 }
