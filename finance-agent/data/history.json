@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T00:15:50.372769Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 422.2799987792969,
-        "percentChange": 8.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVVPRzJGLXY4N1JxaTNlWkNwX3dLZWtERXZrTWVqdWlJSGoxRkRDYTZJb3NjcllidVhqQkZZdHFmNmlaR3lTYnRfbnY5VE5zMWFtNDZmUS1XcjBHeXl3Q2lYaFdrc2dKdDdYd1hocV9ldjNqa3RtVmpMRHpobm1vY1pDanZjRzItSFBfOXBpU1RqMlZmUEczNkRHamdEWU1hRWpWNFFsUGREcmNndHQ1V2VRQzZIR3dTTkYtdC1FZ3U4S1VZQlF3Y3JVenlycHNmUUpJRTVNQlpxMjdtb1hhc1FoYU80NG4x?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
-          },
-          {
-            "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 119.22000122070312,
-        "percentChange": 13.18,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40% - CryptoRank",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVU1rWkp0SHZmTTJSR2tpbFJrT0ozZWNKdW11QTVFUU80dVZhNk9YX1NsbmMxdFMwV09kYjNvaUp3QUNHdkpva2p6SUE3ZHRuay1sUGd1SE9RbFYyNnRmRE40MHVvUk9KUEN2bE01MUZRYTVSblFBcXdVckQ5R29oTGRScjUzd2lQcG9yM0hLQU9ndUpMMXM4cmJla2hqQ0xOOGM0?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHp4ZXg1M0sxZjhxVFdNZzNsTHBuUTlSZGhWQjVhdW1RdENmSE9nZ2Q4UnkyMGduc3NpYXVEeVY0SVhxMVRDUDNvLUl1QXJoem9TZ0VSRGVTenkxQnd0MFJmaFFVV1RFWjB4dy1rOEM4SHZNTktnUnZYdFFsZ2VPLVZOcl9Galh3Qk82M0hrS2ZkMVFUbmhzdEo3N1llQlB3V0hucWcyQS1pZlZqOHlENjRDQ2llVjNpNEhj?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjY4aC1KdzlDXzQ1S2h5WHBTTG83aUlnajFrTmpEUWlqTlk1SXY5UVU3Tl9CTGh2ZV9yMUQxOU15T0J5R2U2cUsyRjBVQ1JOSGxwaFp2MEtqZnB2WjZwOFZIelYwOUFTU3J3a0ViUE1sQ2ZBcDVlQXZrc0Q3c21LYk1tVExpSjc3UUVRYWMzdGp0ZlBMVUlDcnpwLWJ4cTBraGpzb0lGdWYxcDk3WWRZSjl6ek9UVHFBbHFDMzhVQWFLMjJJRkFRbk9LOGpGUUhPSWFFQjBMeG41Smg0U2J3cVpB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T01:15:46.359617Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3212,6 +3164,54 @@
         "currentPrice": 1.29,
         "weekAgoPrice": 1.3600000143051147,
         "percentChange": -5.15,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T22:16:12.645490Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Major Resistance - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXh3WjVOS1NXMVB3LWR2VE52NDlqRjd6eGttY09YOERGcTZGYUcwRlJEZTVlLTYza2dFNVFZRHJzb1E1cHhOclNBSThrYklndW0xSzBWdDhtLTVESmVwUWxremtwdmI4b1NUQXJHWlFsc2pUZ3FBNzhTbXhmcTZ4VUFSZVF2Y0RVOWpJTnUtMFJjdjRQaDF0MmF1WnA4V29jeGZySUlWd0xweE9XYUxSLVVoQ21ZLXpyRE9mdUJXVTZmMTAzYXc?oc=5"
+          },
+          {
+            "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenp1SEdENUpreXVLSGJSbDViYVBVbDhzY241TW1GVXFLX2tWbEFWbERNTWdJMFhrcTRORGdDR3F3X041d1Fwalhuc2Q3cmJqU2k0Q0p4V2M3ek1oZnpkNkhDUzBBWllsNHV6RDZVaHQ2cml4TzEzQVJaZGtPYzhYRlk3dmwwa1AxZFVpNmxSbEprTTBiN0h1MUdDeF9HXzlQZDU1bHJB?oc=5"
+          },
+          {
+            "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - 24/7 Wall St.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
         "flagged": true,
         "news": [
           {

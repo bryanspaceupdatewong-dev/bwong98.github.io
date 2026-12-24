@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:16:05.520099Z",
+  "generatedAt": "2026-12-24T22:16:12.645490Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,7 +9,20 @@
       "weekAgoPrice": 439.20001220703125,
       "percentChange": 6.25,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Major Resistance - FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXh3WjVOS1NXMVB3LWR2VE52NDlqRjd6eGttY09YOERGcTZGYUcwRlJEZTVlLTYza2dFNVFZRHJzb1E1cHhOclNBSThrYklndW0xSzBWdDhtLTVESmVwUWxremtwdmI4b1NUQXJHWlFsc2pUZ3FBNzhTbXhmcTZ4VUFSZVF2Y0RVOWpJTnUtMFJjdjRQaDF0MmF1WnA4V29jeGZySUlWd0xweE9XYUxSLVVoQ21ZLXpyRE9mdUJXVTZmMTAzYXc?oc=5"
+        },
+        {
+          "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenp1SEdENUpreXVLSGJSbDViYVBVbDhzY241TW1GVXFLX2tWbEFWbERNTWdJMFhrcTRORGdDR3F3X041d1Fwalhuc2Q3cmJqU2k0Q0p4V2M3ek1oZnpkNkhDUzBBWllsNHV6RDZVaHQ2cml4TzEzQVJaZGtPYzhYRlk3dmwwa1AxZFVpNmxSbEprTTBiN0h1MUdDeF9HXzlQZDU1bHJB?oc=5"
+        },
+        {
+          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5"
+        }
+      ]
     },
     {
       "ticker": "NVDA",
@@ -22,32 +35,32 @@
     {
       "ticker": "1295.KL",
       "currentPrice": 4.52,
-      "weekAgoPrice": 4.360000133514404,
-      "percentChange": 3.67,
+      "weekAgoPrice": 4.380000114440918,
+      "percentChange": 3.2,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.27,
-      "weekAgoPrice": 7.150000095367432,
-      "percentChange": 1.68,
+      "weekAgoPrice": 7.190000057220459,
+      "percentChange": 1.11,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.07,
-      "weekAgoPrice": 1.1200000047683716,
-      "percentChange": -4.46,
-      "flagged": false,
+      "weekAgoPrice": 1.149999976158142,
+      "percentChange": -6.96,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.29,
-      "weekAgoPrice": 1.3600000143051147,
-      "percentChange": -5.15,
+      "weekAgoPrice": 1.409999966621399,
+      "percentChange": -8.51,
       "flagged": true,
       "news": [
         {
@@ -75,8 +88,8 @@
     {
       "ticker": "0397.KL",
       "currentPrice": 0.21,
-      "weekAgoPrice": 0.20999999344348907,
-      "percentChange": 0.0,
+      "weekAgoPrice": 0.2150000035762787,
+      "percentChange": -2.33,
       "flagged": false,
       "news": []
     },
@@ -91,11 +104,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.7,
-      "weekAgoPrice": 0.7300000190734863,
-      "percentChange": -4.11,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 3
 }
