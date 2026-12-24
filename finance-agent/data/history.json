@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T11:15:45.973335Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft: Buy, sell, or hold post Q3 earnings? - StockStory",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnpWZG1td1ZZNnlEekpRSEJHX29WaE5sRVhHSlBrdlh3SDEwZEtzZ0ZRSkNINVQ5bEo1QmdCUnpjdFpuREFKcE1xOWpIM3I5WF9QOXhuT0RNQnM2LUpTTndyU3BFOGVOMG43ZWliZXViNVYyeURObVFKMlBCRGQ4Mlc3cEZyd0Z6ME1Dc1p4NWFXaExWcW5WbUc1eFVRYW96RXVfa1phQ0E?oc=5"
-          },
-          {
-            "title": "Objective long/short (MSFT) Report (MSFT:CA) - Stock Traders Daily",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFlsQ01JVUZQRjJRQ08yNFhQVFUzaUFKZ2lGczlyS1lQbS01MC0xcGk4dE1LaFZOUUJYRDZKQ1FXYkZNXzhIakx2dG42ZmxFRHU4czkzOEdhRmdRNV81dXUwTnZQSjlKUjBaZG5QSGNRS1FtYWVQVVhzVmZVX2tseA?oc=5"
-          },
-          {
-            "title": "After the storm, Dan Ives' five tech bets for 2027 - marketscreener.com",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYXE1LUhXbFpIQUdFVURzYXE5YUdfMjZ2a2M0cFpEajJ4SDBmbExtUGMwcUNsOGpLOVZwTTNoSm5Tc0d5STI1RDJJUlFLUDhiTDhGMkVLUVEyR3JmcnExb0dab0VlRFE1NWZ5dGpwaVl4R3hnbjN6MUk5enYtaklITGM1Y3JHM1dlLTNOOVA5Rm9pSzlRUEphNDdETXRMLTNocUtv?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus - Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbE9TOEJNZG0zN05PaE5XczNOaFJHVUxiUWRUVmRYTUtmNDdNQVhiQmxUUXROLUdOWUp2NVZsby1RTDZYbEdxVXl0VkpfenJseHlYMzlYLThQekFHb215bDlhMkxqakNDaDE5V092WEp5WEFEamNFTVFmRTM5R21vVXhfYkJldFExZzZYSF9mazZKTHA2Nnlub2dJWkdsVzVVRWlzZTNpR3owRWJHTXlHSFU1UmVBY2tuaERQWjJDR0QycFYtZkljMi1hMTdWdw?oc=5"
-          },
-          {
-            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR3BUUndqWXR6ZzVldUF5TXpXS0drMjNlN1p3aDVLRGZuTnhXSVhheXJvbnRBekRpdmVYVjUxWkR3YmtYSEZQaHNYOFV2cThkZVBZZEZKb09KaFh3YW5RbTFoMk9VSVlmUTBXeGltem4zcUl0WkMtZkFJdGxMeUFscDhudVE2dW1vTi1KekozRE5Eb2lfYzA0U3Q4MFRISlBSRmxReU9uQ1Fka3NSU1Z4QUJlRzc3SmtyZ1N5MUtGekVGOWxHNG4zU3d3RnVPSEdoaUE?oc=5"
-          },
-          {
-            "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjJPdkl4YzlPNWpsNFNqejR2SnpjWV9BYzNkSElEVnRUd3Y5SjVudVhvNmU2a3YzcnZuMFZBUnpfZ3ZFWWZmMVBPR2Q2V0phdnVjRndrVE1lNFRZUklKeXZvdjIzM1pzSmhHaVdRRXRyYnFDNFprVlhkY0dKeDYxcHNkZFB3WTh4UkF0ZUk5Q2N4TlF6R3cwWXNB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T12:15:53.897663Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3014,6 +2966,92 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T08:15:42.392635Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.21,
+        "weekAgoPrice": 422.2900085449219,
+        "percentChange": 8.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
+          },
+          {
+            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+          },
+          {
+            "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here? - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDF2UzNjQ3hGMWZRNTVxYlc1eHdxNWlESklhWld5OGl3MUVlbEl0RDFmeDliY1FZRVpkZWZHTVY5Z2xPMVprLXJEcmwwUHE0enVRZjdjQklvbUFaczdlcm1EWC1haHh2bjZWRUpEN1lESGNLaE04RWZSSWhjeG5MN0dfbzJBQUE5d0g5TDFhMGpOMGZBZUM3SVhxX19aU3NFNTdqejFqUkUzUC1QQkZPRENHVUNUM0FpWU9EZXFEOWpfbVVxdXlXa2RZRXFObjRpQUE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.81,
+        "weekAgoPrice": 123.27999877929688,
+        "percentChange": 14.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHRLZ0RBMVNUcEx6cmpkc0U0S0xXb2pWZk85N0JwdF9RUTBvQW1WWnBWRFBpM21MQk1uYjBRLU5mUVQwRGFFSkdub0xDSFBOWHI1RGJWLUh1MklLZmQxcDlfYVRWbkpQS0p5OTFDN0FXMnVDUzlzcm43a1JOcmQyV1dQTEM2b2F0Wm1FZlJOMGJ1bmpqajROWWk5QmY1R2xGbFByVGJXZXJPLXBUN3ZyTFI2dlp4Y0JJRFRJZ1ZpZkpZREt5R0R4M1h3?oc=5"
+          },
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5"
+          },
+          {
+            "title": "Nvidia beats investor challenge over Trump chip licensing deals (NVDA) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW9KYXZoNFNFNTUtX2s5R1l4WF9Gd1dwdkFleU96THlrWkJheWd1NWZQeVhXa2hyemlxN0xjV3BWMWlBS3FnWnp5OHgyN0pCMmE5dVRISDdhRzZWNjVQdmM5anVWLWRaUUhGbnFHLWJ0MHg0TG04UjNIaHVFdFhNSDVjMV9aX3NrcnhHMXg2U3VmZEo2NlhxTnpPTUYwTzBlSzhZ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.0299999713897705,
+        "percentChange": 5.83,
+        "flagged": true,
+        "news": []
       }
     ]
   }
