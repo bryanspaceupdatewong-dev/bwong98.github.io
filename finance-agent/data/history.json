@@ -1,27 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-22T10:16:03.633266Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.76,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.14,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 141.44,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 14.42,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-22T11:04:41.366337Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2868,6 +2846,84 @@
   },
   {
     "generatedAt": "2026-12-24T05:15:53.930513Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 460.21,
+        "weekAgoPrice": 422.2900085449219,
+        "percentChange": 8.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
+          },
+          {
+            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
+          },
+          {
+            "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here? - Barchart.com",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDF2UzNjQ3hGMWZRNTVxYlc1eHdxNWlESklhWld5OGl3MUVlbEl0RDFmeDliY1FZRVpkZWZHTVY5Z2xPMVprLXJEcmwwUHE0enVRZjdjQklvbUFaczdlcm1EWC1haHh2bjZWRUpEN1lESGNLaE04RWZSSWhjeG5MN0dfbzJBQUE5d0g5TDFhMGpOMGZBZUM3SVhxX19aU3NFNTdqejFqUkUzUC1QQkZPRENHVUNUM0FpWU9EZXFEOWpfbVVxdXlXa2RZRXFObjRpQUE?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 140.81,
+        "weekAgoPrice": 123.27999877929688,
+        "percentChange": 14.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75% - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYURNSmdBT2NJU2UzUW9pdEFfc2tTWkpLanJYQlZ1WTdmdXNNejJfc1RjRWRjX0ktOFpiUjYxODdHbWg1S18ydmg4c0w0cFlRenlOQnZPbG9YeG56c0JlRldieWk0WVRZRGZCZURaVTRjdUVTczB0Y0sxbnE4cDNubkRoVEtzNk1tVEFuOWpGYVJjMDA?oc=5"
+          },
+          {
+            "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlUyMDBWUXgxUkpDZ2NKN2hKZ3FzWWlBbTZOdWw0V085OU54YWFhejkxSlVtamlCQ0VuNDJhT0F1cVpJZWttUDFvXzI4bm8yalFuekJpbEg2RC1UdUVVc0d0V3d3bjR2Vll1WXNnT2E5Y3pzZXItRTFiMFdzQTZXeA?oc=5"
+          },
+          {
+            "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-24T06:16:00.171431Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
