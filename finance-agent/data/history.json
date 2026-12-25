@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T13:15:47.176581Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTnRqYnpPcElCb3Utc2tjbnBSTDJzZklaNWg1eEF1WFVJMjNPdUpRdE5kN29LcmZ1SVNHbUFLSmE2TnNzb2pqOXB5VTRKLWpuamkxUTZDQTkzcjlud3pmaXhyV1NONkR4dU9GM0xweWlfejNkdE82RHZ0WVM0eWJfNHdaVnBBSUtzb2hHT25HaFJ4OGkzVS1LeEgwczJwQlRnUTI1bHlFa2xHd0F0dGkwNHVmNGgwYm1LOVl5SThkQ0x3N0NEREFxVm9pMWRXMVZBOHltRFptdWZ2YTFVaENLSVFoSlhyRVFHTHRF?oc=5"
-          },
-          {
-            "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUEY5ZUhjaU9NUEl2SlZkMEVGUUppa09FXzYzXzVtSGdkZkVpaVBjdC00eVB5b1VWOVlrYmlqaHUzN2pIeHJZYmVhVXZFa25sZjBuTVlQSVVRMG9ub0doajVTeTZsaFQxMXp5UlEwWTFKOXdPQVh2NmpvVWQyYjhOY0pZWG9GbjZ2ZmhOTE9RX3NaZXBhc3o2THlkYlZkcTg3Z3hPYWxDUWVvUWpPV1J3LS1NaFlydEYyQzJkdE54WFZtWlZrTzNJYV9zSnNFVlp3NlAtNw?oc=5"
-          },
-          {
-            "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2xySTBqZlhVNUlSQmpKZEM5cWxFVnMxUGg0R2p3a0hEZGh0SlljSlZUM0VaYWNXOXdJb1hqUDE0VmFvamlTN3o3Vkx5ajFnNG1TWHVlZTVGMlVISVVFTWp6Rm9iY2xQODVYYkZidmwwMWw5OFg2VjJWN0N1Tkx6bE1weDRrOFJpVF9hSi1n?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Stocktwits",
-            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTG9weHBzcFlXc0Z0Q01TN1l0VHVzSDNmOGFncUh4SEotREhEWk54dzRUYXc1Rk5MQzBGekhsd0JWU2h2Y19sVE5pXzh3WXpybURZaGVEWEhvWFZjTXFHdHQtckN1VE5EN3dzVGx5M1FkYmhDdGxUYjRBZFRRbjhiYzFrZ2d0VzFfSWZ3bV9adU9yZGh6ejFTY3BIamp5WUVDVTdEVmN6R3AzcHBNaUptZXFZRF8wb29WcXVjT0ZNZ0FSS1F5SnF5OXBpTXJnX2tzQ0Z4OGxmUzBPN0RQYUptZFg5X0RoZw?oc=5"
-          },
-          {
-            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5"
-          },
-          {
-            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGhqNm52WGJYN19keThUVHpsLU1QdW5JdWRLdmZrS2JLNkNHRWxyZ09sMW52aTZ6VVJUSUp3S0xKbzFXWGROWDNMcHBncXNOWnoyb2FiWGJGZGl3UnRhU05EWkppTzgtRkhKcXRraFRfNmpxYTFjd0FyQ2czaGx6MFRjY0c2d0s3V0R6cndfYXlBRFNxQlZOWURCcy1nNW9SMUZqd2R3RG5CTjJxY1h1OGJzZFFQMm9SbE10RG9zTnJSS0s4ZkplZHN3X1VDekZGN01iSFBrYjFFRklFT3RDRg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T14:15:49.151164Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3120,6 +3042,36 @@
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T12:15:57.794250Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "4715.KL",

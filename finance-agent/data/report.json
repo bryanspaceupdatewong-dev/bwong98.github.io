@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:15:41.200775Z",
+  "generatedAt": "2026-12-25T12:15:57.794250Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -9,20 +9,7 @@
       "weekAgoPrice": 439.20001220703125,
       "percentChange": 6.25,
       "flagged": true,
-      "news": [
-        {
-          "title": "Bull of the Day: Marvell Technology (MRVL) - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEFHME9RTEFJTWV1bVdPbHNDSmNZdFVGMDhlTTNDdzRsRzB0clBhLXhpblNXMnBDNVFtcDFzcTdzc0ZGQkJvNDRhVkpRMGtXZFJWNkl0RWYxQWpnV1VtTjNGc2NibGo5ZVd4Ul9VYm5EUmNzOWtqWHhTWnlBZnJaa3FYa2Nkck1XaXIzeTRMaWpLSmMyZFowTXZIREVqTWZQeFBNZ2dxRkdxQVBZdC1wTVpXeThfRzloMGtFQUxJaVI4UQ?oc=5"
-        },
-        {
-          "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVFUU0dGQnpxNWM2QlU5N3hMVUxlejU0U0Q1V3k1ZjRZdzhQUVZ6Z0VzT3pjVkUxT2tSRE9zcm1GcEQ5TGtuMFJzMUNmVVBwM2JfLUtMMjNDU3VtVlA0U1dvSmhlcXlaYktub01YWHBLRDBSdEZzVEdfLXBJMG9JZDg0YV83WkJNRnY4ZVBpRG1zaW1oYzMtN1BFbXZxYV85Znp0emJReXVLeVVlemc1bGxBa3VFUkZPVFVVZS1welcyWE9FOV9NRVdJZ1MzTmhXdlZ4dEpkUmFKNzVrZHc?oc=5"
-        },
-        {
-          "title": "7 Green Days In A Row: Microsoft Stock Is Up 11% - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "NVDA",
