@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T15:15:55.033194Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 455.955,
-        "weekAgoPrice": 422.2799987792969,
-        "percentChange": 7.97,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5"
-          },
-          {
-            "title": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV3EyYUxtUmZJMUM3SFY1REc3SDFOUm5jLVdWZ2I0SHBHSUtaU0FONURkZ2lDSDYxQ1FVXzhEX0t6aG9jNC02eDBGRUJPTzJpejNzUEFoMzFSdzNyNjhIQUhRaDNDWEdJVGNuZFAxY0J6Z1IxYzdpWWpPQUpmREJJMzFjUlg4MFNhWWkwYjQxS1ozTWFDRUdad0xZV2NjLVVSdHN5ZFpQX212Q2RjQ3hZd01Zd3JDYmpaT0E?oc=5"
-          },
-          {
-            "title": "What Split the AI Trade for Microsoft (NASDAQ:MSFT) While Chip Stocks Sold Off? - kalkine.ca",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTQ2cndKVmRHSGVVdTA1ZnhfRkFldXUwWlpyNzhmSnowMmRLSkZDLTViSk1uT1VNY0ZyXzdEblg2S3Vwb2pGZENSZ2FBYVlaQ1FnSXlSRU1lb25WUGVoTmoxT0xPY2ljUVJWTGdnVVUxZHhPSW9FRmh5d0xMMktBaVo0VFBSc3l5RmN1VGRHTW5sOU9pcEhpYXdfMWNOMWxLYWQwdGNrSWVoc0lJaTVqRjBWX2Y0MGtITTBFOG9BSVo?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 135.875,
-        "weekAgoPrice": 119.22000122070312,
-        "percentChange": 13.97,
-        "flagged": true,
-        "news": [
-          {
-            "title": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMlhud0NXQnpFS2R6Wllhbmt2YU44eERlRTlLQi1tZWtVaEJrZ2tnT2pYNnBXeFEwdGhBRHZzUzdGNTNQZUN2M1Zfd1BPSVNPczFndUtXXzNwaHdOek1KaUxMcnhENmtkc1lXMXktWWtSTWVSdHdCeHFtcG5KNU9HS2s3MzcwbC1oV21VZnVlc2tpLWFtLThjc0hHQVpEbXF6dDBjZDhMd181MmdwaHBhZ0MzR2JqdkExN0pmMkplcjFuZjlaMlJsbHA0MjRGdDFPSDVmNk9ET2N1aUtPcXhJeF9jdE9HeWxGRUtrTWZ3R3N4Mks2R2FpNkJuZzNQMDNJNVR1X0dFRmRNZW5XSFpwZXJoTEw3djU1Q1ZXLTJZWDlnYXp4WWxmMkxMTGxZaVN6TGtjNWRn?oc=5"
-          },
-          {
-            "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMnRVMkYyWks3YVdRS1U3NWY0T04xcC16MDgxelpkQmxjSUtXemQ5MUtXRUlrWXZfU08weTFiZWJ5OVBBakl6MXFmQm4weVJ5SENoZksxZmRESGJpblo1a21wQ2pZeHlyQnJjT3U0Z2RxT1lBMEpRNXgwNWZHQ0ItRU5VRGJEUlBfZ0lSN1g4eWFDVGQtT0c4aEwyem1PZi1vZXVPcnFOdUhKaDB2QUo0Zll6Qng2bVV2VnNPTF9hS3JmX1lsUjBGeXFZdlhuV1NkVVNlYVk4UXhuUQ?oc=5"
-          },
-          {
-            "title": "Forget Nvidia. These 3 Stocks Offer a Different Way to Cash In on the AI Boom in 2027. - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeENnbFo3SlhxYnRqRmZNZ0hqbXFnaEw1LW5VYy1XLTVCdlVsWFY0R0hqMWMzdGVhaERhXzhlOG5IWXNfSXE3dVBNZW96d254aUdKQTdxaUl2TWJTTGRXVGdxS3hONm1mSF8zVTJXMTh1czJQbG1rcUFLa3g2RUh6cGNPakgtMnFpNDFlWWNoU2w1aHp5NFQxTUVyZTVvOUQydkdLYldWczlwM3liZkQzYlVDb1ZlZ1VHMzRfekZnS0xsVWUyQVE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T16:15:57.279182Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3035,6 +2957,49 @@
           {
             "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
             "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUZ0bVVUcFg0MGZMVk1iZGhsZ1kyRUl2akNxTXY1SGJxcEJsRks2dWJMUWJRS0Etcy04UUhNNGZ1a2xtN05PUzVLYXNoMGU5ZVo2cXc3M3d5TFNPbnJyZTh5cjBxZGJ6SXNOZkFNTEI0SGpVRTBNVUM2RHNxM3I5Q1A4bVpvX3JGSEhFajlVOHBzeFpNWTMxVVVyRzBuNXBPRmw4ZjQtVE16QjJ2RnNpS1V1MkROVVN6Zll2eEJJMWhtalVxVHlfeVR0aVZmUGlmTmhiWXpLbmxvV3hnTHpCNg?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T14:15:48.190962Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "86 ETFs Add to Microsoft (MSFT) on Wednesday - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWNEbWs5eUs3NEV0bG5jR0puTkltd2JNZm1GZGVDWTV1U2NGajhidzNpUzBqQXF3aXZGVGdIN2RaZFNwMXN5WDZzYWI4YXY1MXZYV0NLZnJNcDM4SV9GYmNfMWg3alNtaGRHNVQtbnpGYTNfSm03S1RwV2FzQThuOVczenhzcjI1?oc=5"
+          },
+          {
+            "title": "Bull of the Day: Marvell Technology (MRVL) - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEFHME9RTEFJTWV1bVdPbHNDSmNZdFVGMDhlTTNDdzRsRzB0clBhLXhpblNXMnBDNVFtcDFzcTdzc0ZGQkJvNDRhVkpRMGtXZFJWNkl0RWYxQWpnV1VtTjNGc2NibGo5ZVd4Ul9VYm5EUmNzOWtqWHhTWnlBZnJaa3FYa2Nkck1XaXIzeTRMaWpLSmMyZFowTXZIREVqTWZQeFBNZ2dxRkdxQVBZdC1wTVpXeThfRzloMGtFQUxJaVI4UQ?oc=5"
+          },
+          {
+            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVFUU0dGQnpxNWM2QlU5N3hMVUxlejU0U0Q1V3k1ZjRZdzhQUVZ6Z0VzT3pjVkUxT2tSRE9zcm1GcEQ5TGtuMFJzMUNmVVBwM2JfLUtMMjNDU3VtVlA0U1dvSmhlcXlaYktub01YWHBLRDBSdEZzVEdfLXBJMG9JZDg0YV83WkJNRnY4ZVBpRG1zaW1oYzMtN1BFbXZxYV85Znp0emJReXVLeVVlemc1bGxBa3VFUkZPVFVVZS1welcyWE9FOV9NRVdJZ1MzTmhXdlZ4dEpkUmFKNzVrZHc?oc=5"
           }
         ]
       },
