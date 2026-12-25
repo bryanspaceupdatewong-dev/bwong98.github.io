@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T03:15:41.782400Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVVPRzJGLXY4N1JxaTNlWkNwX3dLZWtERXZrTWVqdWlJSGoxRkRDYTZJb3NjcllidVhqQkZZdHFmNmlaR3lTYnRfbnY5VE5zMWFtNDZmUS1XcjBHeXl3Q2lYaFdrc2dKdDdYd1hocV9ldjNqa3RtVmpMRHpobm1vY1pDanZjRzItSFBfOXBpU1RqMlZmUEczNkRHamdEWU1hRWpWNFFsUGREcmNndHQ1V2VRQzZIR3dTTkYtdC1FZ3U4S1VZQlF3Y3JVenlycHNmUUpJRTVNQlpxMjdtb1hhc1FoYU80NG4x?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
-          },
-          {
-            "title": "Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex (MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnJxdExxSGpOcDlEVUxsdmd1VE1FUnBvQjFJWW5GUmFjQ2xxbFd5eHN0NEU2bDEwZ3lIbUF1WVB0YzZyVkpYOTlPRGp6SjhTWW9YWFUxdWxRajk2TFJNYUNTWE1EV0hBcVJPYm9feEJBWmpKbmt2YWlELUtMTXlvcHY0OExZRzN0Q0dFa3U0TEZ1SlotdzduX2pQTTJYM3Jid2hRbkt3TGR4Rk9GXzdaM3FNLVlXN3VvMUs0dmF4OA?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Short NVDA ETFs Soar Amid Nvidia Sell-Off - Briefs Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDQ2LWNxbTVzeGNWZnFOM3RyVXNReXdMLWYxMi0zb1dfV0tQQ3FFVE01Z3NlcXNXU05NV1BYeVlNZnJteTR2T3hzZERUdHM5aHRRNkJlZVViSExpbVF6Q3JKT0Nrak5hYWFnRmpaTDZmM2xfTzNhWmFUQ1diX25mU2U3VTdsOFkzak10cXV2WnVXdw?oc=5"
-          },
-          {
-            "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
-          },
-          {
-            "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHp4ZXg1M0sxZjhxVFdNZzNsTHBuUTlSZGhWQjVhdW1RdENmSE9nZ2Q4UnkyMGduc3NpYXVEeVY0SVhxMVRDUDNvLUl1QXJoem9TZ0VSRGVTenkxQnd0MFJmaFFVV1RFWjB4dy1rOEM4SHZNTktnUnZYdFFsZ2VPLVZOcl9Galh3Qk82M0hrS2ZkMVFUbmhzdEo3N1llQlB3V0hucWcyQS1pZlZqOHlENjRDQ2llVjNpNEhj?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T04:15:40.526385Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3205,6 +3157,84 @@
           {
             "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
             "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenp1SEdENUpreXVLSGJSbDViYVBVbDhzY241TW1GVXFLX2tWbEFWbERNTWdJMFhrcTRORGdDR3F3X041d1Fwalhuc2Q3cmJqU2k0Q0p4V2M3ek1oZnpkNkhDUzBBWllsNHV6RDZVaHQ2cml4TzEzQVJaZGtPYzhYRlk3dmwwa1AxZFVpNmxSbEprTTBiN0h1MUdDeF9HXzlQZDU1bHJB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T01:15:47.835104Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 422.2900085449219,
+        "percentChange": 10.5,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5"
+          },
+          {
+            "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
+          },
+          {
+            "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenp1SEdENUpreXVLSGJSbDViYVBVbDhzY241TW1GVXFLX2tWbEFWbERNTWdJMFhrcTRORGdDR3F3X041d1Fwalhuc2Q3cmJqU2k0Q0p4V2M3ek1oZnpkNkhDUzBBWllsNHV6RDZVaHQ2cml4TzEzQVJaZGtPYzhYRlk3dmwwa1AxZFVpNmxSbEprTTBiN0h1MUdDeF9HXzlQZDU1bHJB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "NVDA",
+        "currentPrice": 141.83,
+        "weekAgoPrice": 123.27999877929688,
+        "percentChange": 15.05,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5"
+          },
+          {
+            "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOFlCTDZFWUo5LVByMy11VnBmZzU1elMyQWFSdkU4c2NVZzRwSmFobG9pNnkxS0pycTNzNWNVb0cycHZ1NlBmcVg1TXRySmJJUl91U1dOWnlBSFVTeEctYlVvNE5LZTVuWVUxbl9PUXNBWlFUVndoekZOMXI3VVpyLUlGWVpVR1J0T0xRQUQ4VHRBY2NXUk5YaDEzNkpxUlRjbDlfVzZITWdfZm5fVGQtN1hXOU4teHFQYkxKZllUelhSa25UNTZvN3laVmp3WGM5bGNGZGdCN1FCR3otYm5PNnItVUREem5HNHZsS3hpMkZGWUhYVHljaFFpMW8wMmRV?oc=5"
+          },
+          {
+            "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVhXS0E1WXBYbldrQVIzZEhidUZfVHpHTFM5cEkzQVJhemhIU1I0M3Nia192SFh5cThjNGZ4ZFRPS3RrU3NqMmZOS0VwTF9Rb1VNVVBsOHVJZllZREY3SUw3VDlLMS1oVWdVN194elA3S3dmMUpDZGlnLWxuUEZCZkRKbDFEVjN6c0ZCel90Y3lIamJfZk1CNF9tcnJxU2h5UlZ0V2ZhY3BtenNXWkgw?oc=5"
           }
         ]
       },

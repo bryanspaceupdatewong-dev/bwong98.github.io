@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-25T00:15:50.061749Z",
+  "generatedAt": "2026-12-25T01:15:47.835104Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 466.63,
-      "weekAgoPrice": 439.20001220703125,
-      "percentChange": 6.25,
+      "weekAgoPrice": 422.2900085449219,
+      "percentChange": 10.5,
       "flagged": true,
       "news": [
         {
-          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
+          "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance - FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5"
         },
         {
-          "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Major Resistance - FXLeaders",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXh3WjVOS1NXMVB3LWR2VE52NDlqRjd6eGttY09YOERGcTZGYUcwRlJEZTVlLTYza2dFNVFZRHJzb1E1cHhOclNBSThrYklndW0xSzBWdDhtLTVESmVwUWxremtwdmI4b1NUQXJHWlFsc2pUZ3FBNzhTbXhmcTZ4VUFSZVF2Y0RVOWpJTnUtMFJjdjRQaDF0MmF1WnA4V29jeGZySUlWd0xweE9XYUxSLVVoQ21ZLXpyRE9mdUJXVTZmMTAzYXc?oc=5"
+          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
         },
         {
           "title": "Italian Regulators Take Aim at Microsoft; Microsoft Stock (NASDAQ:MSFT) Gains - TipRanks",
@@ -27,10 +27,23 @@
     {
       "ticker": "NVDA",
       "currentPrice": 141.83,
-      "weekAgoPrice": 137.77000427246094,
-      "percentChange": 2.95,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 123.27999877929688,
+      "percentChange": 15.05,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5"
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOFlCTDZFWUo5LVByMy11VnBmZzU1elMyQWFSdkU4c2NVZzRwSmFobG9pNnkxS0pycTNzNWNVb0cycHZ1NlBmcVg1TXRySmJJUl91U1dOWnlBSFVTeEctYlVvNE5LZTVuWVUxbl9PUXNBWlFUVndoekZOMXI3VVpyLUlGWVpVR1J0T0xRQUQ4VHRBY2NXUk5YaDEzNkpxUlRjbDlfVzZITWdfZm5fVGQtN1hXOU4teHFQYkxKZllUelhSa25UNTZvN3laVmp3WGM5bGNGZGdCN1FCR3otYm5PNnItVUREem5HNHZsS3hpMkZGWUhYVHljaFFpMW8wMmRV?oc=5"
+        },
+        {
+          "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVhXS0E1WXBYbldrQVIzZEhidUZfVHpHTFM5cEkzQVJhemhIU1I0M3Nia192SFh5cThjNGZ4ZFRPS3RrU3NqMmZOS0VwTF9Rb1VNVVBsOHVJZllZREY3SUw3VDlLMS1oVWdVN194elA3S3dmMUpDZGlnLWxuUEZCZkRKbDFEVjN6c0ZCel90Y3lIamJfZk1CNF9tcnJxU2h5UlZ0V2ZhY3BtenNXWkgw?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1295.KL",
@@ -119,5 +132,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
