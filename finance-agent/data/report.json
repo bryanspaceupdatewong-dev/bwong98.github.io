@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:16:01.137325Z",
+  "generatedAt": "2026-12-25T08:15:43.554139Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "(MSFT) Dynamic Trading Report (MSFT:CA) - Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDM3Y09sSkpwNmI4TlNXZEFqTS1ZbV9Td0JPM08xM0tKemxtTXJVNmZ2TW9TODhLenlvekxVMVlCc3NIeEVhZFhfYldUMGo5anRlN2NHNDRSNF90OERQUDU1c2JzTnpsOHo1ejU1NGtsRVRDLUpSdlVpa21pMFM3TmZxZm11ekdTQXk0OU1B?oc=5"
+        },
+        {
           "title": "Trump Targets White-Collar Job Offshoring, Orders Review of Federal Contractors - Microsoft (NASDAQ:MSFT) - Benzinga",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHJxTUtHSTFHUnFPRk9hTFl5WjRxblR5VHlKZjdDVE42eno5MkU4S0pEbG5YTE9NS0tHQjZteHFSZE56ZTlic3B0X2pZUFpCZmczeFR2WEViWDRSRlZKRTlJaEh4TTlnOHMwckt6MDZLWmwxRGkxYTVQb1JHMm82M1hsUXNtNVR0SHVsQjZlVjFYY2VWczZwcHFTbWlwRGRycndnVEc0eEJlX0ZmTTJ3Y1FKNzd4YUI0cTQxeVJXMjAxQQ?oc=5"
         },
         {
           "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance - FXLeaders",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5"
-        },
-        {
-          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
         }
       ]
     },
