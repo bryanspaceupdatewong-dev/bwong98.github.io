@@ -1,53 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T21:15:55.415233Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 460.21,
-        "weekAgoPrice": 422.2799987792969,
-        "percentChange": 8.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
-          },
-          {
-            "title": "Microsoft Plans for Office\u2019s Future in an AI World, Microsoft Stock (NASDAQ:MSFT) Slips - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG4tY3R6M2VVdkl6RGdmMk5yczZqRjlXcURVTEI5Q1lqYzhDLWZCSEZHeGxUS1czamo5UDh3Z2VTREt5aGZuaVFtRVRUajNTWVlxM1lNeC0wLUZTcVB5SzZuaTJhcWkycHI2dm5BMS1zZWkyRWhQWGZEZ0Q1V1lKNzVSZlFQVTljcFB0akNrVEs0T1UzdG9XRlZLMlEtam4wcGlHZWJ6QUdQTS1SYl8xNEVn?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) and Skydance (SKYD) Slip Despite Halo and Warcraft Plans - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHB2TUZ4cndnUXhIQmpXT1BsSzlVUndyODJ6V3VDaDdNV1dRYWtNRTVUY2htMWhvMFU5dUNRQUVDZWREZmNOYU4zbnZTakdtc0JOYnlvTHZ5M0dBR1VtcnRzVlRjSEN0VVpZSXlBZUZhckpDRkpBcEw5aDRXWUxyNWFVMWdocUtFbjJ2blQ4LTh6cS1tS0JZTTlRNEI5Rkw1?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 140.81,
-        "weekAgoPrice": 119.22000122070312,
-        "percentChange": 18.11,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5"
-          },
-          {
-            "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFhHNVJVNWJ5WGJCaURuYTdHTzg2R3V0VjNzZ2h4NmllOUFiVjk1ZE5qazQwejRTNGR6U3FZUUJLRHBpd1JSQ1h4dkRQR01rZUo1M2xaREdDNDlXZ0FrM3ZUQi01UmxkNWNjcGo3TmZWUTV5T3hCWTZNa3V1X3pXT3Nfb2laTmNRY2c5LUNDYzVpVURpbThVUTdjMVgxcWplOF9ZcHBBZkNOZ1ZiUWpVMXlTa2lqQzRneVQ3RE9iMy1sSTFfUldULXlabDIzUQ?oc=5"
-          },
-          {
-            "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T22:15:52.077630Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2970,6 +2922,49 @@
           {
             "title": "Azure Acceleration Strengthens Microsoft Corp.\u2019s (MSFT) Performance - Yahoo Finance",
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dac29hcmppRk11QU5lVVk5dXVKVWluVnZUdXlEdVZzemdIV3F6eWt2eHJkUmx0WVNnaEJoM3RKdmh2U0ZnWkdwNkFkR202NkxxUjNTdjlrUTVNak9KOUNpMGZqT3VDMzhvRmVxNk9aTGRaNzU4ZUV4alExUkw4a3F3RjVlNUU2SWJXTE94OVduUkdSdnZjSklKcE5hVmxYSGRBSzJ0SnI0UkZLQTZN?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T20:16:02.131833Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5"
+          },
+          {
+            "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft - TIKR.com",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ya0VsXzhNQkt3X1B4dURSSG1TblZtM0k3TVJ4VXdTSTN2ZnBQTldMdlg5ZDZKX1RXWTltdkhoUnVnMk1KaE1aYi1iNWZjV1k4c2JSdnVzZk1RR3RIVW5IVHZHd285OTlH?oc=5"
+          },
+          {
+            "title": "Microsoft Stock (MSFT) Down 3.5% in 2026; $1,000 Is Now $965 - FourWeekMBA",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSURveWVka1JhV0pVRlVpN3lTTTVUSnpCYl9vMTBNMWpUVmtnWXdveS11YnhCa19NZUpkZDk0MlIzZ013blRRN3NXbkphcmFsTTBqTmFCalRVSWd1dmhXSy1lY3M1dWNENTI4UnpOTWZxaDlGLWYxejZrYkhmd2Uxd0I0emNicEJPcUhfOC12TUgybkE?oc=5"
           }
         ]
       },
