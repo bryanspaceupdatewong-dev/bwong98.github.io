@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T14:15:49.151164Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY1ppZ1JXUHdpd18xeGNTa3BIZ3ZXOThFZ09uaUhNRWdWZkJfZ21MSDZZODJFNVV5d0JPejUzRWd4dnBrVmdUZVNwUVA4bHk5bjV3dnFfWTVsVXFtTl9sdDl4UWJGendRTVBNUVVFbGtrVE9RR2FuZHBaNWF0MDlhTnl3NThUMXR0OHJfTl9rM1dFSlNIcnhqSjduaFNCX0FxUWlaRjNUY1JTNzZpNkstQXY5TnRnUy1ub1NCWl9TdEdwT1dPSDZOT1dnLUk2eExkSkItOXNINFlPYXVLdjVCY1RyRS1aQXow?oc=5"
-          },
-          {
-            "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUEY5ZUhjaU9NUEl2SlZkMEVGUUppa09FXzYzXzVtSGdkZkVpaVBjdC00eVB5b1VWOVlrYmlqaHUzN2pIeHJZYmVhVXZFa25sZjBuTVlQSVVRMG9ub0doajVTeTZsaFQxMXp5UlEwWTFKOXdPQVh2NmpvVWQyYjhOY0pZWG9GbjZ2ZmhOTE9RX3NaZXBhc3o2THlkYlZkcTg3Z3hPYWxDUWVvUWpPV1J3LS1NaFlydEYyQzJkdE54WFZtWlZrTzNJYV9zSnNFVlp3NlAtNw?oc=5"
-          },
-          {
-            "title": "Dan Ives Names 5 Favorite Tech Stocks for 2027 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2xySTBqZlhVNUlSQmpKZEM5cWxFVnMxUGg0R2p3a0hEZGh0SlljSlZUM0VaYWNXOXdJb1hqUDE0VmFvamlTN3o3Vkx5ajFnNG1TWHVlZTVGMlVISVVFTWp6Rm9iY2xQODVYYkZidmwwMWw5OFg2VjJWN0N1Tkx6bE1weDRrOFJpVF9hSi1n?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Trump Says the China Chip Bill Could Send Chip Stocks \"Down Very Substantially.\" - 24/7 Wall St.",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEk5YjNRNFBQVkk4d3NqZUI3ejdPdHlDVTMyU1VsQ3R1S3BoMmFKeUJ2aE5wMk05VjJVMUg3VnhYSFdsa0pWM19OZ0J0dkp0YjU1TGt0c1hJRW5YT0pNOEFieUtTcmV2VjR5Rlg4ZUlick9vc192bldzVnZRQlJycmdlM2k1eU5tYXFyTThWS29FOU55bnozRzFPWDUtdk1qUTVqSlUxdmhCVUVTcWV6cmNYTWJEOTVlbk1tV3FB?oc=5"
-          },
-          {
-            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5"
-          },
-          {
-            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGhqNm52WGJYN19keThUVHpsLU1QdW5JdWRLdmZrS2JLNkNHRWxyZ09sMW52aTZ6VVJUSUp3S0xKbzFXWGROWDNMcHBncXNOWnoyb2FiWGJGZGl3UnRhU05EWkppTzgtRkhKcXRraFRfNmpxYTFjd0FyQ2czaGx6MFRjY0c2d0s3V0R6cndfYXlBRFNxQlZOWURCcy1nNW9SMUZqd2R3RG5CTjJxY1h1OGJzZFFQMm9SbE10RG9zTnJSS0s4ZkplZHN3X1VDekZGN01iSFBrYjFFRklFT3RDRg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Capital A Berhad (5099.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zNHNJN3pxYUNCQ2hVSzRFQldfN0g4aFc0eWtTMm9peFM5YUQwT2RZXzZua1E4OXY2WkFWWTFQWXJTTm9Ob1dDMUl5Q1NNU0tuT0NtOUtB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T15:15:55.033194Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3072,6 +2994,49 @@
         "percentChange": 6.25,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T13:16:02.866468Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "86 ETFs Add to Microsoft (MSFT) on Wednesday - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWNEbWs5eUs3NEV0bG5jR0puTkltd2JNZm1GZGVDWTV1U2NGajhidzNpUzBqQXF3aXZGVGdIN2RaZFNwMXN5WDZzYWI4YXY1MXZYV0NLZnJNcDM4SV9GYmNfMWg3alNtaGRHNVQtbnpGYTNfSm03S1RwV2FzQThuOVczenhzcjI1?oc=5"
+          },
+          {
+            "title": "Bull of the Day: Marvell Technology (MRVL) - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEFHME9RTEFJTWV1bVdPbHNDSmNZdFVGMDhlTTNDdzRsRzB0clBhLXhpblNXMnBDNVFtcDFzcTdzc0ZGQkJvNDRhVkpRMGtXZFJWNkl0RWYxQWpnV1VtTjNGc2NibGo5ZVd4Ul9VYm5EUmNzOWtqWHhTWnlBZnJaa3FYa2Nkck1XaXIzeTRMaWpLSmMyZFowTXZIREVqTWZQeFBNZ2dxRkdxQVBZdC1wTVpXeThfRzloMGtFQUxJaVI4UQ?oc=5"
+          },
+          {
+            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUZ0bVVUcFg0MGZMVk1iZGhsZ1kyRUl2akNxTXY1SGJxcEJsRks2dWJMUWJRS0Etcy04UUhNNGZ1a2xtN05PUzVLYXNoMGU5ZVo2cXc3M3d5TFNPbnJyZTh5cjBxZGJ6SXNOZkFNTEI0SGpVRTBNVUM2RHNxM3I5Q1A4bVpvX3JGSEhFajlVOHBzeFpNWTMxVVVyRzBuNXBPRmw4ZjQtVE16QjJ2RnNpS1V1MkROVVN6Zll2eEJJMWhtalVxVHlfeVR0aVZmUGlmTmhiWXpLbmxvV3hnTHpCNg?oc=5"
+          }
+        ]
       },
       {
         "ticker": "4715.KL",
