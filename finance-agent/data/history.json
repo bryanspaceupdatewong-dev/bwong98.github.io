@@ -1,74 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T12:15:55.115737Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "ETFs Are Net Sellers of Microsoft (MSFT) on Dec. 21 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1FXNmFZbDdTZnhzMGZzeU1heWtUek9WUlBoNXBJR0dfb1VVdUFuTGJ0UnNGbkpVclVBbEpmamxLZGU3blBlMU5IV3JvT2piUzZGSmM0ZV9ORmxpWVpfaV8xdnp4d0NsTUlvcTQ3b05QSXlRVFh4RWdJZTc1aG1Jd2NKUV9wQ1BaSFJOazBiZVQ?oc=5"
-          },
-          {
-            "title": "$Microsoft (MSFT.US)$ - Moomoo",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTHVsMlQ0SHo2WjhsVzB5SnRWMVBpOElFaXF6UjdDdm5DeUZieUV2bkdfWWpLZjRLSjk5T05SOWJ1ZmIwb1k5OHRoRXFtakwwVmV3bXBCUGVTeFQ4dFNzMnBLY21tMTRLM2dDLTFQVjFvcUU4THRPU3ItVQ?oc=5"
-          },
-          {
-            "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENuYVdIWDZuV05PRGlZYjRxX1VOdnF4c29laWdIOUFGdGI5NVNJdTcyd1dfQjc5Szl6Q2NBTDFubHpkTnJVdU9obHEwcXlTcXp3V0N5a3gtRFpRM3podXphVUhJbmdwa0k3Y0NNMUp4T3pJQm9mampNVGF6eTlyLUFPN1FyUno3dnFPY2Q0WXFBMVBFdVB0LXVQYmpRNWN5YXpFMzRvQXNZdk9JMEI5YnI3UHYwWmxjS2pIai1uMzJFbGFVWjVjUUdRQTU5eWdmaktsT1dsMnU?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)? - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDNlOGJZZHB3RW9fSDRNRG1sTzZtMWxhbEpxM0I4WW1OTlg5ZWxCX0o5SV96UkZoYzNJeXpvT1NxajdYUjNEb0hxZ2ZPcXNYUnpMRDBBVzVFX3ZXclRxRFVIWmFRc1BFTDdXNEdMZmhISE9uajEycHpBM1UtMzRzUlVfV3lYNzlUZHZsaXRTMWJKMVVXMWhXclliOWxQcldsd0ZmT1ZzTWRGVzE1eU9UN0Y3MGFuQQ?oc=5"
-          },
-          {
-            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5"
-          },
-          {
-            "title": "Stock Futures Mixed Ahead Of Key Inflation Data \u2014 NVDA, PLTR, ANT, CSCO In Focus - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajdzYjQ0MGVhOFh5Zk82UGlGVkRWQklTcUZLcXlyODk0MUFTTWM5OHRmcjFmYXJZTFhyR3cxbWZPRXBkRkdqVnMzOG1tVVpuQnVsWmtXdFJsaUQwMHFRYWxjWDNDQ2wxaFZZdk1TaEdtLTFocFRsZUs4SlFJMVd1UVlfMTNzUHUyMmdKSEx4VVgwTTlhY09ydmtYUEY4dnU4WnpCTjdzM05TN0dzVTdLUkxNcVJqUFhFdzJGU2tRRGdZQlpFWkpMYWczeFNJZ0pPZHc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T13:15:47.176581Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3144,6 +3075,49 @@
           {
             "title": "(MSFT) Dynamic Trading Report (MSFT:CA) - Stock Traders Daily",
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDM3Y09sSkpwNmI4TlNXZEFqTS1ZbV9Td0JPM08xM0tKemxtTXJVNmZ2TW9TODhLenlvekxVMVlCc3NIeEVhZFhfYldUMGo5anRlN2NHNDRSNF90OERQUDU1c2JzTnpsOHo1ejU1NGtsRVRDLUpSdlVpa21pMFM3TmZxZm11ekdTQXk0OU1B?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T11:15:41.200775Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Bull of the Day: Marvell Technology (MRVL) - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEFHME9RTEFJTWV1bVdPbHNDSmNZdFVGMDhlTTNDdzRsRzB0clBhLXhpblNXMnBDNVFtcDFzcTdzc0ZGQkJvNDRhVkpRMGtXZFJWNkl0RWYxQWpnV1VtTjNGc2NibGo5ZVd4Ul9VYm5EUmNzOWtqWHhTWnlBZnJaa3FYa2Nkck1XaXIzeTRMaWpLSmMyZFowTXZIREVqTWZQeFBNZ2dxRkdxQVBZdC1wTVpXeThfRzloMGtFQUxJaVI4UQ?oc=5"
+          },
+          {
+            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVFUU0dGQnpxNWM2QlU5N3hMVUxlejU0U0Q1V3k1ZjRZdzhQUVZ6Z0VzT3pjVkUxT2tSRE9zcm1GcEQ5TGtuMFJzMUNmVVBwM2JfLUtMMjNDU3VtVlA0U1dvSmhlcXlaYktub01YWHBLRDBSdEZzVEdfLXBJMG9JZDg0YV83WkJNRnY4ZVBpRG1zaW1oYzMtN1BFbXZxYV85Znp0emJReXVLeVVlemc1bGxBa3VFUkZPVFVVZS1welcyWE9FOV9NRVdJZ1MzTmhXdlZ4dEpkUmFKNzVrZHc?oc=5"
+          },
+          {
+            "title": "7 Green Days In A Row: Microsoft Stock Is Up 11% - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5"
           }
         ]
       },
