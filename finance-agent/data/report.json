@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T02:15:42.934118Z",
+  "generatedAt": "2026-12-25T03:16:01.446615Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 466.63,
-      "weekAgoPrice": 422.2900085449219,
-      "percentChange": 10.5,
+      "weekAgoPrice": 439.20001220703125,
+      "percentChange": 6.25,
       "flagged": true,
       "news": [
         {
@@ -27,23 +27,10 @@
     {
       "ticker": "NVDA",
       "currentPrice": 141.83,
-      "weekAgoPrice": 123.27999877929688,
-      "percentChange": 15.05,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Why Nvidia Stock Rose: The $250 Billion SpaceX Chip Report - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qdG8xU2lDVkhtNy1ZVmVxeW9lWjdOWElIYzZGTkF3bVoxUlhiYXBkcGFQTE10RTU1SXc2c2tpVHlkcEVwd0hPRldSVzZHdFk0a2hnd3pLSlBtcTdCZUVmWVZFaFdxUnJWMUVtYTBhS0JQRDA?oc=5"
-        },
-        {
-          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5"
-        },
-        {
-          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOFlCTDZFWUo5LVByMy11VnBmZzU1elMyQWFSdkU4c2NVZzRwSmFobG9pNnkxS0pycTNzNWNVb0cycHZ1NlBmcVg1TXRySmJJUl91U1dOWnlBSFVTeEctYlVvNE5LZTVuWVUxbl9PUXNBWlFUVndoekZOMXI3VVpyLUlGWVpVR1J0T0xRQUQ4VHRBY2NXUk5YaDEzNkpxUlRjbDlfVzZITWdfZm5fVGQtN1hXOU4teHFQYkxKZllUelhSa25UNTZvN3laVmp3WGM5bGNGZGdCN1FCR3otYm5PNnItVUREem5HNHZsS3hpMkZGWUhYVHljaFFpMW8wMmRV?oc=5"
-        }
-      ]
+      "weekAgoPrice": 137.77000427246094,
+      "percentChange": 2.95,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1295.KL",
@@ -132,5 +119,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 4
+  "flaggedCount": 3
 }
