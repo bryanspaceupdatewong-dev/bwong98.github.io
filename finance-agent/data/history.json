@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T08:15:57.096013Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENuYVdIWDZuV05PRGlZYjRxX1VOdnF4c29laWdIOUFGdGI5NVNJdTcyd1dfQjc5Szl6Q2NBTDFubHpkTnJVdU9obHEwcXlTcXp3V0N5a3gtRFpRM3podXphVUhJbmdwa0k3Y0NNMUp4T3pJQm9mampNVGF6eTlyLUFPN1FyUno3dnFPY2Q0WXFBMVBFdVB0LXVQYmpRNWN5YXpFMzRvQXNZdk9JMEI5YnI3UHYwWmxjS2pIai1uMzJFbGFVWjVjUUdRQTU5eWdmaktsT1dsMnU?oc=5"
-          },
-          {
-            "title": "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVVPRzJGLXY4N1JxaTNlWkNwX3dLZWtERXZrTWVqdWlJSGoxRkRDYTZJb3NjcllidVhqQkZZdHFmNmlaR3lTYnRfbnY5VE5zMWFtNDZmUS1XcjBHeXl3Q2lYaFdrc2dKdDdYd1hocV9ldjNqa3RtVmpMRHpobm1vY1pDanZjRzItSFBfOXBpU1RqMlZmUEczNkRHamdEWU1hRWpWNFFsUGREcmNndHQ1V2VRQzZIR3dTTkYtdC1FZ3U4S1VZQlF3Y3JVenlycHNmUUpJRTVNQlpxMjdtb1hhc1FoYU80NG4x?oc=5"
-          },
-          {
-            "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONWdTUE4wZ0dOa1FTSUlYVmZHMGNNalE1T1VmN1ZvejM2YV94N1pDMFlmTGlQUnVVUzYtNHh1QkRnQ1FySVdzODRhNEhOc3U3QmhFQlBuQjVoekZYMkdsbEYzWWs0V3VkcEFHOGtRWEsxN1l3dVBPMWV1STlNdlozamp0RmRZODRyaW1NR1YzdGEyVy1BVEp1bVFIeWJzbXU3TVpjc1lxMWpMU0R2RE4xQ29VQ0ZieGlJdXlUamR4MFhJM0R4X0IyYkZvYzZYVUk3SnBrS3R3VkE4MV9pM29tRDZKWQ?oc=5"
-          },
-          {
-            "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 \u2014 Says Chip Rental Pivot Could Be \u2018Fantastic\u2019 For Shareholders - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHNnpnTHZFRDl6bFdOMHA5elhfZGJMdDUyU0EyRGRLOWhLMVpLbEwzN0NhRW8wTUwtT19LZ2YyYjFFNndVQ3Fwcm80MzVIM1RSdkUxN2RHdldVZ0xWa3Q5V2EyRXhtN3ZHZkNCOHlHUUdJLXZOUWhrcWR1Q3ZnX1ZoQm55RWdHODdIdkRtcTNPeWlicVNyd2FURXQ1dEU?oc=5"
-          },
-          {
-            "title": "Nvidia Stock (NVDA) Falls 4.6% After Chip Export Bill Vote (Dec 22) - Gotrade",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXVVM3hXVDloWk9TdjBaaXowTlVxbm9VbW51eXJnZzFDWF9BcVBuUVFlVnJQVnB3OUt4YnZMeXFFOXpnV1JrZ0hCeks3Z0I0b29yYmNfM0MycnNweGRZenpKcGZxdVVkXzZiT3FYS3g4dXN6SEppekZfT05CSTdOQg?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.06,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -5.36,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.88,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T09:15:50.412931Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3217,6 +3139,63 @@
   },
   {
     "generatedAt": "2026-12-25T05:15:54.801990Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Trump Targets White-Collar Job Offshoring, Orders Review of Federal Contractors - Microsoft (NASDAQ:MSFT) - Benzinga",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHJxTUtHSTFHUnFPRk9hTFl5WjRxblR5VHlKZjdDVE42eno5MkU4S0pEbG5YTE9NS0tHQjZteHFSZE56ZTlic3B0X2pZUFpCZmczeFR2WEViWDRSRlZKRTlJaEh4TTlnOHMwckt6MDZLWmwxRGkxYTVQb1JHMm82M1hsUXNtNVR0SHVsQjZlVjFYY2VWczZwcHFTbWlwRGRycndnVEc0eEJlX0ZmTTJ3Y1FKNzd4YUI0cTQxeVJXMjAxQQ?oc=5"
+          },
+          {
+            "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance - FXLeaders",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5"
+          },
+          {
+            "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T06:15:56.527726Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
