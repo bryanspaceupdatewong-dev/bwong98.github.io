@@ -1,70 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-23T11:16:04.017362Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 458.91,
-        "weekAgoPrice": 428.19000244140625,
-        "percentChange": 7.17,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 134.93,
-        "weekAgoPrice": 123.62000274658203,
-        "percentChange": 9.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQTkkxM2FqczQydTVYZ1JzWTB1dndtSjNCNUxQS0pPdzBWWmpnbTRCZkdYcF82OEpNSW1ZYWJPSU8zc3MxeWdRVHlpdm9mMGEtU0JLSElfRG04WjhRbEdDYkwxWDA2YS0xUEVnVW5tLTB4OUVES3MydnlCaGNVNVFyS3EzcmdIRlY4X1p3UmpLMVpJTndvMWwxTldzUFIxc3llUnFEYU94S1NDNzQyNnNpTjdhS0RyeGJ4YmR6dE95OEEwTV9SeThGWHFvaTZ6ZzY2Y2l6UjlZUzNiUi1vanBEWG5HVm1hTmpTRjJycy03ZXJFOTdEa2RyTGJWa0xFUk5IWWU2dWUwZkpYRHN3REZVdlJFS0pkZnVRb2JFTzhiUEYzdHFVa3ptenBRdGVxNThtUHpsLVAycE5LY28zR2Y2UW00OTUtYWw2dTFSemRtV2NDTWh5VGUwVQ?oc=5"
-          },
-          {
-            "title": "Nvidia Stock Is Doing Something for Only the 7th Time in History, and It Signals a Big Move in 2027 - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2YwOUE3aFRuZ1plVFMyU2g4OE1RbU14WG9TSGk4ZEZFdk11NlFNQm9rd0J5YnlDVDh3V0NPTDRMU2hoNlNHenRzTzd4T3BmN0xuZzM4cmY0Q2UwNjBOTkFMMjlXOU9Ec3lfSnR3RTJzN2RZUURRZGxZLUtfbloxWW5ZZDg3Y2o1UnhGSlQtbXlkOGM5THVSX0ZB?oc=5"
-          },
-          {
-            "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblpiSmY1Z05ZZ21mMFF3WEY3clQtbjNEUlB2OWd3cG95Z09nMC1ud0hEQmN2azdZOG45dEVCYzNEZlRDTkx0QkJqUnlvOVg4ZHg5ekVpMUZCdnQtaDFST3NmV3NzbENvbEFGOXFlSmFpV29nVEw1M091UjFYZE50R2RSaWg0Z1RyVEZ6TnctelVIckJFZ3lDaEZlNzJjekhHMExB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.05,
-        "weekAgoPrice": 1.1200000047683716,
-        "percentChange": -6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-23T12:15:55.115737Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -3166,6 +3101,49 @@
           {
             "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance - FXLeaders",
             "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -8.51,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-25T10:16:09.306706Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUZ0bVVUcFg0MGZMVk1iZGhsZ1kyRUl2akNxTXY1SGJxcEJsRks2dWJMUWJRS0Etcy04UUhNNGZ1a2xtN05PUzVLYXNoMGU5ZVo2cXc3M3d5TFNPbnJyZTh5cjBxZGJ6SXNOZkFNTEI0SGpVRTBNVUM2RHNxM3I5Q1A4bVpvX3JGSEhFajlVOHBzeFpNWTMxVVVyRzBuNXBPRmw4ZjQtVE16QjJ2RnNpS1V1MkROVVN6Zll2eEJJMWhtalVxVHlfeVR0aVZmUGlmTmhiWXpLbmxvV3hnTHpCNg?oc=5"
+          },
+          {
+            "title": "7 Green Days In A Row: Microsoft Stock Is Up 11% - Trefis",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5"
+          },
+          {
+            "title": "(MSFT) Dynamic Trading Report (MSFT:CA) - Stock Traders Daily",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDM3Y09sSkpwNmI4TlNXZEFqTS1ZbV9Td0JPM08xM0tKemxtTXJVNmZ2TW9TODhLenlvekxVMVlCc3NIeEVhZFhfYldUMGo5anRlN2NHNDRSNF90OERQUDU1c2JzTnpsOHo1ejU1NGtsRVRDLUpSdlVpa21pMFM3TmZxZm11ekdTQXk0OU1B?oc=5"
           }
         ]
       },
