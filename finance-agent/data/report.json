@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T18:15:59.617752Z",
+  "generatedAt": "2026-12-28T19:15:47.608945Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 465.08,
+      "currentPrice": 464.87,
       "weekAgoPrice": 452.1499938964844,
-      "percentChange": 2.86,
+      "percentChange": 2.81,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 140.245,
+      "currentPrice": 140.82,
       "weekAgoPrice": 141.22000122070312,
-      "percentChange": -0.69,
+      "percentChange": -0.28,
       "flagged": false,
       "news": []
     },
@@ -41,7 +41,12 @@
       "weekAgoPrice": 1.149999976158142,
       "percentChange": -6.96,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
@@ -51,8 +56,8 @@
       "flagged": true,
       "news": [
         {
-          "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
         },
         {
           "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
