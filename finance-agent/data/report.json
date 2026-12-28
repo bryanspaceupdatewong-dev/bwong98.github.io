@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:15:47.836951Z",
+  "generatedAt": "2026-12-28T14:15:43.271503Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? - Zacks Investment Research",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHNFVEVYWnQ4MmZRbXBvWkRpY19XU2tWRURCNWEyTzR1MkJDQ1Z0dVhXNE5VZUJMSWxFeWotSXVRb3FqYWNOSkxZRkx0T0xaQTBMU0lNVDB4SlhWUWdTNXRxU1BPVHQ5N1B3dWdTRC14S2F2blFzUnJrRUFSTmRVYXhOcnY2NzBNd3FKVlRWOTZJOWdYLUd0YXhVaTBWaHpzUEEwT2NwV3BPOWNEQlBF?oc=5"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV0lKU3M2WXpqMUF4Z08xOUNuUWxVcGJUbXgzMkxrLTFGcHlWd01oZEdtMmpHVkFodnkwYXRXNEFYTlRNLUp2LWo4YkFFaURiR3VSUUZlWVBKZVdFVGwyTXd1aTN0VXZTTDh1R3JOU0lJSTJkMlA2aDI4VGlqeHl4cTh2Z0RXSkNyNURaRHNhOTRuZThmTWJiVG5BTVRpci1kdng0ZnhNNlJNS0luSXdzLXZJWGNuNi1BbFpTdU1HYXBQcEx3Um5MLTVQUFlTbjVPbVYyb1g1Q2lZWFBrTTB3b2s0eWE?oc=5"
+        },
+        {
           "title": "MSFT DCF Analysis: Intrinsic Value $532 vs Price $467 - GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPNkliRUxBQ04xbk50Y3pMN2NzNXdJOWx0UUNqNndVNlhaOWpoY1pPeWpoNFBJVXdMOV9YSzA4a2diaUQxSkE1eEgxOVZTbGc?oc=5"
-        },
-        {
-          "title": "ETFs Are Net Sellers of Microsoft (MSFT) on Dec. 24 - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDYtSUhQdkw4NTdwWndVWUc1WGlhcVhzVGFXLTBVR1hMX0Q0WlBqSnpoVTVYLTgzbEkxQTVTcjdJS1cwbWF1dmhSYjEwX1lPeGNPaG1jUnZ3ZTdEcHRtMnRqYmFzd1FnTVVNMEh1azFQMXR1QzlVb2Y2SER2M1djU1BlV3N0OUp1MTdORXdBRWc?oc=5"
-        },
-        {
-          "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
         }
       ]
     },
@@ -54,7 +54,12 @@
       "weekAgoPrice": 1.159999966621399,
       "percentChange": -7.76,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",

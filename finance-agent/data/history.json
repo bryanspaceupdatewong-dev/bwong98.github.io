@@ -1,78 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-24T14:16:02.036590Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 460.21,
-        "weekAgoPrice": 422.2900085449219,
-        "percentChange": 8.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Meta\u2019s 10-Year Run Has Been Massive. Can AI Keep It Going? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2RWRXNzdWdDek5kX0kzd3JPUjFsckdSekFJXzF0MTNkaVlPTGJGVE5FUHEwcjVKOUhMd1VhWXEteDFXNnpwVHZnOUVzcjU3aTJXamJXdGtvZ0NRNGY4NE1SNFFJaWFSQmpGSFBJVnhQdUVVLXg2YmdrNUptNDRoUzB3dTZsbE5lLW5uOVZPejM0MmN2bk9EMWJmR3NQdWtiMC0zM3Z3NjRMNC1nYVk3NDREWkhoXzQ5VWVlN1FvbkpfWllybmx3aDJ3aXBRY0lqRFdHcXRmbw?oc=5"
-          },
-          {
-            "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZnpaOTdINUxhclpOLVVjNW9TRGtXbEFPbVp4dTd1dVJGQVN4TnNUWXM2T1o3dC12TzJJREMyam5vLTllemdTYWtmQWMyWG9CbkUxU0lKZ1J2M1pCV3huQmZlOTRhLVdhM0dITWladWd1UmhRb2FYNl9mR1BWbXE2ZElwcFhia1ZQMWRIaW9nVmNHNk5pQU9tNXdXa3dQeUd4aXBwOUc5blZvbUxjNHVJUHh2OUg5RVAtX3JXamlTcmYxWVNMN1BpZUlRNzdTOUFwdlI1b0JwV0VzbzA?oc=5"
-          },
-          {
-            "title": "What's Going On With Microsoft Stock Thursday? - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1gxTURLY3dhYVg4bkl2NWdFbXNCMnhtOFVWZVlPOFRuay1uRXRpY19kMHNibGhNTFoxMGVyaGdkRUFCS29rNUp5UmQ4T2IyQkRyVlhpZlNCWkdJUGN0bFFzOUlMSUdLLWZmdlpuWVlXRE9HRTJvZHE5SC1PVmQ1OGV2U2ZqaG91QWtuV2lORGpScEVsWVBVQTVsZFpwblJheGZfT1pfNndPTkE?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 140.81,
-        "weekAgoPrice": 123.27999877929688,
-        "percentChange": 14.22,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Nvidia: Here's Why You Should By The Dip (Rating Downgrade) (NASDAQ:NVDA) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlE1aFNnZkwxdTcxYmd1RkVQdzcwZXhuQ0lDWDZNUW5tam9WQ090eEZXV3I5QXpoclVhNEVSWFVQUV9HdU9RZWcxS0VJaVpLUXlDMmo3YTlHSkp5Qm9iVU0zaURjV0NNYWlRUllic1lnaEFuYWYtMWJmTUlvbnZEaHNPMHl3QQ?oc=5"
-          },
-          {
-            "title": "7 Reasons Why Nvidia (NVDA) Is a Strong Buy - Cabot Wealth Network",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVN6Ti1VeDdOajFiX0NnNzc0X0MzVnpUaUxzN1ZpRTN5SnFLcmVtT3ZBU3FyNGlhNUZjVHpaTGluRzg4b0F3XzF1Z2pISkozZzI5aXhrZV9zZFBtdkQwTEk2aDZNSlFWaW5NcmdBUUtJVXIxTHZGbHY3Y3lvY1dSbnpHb0o5dGNWMnc?oc=5"
-          },
-          {
-            "title": "\u2018What can I say, I got had\u2019: Jim Cramer admits he was duped by Jensen Huang, says the move now is to \u2018get out of Nvidia\u2019 - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWpJOVpiTy1jMUtLX192ek56WGlaMlE3bnk4SnF1YWlkYmFZRjhvT3gxZDhpbnl0TEp1Mks0Q0xIUEwzOGlQQWN0bjNsWThiNzNOLXRpSnZ1VVl0NWZfcERoRno2bklIbnQ1b293eDFQRVVlT1RsTHp0RXBDUlFYWGNfakw3YmFoMnZGSHRIRDhiYlFN?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.149999976158142,
-        "percentChange": -6.96,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.409999966621399,
-        "percentChange": -8.51,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-24T15:15:44.015913Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2606,6 +2533,76 @@
         "percentChange": -7.76,
         "flagged": true,
         "news": []
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.3,
+        "weekAgoPrice": 1.559999942779541,
+        "percentChange": -16.67,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.2200000286102295,
+        "percentChange": 5.74,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-28T14:15:43.271503Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? - Zacks Investment Research",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWHNFVEVYWnQ4MmZRbXBvWkRpY19XU2tWRURCNWEyTzR1MkJDQ1Z0dVhXNE5VZUJMSWxFeWotSXVRb3FqYWNOSkxZRkx0T0xaQTBMU0lNVDB4SlhWUWdTNXRxU1BPVHQ5N1B3dWdTRC14S2F2blFzUnJrRUFSTmRVYXhOcnY2NzBNd3FKVlRWOTZJOWdYLUd0YXhVaTBWaHpzUEEwT2NwV3BPOWNEQlBF?oc=5"
+          },
+          {
+            "title": "Microsoft CEO Satya Nadella Wants an Emergency Brake on AI Agents - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV0lKU3M2WXpqMUF4Z08xOUNuUWxVcGJUbXgzMkxrLTFGcHlWd01oZEdtMmpHVkFodnkwYXRXNEFYTlRNLUp2LWo4YkFFaURiR3VSUUZlWVBKZVdFVGwyTXd1aTN0VXZTTDh1R3JOU0lJSTJkMlA2aDI4VGlqeHl4cTh2Z0RXSkNyNURaRHNhOTRuZThmTWJiVG5BTVRpci1kdng0ZnhNNlJNS0luSXdzLXZJWGNuNi1BbFpTdU1HYXBQcEx3Um5MLTVQUFlTbjVPbVYyb1g1Q2lZWFBrTTB3b2s0eWE?oc=5"
+          },
+          {
+            "title": "MSFT DCF Analysis: Intrinsic Value $532 vs Price $467 - GuruFocus",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPNkliRUxBQ04xbk50Y3pMN2NzNXdJOWx0UUNqNndVNlhaOWpoY1pPeWpoNFBJVXdMOV9YSzA4a2diaUQxSkE1eEgxOVZTbGc?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -7.76,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
       },
       {
         "ticker": "3182.KL",
