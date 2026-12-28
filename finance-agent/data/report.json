@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:15:46.560297Z",
+  "generatedAt": "2026-12-28T13:15:47.836951Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -19,8 +19,8 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDYtSUhQdkw4NTdwWndVWUc1WGlhcVhzVGFXLTBVR1hMX0Q0WlBqSnpoVTVYLTgzbEkxQTVTcjdJS1cwbWF1dmhSYjEwX1lPeGNPaG1jUnZ3ZTdEcHRtMnRqYmFzd1FnTVVNMEh1azFQMXR1QzlVb2Y2SER2M1djU1BlV3N0OUp1MTdORXdBRWc?oc=5"
         },
         {
-          "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus - Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnpwWTQ4UVJRUkhZRHdKbVBpaEtxUGVNWEJNUXh5OC1Wbm5xMDJDR0xEN0lBS2dadlNNeTRWcWRwekRuQ0JZZkpRQ3BmMlR3WGpqb1E1b2EwaTN6OUdIYmlCQ3Y2Y1VGUVhfMjlZWVhsSXNFYUt4R0t4N1lIWDRSZjZlODd3djR4emVEa2QzcjFpSHk3dmpkQWpfTzdhWkJjUHpaZno3STAxc0dVWFJxQjBmRUd3RGNXY241c3l3?oc=5"
+          "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
         }
       ]
     },
@@ -54,12 +54,7 @@
       "weekAgoPrice": 1.159999966621399,
       "percentChange": -7.76,
       "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "3182.KL",
