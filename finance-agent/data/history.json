@@ -1,91 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-24T04:15:46.956441Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 460.21,
-        "weekAgoPrice": 422.2900085449219,
-        "percentChange": 8.98,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Any Investor Could Have Made Money on Palo Alto\u2019s Earnings, If They Looked - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQblZTV25BTGk0bm44aW85ajA5a3h4dnM1eFhIQ20ycTA4S2lLa1NhcFNHU1ZuM1czM0EtR20wcXBDT0o2dFE2UFVWZFNvZjF5Y0t3Y3QxLW9zRVdFTXluTVpISU4zYndpd29qNUltM0VXejVDVVFnQ3FKaVZBS3VYaUw4SFJCdWFkN1ZtTXZSRkgyV2N5NkFxTk5WOE9IUlNtYUhhVG9jdkFDdVVuTmh6cXdHNE5KV3dQaUFReFBRbmdibGdENUd4LVlBbUFrV21CUXZ4MU82enlXdkpPSXN5VVFTMWFXVmIwdVJZZFJ3?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Up 0.3% and Still Undervalued - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUx0bjFmZmdWajYwenB3SG1pQ1VZRzJoVFlXWExWWjJDcjhLU1ZOa2ZCZFlPSGltdG1hS28zbThFWWpKVUo4ekZRd1JPSXBKdjc4WS1MVU5zSU9GLWNfbC0zLUdpeDV1YUIwVUFULWlHTXl1ZGRQaXpYQUh1UFhkZEE3Z3djQV9T?oc=5"
-          },
-          {
-            "title": "Microsoft: OpenAI's Problem Is Your Opportunity (NASDAQ:MSFT) - Seeking Alpha",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbkxTcjIwblhUdUhPb1ZSTkJRUG55Q0JvU01ZeFFhUktUeHpLdTlQRktEUTVURjR3bG5QNXd2V3A2WjhhN0ZxbHNJM1Rsd2pPNnctU09oOWU2VGZKR1ppd3VDMlg5dGFkeTNzNldHQTVISzdSeDBreVJyMjhKR0Q3VjFyeUp6dDhCNlIxNVRB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "NVDA",
-        "currentPrice": 140.81,
-        "weekAgoPrice": 123.27999877929688,
-        "percentChange": 14.22,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Here's Where Nvidia Will Be by 2030 - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUF3WHVsUi1pMUhwb0ZybEFIMUhvb0FMTXhpNUtRZFFlMHJ4VFJaTG04V21mSlpSNzlva0hETjhJVy1udVlOcU5wbEJWODMycEFJU09kbUFKR1Z4MFZlbE1NNlVXVGpMa1d0SGYzbkQwN0J3cDlMM3Z3Zy1nZ0hZdFFRSElUSG16STM3WTBHRktfUQ?oc=5"
-          },
-          {
-            "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5"
-          },
-          {
-            "title": "Jim Cramer Questions What's Driving NVDA's 4% Rise - NVIDIA (NASDAQ:NVDA) - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSUNCWXZ2S0lQNVBuRWJYdFRSZkc3WUtoMzVBUmVscnlPbDlGVU1QMGJIWlRlVVhqRHR1TUthZUlIUVhJdDFpSXNWMlhvQm1wNm1oU1ZzZ3dKaTNwYy1wdlNTR1p0ek9DZzlVX3E5VGl2SWYyTXhoQl9ib3IwSDJMeXlEUmxnamZCcVJIWmoyNmhJN2pHUjd6NGp2Y0c1cWhDU3luaU1fRFN4S2pzNjd3dmxXVTBXS25xN2d6SGZFQ0x3bERKMTVJUXV3?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.06,
-        "weekAgoPrice": 1.149999976158142,
-        "percentChange": -7.83,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.409999966621399,
-        "percentChange": -9.22,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5296.KL",
-        "currentPrice": 1.09,
-        "weekAgoPrice": 1.0299999713897705,
-        "percentChange": 5.83,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-24T05:15:53.930513Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2750,6 +2664,76 @@
           {
             "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-28T03:15:46.343880Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "MSFT",
+        "currentPrice": 466.63,
+        "weekAgoPrice": 439.20001220703125,
+        "percentChange": 6.25,
+        "flagged": true,
+        "news": [
+          {
+            "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock? - Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5"
+          },
+          {
+            "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It \u2018Doesn\u2019t Look Like the Craziest Thing I\u2019ve Ever Acquired.\u2019 The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOQTItZGhPemtTOXljU3RTSkVyZTVQMmRkTy1IbDFyQ3FCTE9neTZDY2JENTFnMUQ1SC1MZ0UwMDdpWHpEYWt0SmtuYUN6UHBpMXN6dHNkR0lDdmNmX3NfdWl0dE1qcVJqMlpJbDZhOHE2cnhfT0N5d3lsYnJTejRzWm83cGczMlB6WkE3WUJLejFFQTMwbGRfRGtJNUg0cXYtUWxEVUpGRTZNd2gyVG80WkpoUjJlWlduZ0d1RmtTT3UzUjdscVFVTXJYSWJqUGJzSUxPZEgxbEtSTjlMQ2tqRW9aUmtZOS1mb05KQ2FWOXFfV01CcFdSRjVSR2FrTFdXX2xMX1VwNFNnMm52TVZncjlpNWtlbjBYaGF6UkRPWUhUMmVZTUpkck9qbHFoTmhLQnFHRmgyekVHcWFwX2djcVRRNlZSQXVUYmNTXzNHenJZY2RfTm9SQVhiTU9JRFZNUWYzTElzYXVIamY5T19zNUZBZ3p3R1E4N1FTX1VQUHdMRTQtWWRwU1VwTl8yRUpPbDMzejZNeU8yczJaMXpiV3hBV2dfZXNZa092RUZpTWU0bjkxVEFMSF9LdEpnVG9KVFp3c29BRWF0aUtleEZjc3J3?oc=5"
+          },
+          {
+            "title": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200 - The Globe and Mail",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQUNLQ0FkcjM4YTFIRU5LVGlSV2VZd2htaUN1LS11SGt0MGpEMXloQXAzMlUza29haG5zUm81RmlZTUZpLTdKcWplUzBibmhwcTFDZ2cxNmNUTHpIVzlncm81aXBKREV2YTBKQi05YWgyaHdUUzV0cGZZRWxmWi10RkRUR0NXNzREZVE2UFRYYTA2SEwwWHJoTll1Rmt0cnpjcHQxSXZGdUpyN3ZSNUk1QkdweVdHTGFreENFeWFIMXUxd1ZYWi1ObEdwTVdFSE1jbm55X0cyaFVFRjNLbmphOExTQ2lBUEl5UkVZZE1jZk9kSWhzRHh2Y21DTQ?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.06,
+        "weekAgoPrice": 1.159999966621399,
+        "percentChange": -8.62,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.28,
+        "weekAgoPrice": 1.559999942779541,
+        "percentChange": -17.95,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.2200000286102295,
+        "percentChange": 5.74,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
           }
         ]
       }
