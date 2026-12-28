@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:15:50.922644Z",
+  "generatedAt": "2026-12-28T05:15:55.162719Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -42,17 +42,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.34,
+      "currentPrice": 7.33,
       "weekAgoPrice": 7.210000038146973,
-      "percentChange": 1.8,
+      "percentChange": 1.66,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.06,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.159999966621399,
-      "percentChange": -8.62,
+      "percentChange": -7.76,
       "flagged": true,
       "news": [
         {
@@ -63,9 +63,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.29,
       "weekAgoPrice": 1.559999942779541,
-      "percentChange": -17.95,
+      "percentChange": -17.31,
       "flagged": true,
       "news": [
         {
@@ -88,9 +88,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.07,
       "weekAgoPrice": 1.0399999618530273,
-      "percentChange": 3.85,
+      "percentChange": 2.88,
       "flagged": false,
       "news": []
     },
