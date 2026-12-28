@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T20:15:44.653344Z",
+  "generatedAt": "2026-12-28T21:16:02.588707Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 464.68,
+      "currentPrice": 463.73,
       "weekAgoPrice": 452.1499938964844,
-      "percentChange": 2.77,
+      "percentChange": 2.56,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 142.11,
+      "currentPrice": 141.85,
       "weekAgoPrice": 141.22000122070312,
-      "percentChange": 0.63,
+      "percentChange": 0.45,
       "flagged": false,
       "news": []
     },
@@ -60,8 +60,8 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
         },
         {
-          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
+          "title": "Genting Berhad (KLSE:GENTING) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajU3d0Y3N2FlQ0xoUmtOR3pMNmRhTjNXOHFwUFBCMEpQbDJNRkJXaFVPcURYVnBWWE1ERE5OMjM5TnJhTThxVHQtVHZFd2hjZWltRTlDTUR6OEtBMDZBcUFoZ250Vkc2Y2dURTFBWkVEenhKVVJiY2F3a25PM29xdkVQMjJoLTA0ODJZaDljOEd0QTNLTHc?oc=5"
         }
       ]
     },
