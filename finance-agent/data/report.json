@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:15:53.592720Z",
+  "generatedAt": "2026-12-28T07:15:53.117397Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -11,16 +11,16 @@
       "flagged": true,
       "news": [
         {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: \u2018Can\u2019t Ou - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5"
+        },
+        {
           "title": "Trading (MSFT) With Integrated Risk Controls (MSFT:CA) - Stock Traders Daily",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkJVZFRiMjFTR291RmNBc0RDa2h4b1YwT01QS3hqQl9LR0IzRHFlYlEyREE4NUoyblZuQTVBbE52Z1h0ckozNTlaYW1DdzZ4NEUtM2RHVHo2U0xaZkRIUXVZaTRVa3VpODhfSER6aFNxQm1lbXl4bFN0ZnNHREgxU09yN2dHYkNjUTVIZElPdUxxWWphbHRMTFpSd2lVYW9WZ3c?oc=5"
         },
         {
           "title": "MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating - GuruFocus",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzVxTWlIckktRFVmTkVIek90c2Uyd1FRbTFtRndDODRKTHI3S1liT1NZQnBrNlBQYlVSVmxtb2p5NjRPb1JwWGY0TG5mZ1BUWkpfMGxvUTlaakJvR1poTDRnOFZKbS03NTVMVXNTUDZrbE90Z0dldXB5UUZFN1JoazU2VGFHNE1HTFdQTkc3MHlESERxdkIw?oc=5"
-        },
-        {
-          "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5"
         }
       ]
     },
@@ -34,9 +34,9 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.58,
+      "currentPrice": 4.57,
       "weekAgoPrice": 4.400000095367432,
-      "percentChange": 4.09,
+      "percentChange": 3.86,
       "flagged": false,
       "news": []
     },
@@ -58,14 +58,18 @@
         {
           "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        },
+        {
+          "title": "Zetrix AI Berhad (0138.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BcS14TFpqTVY1R2pFUEpwOXhmLVd5OWx6dS1kZGFjMGtfNUJ5a19idFA5a3hkOEdud2tiZzNGYU1Qa09wMlBBWGFIcEpOYUxRQWxqQndB?oc=5"
         }
       ]
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.29,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.559999942779541,
-      "percentChange": -17.31,
+      "percentChange": -16.67,
       "flagged": true,
       "news": [
         {
@@ -88,9 +92,9 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.0399999618530273,
-      "percentChange": 2.88,
+      "percentChange": 3.85,
       "flagged": false,
       "news": []
     },
@@ -104,20 +108,25 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.29,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 4.92,
-      "flagged": false,
-      "news": []
+      "percentChange": 5.74,
+      "flagged": true,
+      "news": [
+        {
+          "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.71,
+      "currentPrice": 0.7,
       "weekAgoPrice": 0.7099999785423279,
-      "percentChange": 0.0,
+      "percentChange": -1.41,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
