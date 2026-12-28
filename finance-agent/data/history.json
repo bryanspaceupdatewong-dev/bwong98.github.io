@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-24T17:15:56.719131Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 463.89,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 5.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027 - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUZnb1JPSHlGa0VCLTlITEpaUjRraXlMLV9mSllXM2xhaVJyZWxVOFBwWnFRZ19ZTlRRNzRGaEQwTHE3cTRwV3NRNS1WLTRGN1pWU2dQbV9MMnZwOHhhYTdUaGJfSHdsbExRZVFfeUxoYmtaQXJ1bEdCX202UEpHRUpkREVOOFY5dkJxRjlIbDFVQ19DSG1ncUZXTndLX0Q3MGpvWU8tN1I4Wk1Jd3FCVlUyQnp3WndaQk1nTldUa3NKMl9oWGYwUURMamxvRDhmZDExcnVJRXFLdk0yNkRCa01R?oc=5"
-          },
-          {
-            "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5"
-          },
-          {
-            "title": "SSNC vs. MSFT: Which Stock Should Value Investors Buy Now? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3RKelA2TGE3bXZDS1QydWxKaHhNX1FJZFQwRGl3STR1ODdfc3Fjb2w4MFpsR0diUExGVXMtVGRGeVl3aXdvc2ZGQ1VKUWtjZ08xbi1ma1VBWkVYV09SWk5OanYyem4zMmE2RGdkMVVHT2NWcVVKNDUtaTZWWnhoM2trV1FIN1l0SjBrX1BhSDZpMnM?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.3600000143051147,
-        "percentChange": -5.15,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZRGVyLTk4RTNOempqSTEwbTI4c1RZVDk2dHJGNlJuX3g5NXJRT1NNbWtqQjI1bVlaRmVCY3BzVkNjMUxqSkFxeXpSSnAxTmpZOTU4bFVR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LXBnTmFZLXFfcmZScUlsb0JCbHI0bXlRekE1ajdXaldKUUQ3OWRVamZyWExwVC1iS3Vtay1WUW5Xd1pHckRnLW5ld2tOakE1ZFYxLURB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-24T18:15:40.790874Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2586,6 +2542,55 @@
   },
   {
     "generatedAt": "2026-12-28T16:15:54.726070Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -6.96,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.3,
+        "weekAgoPrice": 1.409999966621399,
+        "percentChange": -7.8,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
+          },
+          {
+            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.29,
+        "weekAgoPrice": 1.2100000381469727,
+        "percentChange": 6.61,
+        "flagged": true,
+        "news": [
+          {
+            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-28T17:15:51.912609Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
