@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:15:50.373030Z",
+  "generatedAt": "2026-12-29T05:15:47.990528Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,11 +21,15 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.59,
+      "currentPrice": 4.6,
       "weekAgoPrice": 4.349999904632568,
-      "percentChange": 5.52,
+      "percentChange": 5.75,
       "flagged": true,
       "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        },
         {
           "title": "YTL Power International Berhad (6742.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFQeFJNeWpkOGFaTWtocVVySG9nMk5JSVhXYmJmRDNYTHEyLThvOURtMFdSLVFtbVZNU01NNWFEYWFibkUyVG1QaXJvc0FmbXR5VzR3?oc=5"
@@ -33,34 +37,35 @@
         {
           "title": "RHB Bank Berhad (1066.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cXZOejF6ZFNZbldpMm51S0tyQmdUME50QmUzeDFTeEp1TktKY05aSU9WNmZmS0FMWmE4T1JvTmdhWURYQ0xKTFJOOUNoZFZFY1VTUHd3?oc=5"
-        },
-        {
-          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
         }
       ]
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.42,
+      "currentPrice": 7.44,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 2.49,
+      "percentChange": 2.76,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -4.35,
-      "flagged": false,
-      "news": []
+      "percentChange": -5.22,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.33,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.5399999618530273,
-      "percentChange": -13.64,
+      "percentChange": -14.94,
       "flagged": true,
       "news": [
         {
@@ -75,9 +80,9 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.42,
+      "currentPrice": 1.41,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": 0.0,
+      "percentChange": -0.7,
       "flagged": false,
       "news": []
     },
@@ -119,5 +124,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
