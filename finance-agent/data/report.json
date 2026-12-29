@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T20:15:54.859718Z",
+  "generatedAt": "2026-12-29T21:15:58.561244Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 461.85,
+      "currentPrice": 461.84,
       "weekAgoPrice": 458.760009765625,
       "percentChange": 0.67,
       "flagged": false,
@@ -13,9 +13,9 @@
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 139.85,
+      "currentPrice": 140.11,
       "weekAgoPrice": 141.44000244140625,
-      "percentChange": -1.12,
+      "percentChange": -0.94,
       "flagged": false,
       "news": []
     },
@@ -41,12 +41,7 @@
       "weekAgoPrice": 1.159999966621399,
       "percentChange": -6.03,
       "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "3182.KL",
