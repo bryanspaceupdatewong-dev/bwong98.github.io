@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:15:48.134613Z",
+  "generatedAt": "2026-12-29T08:15:40.770321Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,9 +21,9 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.6,
+      "currentPrice": 4.58,
       "weekAgoPrice": 4.349999904632568,
-      "percentChange": 5.75,
+      "percentChange": 5.29,
       "flagged": true,
       "news": [
         {
@@ -31,28 +31,28 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
         },
         {
-          "title": "YTL Power International Berhad (6742.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFQeFJNeWpkOGFaTWtocVVySG9nMk5JSVhXYmJmRDNYTHEyLThvOURtMFdSLVFtbVZNU01NNWFEYWFibkUyVG1QaXJvc0FmbXR5VzR3?oc=5"
-        },
-        {
           "title": "RHB Bank Berhad (1066.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cXZOejF6ZFNZbldpMm51S0tyQmdUME50QmUzeDFTeEp1TktKY05aSU9WNmZmS0FMWmE4T1JvTmdhWURYQ0xKTFJOOUNoZFZFY1VTUHd3?oc=5"
+        },
+        {
+          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
         }
       ]
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.44,
+      "currentPrice": 7.45,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 2.76,
+      "percentChange": 2.9,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.09,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -5.22,
+      "percentChange": -6.09,
       "flagged": true,
       "news": [
         {
@@ -63,26 +63,17 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.5399999618530273,
-      "percentChange": -14.94,
+      "percentChange": -14.29,
       "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        },
-        {
-          "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.38,
+      "currentPrice": 1.4,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -2.82,
+      "percentChange": -1.41,
       "flagged": false,
       "news": []
     },
@@ -96,9 +87,9 @@
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.21,
+      "currentPrice": 0.205,
       "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -2.33,
+      "percentChange": -4.65,
       "flagged": false,
       "news": []
     },
