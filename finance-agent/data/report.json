@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:16:00.122068Z",
+  "generatedAt": "2026-12-29T14:15:52.361921Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -88,12 +88,7 @@
       "weekAgoPrice": 1.0299999713897705,
       "percentChange": 5.83,
       "flagged": true,
-      "news": [
-        {
-          "title": "CTOS Digital Berhad (5301.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "0397.KL",
