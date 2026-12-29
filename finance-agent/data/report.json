@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:15:58.561244Z",
+  "generatedAt": "2026-12-29T22:15:45.641882Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -22,32 +22,37 @@
     {
       "ticker": "1295.KL",
       "currentPrice": 4.61,
-      "weekAgoPrice": 4.400000095367432,
-      "percentChange": 4.77,
-      "flagged": false,
+      "weekAgoPrice": 4.349999904632568,
+      "percentChange": 5.98,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.5,
-      "weekAgoPrice": 7.210000038146973,
-      "percentChange": 4.02,
+      "weekAgoPrice": 7.239999771118164,
+      "percentChange": 3.59,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.09,
-      "weekAgoPrice": 1.159999966621399,
-      "percentChange": -6.03,
+      "weekAgoPrice": 1.149999976158142,
+      "percentChange": -5.22,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.33,
-      "weekAgoPrice": 1.559999942779541,
-      "percentChange": -14.74,
+      "weekAgoPrice": 1.5399999618530273,
+      "percentChange": -13.64,
       "flagged": true,
       "news": [
         {
@@ -67,10 +72,15 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.09,
-      "weekAgoPrice": 1.0399999618530273,
-      "percentChange": 4.81,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 1.0299999713897705,
+      "percentChange": 5.83,
+      "flagged": true,
+      "news": [
+        {
+          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "0397.KL",
@@ -91,11 +101,11 @@
     {
       "ticker": "5341.KL",
       "currentPrice": 0.69,
-      "weekAgoPrice": 0.7099999785423279,
-      "percentChange": -2.82,
+      "weekAgoPrice": 0.699999988079071,
+      "percentChange": -1.43,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 4
 }

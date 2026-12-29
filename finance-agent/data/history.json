@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-25T21:16:03.659480Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 466.63,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVk1eGlYa2N2ZlY5MzJUMzVGZUJsZmtISmdFaEFrT0N1VkxyX1Voc01Gck1pYV9LSGE2bHhkR19sbHJXTlluODRPR2dVRmhqd2lRRzI2NUdqWEZNdmVZY0lpWmFDb3ZPS3lGQlR0M3hqNjV3eFRGQmRIb2hJX2pudDF0Rjh4ekxSOG5qR3BkaEVsRG5HbVFDWW1NcmxNa3hGOVZVaQ?oc=5"
-          },
-          {
-            "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft - TIKR.com",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ya0VsXzhNQkt3X1B4dURSSG1TblZtM0k3TVJ4VXdTSTN2ZnBQTldMdlg5ZDZKX1RXWTltdkhoUnVnMk1KaE1aYi1iNWZjV1k4c2JSdnVzZk1RR3RIVW5IVHZHd285OTlH?oc=5"
-          },
-          {
-            "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027? - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTkZzYU1Tc2w4N1NWaE42YkxHTjhmcWJSZ1FxaUNTY21UOHVuLUJjYnU2a0pyRVppN2cyZ0t5bDZKT1p5bS1hYnhXT2lCS2VKb3ljMk5SeHphdDBmdzZfZm4wSTVucV9kbURMN0tjeS11aDdCLTAyVDZRb1F1OTB0T2ZRVUg5dzNVTzhNN0dWcXo4aHpSRHgyZ0hiN2JXYWVjQ2JfTXZOaWhtOUdVY0NBazBDVWg3SzI5Uk1xVGZIYXhtZWdFZzVYaEFiRXFQcm9PcTNvVzBtTG5OM3ZGQi1pOUV4TmMzSG9VSUljOGJGWlltMm1TX2c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.149999976158142,
-        "percentChange": -6.96,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.409999966621399,
-        "percentChange": -8.51,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-25T22:04:33.449758Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2735,6 +2692,59 @@
           {
             "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-29T22:15:45.641882Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "1295.KL",
+        "currentPrice": 4.61,
+        "weekAgoPrice": 4.349999904632568,
+        "percentChange": 5.98,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -5.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.33,
+        "weekAgoPrice": 1.5399999618530273,
+        "percentChange": -13.64,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.0299999713897705,
+        "percentChange": 5.83,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
           }
         ]
       }
