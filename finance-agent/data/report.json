@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:15:41.270987Z",
+  "generatedAt": "2026-12-29T13:16:00.122068Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -31,12 +31,12 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
         },
         {
-          "title": "YTL Power International Berhad (6742.KL) stock price, news, quote and history - Yahoo Finance Australia",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFQeFJNeWpkOGFaTWtocVVySG9nMk5JSVhXYmJmRDNYTHEyLThvOURtMFdSLVFtbVZNU01NNWFEYWFibkUyVG1QaXJvc0FmbXR5VzR3?oc=5"
-        },
-        {
           "title": "RHB Bank Berhad (1066.KL) stock price, news, quote and history - Yahoo Finance Australia",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cXZOejF6ZFNZbldpMm51S0tyQmdUME50QmUzeDFTeEp1TktKY05aSU9WNmZmS0FMWmE4T1JvTmdhWURYQ0xKTFJOOUNoZFZFY1VTUHd3?oc=5"
+        },
+        {
+          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
         }
       ]
     },
@@ -90,8 +90,8 @@
       "flagged": true,
       "news": [
         {
-          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          "title": "CTOS Digital Berhad (5301.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
         }
       ]
     },
