@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:15:40.770321Z",
+  "generatedAt": "2026-12-29T09:15:42.414988Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,9 +21,9 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.58,
+      "currentPrice": 4.61,
       "weekAgoPrice": 4.349999904632568,
-      "percentChange": 5.29,
+      "percentChange": 5.98,
       "flagged": true,
       "news": [
         {
@@ -42,17 +42,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.45,
+      "currentPrice": 7.5,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 2.9,
+      "percentChange": 3.59,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -6.09,
+      "percentChange": -5.22,
       "flagged": true,
       "news": [
         {
@@ -63,52 +63,57 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.32,
+      "currentPrice": 1.33,
       "weekAgoPrice": 1.5399999618530273,
-      "percentChange": -14.29,
+      "percentChange": -13.64,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.4,
+      "currentPrice": 1.42,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -1.41,
+      "percentChange": 0.0,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 4.85,
-      "flagged": false,
+      "percentChange": 5.83,
+      "flagged": true,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.205,
+      "currentPrice": 0.21,
       "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -4.65,
+      "percentChange": -2.33,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.28,
+      "currentPrice": 1.27,
       "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 4.92,
+      "percentChange": 4.1,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.7,
+      "currentPrice": 0.69,
       "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "percentChange": -1.43,
       "flagged": false,
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 4
 }
