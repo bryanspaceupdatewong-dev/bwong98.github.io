@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:15:40.539701Z",
+  "generatedAt": "2026-12-29T11:15:42.320729Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -88,7 +88,12 @@
       "weekAgoPrice": 1.0299999713897705,
       "percentChange": 5.83,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "0397.KL",

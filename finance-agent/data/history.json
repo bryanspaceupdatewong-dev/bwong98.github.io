@@ -1,48 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-25T11:15:41.200775Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 466.63,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Bull of the Day: Marvell Technology (MRVL) - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEFHME9RTEFJTWV1bVdPbHNDSmNZdFVGMDhlTTNDdzRsRzB0clBhLXhpblNXMnBDNVFtcDFzcTdzc0ZGQkJvNDRhVkpRMGtXZFJWNkl0RWYxQWpnV1VtTjNGc2NibGo5ZVd4Ul9VYm5EUmNzOWtqWHhTWnlBZnJaa3FYa2Nkck1XaXIzeTRMaWpLSmMyZFowTXZIREVqTWZQeFBNZ2dxRkdxQVBZdC1wTVpXeThfRzloMGtFQUxJaVI4UQ?oc=5"
-          },
-          {
-            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcVFUU0dGQnpxNWM2QlU5N3hMVUxlejU0U0Q1V3k1ZjRZdzhQUVZ6Z0VzT3pjVkUxT2tSRE9zcm1GcEQ5TGtuMFJzMUNmVVBwM2JfLUtMMjNDU3VtVlA0U1dvSmhlcXlaYktub01YWHBLRDBSdEZzVEdfLXBJMG9JZDg0YV83WkJNRnY4ZVBpRG1zaW1oYzMtN1BFbXZxYV85Znp0emJReXVLeVVlemc1bGxBa3VFUkZPVFVVZS1welcyWE9FOV9NRVdJZ1MzTmhXdlZ4dEpkUmFKNzVrZHc?oc=5"
-          },
-          {
-            "title": "7 Green Days In A Row: Microsoft Stock Is Up 11% - Trefis",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFtU0N4ajE0dXJNQzdtX3RMenBGaS1ELVVuaWcxbXRDaFlBYnlPNTZnUTkxUFE0cFZoaVRUbzFJVFdtRlRNc1dIZ0k2WDR0c0pwTTd3dUJMZHM0R29nNlJPMVJHQ0FuY1hRa2NSbGg0V0kxRWZjSG5KZ0FGb0hBVnBRZTlLM3MxRER2bFNaSmJlMkdidkdZajQ1RDN1TlhsN3FXVUo2VzM1M2c?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.149999976158142,
-        "percentChange": -6.96,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.409999966621399,
-        "percentChange": -8.51,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-25T12:15:57.794250Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2690,6 +2647,72 @@
         "percentChange": 5.83,
         "flagged": true,
         "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-29T11:15:42.320729Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "1295.KL",
+        "currentPrice": 4.61,
+        "weekAgoPrice": 4.349999904632568,
+        "percentChange": 5.98,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          },
+          {
+            "title": "YTL Power International Berhad (6742.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFQeFJNeWpkOGFaTWtocVVySG9nMk5JSVhXYmJmRDNYTHEyLThvOURtMFdSLVFtbVZNU01NNWFEYWFibkUyVG1QaXJvc0FmbXR5VzR3?oc=5"
+          },
+          {
+            "title": "RHB Bank Berhad (1066.KL) stock price, news, quote and history - Yahoo Finance Australia",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cXZOejF6ZFNZbldpMm51S0tyQmdUME50QmUzeDFTeEp1TktKY05aSU9WNmZmS0FMWmE4T1JvTmdhWURYQ0xKTFJOOUNoZFZFY1VTUHd3?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.149999976158142,
+        "percentChange": -5.22,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "3182.KL",
+        "currentPrice": 1.33,
+        "weekAgoPrice": 1.5399999618530273,
+        "percentChange": -13.64,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.09,
+        "weekAgoPrice": 1.0299999713897705,
+        "percentChange": 5.83,
+        "flagged": true,
+        "news": [
+          {
+            "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+          }
+        ]
       }
     ]
   }
