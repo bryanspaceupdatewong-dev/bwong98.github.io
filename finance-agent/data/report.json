@@ -1,34 +1,21 @@
 {
-  "generatedAt": "2026-12-29T02:16:51.912945Z",
+  "generatedAt": "2026-12-29T03:15:55.123562Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 463.73,
-      "weekAgoPrice": 439.20001220703125,
-      "percentChange": 5.59,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Microsoft Stock (MSFT): $40 a Share Is OpenAI, on Paper - FourWeekMBA",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVBLQVNfWUJTS1RDUXdkdU1yQ2FubkxrT0pDSjJkNnowVG9ySXdlM2VYQlJHdEd6MGdVaGhObVQtV09yVUduYlhicmcxZDhPaVlKdjFOekVNZlgwbFRXcXdPTE1ZVHJZXy1ubXk3dk5IdFMzdE9B?oc=5"
-        },
-        {
-          "title": "Microsoft (MSFT) Down 0.6%: GF Value $615.94 vs $463.73 - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSktUcXJuX0NBOXBVUFFvS0FIRTJOQlU3SG4yUW1SalR4czBJeTkzRlBwS21BZ2w4T2p6YnMtVWJ2b2l0WW9Wdm5uNE1xblpBTlFidkswM1pQbkZ0SVFmRUNuSWtZSHFmM1R0QzRQWUpNSHA3TmhJNjNMOFBRTzJqblhIdTNZZ25NWXRlTnFn?oc=5"
-        },
-        {
-          "title": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT) - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDF2Rk81dFc2TGdlTS1CQmJ5Yk1fb1I4YUlyVkpTVlNpZmstQV9TSG90YWlVeHNpeTg4MXdTZUhmTE1Oa0dDd3ByczRnVC12MkY5aVdjbHVSNmRCUDBHWVI1ODlPakRUNHRjZkhpQTNDN0dXR21iWXB2ejJDdFZwRlNFaERtQjlNNkJLX19FT3RQcVYxd0JtVFFmdlhESHBsTUd0STV4NkFXMUZ0QlZLSWxsQ3FROF9WRHBnYkMtRUNHTjZO?oc=5"
-        }
-      ]
+      "weekAgoPrice": 452.1499938964844,
+      "percentChange": 2.56,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 141.85,
-      "weekAgoPrice": 137.77000427246094,
-      "percentChange": 2.96,
+      "weekAgoPrice": 141.22000122070312,
+      "percentChange": 0.45,
       "flagged": false,
       "news": []
     },
@@ -55,17 +42,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.49,
+      "currentPrice": 7.5,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 3.45,
+      "percentChange": 3.59,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.149999976158142,
-      "percentChange": -6.09,
+      "percentChange": -5.22,
       "flagged": true,
       "news": [
         {
@@ -76,9 +63,9 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.32,
+      "currentPrice": 1.31,
       "weekAgoPrice": 1.5399999618530273,
-      "percentChange": -14.29,
+      "percentChange": -14.94,
       "flagged": true,
       "news": [
         {
@@ -93,19 +80,24 @@
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.39,
+      "currentPrice": 1.38,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -2.11,
+      "percentChange": -2.82,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.08,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 4.85,
-      "flagged": false,
-      "news": []
+      "percentChange": 5.83,
+      "flagged": true,
+      "news": [
+        {
+          "title": "99 Speed Mart Retail Holdings Berhad (5326.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd0xER3J4OHhCR1pnNmwyeGV1TUxtVFlKVVNnUHNTcUc4OXpzcy1uMmtmcXZHQXZKeWVHVzE3OWhpbHQtNGt0bmsxRDNGZXd1ODVnMjhR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "0397.KL",
@@ -125,9 +117,9 @@
     },
     {
       "ticker": "5341.KL",
-      "currentPrice": 0.7,
+      "currentPrice": 0.705,
       "weekAgoPrice": 0.699999988079071,
-      "percentChange": 0.0,
+      "percentChange": 0.71,
       "flagged": false,
       "news": []
     }
