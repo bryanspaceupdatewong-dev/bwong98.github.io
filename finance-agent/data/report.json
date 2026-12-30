@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T19:16:02.751932Z",
+  "generatedAt": "2026-12-30T20:15:48.876562Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 459.155,
+      "currentPrice": 459.41,
       "weekAgoPrice": 458.9100036621094,
-      "percentChange": 0.05,
+      "percentChange": 0.11,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.919,
+      "currentPrice": 135.89,
       "weekAgoPrice": 134.92999267578125,
-      "percentChange": 0.73,
+      "percentChange": 0.71,
       "flagged": false,
       "news": []
     },
@@ -84,7 +84,12 @@
       "weekAgoPrice": 1.0299999713897705,
       "percentChange": 7.77,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "CTOS Digital Berhad (5301.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
+        }
+      ]
     },
     {
       "ticker": "0397.KL",
@@ -92,7 +97,12 @@
       "weekAgoPrice": 0.2150000035762787,
       "percentChange": -11.63,
       "flagged": true,
-      "news": []
+      "news": [
+        {
+          "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5352.KL",
