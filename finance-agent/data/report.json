@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:15:51.245905Z",
+  "generatedAt": "2026-12-30T22:15:44.188701Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -22,49 +22,34 @@
     {
       "ticker": "1295.KL",
       "currentPrice": 4.62,
-      "weekAgoPrice": 4.349999904632568,
-      "percentChange": 6.21,
-      "flagged": true,
-      "news": [
-        {
-          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
-        }
-      ]
+      "weekAgoPrice": 4.420000076293945,
+      "percentChange": 4.52,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.6,
-      "weekAgoPrice": 7.239999771118164,
-      "percentChange": 4.97,
+      "weekAgoPrice": 7.269999980926514,
+      "percentChange": 4.54,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.08,
-      "weekAgoPrice": 1.149999976158142,
-      "percentChange": -6.09,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 1.1299999952316284,
+      "percentChange": -4.42,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.32,
-      "weekAgoPrice": 1.5399999618530273,
-      "percentChange": -14.29,
-      "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        }
-      ]
+      "weekAgoPrice": 1.340000033378601,
+      "percentChange": -1.49,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5271.KL",
@@ -77,8 +62,8 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.11,
-      "weekAgoPrice": 1.0299999713897705,
-      "percentChange": 7.77,
+      "weekAgoPrice": 1.0499999523162842,
+      "percentChange": 5.71,
       "flagged": true,
       "news": [
         {
@@ -90,8 +75,8 @@
     {
       "ticker": "0397.KL",
       "currentPrice": 0.19,
-      "weekAgoPrice": 0.2150000035762787,
-      "percentChange": -11.63,
+      "weekAgoPrice": 0.20999999344348907,
+      "percentChange": -9.52,
       "flagged": true,
       "news": [
         {
@@ -103,9 +88,9 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.3,
-      "weekAgoPrice": 1.2200000286102295,
-      "percentChange": 6.56,
-      "flagged": true,
+      "weekAgoPrice": 1.2400000095367432,
+      "percentChange": 4.84,
+      "flagged": false,
       "news": []
     },
     {
@@ -117,5 +102,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 6
+  "flaggedCount": 2
 }
