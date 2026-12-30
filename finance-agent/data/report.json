@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T20:15:48.876562Z",
+  "generatedAt": "2026-12-30T21:15:51.245905Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 459.41,
+      "currentPrice": 462.17,
       "weekAgoPrice": 458.9100036621094,
-      "percentChange": 0.11,
+      "percentChange": 0.71,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 135.89,
+      "currentPrice": 136.67,
       "weekAgoPrice": 134.92999267578125,
-      "percentChange": 0.71,
+      "percentChange": 1.29,
       "flagged": false,
       "news": []
     },
@@ -26,10 +26,6 @@
       "percentChange": 6.21,
       "flagged": true,
       "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        },
         {
           "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
