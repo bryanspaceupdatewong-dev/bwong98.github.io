@@ -1,54 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-28T15:15:50.982179Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.3,
-        "weekAgoPrice": 1.559999942779541,
-        "percentChange": -16.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.2200000286102295,
-        "percentChange": 5.74,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-28T16:15:54.726070Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2240,6 +2191,33 @@
   },
   {
     "generatedAt": "2026-12-30T14:15:53.944178Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.11,
+        "weekAgoPrice": 1.0499999523162842,
+        "percentChange": 5.71,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.19,
+        "weekAgoPrice": 0.20999999344348907,
+        "percentChange": -9.52,
+        "flagged": true,
+        "news": [
+          {
+            "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-30T15:16:00.111529Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
