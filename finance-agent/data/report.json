@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:15:43.676154Z",
+  "generatedAt": "2026-12-30T13:15:55.665937Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -73,12 +73,7 @@
       "weekAgoPrice": 0.20999999344348907,
       "percentChange": -9.52,
       "flagged": true,
-      "news": [
-        {
-          "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5352.KL",

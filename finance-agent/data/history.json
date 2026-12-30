@@ -1,70 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-28T13:15:47.836951Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 466.63,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT DCF Analysis: Intrinsic Value $532 vs Price $467 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPNkliRUxBQ04xbk50Y3pMN2NzNXdJOWx0UUNqNndVNlhaOWpoY1pPeWpoNFBJVXdMOV9YSzA4a2diaUQxSkE1eEgxOVZTbGc?oc=5"
-          },
-          {
-            "title": "ETFs Are Net Sellers of Microsoft (MSFT) on Dec. 24 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDYtSUhQdkw4NTdwWndVWUc1WGlhcVhzVGFXLTBVR1hMX0Q0WlBqSnpoVTVYLTgzbEkxQTVTcjdJS1cwbWF1dmhSYjEwX1lPeGNPaG1jUnZ3ZTdEcHRtMnRqYmFzd1FnTVVNMEh1azFQMXR1QzlVb2Y2SER2M1djU1BlV3N0OUp1MTdORXdBRWc?oc=5"
-          },
-          {
-            "title": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": []
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.3,
-        "weekAgoPrice": 1.559999942779541,
-        "percentChange": -16.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.2200000286102295,
-        "percentChange": 5.74,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MTT Shipping and Logistics Berhad (5352.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSUo4MGdRUVNkUTBKU3hPelQ1aXp2Q1R0a0RNMWpoOGJGUHlyeGZWM1Q1NHNkdmFROHdleEs0Ri1GdEVsTXUtaW5yLTB1VnFPQVFsSWFB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-28T14:15:43.271503Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2348,6 +2283,28 @@
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
           }
         ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-30T13:15:55.665937Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.11,
+        "weekAgoPrice": 1.0499999523162842,
+        "percentChange": 5.71,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.19,
+        "weekAgoPrice": 0.20999999344348907,
+        "percentChange": -9.52,
+        "flagged": true,
+        "news": []
       }
     ]
   }
