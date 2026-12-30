@@ -1,49 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-29T00:16:02.820421Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.07,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -7.76,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.3,
-        "weekAgoPrice": 1.559999942779541,
-        "percentChange": -16.67,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          },
-          {
-            "title": "Genting Berhad (KLSE:GENTING) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajU3d0Y3N2FlQ0xoUmtOR3pMNmRhTjNXOHFwUFBCMEpQbDJNRkJXaFVPcURYVnBWWE1ERE5OMjM5TnJhTThxVHQtVHZFd2hjZWltRTlDTUR6OEtBMDZBcUFoZ250Vkc2Y2dURTFBWkVEenhKVVJiY2F3a25PM29xdkVQMjJoLTA0ODJZaDljOEd0QTNLTHc?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "5352.KL",
-        "currentPrice": 1.29,
-        "weekAgoPrice": 1.2200000286102295,
-        "percentChange": 5.74,
-        "flagged": true,
-        "news": []
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-29T02:16:51.912945Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2419,6 +2375,38 @@
   },
   {
     "generatedAt": "2026-12-30T22:15:44.188701Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.11,
+        "weekAgoPrice": 1.0499999523162842,
+        "percentChange": 5.71,
+        "flagged": true,
+        "news": [
+          {
+            "title": "CTOS Digital Berhad (5301.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.19,
+        "weekAgoPrice": 0.20999999344348907,
+        "percentChange": -9.52,
+        "flagged": true,
+        "news": [
+          {
+            "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-30T22:19:29.760286Z",
     "thresholdPercent": 5.0,
     "flagged": [
       {
