@@ -1,62 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-28T04:15:50.922644Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 466.63,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 6.25,
-        "flagged": true,
-        "news": [
-          {
-            "title": "MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzVxTWlIckktRFVmTkVIek90c2Uyd1FRbTFtRndDODRKTHI3S1liT1NZQnBrNlBQYlVSVmxtb2p5NjRPb1JwWGY0TG5mZ1BUWkpfMGxvUTlaakJvR1poTDRnOFZKbS03NTVMVXNTUDZrbE90Z0dldXB5UUZFN1JoazU2VGFHNE1HTFdQTkc3MHlESERxdkIw?oc=5"
-          },
-          {
-            "title": "What Could Trump\u2019s Offshoring Memo Mean For Microsoft (MSFT) Stock? - Yahoo Finance",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMldEQ3lBSU80d042QlJ3MHQ4aFFMWVdrWjduZVEwZTRWQkpYLS03YzNacXRWZ2dQOW1RcEYwbjU0b0tSV1laTkRTSmdtaDRyNWpiNDZHblk0dVI5b1dvVDNSc2tMMW9PRi1fNklYN1huUktNdmJvZi1kU2hzbl9YMGtiVUwteVpERVdkRzVSWktGaHJUM3ZLbG5RRE82QQ?oc=5"
-          },
-          {
-            "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It \u2018Doesn\u2019t Look Like the Craziest Thing I\u2019ve Ever Acquired.\u2019 The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion - The Globe and Mail",
-            "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOQTItZGhPemtTOXljU3RTSkVyZTVQMmRkTy1IbDFyQ3FCTE9neTZDY2JENTFnMUQ1SC1MZ0UwMDdpWHpEYWt0SmtuYUN6UHBpMXN6dHNkR0lDdmNmX3NfdWl0dE1qcVJqMlpJbDZhOHE2cnhfT0N5d3lsYnJTejRzWm83cGczMlB6WkE3WUJLejFFQTMwbGRfRGtJNUg0cXYtUWxEVUpGRTZNd2gyVG80WkpoUjJlWlduZ0d1RmtTT3UzUjdscVFVTXJYSWJqUGJzSUxPZEgxbEtSTjlMQ2tqRW9aUmtZOS1mb05KQ2FWOXFfV01CcFdSRjVSR2FrTFdXX2xMX1VwNFNnMm52TVZncjlpNWtlbjBYaGF6UkRPWUhUMmVZTUpkck9qbHFoTmhLQnFHRmgyekVHcWFwX2djcVRRNlZSQXVUYmNTXzNHenJZY2RfTm9SQVhiTU9JRFZNUWYzTElzYXVIamY5T19zNUZBZ3p3R1E4N1FTX1VQUHdMRTQtWWRwU1VwTl8yRUpPbDMzejZNeU8yczJaMXpiV3hBV2dfZXNZa092RUZpTWU0bjkxVEFMSF9LdEpnVG9KVFp3c29BRWF0aUtleEZjc3J3?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.06,
-        "weekAgoPrice": 1.159999966621399,
-        "percentChange": -8.62,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.28,
-        "weekAgoPrice": 1.559999942779541,
-        "percentChange": -17.95,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNzVBSjFsVzM5WkRzb3N0SHFCdFJWQ2JHTl9kREpWbHZCNGZoNE5VNkViTjhUTVVmMTNtWFlETkVSLW10aFgyZDlFd2tLaFFReGJ4c2x3?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-28T05:15:55.162719Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2669,6 +2612,41 @@
         "currentPrice": 1.31,
         "weekAgoPrice": 1.2400000095367432,
         "percentChange": 5.65,
+        "flagged": true,
+        "news": []
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-30T05:15:53.092443Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "4715.KL",
+        "currentPrice": 1.07,
+        "weekAgoPrice": 1.1299999952316284,
+        "percentChange": -5.31,
+        "flagged": true,
+        "news": [
+          {
+            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+          }
+        ]
+      },
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.13,
+        "weekAgoPrice": 1.0499999523162842,
+        "percentChange": 7.62,
+        "flagged": true,
+        "news": []
+      },
+      {
+        "ticker": "5352.KL",
+        "currentPrice": 1.32,
+        "weekAgoPrice": 1.2400000095367432,
+        "percentChange": 6.45,
         "flagged": true,
         "news": []
       }
