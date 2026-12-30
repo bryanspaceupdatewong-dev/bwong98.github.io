@@ -1,55 +1,74 @@
 {
-  "generatedAt": "2026-12-30T15:16:00.111529Z",
+  "generatedAt": "2026-12-30T16:15:59.506457Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 465.27,
+      "currentPrice": 463.805,
       "weekAgoPrice": 458.9100036621094,
-      "percentChange": 1.39,
+      "percentChange": 1.07,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 138.39,
+      "currentPrice": 137.43,
       "weekAgoPrice": 134.92999267578125,
-      "percentChange": 2.56,
+      "percentChange": 1.85,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1295.KL",
       "currentPrice": 4.62,
-      "weekAgoPrice": 4.420000076293945,
-      "percentChange": 4.52,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 4.349999904632568,
+      "percentChange": 6.21,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        },
+        {
+          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
+        }
+      ]
     },
     {
       "ticker": "1066.KL",
       "currentPrice": 7.6,
-      "weekAgoPrice": 7.269999980926514,
-      "percentChange": 4.54,
+      "weekAgoPrice": 7.239999771118164,
+      "percentChange": 4.97,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
       "currentPrice": 1.08,
-      "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -4.42,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 1.149999976158142,
+      "percentChange": -6.09,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "3182.KL",
       "currentPrice": 1.32,
-      "weekAgoPrice": 1.340000033378601,
-      "percentChange": -1.49,
-      "flagged": false,
-      "news": []
+      "weekAgoPrice": 1.5399999618530273,
+      "percentChange": -14.29,
+      "flagged": true,
+      "news": [
+        {
+          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
+        }
+      ]
     },
     {
       "ticker": "5271.KL",
@@ -62,16 +81,16 @@
     {
       "ticker": "5296.KL",
       "currentPrice": 1.11,
-      "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 5.71,
+      "weekAgoPrice": 1.0299999713897705,
+      "percentChange": 7.77,
       "flagged": true,
       "news": []
     },
     {
       "ticker": "0397.KL",
       "currentPrice": 0.19,
-      "weekAgoPrice": 0.20999999344348907,
-      "percentChange": -9.52,
+      "weekAgoPrice": 0.2150000035762787,
+      "percentChange": -11.63,
       "flagged": true,
       "news": [
         {
@@ -83,9 +102,9 @@
     {
       "ticker": "5352.KL",
       "currentPrice": 1.3,
-      "weekAgoPrice": 1.2400000095367432,
-      "percentChange": 4.84,
-      "flagged": false,
+      "weekAgoPrice": 1.2200000286102295,
+      "percentChange": 6.56,
+      "flagged": true,
       "news": []
     },
     {
@@ -97,5 +116,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 6
 }
