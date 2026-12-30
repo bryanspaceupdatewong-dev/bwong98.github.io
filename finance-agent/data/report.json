@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T18:15:52.845053Z",
+  "generatedAt": "2026-12-30T19:16:02.751932Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 459.9,
+      "currentPrice": 459.155,
       "weekAgoPrice": 458.9100036621094,
-      "percentChange": 0.22,
+      "percentChange": 0.05,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 136.389,
+      "currentPrice": 135.919,
       "weekAgoPrice": 134.92999267578125,
-      "percentChange": 1.08,
+      "percentChange": 0.73,
       "flagged": false,
       "news": []
     },
@@ -92,12 +92,7 @@
       "weekAgoPrice": 0.2150000035762787,
       "percentChange": -11.63,
       "flagged": true,
-      "news": [
-        {
-          "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "5352.KL",
