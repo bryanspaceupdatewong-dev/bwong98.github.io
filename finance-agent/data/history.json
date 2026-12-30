@@ -1,83 +1,5 @@
 [
   {
-    "generatedAt": "2026-12-29T02:16:51.912945Z",
-    "thresholdPercent": 5.0,
-    "flagged": [
-      {
-        "ticker": "MSFT",
-        "currentPrice": 463.73,
-        "weekAgoPrice": 439.20001220703125,
-        "percentChange": 5.59,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Microsoft Stock (MSFT): $40 a Share Is OpenAI, on Paper - FourWeekMBA",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IRVBLQVNfWUJTS1RDUXdkdU1yQ2FubkxrT0pDSjJkNnowVG9ySXdlM2VYQlJHdEd6MGdVaGhObVQtV09yVUduYlhicmcxZDhPaVlKdjFOekVNZlgwbFRXcXdPTE1ZVHJZXy1ubXk3dk5IdFMzdE9B?oc=5"
-          },
-          {
-            "title": "Microsoft (MSFT) Down 0.6%: GF Value $615.94 vs $463.73 - GuruFocus",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSktUcXJuX0NBOXBVUFFvS0FIRTJOQlU3SG4yUW1SalR4czBJeTkzRlBwS21BZ2w4T2p6YnMtVWJ2b2l0WW9Wdm5uNE1xblpBTlFidkswM1pQbkZ0SVFmRUNuSWtZSHFmM1R0QzRQWUpNSHA3TmhJNjNMOFBRTzJqblhIdTNZZ25NWXRlTnFn?oc=5"
-          },
-          {
-            "title": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT) - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdDF2Rk81dFc2TGdlTS1CQmJ5Yk1fb1I4YUlyVkpTVlNpZmstQV9TSG90YWlVeHNpeTg4MXdTZUhmTE1Oa0dDd3ByczRnVC12MkY5aVdjbHVSNmRCUDBHWVI1ODlPakRUNHRjZkhpQTNDN0dXR21iWXB2ejJDdFZwRlNFaERtQjlNNkJLX19FT3RQcVYxd0JtVFFmdlhESHBsTUd0STV4NkFXMUZ0QlZLSWxsQ3FROF9WRHBnYkMtRUNHTjZO?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "1295.KL",
-        "currentPrice": 4.62,
-        "weekAgoPrice": 4.349999904632568,
-        "percentChange": 6.21,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          },
-          {
-            "title": "YTL Power International Berhad (6742.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFQeFJNeWpkOGFaTWtocVVySG9nMk5JSVhXYmJmRDNYTHEyLThvOURtMFdSLVFtbVZNU01NNWFEYWFibkUyVG1QaXJvc0FmbXR5VzR3?oc=5"
-          },
-          {
-            "title": "RHB Bank Berhad (1066.KL) stock price, news, quote and history - Yahoo Finance Australia",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81cXZOejF6ZFNZbldpMm51S0tyQmdUME50QmUzeDFTeEp1TktKY05aSU9WNmZmS0FMWmE4T1JvTmdhWURYQ0xKTFJOOUNoZFZFY1VTUHd3?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "4715.KL",
-        "currentPrice": 1.08,
-        "weekAgoPrice": 1.149999976158142,
-        "percentChange": -6.09,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          }
-        ]
-      },
-      {
-        "ticker": "3182.KL",
-        "currentPrice": 1.32,
-        "weekAgoPrice": 1.5399999618530273,
-        "percentChange": -14.29,
-        "flagged": true,
-        "news": [
-          {
-            "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-          },
-          {
-            "title": "Bursa Malaysia Berhad (1818.KL) stock price, news, quote and history - Yahoo Finance Singapore",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd2dxYUlOVWI2czJlZ0M5aEJNTlZvUXNWVWVUdmtCRnk4THFwSHI5Q1otb2ctQ1RaYlIyYTc1c1JSSFRKUUpaSUp3a2xqSHNKdHpNX1dB?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-12-29T03:15:55.123562Z",
     "thresholdPercent": 5.0,
     "flagged": [
@@ -2421,6 +2343,33 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
           }
         ]
+      },
+      {
+        "ticker": "0397.KL",
+        "currentPrice": 0.19,
+        "weekAgoPrice": 0.20999999344348907,
+        "percentChange": -9.52,
+        "flagged": true,
+        "news": [
+          {
+            "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-30T23:15:41.756138Z",
+    "thresholdPercent": 5.0,
+    "flagged": [
+      {
+        "ticker": "5296.KL",
+        "currentPrice": 1.11,
+        "weekAgoPrice": 1.0499999523162842,
+        "percentChange": 5.71,
+        "flagged": true,
+        "news": []
       },
       {
         "ticker": "0397.KL",
