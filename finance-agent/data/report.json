@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:15:46.148021Z",
+  "generatedAt": "2026-12-30T08:15:48.813244Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -29,17 +29,17 @@
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.52,
+      "currentPrice": 7.51,
       "weekAgoPrice": 7.269999980926514,
-      "percentChange": 3.44,
+      "percentChange": 3.3,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.06,
       "weekAgoPrice": 1.1299999952316284,
-      "percentChange": -5.31,
+      "percentChange": -6.19,
       "flagged": true,
       "news": [
         {
@@ -70,12 +70,7 @@
       "weekAgoPrice": 1.0499999523162842,
       "percentChange": 5.71,
       "flagged": true,
-      "news": [
-        {
-          "title": "CTOS Digital Berhad (5301.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcjdZLW1MY0hXNm92VGtwalVKRklMd2JpSGpPeFZRSThqTUxrQjRjQUdBLVVoUzRVc3h0MW0yRjhDNkdpWVNTNFNFYUVsWHNPUXZiNGNn?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "0397.KL",
@@ -87,10 +82,10 @@
     },
     {
       "ticker": "5352.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.3,
       "weekAgoPrice": 1.2400000095367432,
-      "percentChange": 5.65,
-      "flagged": true,
+      "percentChange": 4.84,
+      "flagged": false,
       "news": []
     },
     {
@@ -102,5 +97,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 3
+  "flaggedCount": 2
 }
