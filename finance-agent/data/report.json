@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:15:52.598205Z",
+  "generatedAt": "2026-12-31T08:16:04.371231Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -21,25 +21,25 @@
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.66,
+      "currentPrice": 4.67,
       "weekAgoPrice": 4.449999809265137,
-      "percentChange": 4.72,
+      "percentChange": 4.94,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.48,
+      "currentPrice": 7.49,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 3.31,
+      "percentChange": 3.45,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "4715.KL",
-      "currentPrice": 1.07,
+      "currentPrice": 1.08,
       "weekAgoPrice": 1.0499999523162842,
-      "percentChange": 1.9,
+      "percentChange": 2.86,
       "flagged": false,
       "news": []
     },
@@ -61,24 +61,19 @@
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.11,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 1.85,
+      "percentChange": 2.78,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.19,
+      "currentPrice": 0.195,
       "weekAgoPrice": 0.20499999821186066,
-      "percentChange": -7.32,
-      "flagged": true,
-      "news": [
-        {
-          "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
-        }
-      ]
+      "percentChange": -4.88,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5352.KL",
@@ -97,5 +92,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 1
+  "flaggedCount": 0
 }
