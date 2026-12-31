@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-31T02:15:46.702693Z",
+  "generatedAt": "2026-12-31T03:15:48.591343Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
       "currentPrice": 462.17,
-      "weekAgoPrice": 458.760009765625,
-      "percentChange": 0.74,
+      "weekAgoPrice": 458.9100036621094,
+      "percentChange": 0.71,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
       "currentPrice": 136.67,
-      "weekAgoPrice": 141.44000244140625,
-      "percentChange": -3.37,
+      "weekAgoPrice": 134.92999267578125,
+      "percentChange": 1.29,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1295.KL",
-      "currentPrice": 4.6,
+      "currentPrice": 4.64,
       "weekAgoPrice": 4.449999809265137,
-      "percentChange": 3.37,
+      "percentChange": 4.27,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "1066.KL",
-      "currentPrice": 7.49,
+      "currentPrice": 7.5,
       "weekAgoPrice": 7.239999771118164,
-      "percentChange": 3.45,
+      "percentChange": 3.59,
       "flagged": false,
       "news": []
     },
@@ -45,40 +45,35 @@
     },
     {
       "ticker": "3182.KL",
-      "currentPrice": 1.31,
+      "currentPrice": 1.32,
       "weekAgoPrice": 1.2899999618530273,
-      "percentChange": 1.55,
+      "percentChange": 2.33,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5271.KL",
-      "currentPrice": 1.41,
+      "currentPrice": 1.43,
       "weekAgoPrice": 1.4199999570846558,
-      "percentChange": -0.7,
+      "percentChange": 0.7,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "5296.KL",
-      "currentPrice": 1.1,
+      "currentPrice": 1.09,
       "weekAgoPrice": 1.0800000429153442,
-      "percentChange": 1.85,
+      "percentChange": 0.93,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "0397.KL",
-      "currentPrice": 0.19,
-      "weekAgoPrice": 0.20999999344348907,
-      "percentChange": -9.52,
-      "flagged": true,
-      "news": [
-        {
-          "title": "SC Urbana SA (URBA.RO) stock major holders - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJQWtYa3NTUEExWkNCbTBYZk9PZXJ6ZlFqZ2RDWDljZFN5ZDhWc0lYWjVMNWtDY2lHb21uaW5EOC1RWnhfc3Nfam5CYnlFTmdtV0p1UFhwMFFUSl9jbDJUQg?oc=5"
-        }
-      ]
+      "currentPrice": 0.195,
+      "weekAgoPrice": 0.20499999821186066,
+      "percentChange": -4.88,
+      "flagged": false,
+      "news": []
     },
     {
       "ticker": "5352.KL",
@@ -102,5 +97,5 @@
       "news": []
     }
   ],
-  "flaggedCount": 2
+  "flaggedCount": 1
 }
