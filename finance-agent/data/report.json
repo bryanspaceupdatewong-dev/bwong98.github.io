@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-31T18:01:04.793468Z",
+  "generatedAt": "2026-12-31T18:15:58.206084Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
     {
       "ticker": "MSFT",
-      "currentPrice": 453.81,
+      "currentPrice": 453.565,
       "weekAgoPrice": 460.2099914550781,
-      "percentChange": -1.39,
+      "percentChange": -1.44,
       "flagged": false,
       "news": []
     },
     {
       "ticker": "NVDA",
-      "currentPrice": 134.465,
+      "currentPrice": 134.13,
       "weekAgoPrice": 140.80999755859375,
-      "percentChange": -4.51,
+      "percentChange": -4.74,
       "flagged": false,
       "news": []
     },
