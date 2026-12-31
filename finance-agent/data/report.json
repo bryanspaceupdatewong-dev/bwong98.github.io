@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:15:51.614252Z",
+  "generatedAt": "2026-12-31T06:16:01.566718Z",
   "interval": "hourly",
   "thresholdPercent": 5.0,
   "results": [
@@ -25,16 +25,7 @@
       "weekAgoPrice": 4.449999809265137,
       "percentChange": 5.17,
       "flagged": true,
-      "news": [
-        {
-          "title": "Genting Berhad (3182.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XdGRocjI2QnhDb29oYjlmMU1xSkdnSXg1c1ZUU1BuZXJTM1M2cmY1blRKbUdWcXpWUHNYUkJIR2JpaVJHRDM3aVlnWThFUHhnNERYRVFR?oc=5"
-        },
-        {
-          "title": "AMMB Holdings Berhad (1015.KL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fTFFFZUdzZ1dyamVsalJEblRubllxTjZrRkVWTE1EbGo5T09CYnFWd3h6NkNIVm1qUEx6TWhEN3AyU1pDSkQ3S25aYmk0a2VwNkI0OEF3?oc=5"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "1066.KL",
