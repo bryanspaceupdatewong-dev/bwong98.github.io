@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T17:07:14.639527Z",
+  "generatedAt": "2027-01-01T07:56:28.564571Z",
   "companies": [
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "earningsDate": "2027-01-27",
       "currentQuarterEpsEstimate": "4.85",
-      "currentQuarterRevenueEstimate": "96.7B",
+      "currentQuarterRevenueEstimate": "96.64B",
       "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "4.89",
       "previousQuarterEpsEstimate": "4.72",
@@ -16,11 +16,11 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "earningsDate": "2027-02-24",
-      "currentQuarterEpsEstimate": "2.88",
-      "currentQuarterRevenueEstimate": "130.83B",
+      "currentQuarterEpsEstimate": "2.87",
+      "currentQuarterRevenueEstimate": "130.45B",
       "previousQuarterLabel": "2026-10-31",
       "previousQuarterEpsActual": "2.68",
-      "previousQuarterEpsEstimate": "2.47",
+      "previousQuarterEpsEstimate": "2.48",
       "reminderSent": false
     },
     {
@@ -28,7 +28,7 @@
       "name": "PBBANK",
       "earningsDate": "2027-02-25",
       "currentQuarterEpsEstimate": "0.08",
-      "currentQuarterRevenueEstimate": "3.87B",
+      "currentQuarterRevenueEstimate": "3.8B",
       "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "0.09",
       "previousQuarterEpsEstimate": "0.1",
@@ -39,7 +39,7 @@
       "name": "RHBBANK",
       "earningsDate": "2027-02-26",
       "currentQuarterEpsEstimate": "0.19",
-      "currentQuarterRevenueEstimate": "2.33B",
+      "currentQuarterRevenueEstimate": "2.28B",
       "previousQuarterLabel": "2026-09-30",
       "previousQuarterEpsActual": "0.18",
       "previousQuarterEpsEstimate": "0.18",
